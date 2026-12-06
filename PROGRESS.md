@@ -183,6 +183,7 @@
   machine checks only. Worth an ear: Dr. Huáng (low voice, near-neutral sex score), Zhāng
   āyí (designed from an English description), Zhōu Míng (uncle_fu may sound older than 45),
   and whether the minor male says 您好 or 你好 in the samples section.
+  **Austin, 2026-12-06: "The voices sound good. Keep building."** Cast approved as is.
 
 ## Rubric questions
 (none yet)
