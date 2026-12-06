@@ -12,12 +12,13 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 - [ ] F1 **Tooling**: port the Spanish build (`build/*.mjs`, `tools/serve.mjs`,
   package.json, Playwright + axe in node_modules); Python tools run on the Spanish
   course's venv read-only (Decision D9); README with one-command build.
-- [ ] F2 **Language data**: `data/lexicon.json` (HSK 2026 words: pinyin, gloss, POS,
+- [x] F2 **Language data**: `data/lexicon.json` (HSK 2026 words: pinyin, gloss, POS,
   measure word; CC-CEDICT for non-HSK words), `data/hanzi.json` (Make Me a Hanzi:
   decomposition, radical, strokes; Sixty Radicals names; sound families), pinyin generator
   with the SYLLABUS display policy (一/不 sandhi, word spacing) and `{字|pīn}` overrides;
   `tools/coverage.py` (HSK words / characters / grammar per lesson; forward-use check;
-  can-do ↔ lesson ↔ test map).
+  can-do ↔ lesson ↔ test map). Done 2026-12-05: also `build/pinyin.mjs`, `data/hanzi.json`,
+  `data/hsk2026.json`, `data/plan/assignment.json`; see `docs/LANGUAGE_DATA.md`, D11–D18.
 - [ ] F3 **Content format**: lesson/test schema for Chinese (`content/lessons/<u>-<n>.js`):
   every Chinese string is markup that the build turns into ruby + `lang`; English and
   pinyin spans explicit; per-lesson `teaches: {words, chars, grammar, patterns}`; whyWrong
