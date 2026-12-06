@@ -19,10 +19,10 @@
   Found: the raw 2026 lists hold **655 characters** (246 + 125 + 284) and **250
   handwriting characters** (100 + 150), not 652 / 248 as SYLLABUS.md and D1/D7 say (D17);
   SYLLABUS.md cites no lesson for grammar points **G1-42, G1-46, G1-48, G3-25, G3-33**
-  (`tools/coverage.py` lists them) — to be placed when those units are written.
+  (`tools/coverage.py` lists them); now placed: G1-42, G1-46, G1-48 in 1.1, G3-33 in 12.1, G3-25 in 13.2.
 
 ## Decisions
-- **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 652 characters, 244 grammar
+- **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
   examined on from 2026, and it fits a 60–70 hour self-study course. Coverage against the
   2021 lists is reported too.
@@ -37,7 +37,7 @@
   unmarked, neutral tone unmarked, word-based spacing (most current textbooks do the same).
 - **D6 Pinyin fades by level** (all → new words → glossed only), with a remembered
   *All / New / Off* setting: support early, reading pressure later.
-- **D7 Handwriting is taught only for the 248 handwriting-list characters**, the HSK
+- **D7 Handwriting is taught only for the 250 handwriting-list characters**, the HSK
   syllabus's own split; everything else is recognition + typing with a pinyin IME.
 - **D8 Ruby per word, rt hidden from screen readers**, with full pinyin in the transcript
   panel: reading "中 zhōng 国 guó" aloud character by character is worse than reading the

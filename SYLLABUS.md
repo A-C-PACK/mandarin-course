@@ -11,8 +11,7 @@ course.
 - Council of Europe (2020), *CEFR Companion Volume* (CV). Scale names below are the CV's own.
 - Center for Language Education and Cooperation (2025), *新版HSK考试大纲* (the revised HSK
   exam syllabus, in force from 2026), levels 1–3: **words** (300 / +204 / +507 = 1,011),
-  **characters** (245 / +124 / +283 = 652), **handwriting characters** (99 for levels 1–2,
-  +149 at level 3 = 248) and **grammar points** (70 / 78 / 96). Grammar points are cited as
+  **characters** (the lists as published hold 655), **handwriting characters** (250 across levels 1–3) and **grammar points** (70 / 78 / 96). Grammar points are cited as
   **G1-01 … G3-96**, numbered in the syllabus's own order (`data/raw/krmanik/grammar2025-*.json`).
 - Ministry of Education (2021), *国际中文教育中文水平等级标准* (GF 0025—2021, "HSK 3.0"):
   its level 1–3 lists (2,245 words) are larger than the 2026 exam lists. The course targets
@@ -76,8 +75,24 @@ certified equivalence.
 - **Pronunciation strand**: Unit 0 teaches the sound system (reusing the Pinyin Starter
   and Mandarin Tone Trainer designs); every level 1–2 lesson then has a tone focus; tone
   ID items appear in every unit test.
-- **Character strand**: every one of the 652 HSK 1–3 characters is taught in the 字 step
-  of the lesson where it first appears in a taught word. The 248 handwriting-list
+- **声调 Tone gym** (Austin's request, 2026-12-05: weave the Mandarin Tone Trainer into
+  the course): a standing page beside 复习 and 句型, built from the tone trainer's
+  features but fed by the course. It's open from Unit 0 on and grows with the learner:
+  - *One syllable*: the trainer's 36 syllable sets (妈 麻 马 骂), Pick the tone / Which word?
+  - *Tone pairs*: the 20 pairs (1+1 … 4+4, each tone + neutral) using **words from lessons
+    the learner has finished**, with the trainer's pitch pictures drawn as the pair is
+    said (half third tone before another syllable, 3+3 drawn as 2+3; plain round-ended
+    lines);
+  - *Sandhi*: 一 and 不 before each tone, 3+3, in course words;
+  - *Trouble spots* and a *60-second sprint* from the learner's own errors; *Your ear*
+    shows which tone is taken for which;
+  - every lesson's tone focus box links to the matching drill ("Practice 3+4 in the tone
+    gym"), tone errors in lessons and tests feed the gym's trouble spots, and gym words the
+    learner keeps missing go to 复习.
+  Serena voices the single syllables and words (the trainer's checked clips are reused
+  where they pass this course's QA).
+- **Character strand**: every one of the 655 HSK 1–3 characters is taught in the 字 step
+  of the lesson where it first appears in a taught word. The 250 handwriting-list
   characters get stroke-order practice; the rest are for recognition and typing.
   Components and sound families come from the Sixty Radicals data.
 - **Story frame.** Leah Carter (李雅 Lǐ Yǎ, 27, a UX researcher from Portland, Oregon)
@@ -115,7 +130,7 @@ certified equivalence.
   at any time, and the choice is remembered.
 - **Writing output** is typed in characters with the learner's own pinyin input method
   (Unit 0 shows how to install one on each platform); in Units 0–2 typed answers may be
-  pinyin with tone marks or numbers. Handwriting is taught for the 248 handwriting-list
+  pinyin with tone marks or numbers. Handwriting is taught for the 250 handwriting-list
   characters (trace and write from memory), as the HSK syllabus distinguishes them.
 - **Register:** 您 vs 你, titles (阿姨, 师傅, 医生, 老师, 经理), and names (surname first)
   are taught in 1.1; every dialogue states its register.
@@ -156,7 +171,7 @@ pronunciation · functions · culture · skills · assessment · reuse.
 | 1.2 你是哪国人？ | **L1-02** I can say where I'm from, my nationality and my job, and ask others. | Information exchange A1; Overall spoken interaction A1 |
 | 1.3 你的电话号码是多少？ | **L1-03** I can give my age, phone number and WeChat ID, and fill in a simple form. | Notes, messages and forms A1; Information exchange A1 |
 
-- **Grammar:** personal pronouns G1-09; 是 G1-52; 吗 questions G1-47; 不 G1-20; 呢1 G1-26;
+- **Grammar:** personal pronouns G1-09; verb-predicate and declarative sentences G1-42, G1-46; 是 G1-52; 吗 questions G1-47; question-word questions G1-48; 不 G1-20; 呢1 G1-26;
   question words 什么、谁、哪、哪儿、几、多少、多大 G1-08; 也 G1-19; 都 G1-16; -们 G1-02;
   numbers to 100 G1-11; 岁 G1-14; noun/number predicates (我二十七岁) G1-36, G1-44; 个 G1-12;
   第 G1-68.
@@ -390,7 +405,7 @@ pronunciation · functions · culture · skills · assessment · reuse.
 | 12.2 火车晚点了 | **L3-05** I can deal with a delay or a change of plan and find a solution. | Goal-oriented cooperation B1; Obtaining goods and services B1 |
 | 12.3 我的快递被拿走了 | **L3-06** I can make a complaint and explain what happened in order. | Obtaining goods and services B1; Sustained monologue B1 |
 
-- **Grammar:** 把 G3-27, G3-67–G3-69; result complements 到/住/走/上 G3-57; 坏了/极了
+- **Grammar:** 把 G3-27, G3-67–G3-69; result complements 到/住/走/上 G3-57, G3-33; 坏了/极了
   G3-63; 得很 G3-62; potential complements (来不及, 打不开) G3-61; 终于、其实、才 G3-22; 不用,
   不必 G3-23; …了…就 G3-94; 被 G3-70, G3-71; 虽然…可是 G3-88; 不是…吗？ G3-66; X什么(啊)
   G3-51.
@@ -416,7 +431,7 @@ pronunciation · functions · culture · skills · assessment · reuse.
 - **Grammar:** 如果…就, …的话 G3-89, G3-90, G3-31; 或者 G3-29, G3-83; 为了 G3-26, G3-93; 大概、
   必须、一定、好像 G3-21; approximate numbers G3-95, G3-96; measure words 把、双、张、种…;
   碗、盘; 口、回、遍、声 G3-12–G3-14; extended directional complements G3-58–G3-60;
-  一边…一边 G3-20, G3-86; V着V G3-72; appearance and disappearance (前面走过来一个人)
+  一边…一边 G3-20, G3-86; 向 for direction (向东走) G3-25; V着V G3-72; appearance and disappearance (前面走过来一个人)
   G3-78, G3-79; 东南西北 G3-03; 以前/以后 G3-50; 一会儿…一会儿 G3-84; 又…又 G3-85;
   不一会儿 G3-36; 是…的 for attitude G3-80.
 - **Vocabulary:** travel planning, nature, weather, hotels, feelings.
