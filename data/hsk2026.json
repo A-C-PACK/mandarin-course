@@ -3649,7 +3649,7 @@
    "id": "2:网上",
    "word": "网上",
    "level": 2,
-   "py": "wǎngshang",
+   "py": "wǎngshàng",
    "en": "online",
    "alts": []
   },
@@ -6476,7 +6476,7 @@
    "word": "起",
    "level": 3,
    "py": "qǐ",
-   "en": "rise, get up",
+   "en": "rise, get up; (从…起) starting from",
    "alts": []
   },
   {

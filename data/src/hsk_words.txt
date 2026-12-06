@@ -459,7 +459,7 @@
 2:万|wàn|num|| ten thousand
 2:忘|wàng|v|| forget
 2:往|wǎng|prep|| toward, to: 往前走 "go straight ahead"
-2:网上|wǎngshang|place|| online
+2:网上|wǎngshàng|place|| online
 2:位|wèi|mw|| (polite measure word for people)
 2:为什么|wèi shénme|pron|| why
 2:洗|xǐ|v|| wash
@@ -812,7 +812,7 @@
 3:平时|píngshí|time|| usually, normally
 3:瓶子|píngzi|n|个| bottle
 3:骑|qí|v|| ride (a bike, horse)
-3:起|qǐ|v|| rise, get up
+3:起|qǐ|v|| rise, get up; (从…起) starting from
 3:铅笔|qiānbǐ|n|支| pencil
 3:前年|qiánnián|time|| the year before last
 3:前天|qiántiān|time|| the day before yesterday
