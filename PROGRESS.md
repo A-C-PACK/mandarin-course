@@ -67,6 +67,13 @@
   traditional forms (now filtered), 很/少/医/是/题/今/码 notes, 们/它们, US English
   (elevator, around), long task instructions, the form-filling output (1.3 writing is now a
   field-by-field form), question intonation with 吗 (1.1 grammar box).
+  **Audio** (`tools/audio.py`, two passes): 511 of 539 manifest clips pass QA. 28 don't:
+  9 lines with phone or apartment numbers (幺三八…, 幺零八) where Whisper writes the right
+  digits (138…, 108) and the transcript check doesn't map digits to 幺/零; 陈静 heard as
+  陈进 (CHEN, 6 seeds); ((Carter))是姓吗 (heard 卡特); 赵阿姨 heard 扎阿姨 (a Serena card
+  line); 15 Serena words/syllables failing the tone or cut check (什么 我们 学生 经理 你呢
+  哪里 英语 个 么 女士 公司 问题 汉语 医生 加拿大, plus 温 再见 不去 from the tone gym).
+  Next: a digit-aware transcript check in tools/audio.py, then `--ids` re-records.
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
