@@ -1,0 +1,95 @@
+{
+ "high_level_description": "A busy, cosy cafe in Chengdu during an evening language-exchange meetup: a foreign woman and her Chinese woman colleague sit at a wooden table opposite a friendly Chinese man in his thirties who has just joined them, with cups of tea on the table.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A warm cafe interior with brick walls, hanging plants, warm pendant lamps and other tables of people chatting far in the background; shelves of plain jars with no labels; no menus, no signs and no writing.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     40,
+     1000,
+     330
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, seated at the table, smiling and introducing herself.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     330,
+     1000,
+     600
+    ],
+    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, seated beside her, smiling and listening.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     230,
+     640,
+     1000,
+     960
+    ],
+    "desc": "A friendly Chinese man in his mid thirties with short neat black hair and a round face, wearing a navy sweater over a white collared shirt, seated across the table, smiling and gesturing as he talks.",
+    "color_palette": [
+     "#24477A",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     700,
+     250,
+     1000,
+     750
+    ],
+    "desc": "A wooden table with exactly three cups of tea and nothing else on it.",
+    "color_palette": [
+     "#FFFFFF",
+     "#B9825C",
+     "#2B6E4B"
+    ]
+   }
+  ]
+ }
+}

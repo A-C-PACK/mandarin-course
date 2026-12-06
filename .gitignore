@@ -10,3 +10,10 @@ qa/out/
 /audio/wav/
 /voices/auditions/*/*.wav
 /voices/logs/
+
+# images (F9): raw Ideogram renders, inspection crops and render logs stay local; published WebPs in src/img are committed
+/art/raw/
+/art/crops/
+/art/logs/
+# status dashboard (F11): regenerated every minute
+/status/

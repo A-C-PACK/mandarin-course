@@ -1,0 +1,95 @@
+{
+ "high_level_description": "Inside a small, clean beef-noodle shop in Chengdu: the cook behind the counter hands a steaming bowl of noodles to a young foreign woman customer.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration with softly textured gouache fills, thin warm-brown contour lines, simple geometric shapes, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A simple shop interior with white tiles, a steel counter with big steaming pots, and plain wooden stools; no menus, no signs and no writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     200,
+     450,
+     900,
+     760
+    ],
+    "desc": "a round-faced Chinese Hui man in his late fifties with a short grey beard, wearing a small round white brimless cap, a white apron over a rust-orange shirt, behind the counter, handing over a big bowl of beef noodles with a warm smile.",
+    "color_palette": [
+     "#FFFFFF",
+     "#A04A10",
+     "#B8B4AE",
+     "#D9A882"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     100,
+     1000,
+     400
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, standing at the counter reaching to take the bowl, smiling.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     600,
+     350,
+     780,
+     560
+    ],
+    "desc": "A large bowl of clear beef soup with noodles, sliced beef, green herbs and red chili oil.",
+    "color_palette": [
+     "#FFFFFF",
+     "#B3261E",
+     "#2B6E4B",
+     "#F1D9A6"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     100,
+     760,
+     700,
+     1000
+    ],
+    "desc": "Big steel pots with steam rising on the stove.",
+    "color_palette": [
+     "#B8B4AE",
+     "#FFFFFF",
+     "#47423B"
+    ]
+   }
+  ]
+ }
+}

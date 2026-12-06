@@ -1,0 +1,96 @@
+{
+ "high_level_description": "A Chengdu hotpot restaurant in the evening: three friends sit around a table with a steaming split pot of red spicy broth and clear broth, and plates of vegetables and sliced meat.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A warm restaurant interior with wooden walls and warm lanterns with no writing, other diners blurred far away.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     220,
+     60,
+     900,
+     340
+    ],
+    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, lifting food from the pot with chopsticks, laughing.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     200,
+     360,
+     850,
+     640
+    ],
+    "desc": "a slim Chinese young man of about twenty with short black hair and a fringe, wearing a bamboo-green hoodie, jeans and white sneakers, cheering with a glass of soy milk.",
+    "color_palette": [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     220,
+     660,
+     900,
+     940
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, fanning her mouth because the food is spicy, laughing.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     650,
+     250,
+     1000,
+     750
+    ],
+    "desc": "A round two-part hotpot, one side bubbling red chili broth, the other clear broth, with plates of green vegetables, mushrooms and thin sliced beef around it.",
+    "color_palette": [
+     "#B3261E",
+     "#D9A441",
+     "#2B6E4B",
+     "#FFFFFF"
+    ]
+   }
+  ]
+ }
+}

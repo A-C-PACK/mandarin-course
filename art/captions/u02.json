@@ -1,0 +1,93 @@
+{
+ "high_level_description": "A quiet lane in the Yulin neighborhood of Chengdu: older six-storey apartment blocks with balconies of potted plants and drying laundry under plane trees, and an elderly woman watering flowers on her balcony.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, a place with no people, figures or faces except any described, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "Pale cream apartment blocks with many small balconies, tall plane trees with broad green leaves, a soft blue sky. The ground floors are plain walls and doorways, with no shops and no shop signs.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     180,
+     380,
+     520,
+     640
+    ],
+    "desc": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers, on a second-floor balcony, watering potted flowers with a small watering can.",
+    "color_palette": [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#47423B"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     0,
+     1000,
+     330
+    ],
+    "desc": "A tall plane tree with a mottled trunk and broad green leaves.",
+    "color_palette": [
+     "#2B6E4B",
+     "#6FA27F",
+     "#B9825C"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     100,
+     650,
+     500,
+     1000
+    ],
+    "desc": "Balconies with clothes drying on poles and pots of green plants and red flowers.",
+    "color_palette": [
+     "#B3261E",
+     "#3D6AA8",
+     "#6FA27F"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     750,
+     300,
+     1000,
+     1000
+    ],
+    "desc": "The quiet lane below with two parked bicycles and a sleeping cat, with no signs.",
+    "color_palette": [
+     "#F2EDE4",
+     "#47423B",
+     "#D9A441"
+    ]
+   }
+  ]
+ }
+}

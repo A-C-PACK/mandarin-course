@@ -1,0 +1,108 @@
+{
+ "high_level_description": "An open-air teahouse in a park in Chengdu under tall trees: two friends relax in bamboo chairs with lidded tea cups on a low table, and older people play cards in the background.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration with softly textured gouache fills, thin warm-brown contour lines, simple geometric shapes, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "Tall leafy trees, a pond with a stone edge, dappled afternoon light, many empty bamboo chairs.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     330,
+     150,
+     1000,
+     450
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, sitting back in a bamboo armchair, holding a lidded tea cup, relaxed.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     320,
+     520,
+     1000,
+     820
+    ],
+    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, sitting in a bamboo armchair, talking and smiling.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     700,
+     400,
+     950,
+     620
+    ],
+    "desc": "A low square wooden table with exactly two white lidded tea cups on saucers and a plain thermos.",
+    "color_palette": [
+     "#FFFFFF",
+     "#B9825C",
+     "#2B6E4B"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     700,
+     600,
+     1000
+    ],
+    "desc": "Three older people in the distance playing cards around a small table.",
+    "color_palette": [
+     "#47423B",
+     "#3D6AA8",
+     "#D9A441"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     0,
+     300,
+     1000
+    ],
+    "desc": "Leafy branches across the top of the picture.",
+    "color_palette": [
+     "#2B6E4B",
+     "#6FA27F"
+    ]
+   }
+  ]
+ }
+}

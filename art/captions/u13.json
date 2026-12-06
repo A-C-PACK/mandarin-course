@@ -1,0 +1,107 @@
+{
+ "high_level_description": "Misty green peaks of Mount Emei in Sichuan: old stone steps wind up through a forest towards a small temple with golden roofs, two hikers climb the steps, and a macaque sits on the stone railing.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "Layers of misty blue-green mountains under a soft morning sky.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     380,
+     330,
+     1000,
+     520
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, seen from behind and the side, climbing the stone steps with a backpack.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     330,
+     520,
+     950,
+     700
+    ],
+    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, a few steps higher, turning back to smile.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     500,
+     740,
+     800,
+     900
+    ],
+    "desc": "A brown macaque monkey sitting on the stone railing.",
+    "color_palette": [
+     "#B9825C",
+     "#6B4F2A"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     50,
+     150,
+     300,
+     450
+    ],
+    "desc": "A small temple with golden roofs far up on the mountain, with no plaques or inscriptions.",
+    "color_palette": [
+     "#D9A441",
+     "#B3261E"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "desc": "Tall trees and stone steps with a stone railing winding up the mountainside.",
+    "color_palette": [
+     "#2B6E4B",
+     "#6FA27F",
+     "#B8B4AE"
+    ]
+   }
+  ]
+ }
+}

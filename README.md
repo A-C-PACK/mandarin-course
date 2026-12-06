@@ -48,6 +48,41 @@ export/import, a test). `--shots` saves full-page screenshots in `qa/out/shots/`
 | Strokes | `build/hanzi.mjs` vendors Hanzi Writer stroke data per character into `src/vendor/hanzi-writer-data/`; `src/vendor/hanzi-writer.min.js` (3.7.2) |
 | Browser | `src/js/*.js` (joined in order into `assets/app.js`), `src/styles/app.css`, `src/sw.js` |
 
+## Illustrations
+
+```
+PY=../curso-espanol/.venv/bin/python                # Pillow, read-only (D9)
+$PY tools/images.py render ID… | --missing          # art/scenes.json → art/raw/ID.png (Ideogram 4, ~5 min each)
+$PY tools/images.py crops ID                        # zoomed crops in art/crops/ for the full-size inspection
+$PY tools/images.py accept ID "why"                 # verdict → art/review.json, publish src/img/ID-{1200,640}.webp
+$PY tools/images.py reject ID "why"                 # → art/raw/ID_rejN.png, new seed, back in the queue
+$PY tools/images.py check | status
+```
+
+Scenes, alt texts and seeds are in `art/scenes.json`; the cast's fixed descriptions in
+`tools/images.py` (`PEOPLE`) and `art/cast.md`. Ideogram runs through
+`tools/ideogram_lean.py` (stock weights, ~21 GB peak instead of ~41 GB) with
+`HF_HUB_OFFLINE=1`, so it fits beside the resident vLLM and TTS servers. Every render is
+inspected at full size before it is accepted; the reasons for each verdict are kept in
+`art/review.json` (fake-character procedure: DESIGN.md §7). Raw renders are not committed;
+the published WebPs are. Image ids: `hero`, `u00`–`u16` (unit covers, from `content/course.js`),
+`l<unit>-<n>` (lesson scenes, `image.id` in the lesson file; copy the scene's `alt`).
+
+## Watching progress
+
+`tools/status.py` writes `status/index.html`: units and lessons with what each still waits
+on (content, draft flag, clips without a passing QA record, images), audio progress per voice
+from `audio/qa.json`, audit scores, open fix items from PLAN.md, illustrations (accepted,
+waiting for review, to render, rejected with reasons) and recent commits.
+
+```
+nohup tools/status_loop.sh >/dev/null 2>&1 &   # rewrite every minute; serve on 127.0.0.1:
+                                               #   http://localhost:8820/status/  dashboard
+                                               #   http://localhost:8823/         draft preview (preview/, every 10 min)
+kill <its PID>                                 # stops both servers (don't pkill -f)
+../curso-espanol/.venv/bin/python tools/status.py --snapshot   # status/snapshot.html: one self-contained file for the phone
+```
+
 ## Tools installed for this project (user space)
 
 | Tool | Where | Used for |

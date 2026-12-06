@@ -1,0 +1,77 @@
+{
+ "high_level_description": "Dusk on the Jin River in Chengdu: the long covered Anshun Bridge with tiled roofs glows with warm lights, modern high-rise towers stand behind, and small groups of people stroll along the riverside path.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, a place with no people, figures or faces except any described, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A deep-blue and gold dusk sky over a modern city skyline of high-rise towers with lit windows but no signs or writing.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     0,
+     700,
+     1000
+    ],
+    "desc": "A long covered bridge with three-tiered traditional roofs and arches, lit by warm golden lights reflected in the river, with no plaques or writing.",
+    "color_palette": [
+     "#D9A441",
+     "#B3261E",
+     "#6B4F2A"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     700,
+     0,
+     1000,
+     1000
+    ],
+    "desc": "The calm river reflecting lights, and a riverside path with willow trees and a few small people strolling.",
+    "color_palette": [
+     "#24477A",
+     "#D9A441",
+     "#2B6E4B"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     0,
+     300,
+     1000
+    ],
+    "desc": "Modern high-rise towers against the dusk sky.",
+    "color_palette": [
+     "#3D6AA8",
+     "#24477A",
+     "#F1D9A6"
+    ]
+   }
+  ]
+ }
+}

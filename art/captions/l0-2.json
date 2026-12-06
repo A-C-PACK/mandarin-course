@@ -1,0 +1,78 @@
+{
+ "high_level_description": "At the airport taxi rank in Chengdu: a friendly taxi driver lifts a young foreign woman's suitcase into the boot of his taxi while she thanks him.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "The airport's covered curb with a wide plain canopy and columns; no signs anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     80,
+     1000,
+     420
+    ],
+    "desc": "a Chinese taxi driver in his fifties with short black hair, wearing a light-blue short-sleeved shirt, smiling and lifting a suitcase into the open boot of the car.",
+    "color_palette": [
+     "#A9C4E0",
+     "#1C1A17",
+     "#D9A882"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     400,
+     0,
+     1000,
+     560
+    ],
+    "desc": "The back of a plain light-green and white taxi with its boot open, with no writing, numbers or number plate.",
+    "color_palette": [
+     "#6FA27F",
+     "#FFFFFF",
+     "#47423B"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     580,
+     1000,
+     860
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, smiling and thanking him with a small nod.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   }
+  ]
+ }
+}

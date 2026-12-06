@@ -1,0 +1,81 @@
+{
+ "test-hero-A": {
+  "status": "rejected",
+  "history": [
+   {
+    "date": "2026-12-05 21:00",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "STYLE TEST A (contour lines). Fake characters: an unrequested shopfront at the right edge carries a small sign with two pseudo-Chinese glyphs (x~1130,y~490). Also white cut-out halo round every figure. People, hands (grandmother's bag hand fine), faces and cast look otherwise right; style more painterly than the flat stem asks.",
+    "file": "test-hero-A_rej1.png"
+   }
+  ]
+ },
+ "test-u04-A": {
+  "status": "rejected",
+  "history": [
+   {
+    "date": "2026-12-05 21:22",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "STYLE TEST A. Glyph-like scribbles on the playing cards of the background card game (x~1080-1230,y~185-245); three lidded cups for two drinkers (prompt contradiction: one in Leah's hand plus 'exactly two' on the table). Hands of the card players at full size are acceptable. Lesson: no cards, mahjong or Chinese chess in any scene, all carry characters.",
+    "file": "test-u04-A_rej1.png"
+   }
+  ]
+ },
+ "test-hero-B": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-05 21:25",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "STYLE TEST B, chosen treatment; published as hero (same caption and seed)."
+   }
+  ]
+ },
+ "test-l1-1-B": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-05 21:25",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "STYLE TEST B, chosen treatment; published as l1-1 (same caption and seed)."
+   }
+  ]
+ },
+ "test-l1-1-A": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-05 21:25",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "STYLE TEST A: clean (blank screens, natural hands, no halo); treatment B preferred, so not published."
+   }
+  ]
+ },
+ "hero": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-05 21:25",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed edges: no glyphs anywhere (balconies, red awning and bike basket at the edges are blank), three people only, hands natural (grandmother holds a cloth bag of greens, grandson's hands in pocket), cast matches sheet (Zhang grey perm + plum cardigan, Liu green hoodie, Leah denim jacket). White figure halo, accepted per the Spanish course precedent (Austin, 11 Oct). Render of test-hero-B."
+   }
+  ]
+ },
+ "l1-1": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-05 21:25",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed screens: monitors and wall board are blank, glass door plain; exactly three people, hands natural (Chen's welcoming open hand), cast matches sheet; no halo. Matches the 1-1.js alt. Render of test-l1-1-B."
+   }
+  ]
+ }
+}

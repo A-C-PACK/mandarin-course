@@ -1,0 +1,1525 @@
+{
+ "hero": {
+  "desc": "A leafy residential street in Chengdu on a sunny autumn morning: a young foreign woman chats with her elderly neighbor and the neighbor's grandson under ginkgo trees outside a six-storey apartment building.",
+  "background": "Older six-storey apartment buildings with balconies full of potted plants, under tall ginkgo trees with golden-green leaves and a soft blue sky.",
+  "elements": [
+   [
+    [
+     260,
+     90,
+     1000,
+     330
+    ],
+    "{LIU}, standing relaxed with his hands in his hoodie pocket, smiling.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     330,
+     360,
+     1000,
+     600
+    ],
+    "{ZHANG}, carrying a plain cloth shopping bag with green vegetables, laughing and talking.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     250,
+     620,
+     1000,
+     860
+    ],
+    "{LEAH}, turned towards the grandmother, smiling and listening.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     330,
+     1000
+    ],
+    "Ginkgo branches with fan-shaped golden-green leaves across the top of the picture.",
+    [
+     "#D9A441",
+     "#6FA27F",
+     "#2B6E4B"
+    ]
+   ],
+   [
+    [
+     650,
+     860,
+     1000,
+     1000
+    ],
+    "A parked bicycle with a plain basket, with no writing on it.",
+    [
+     "#24477A",
+     "#47423B"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah chats with her neighbor Zhāng āyí, who is carrying vegetables home, and her grandson Liú Hào under the ginkgo trees of a Chengdu street."
+ },
+ "u00": {
+  "desc": "Outside the arrivals hall of a modern airport in Chengdu in late summer: a young foreign woman with a suitcase waits at the front of a short taxi queue as a taxi pulls up to the curb.",
+  "background": "The airport's huge curved white roof canopy on slim columns, with glass walls behind, and no signs anywhere.",
+  "elements": [
+   [
+    [
+     300,
+     560,
+     1000,
+     780
+    ],
+    "{LEAH}, standing beside a large wheeled suitcase, looking at the taxi with a hopeful smile.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     480,
+     20,
+     950,
+     520
+    ],
+    "A plain light-green and white taxi car pulling up to the curb, with no writing, numbers or logos on it.",
+    [
+     "#6FA27F",
+     "#FFFFFF",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     380,
+     800,
+     980,
+     1000
+    ],
+    "Two travelers seen from behind waiting in line with their bags.",
+    [
+     "#47423B",
+     "#D9A441",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     300,
+     1000
+    ],
+    "The wide curved white canopy roof with skylights, completely blank.",
+    [
+     "#FFFFFF",
+     "#F2EDE4",
+     "#A9C4E0"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah waits with her suitcase at the front of the taxi queue outside Chengdu's airport as a taxi pulls up."
+ },
+ "u01": {
+  "desc": "A bright open-plan office of a small video-game studio in Chengdu: two young women colleagues talk by a desk near big windows, with plants and a pinboard of drawings of cute game creatures.",
+  "background": "Big windows with a soft view of green trees and distant high-rise buildings, light wooden floor.",
+  "elements": [
+   [
+    [
+     280,
+     160,
+     1000,
+     410
+    ],
+    "{LEAH}, standing with a mug in one hand, laughing.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     300,
+     420,
+     1000,
+     660
+    ],
+    "{CHEN}, leaning on the edge of a desk, explaining something cheerfully.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     560,
+     640,
+     1000,
+     1000
+    ],
+    "Wooden desks with computer monitors seen from behind, so no screens are visible, and a potted plant.",
+    [
+     "#B9825C",
+     "#47423B",
+     "#2B6E4B"
+    ]
+   ],
+   [
+    [
+     80,
+     660,
+     460,
+     960
+    ],
+    "A cork pinboard with simple drawings of round, friendly cartoon creatures, with no writing.",
+    [
+     "#D9A441",
+     "#B3261E",
+     "#24477A"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah and her colleague Chén Jìng chat by a desk in the game studio's bright open-plan office."
+ },
+ "u02": {
+  "desc": "A quiet lane in the Yulin neighborhood of Chengdu: older six-storey apartment blocks with balconies of potted plants and drying laundry under plane trees, and an elderly woman watering flowers on her balcony.",
+  "background": "Pale cream apartment blocks with many small balconies, tall plane trees with broad green leaves, a soft blue sky. The ground floors are plain walls and doorways, with no shops and no shop signs.",
+  "elements": [
+   [
+    [
+     180,
+     380,
+     520,
+     640
+    ],
+    "{ZHANG}, on a second-floor balcony, watering potted flowers with a small watering can.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1000,
+     330
+    ],
+    "A tall plane tree with a mottled trunk and broad green leaves.",
+    [
+     "#2B6E4B",
+     "#6FA27F",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     100,
+     650,
+     500,
+     1000
+    ],
+    "Balconies with clothes drying on poles and pots of green plants and red flowers.",
+    [
+     "#B3261E",
+     "#3D6AA8",
+     "#6FA27F"
+    ]
+   ],
+   [
+    [
+     750,
+     300,
+     1000,
+     1000
+    ],
+    "The quiet lane below with two parked bicycles and a sleeping cat, with no signs.",
+    [
+     "#F2EDE4",
+     "#47423B",
+     "#D9A441"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "A quiet lane in Yùlín with older apartment blocks; Zhāng āyí waters the flowers on her balcony.",
+  "nopeople": true
+ },
+ "u03": {
+  "desc": "Inside a small, clean beef-noodle shop in Chengdu: the cook behind the counter hands a steaming bowl of noodles to a young foreign woman customer.",
+  "background": "A simple shop interior with white tiles, a steel counter with big steaming pots, and plain wooden stools; no menus, no signs and no writing anywhere.",
+  "elements": [
+   [
+    [
+     200,
+     450,
+     900,
+     760
+    ],
+    "{MA}, behind the counter, handing over a big bowl of beef noodles with a warm smile.",
+    [
+     "#FFFFFF",
+     "#A04A10",
+     "#B8B4AE",
+     "#D9A882"
+    ]
+   ],
+   [
+    [
+     300,
+     100,
+     1000,
+     400
+    ],
+    "{LEAH}, standing at the counter reaching to take the bowl, smiling.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     600,
+     350,
+     780,
+     560
+    ],
+    "A large bowl of clear beef soup with noodles, sliced beef, green herbs and red chili oil.",
+    [
+     "#FFFFFF",
+     "#B3261E",
+     "#2B6E4B",
+     "#F1D9A6"
+    ]
+   ],
+   [
+    [
+     100,
+     760,
+     700,
+     1000
+    ],
+    "Big steel pots with steam rising on the stove.",
+    [
+     "#B8B4AE",
+     "#FFFFFF",
+     "#47423B"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Mǎ shīfu hands Leah a steaming bowl of beef noodles across the counter of his noodle shop."
+ },
+ "u04": {
+  "desc": "An open-air teahouse in a park in Chengdu under tall trees: two friends relax in bamboo chairs drinking tea from lidded cups, and older people chat in the background.",
+  "background": "Tall leafy trees, a pond with a stone edge, dappled afternoon light, many empty bamboo chairs.",
+  "elements": [
+   [
+    [
+     330,
+     150,
+     1000,
+     450
+    ],
+    "{LEAH}, sitting back in a bamboo armchair, holding a lidded tea cup, relaxed.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     320,
+     520,
+     1000,
+     820
+    ],
+    "{CHEN}, sitting in a bamboo armchair, talking and smiling.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     700,
+     400,
+     950,
+     620
+    ],
+    "A low square wooden table with one white lidded tea cup on a saucer and a plain metal thermos.",
+    [
+     "#FFFFFF",
+     "#B9825C",
+     "#2B6E4B"
+    ]
+   ],
+   [
+    [
+     250,
+     700,
+     600,
+     1000
+    ],
+    "Three older people in the distance sitting in bamboo chairs, chatting and laughing, one fanning herself with a plain round fan; nothing on their table but tea cups.",
+    [
+     "#47423B",
+     "#3D6AA8",
+     "#D9A441"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     300,
+     1000
+    ],
+    "Leafy branches across the top of the picture.",
+    [
+     "#2B6E4B",
+     "#6FA27F"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah and Chén Jìng drink tea from lidded cups in bamboo chairs at a park teahouse in Chengdu, with older people chatting nearby."
+ },
+ "u05": {
+  "desc": "A family dinner in a small Chengdu apartment on the Mid-Autumn Festival evening: four people sit around a round table with home-cooked dishes and a plate of mooncakes, and a big full moon shines through the window.",
+  "background": "A cosy dining room with a window showing a deep-blue night sky and a big golden full moon over rooftops.",
+  "elements": [
+   [
+    [
+     250,
+     60,
+     950,
+     300
+    ],
+    "{ZHANG}, raising a small teacup in a toast.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     250,
+     300,
+     900,
+     500
+    ],
+    "{LIU}, smiling.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     250,
+     520,
+     900,
+     720
+    ],
+    "{LEAH}, smiling and raising her cup.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     250,
+     730,
+     950,
+     960
+    ],
+    "{CHEN}, laughing.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     700,
+     200,
+     1000,
+     800
+    ],
+    "A round table with several dishes of home-cooked food and a plate of round golden mooncakes with a simple flower pattern and no characters.",
+    [
+     "#D9A441",
+     "#B3261E",
+     "#2B6E4B",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Zhāng āyí, Liú Hào, Leah and Chén Jìng share a Mid-Autumn dinner with mooncakes under the full moon."
+ },
+ "u06": {
+  "desc": "A long platform at a modern railway station in Chengdu: a sleek white high-speed train waits under a curved roof as travelers with suitcases walk along the platform.",
+  "background": "A high curved steel and glass roof letting in soft daylight; no signs, screens or writing anywhere.",
+  "elements": [
+   [
+    [
+     250,
+     0,
+     800,
+     620
+    ],
+    "A sleek white high-speed train with a long pointed nose and a single red stripe along its side, with no writing, numbers or logos.",
+    [
+     "#FFFFFF",
+     "#B3261E",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     330,
+     600,
+     1000,
+     800
+    ],
+    "{LEAH}, walking along the platform pulling a small suitcase, wearing a backpack.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     400,
+     820,
+     950,
+     1000
+    ],
+    "Two travelers walking away with suitcases, seen from behind.",
+    [
+     "#47423B",
+     "#D9A441"
+    ]
+   ],
+   [
+    [
+     800,
+     0,
+     1000,
+     600
+    ],
+    "The smooth grey platform floor with a plain yellow safety line.",
+    [
+     "#B8B4AE",
+     "#D9A441"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah walks along the platform beside a white high-speed train at a Chengdu railway station."
+ },
+ "u07": {
+  "desc": "A busy indoor clothes market in Chengdu: rails of colorful shirts and jackets, and a young foreign woman holds up a jacket while a friendly stallholder smiles.",
+  "background": "Rows of clothes rails and neatly folded stacks of sweaters in many colors, warm indoor light, no signs and no price tags.",
+  "elements": [
+   [
+    [
+     260,
+     180,
+     1000,
+     460
+    ],
+    "{LEAH}, holding up a mustard-yellow jacket on a hanger and looking at it thoughtfully.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     280,
+     520,
+     1000,
+     780
+    ],
+    "A Chinese woman stallholder in her thirties with a short black bob, wearing a black T-shirt, smiling and gesturing at the jacket.",
+    [
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     600,
+     1000
+    ],
+    "Rails of colorful hanging shirts and jackets in red, indigo, green and gold, with no tags.",
+    [
+     "#B3261E",
+     "#24477A",
+     "#2B6E4B",
+     "#D9A441"
+    ]
+   ],
+   [
+    [
+     650,
+     780,
+     1000,
+     1000
+    ],
+    "Stacks of folded sweaters on a table.",
+    [
+     "#F1D9A6",
+     "#3D6AA8",
+     "#B3261E"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "At a clothes market, Leah holds up a yellow jacket while the stallholder smiles."
+ },
+ "u08": {
+  "desc": "A Chengdu hotpot restaurant in the evening: three friends sit around a table with a steaming split pot of red spicy broth and clear broth, and plates of vegetables and sliced meat.",
+  "background": "A warm restaurant interior with wooden walls and warm lanterns with no writing, other diners blurred far away.",
+  "elements": [
+   [
+    [
+     220,
+     60,
+     900,
+     340
+    ],
+    "{CHEN}, lifting food from the pot with chopsticks, laughing.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     200,
+     360,
+     850,
+     640
+    ],
+    "{LIU}, cheering with a glass of soy milk.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     220,
+     660,
+     900,
+     940
+    ],
+    "{LEAH}, fanning her mouth because the food is spicy, laughing.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     650,
+     250,
+     1000,
+     750
+    ],
+    "A round two-part hotpot, one side bubbling red chili broth, the other clear broth, with plates of green vegetables, mushrooms and thin sliced beef around it.",
+    [
+     "#B3261E",
+     "#D9A441",
+     "#2B6E4B",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Chén Jìng, Liú Hào and Leah share a steaming split hotpot, half spicy and half clear; Leah is finding it hot."
+ },
+ "u09": {
+  "desc": "A calm consulting room in a Chengdu community clinic: a woman doctor listens kindly to a young foreign woman patient who sits beside her desk.",
+  "background": "A clean pale room with a window, a plant and an examination bed; plain walls with no posters, signs or writing.",
+  "elements": [
+   [
+    [
+     220,
+     480,
+     1000,
+     800
+    ],
+    "{HUANG}, sitting at her desk turned towards the patient, listening and nodding.",
+    [
+     "#FFFFFF",
+     "#245F73",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     280,
+     150,
+     1000,
+     460
+    ],
+    "{LEAH}, sitting on a chair, holding her forehead as if she has a headache.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     600,
+     700,
+     1000,
+     1000
+    ],
+    "A desk with a stethoscope, a blank notepad and a computer monitor seen from behind.",
+    [
+     "#FFFFFF",
+     "#47423B",
+     "#B8B4AE"
+    ]
+   ],
+   [
+    [
+     0,
+     800,
+     500,
+     1000
+    ],
+    "A potted plant by the window.",
+    [
+     "#2B6E4B",
+     "#6FA27F"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Dr. Huáng listens to Leah, who has a headache, in a quiet community-clinic consulting room."
+ },
+ "u10": {
+  "desc": "West Lake in Hangzhou on a winter day during the Spring Festival holiday: a stone arch bridge, bare willow trees, misty hills, plain red lanterns along the lakeside path, and two friends walking together.",
+  "background": "A calm silver lake with soft misty hills and a small pagoda far away, under a pale winter sky.",
+  "elements": [
+   [
+    [
+     350,
+     320,
+     1000,
+     520
+    ],
+    "{LEAH_LOOK}, wearing a long indigo winter coat and a cream scarf, walking and smiling.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     350,
+     520,
+     1000,
+     720
+    ],
+    "{CHEN_LOOK}, wearing a red winter coat and a white scarf, walking and pointing at the lake.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     250,
+     0,
+     600,
+     350
+    ],
+    "A stone arch bridge over the water.",
+    [
+     "#B8B4AE",
+     "#F2EDE4"
+    ]
+   ],
+   [
+    [
+     0,
+     650,
+     450,
+     1000
+    ],
+    "Plain round red lanterns with no characters or writing, hanging from bare willow branches.",
+    [
+     "#B3261E",
+     "#D9A441",
+     "#6B4F2A"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah and Chén Jìng walk by West Lake in Hangzhou during the Spring Festival, past red lanterns and a stone bridge."
+ },
+ "u11": {
+  "desc": "A small meeting room in a Chengdu video-game studio: a manager stands at the end of a table while two colleagues discuss sketches of game creatures spread on the table.",
+  "background": "A bright meeting room with a big window and a wall of colorful blank sticky notes and drawings of game creatures, with no writing.",
+  "elements": [
+   [
+    [
+     180,
+     380,
+     900,
+     620
+    ],
+    "{ZHOU}, standing at the far end of the table, listening with his arms loosely folded.",
+    [
+     "#6B4F2A",
+     "#A9C4E0",
+     "#1C1A17",
+     "#D9A882"
+    ]
+   ],
+   [
+    [
+     300,
+     60,
+     1000,
+     360
+    ],
+    "{CHEN}, sitting at the table, pointing at a sketch.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     300,
+     650,
+     1000,
+     950
+    ],
+    "{LEAH}, sitting at the table, explaining an idea.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     700,
+     250,
+     1000,
+     800
+    ],
+    "The table with paper sketches of cute round creatures, closed laptops with plain lids and coffee mugs.",
+    [
+     "#FFFFFF",
+     "#D9A441",
+     "#B8B4AE"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "In a studio meeting, Leah explains an idea to Chén Jìng and Manager Zhōu over sketches of game creatures."
+ },
+ "u12": {
+  "desc": "A small apartment living room in Chengdu on a hot summer day: a repairman on a short step ladder checks a wall-mounted air conditioner while a young foreign woman watches and explains the problem.",
+  "background": "A simple living room with a sofa, a window with bright sun and a fan.",
+  "elements": [
+   [
+    [
+     50,
+     300,
+     900,
+     600
+    ],
+    "A Chinese repairman in his forties in a plain navy work uniform with no badges or writing, standing on a short step ladder and examining the air conditioner.",
+    [
+     "#24477A",
+     "#47423B",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     0,
+     280,
+     200,
+     700
+    ],
+    "A plain white wall-mounted air conditioner with its front cover open, with no writing or logo.",
+    [
+     "#FFFFFF",
+     "#B8B4AE"
+    ]
+   ],
+   [
+    [
+     280,
+     620,
+     1000,
+     900
+    ],
+    "{LEAH}, standing and gesturing towards the air conditioner, fanning herself because it is hot.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     600,
+     0,
+     1000,
+     300
+    ],
+    "A sofa with cushions and a standing fan.",
+    [
+     "#3D6AA8",
+     "#D9A441",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "A repairman on a ladder checks the broken air conditioner while Leah explains the problem on a hot day."
+ },
+ "u13": {
+  "desc": "Misty green peaks of Mount Emei in Sichuan: old stone steps wind up through a forest towards a small temple with golden roofs, two hikers climb the steps, and a macaque sits on the stone railing.",
+  "background": "Layers of misty blue-green mountains under a soft morning sky.",
+  "elements": [
+   [
+    [
+     380,
+     330,
+     1000,
+     520
+    ],
+    "{LEAH}, seen from behind and the side, climbing the stone steps with a backpack.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     330,
+     520,
+     950,
+     700
+    ],
+    "{CHEN}, a few steps higher, turning back to smile.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     500,
+     740,
+     800,
+     900
+    ],
+    "A brown macaque monkey sitting on the stone railing.",
+    [
+     "#B9825C",
+     "#6B4F2A"
+    ]
+   ],
+   [
+    [
+     50,
+     150,
+     300,
+     450
+    ],
+    "A small temple with golden roofs far up on the mountain, with no plaques or inscriptions.",
+    [
+     "#D9A441",
+     "#B3261E"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "Tall trees and stone steps with a stone railing winding up the mountainside.",
+    [
+     "#2B6E4B",
+     "#6FA27F",
+     "#B8B4AE"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah and Chén Jìng climb the stone steps of Mount Emei; a monkey watches from the railing and a golden-roofed temple shows through the mist."
+ },
+ "u14": {
+  "desc": "Dusk on the Jin River in Chengdu: the long covered Anshun Bridge with tiled roofs glows with warm lights, modern high-rise towers stand behind, and small groups of people stroll along the riverside path.",
+  "background": "A deep-blue and gold dusk sky over a modern city skyline of high-rise towers with lit windows but no signs or writing.",
+  "elements": [
+   [
+    [
+     300,
+     0,
+     700,
+     1000
+    ],
+    "A long covered bridge with three-tiered traditional roofs and arches, lit by warm golden lights reflected in the river, with no plaques or writing.",
+    [
+     "#D9A441",
+     "#B3261E",
+     "#6B4F2A"
+    ]
+   ],
+   [
+    [
+     700,
+     0,
+     1000,
+     1000
+    ],
+    "The calm river reflecting lights, and a riverside path with willow trees and a few small people strolling.",
+    [
+     "#24477A",
+     "#D9A441",
+     "#2B6E4B"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     300,
+     1000
+    ],
+    "Modern high-rise towers against the dusk sky.",
+    [
+     "#3D6AA8",
+     "#24477A",
+     "#F1D9A6"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Chengdu at dusk: the lit covered Anshun Bridge over the Jin River, with modern towers behind and people strolling along the bank.",
+  "nopeople": true
+ },
+ "u15": {
+  "desc": "The ancient Dujiangyan irrigation system in Sichuan: a wide turquoise river splits around a long levee shaped like a fish's mouth, a wooden rope suspension bridge crosses the water, and forested mountains rise behind.",
+  "background": "Forested green mountains with soft mist and a small pavilion on a hillside, under a clear sky.",
+  "elements": [
+   [
+    [
+     400,
+     0,
+     1000,
+     1000
+    ],
+    "The fast turquoise river dividing in two around a long pointed stone levee lined with trees.",
+    [
+     "#6FA27F",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#B8B4AE"
+    ]
+   ],
+   [
+    [
+     300,
+     100,
+     500,
+     900
+    ],
+    "A long wooden rope suspension bridge across the river, with a few tiny people walking on it.",
+    [
+     "#6B4F2A",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     350,
+     1000
+    ],
+    "Forested mountains and a small traditional pavilion with no plaques or writing.",
+    [
+     "#2B6E4B",
+     "#6FA27F",
+     "#B3261E"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Dujiangyan: the river splits around the fish-mouth levee, with a rope suspension bridge and forested mountains behind.",
+  "nopeople": true
+ },
+ "u16": {
+  "desc": "A summer evening outside an apartment building in Chengdu: a young foreign woman with a suitcase says goodbye to her elderly neighbor, the neighbor's grandson and a woman friend, who smile and wave.",
+  "background": "An older apartment building entrance under leafy plane trees in warm golden evening light, with plain walls, no shops and no signs.",
+  "elements": [
+   [
+    [
+     250,
+     620,
+     1000,
+     860
+    ],
+    "{LEAH_LOOK}, wearing a cream T-shirt and a light indigo summer shirt, standing beside a wheeled suitcase, smiling with a little sadness.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     340,
+     380,
+     1000,
+     600
+    ],
+    "{ZHANG}, standing close to her and holding out a small plain paper bag of snacks as a gift.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     230,
+     180,
+     1000,
+     380
+    ],
+    "{LIU}, waving goodbye.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     240,
+     0,
+     1000,
+     190
+    ],
+    "{CHEN_LOOK}, wearing a light red summer blouse, smiling and waving.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     250,
+     1000
+    ],
+    "Leafy plane-tree branches against a warm evening sky.",
+    [
+     "#2B6E4B",
+     "#D9A441",
+     "#F1D9A6"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "Leah, with her suitcase, says goodbye to Zhāng āyí, Liú Hào and Chén Jìng outside her building in Chengdu."
+ },
+ "l0-1": {
+  "desc": "The bright arrivals hall of a modern airport in Chengdu: a young foreign woman with a suitcase stands by a tall window, listening with earbuds and quietly repeating the sounds, with a plane outside.",
+  "background": "A tall glass wall looking out on a runway with one plain white airplane under a hazy blue sky; no signs or screens.",
+  "elements": [
+   [
+    [
+     220,
+     300,
+     1000,
+     620
+    ],
+    "{LEAH}, standing by her wheeled suitcase, wearing white earbuds, holding her phone turned towards herself so the screen cannot be seen, mouthing sounds with concentration.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     100,
+     600,
+     550,
+     1000
+    ],
+    "A plain white airplane on the runway outside, with no writing or logos.",
+    [
+     "#FFFFFF",
+     "#B8B4AE",
+     "#3D6AA8"
+    ]
+   ],
+   [
+    [
+     750,
+     0,
+     1000,
+     1000
+    ],
+    "The polished light floor of the hall.",
+    [
+     "#F2EDE4",
+     "#B8B4AE"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "In the arrivals hall at Chengdu airport, Leah listens with earbuds and practices the sounds of Mandarin."
+ },
+ "l0-2": {
+  "desc": "At the airport taxi rank in Chengdu: a friendly taxi driver lifts a young foreign woman's suitcase into the boot of his taxi while she thanks him.",
+  "background": "The airport's covered curb with a wide plain canopy and columns; no signs anywhere.",
+  "elements": [
+   [
+    [
+     250,
+     80,
+     1000,
+     420
+    ],
+    "{DRIVER}, smiling and lifting a suitcase into the open boot of the car.",
+    [
+     "#A9C4E0",
+     "#1C1A17",
+     "#D9A882"
+    ]
+   ],
+   [
+    [
+     400,
+     0,
+     1000,
+     560
+    ],
+    "The back of a plain light-green and white taxi with its boot open, with no writing, numbers or number plate.",
+    [
+     "#6FA27F",
+     "#FFFFFF",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     250,
+     580,
+     1000,
+     860
+    ],
+    "{LEAH}, smiling and thanking him with a small nod.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "At the taxi rank, a driver puts Leah's suitcase in the boot of his taxi as she thanks him."
+ },
+ "l1-1": {
+  "desc": "The entrance of a video-game studio's bright open-plan office in Chengdu: a young Chinese woman welcomes a new foreign colleague at the door while their manager walks over smiling.",
+  "background": "A bright office with big windows, plants, wooden desks and monitors seen from behind so no screens are visible.",
+  "elements": [
+   [
+    [
+     260,
+     80,
+     1000,
+     360
+    ],
+    "{LEAH}, standing in the glass doorway with her shoulder bag, smiling and saying hello.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     270,
+     360,
+     1000,
+     620
+    ],
+    "{CHEN}, welcoming her with an open hand gesture and a big smile.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     180,
+     640,
+     1000,
+     920
+    ],
+    "{ZHOU}, walking over from the desks with a friendly smile.",
+    [
+     "#6B4F2A",
+     "#A9C4E0",
+     "#1C1A17",
+     "#D9A882"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1000,
+     80
+    ],
+    "A plain frosted glass door frame with no writing.",
+    [
+     "#FFFFFF",
+     "#A9C4E0"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "On Leah's first morning, Chén Jìng welcomes her at the glass door of the game studio's open-plan office while Manager Zhōu Míng walks over to meet her."
+ },
+ "l1-2": {
+  "desc": "A busy, cosy cafe in Chengdu during an evening language-exchange meetup: a foreign woman and her Chinese woman colleague sit at a wooden table opposite a friendly Chinese man in his thirties who has just joined them, with cups of tea on the table.",
+  "background": "A warm cafe interior with brick walls, hanging plants, warm pendant lamps and other tables of people chatting far in the background; shelves of plain jars with no labels; no menus, no signs and no writing.",
+  "elements": [
+   [
+    [
+     250,
+     40,
+     1000,
+     330
+    ],
+    "{LEAH}, seated at the table, smiling and introducing herself.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     250,
+     330,
+     1000,
+     600
+    ],
+    "{CHEN}, seated beside her, smiling and listening.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     230,
+     640,
+     1000,
+     960
+    ],
+    "A friendly Chinese man in his mid thirties with short neat black hair and a round face, wearing a navy sweater over a white collared shirt, seated across the table, smiling and gesturing as he talks.",
+    [
+     "#24477A",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     700,
+     250,
+     1000,
+     750
+    ],
+    "A wooden table with exactly three cups of tea and nothing else on it.",
+    [
+     "#FFFFFF",
+     "#B9825C",
+     "#2B6E4B"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "At the evening language exchange in a café, Leah and Chén Jìng sit at a table with a man in his thirties who has just come over to chat; cups of tea are on the table."
+ },
+ "l1-3": {
+  "desc": "A small, bright office at a video-game studio in Chengdu: a young Chinese woman at her desk works at a computer while a foreign woman sits across the desk filling in a paper form with a pen, and a phone lies on the desk.",
+  "background": "A tidy office with a window, a potted plant and a plain pale wall with no posters, signs or writing.",
+  "elements": [
+   [
+    [
+     230,
+     560,
+     1000,
+     920
+    ],
+    "A young Chinese woman of about twenty-five with a short black bob, wearing a mustard-yellow sweater, sitting at the desk and typing at a computer whose screen faces her and away from the viewer.",
+    [
+     "#D9A441",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     260,
+     60,
+     1000,
+     460
+    ],
+    "{LEAH}, sitting across the desk, leaning over a paper form and writing on it with a pen, concentrating.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     700,
+     300,
+     1000,
+     700
+    ],
+    "The desk top with a white paper form showing only empty ruled lines and empty boxes and no writing, a pen, and a phone lying face down.",
+    [
+     "#FFFFFF",
+     "#B9825C",
+     "#47423B"
+    ]
+   ],
+   [
+    [
+     300,
+     600,
+     650,
+     900
+    ],
+    "The back of a computer monitor, plain grey, with no logo.",
+    [
+     "#B8B4AE",
+     "#47423B"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "In the studio office, Leah fills out a form for her staff card while the admin colleague, Wú Lín, types at her computer across the desk."
+ }
+}

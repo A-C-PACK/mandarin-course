@@ -1,0 +1,92 @@
+{
+ "high_level_description": "A small, bright office at a video-game studio in Chengdu: a young Chinese woman at her desk works at a computer while a foreign woman sits across the desk filling in a paper form with a pen, and a phone lies on the desk.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A tidy office with a window, a potted plant and a plain pale wall with no posters, signs or writing.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     230,
+     560,
+     1000,
+     920
+    ],
+    "desc": "A young Chinese woman of about twenty-five with a short black bob, wearing a mustard-yellow sweater, sitting at the desk and typing at a computer whose screen faces her and away from the viewer.",
+    "color_palette": [
+     "#D9A441",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     260,
+     60,
+     1000,
+     460
+    ],
+    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, sitting across the desk, leaning over a paper form and writing on it with a pen, concentrating.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     700,
+     300,
+     1000,
+     700
+    ],
+    "desc": "The desk top with a white paper form showing only empty ruled lines and empty boxes and no writing, a pen, and a phone lying face down.",
+    "color_palette": [
+     "#FFFFFF",
+     "#B9825C",
+     "#47423B"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     600,
+     650,
+     900
+    ],
+    "desc": "The back of a computer monitor, plain grey, with no logo.",
+    "color_palette": [
+     "#B8B4AE",
+     "#47423B"
+    ]
+   }
+  ]
+ }
+}
