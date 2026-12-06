@@ -256,7 +256,9 @@ def main():
     dec = {}
     for fpath in glob.glob(str(Path.home() / "projects/hanzi-decoder/build/d/*.json")):
         dec.update(json.loads(Path(fpath).read_text()))
-    chars_needed = set("".join(words)) | set(hsk_chars)
+    # every character of the lexicon, the HSK lists, and every simplified character Dong Chinese
+    # describes (so text outside the lexicon still gets a reading or a clear ambiguity error)
+    chars_needed = set("".join(words)) | set(hsk_chars) | {c for c, e in dec.items() if e.get("p")}
     chars = {}
     for c in sorted(chars_needed):
         rd = []

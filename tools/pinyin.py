@@ -40,12 +40,10 @@ SYLLABLES = None  # loaded lazily (for splitting override pinyin)
 HAN = re.compile(r"[㐀-䶿一-鿿豈-﫿]")
 NUMERAL_DIGITS = "零〇一二三四五六七八九"
 NUMERAL_CHARS = set("零〇一二三四五六七八九十百千万亿两")
-PLACE = set("十百千万亿")
 DIGIT_VAL = {c: i for i, c in enumerate("零一二三四五六七八九")} | {"〇": 0, "两": 2}
 PUNCT = {"，": ",", "。": ".", "？": "?", "！": "!", "、": ",", "：": ":", "；": ";", "（": "(",
          "）": ")", "“": "\"", "”": "\"", "‘": "'", "’": "'", "《": "\"", "》": "\"", "…": "...",
          "—": "-", "·": "-", "～": "~", "「": "\"", "」": "\""}
-OPENERS = set("(\"'")
 
 DEGREE = {"很", "太", "非常", "真", "最", "更", "比较", "挺", "特别", "多", "这么", "那么", "有点儿",
           "有一点儿", "有点", "不", "好", "极", "越", "还", "够", "十分", "相当", "不太", "没有", "没",
@@ -290,6 +288,14 @@ def _approx(s):
     return len(s) == 2 and abs(DIGIT_VAL.get(s[0], -9) - DIGIT_VAL.get(s[1], -9)) == 1 and s[0] != "零"
 
 
+def _aabb(w, lex):
+    """高高兴兴, 干干净净: a reduplicated two-syllable adjective."""
+    if len(w) != 4 or w[0] != w[1] or w[2] != w[3]:
+        return False
+    e = lex.entry(w[0] + w[2])
+    return bool(e) and "adj" in e.get("pos", [])
+
+
 def segment(run, lex):
     """Max-probability segmentation of a Han run over the lexicon (+ numerals)."""
     n = len(run)
@@ -306,6 +312,8 @@ def segment(run, lex):
             elif j == i + 1:
                 sc = -lex.logtotal - 5  # unknown single character
             elif _is_number(w):
+                sc = num_score
+            elif _aabb(w, lex):
                 sc = num_score
             else:
                 continue
@@ -374,16 +382,19 @@ def _resolve_single(c, prev, nxt, lex):
             return "zhao2"
         return "zhe5"
     if c == "过":
-        return "guo5" if prev and prev.zh and "v" in ppos and len(pt) == 1 else "guo4"
+        return "guo5" if prev and prev.zh and ppos & {"v", "adj"} and len(pt) == 1 else "guo4"
     if c == "得":
         if prev and prev.zh and (ppos & {"v", "adj"}) and not (ppos & {"pron", "name"}):
             return "de5"
+        if prev and ppos & {"pron", "name"} and nt == "了":
+            return "de2"  # 我得了第一名
         if prev and (ppos & {"pron", "name"} or pt in {"也", "还", "就", "都", "可", "真", "一定", "总", "又"}) \
-                and nxt and ("v" in npos or nt in {"去", "走", "来", "做", "买", "吃", "说"}):
+                and nxt and ("v" in npos or ppos & {"pron", "name"} or nt in {"去", "走", "来", "做", "买", "吃", "说"}):
             return "dei3"
         return None
     if c == "地":
-        if prev and (ppos & {"adj", "adv"} or (len(pt) >= 2 and pt[0] == pt[1])) and nxt and "v" in npos:
+        if prev and (ppos & {"adj", "adv", "phrase"} or (len(pt) >= 2 and pt[0] == pt[1])) and nxt and \
+                nt not in {"上", "下", "里", "方", "面"}:
             return "de5"
         if pt in {"在", "到", "从", "上", "这", "那", "一", "块", "片"} or nt in {"上", "下", "里", "方"}:
             return "di4"
@@ -472,6 +483,9 @@ def annotate(text, lex=None):
                 if _is_number(w):
                     t = Tok(w, _number_nums(w), src="number", pos=["num"])
                     t.starts, t.hyph = _number_groups(w)
+                elif not e and _aabb(w, lex):
+                    x, y = lex.entry(w[0] + w[2])["num"].split()
+                    t = Tok(w, [x, x, y, y], pos=["adj"])
                 elif e and len(w) > 1:
                     t = Tok(w, e["num"].split(), pos=e.get("pos", []))
                     t.starts, t.hyph = lex.word_groups(w)
@@ -579,10 +593,8 @@ def _context_rules(toks, lex):
         prev = toks[k - 1] if k and toks[k - 1].zh else None
         if t.text == "个":
             t.nums = ["ge5"]  # the measure word is unstressed: yí ge, zhè ge, shì ge
-        if t.text in SUFFIX_NEUTRAL and prev and "n" in prev.pos and "v" not in prev.pos and t.src != "override":
-            nxt = toks[k + 1] if k + 1 < len(toks) else None
-            if not (nxt and nxt.zh and nxt.text in ("的",) and False):
-                t.nums = [SUFFIX_NEUTRAL[t.text] + "5"]
+        if t.text in SUFFIX_NEUTRAL and prev and "n" in prev.pos and "v" not in prev.pos:
+            t.nums = [SUFFIX_NEUTRAL[t.text] + "5"]
         # reduplicated one-syllable verbs: 看看 -> kànkan
         if prev and len(t.text) == 1 and prev.text == t.text and "v" in t.pos and "adj" not in t.pos:
             t.nums = [with_tone(t.nums[0], 5)]
@@ -599,9 +611,7 @@ def _context_rules(toks, lex):
             continue  # lexical neutral (对不起, 看一看 in the lexicon)
         prevc = flat[i - 1][2] if i and flat[i - 1][0] in (ti, ti - 1) else None
         nxt = flat[i + 1] if i + 1 < len(flat) and flat[i + 1][0] in (ti, ti + 1) else None
-        # only adjacent tokens count as context (punctuation and Latin break it)
-        if nxt and nxt[0] == ti + 1 and not all(toks[x].zh for x in range(ti, ti + 2)):
-            nxt = None
+        # only the same or the adjacent Chinese token counts (punctuation and Latin break it)
         nextc = nxt[2] if nxt else None
         if c == "一":
             if t.src == "lexicon" and len(t.text) > 1 and t.text in YI_KEEP:
@@ -636,8 +646,6 @@ def _render(t):
     if not t.zh:
         return {"text": t.text, "py": t.text, "syl": [], "zh": False, "src": "other"}
     disp = [num_to_mark(n) if n != "r5" else "r" for n in t.nums]
-    if t.proper:
-        pass  # capitals come from the lexicon (num keeps case)
     # written form: groups split at t.starts
     groups = []
     starts = list(t.starts) + [len(disp)]
