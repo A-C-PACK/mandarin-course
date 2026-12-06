@@ -36,6 +36,20 @@
 - Note for the data tools: `pinyin.mjs` writes the surname after 姓 lowercase (我姓李 →
   *xìng lǐ*); the sample content uses `{李|Lǐ}`. A rule "姓 + surname → capitalized" would
   save every lesson an override.
+- **2026-12-05** F7 + F8 voices and audio pipeline. 38 candidates for 10 roles (Qwen
+  presets + VoiceDesign, fixed seeds), each reading its in-character line and four common
+  test lines cloned from it (greeting, question, long sentence with particles, tricky tones
+  觉得/还/睡觉/不是/一个/得/一会儿) plus two more seeds; judged by Whisper pinyin match,
+  Mandarin probability and confidence, pitch band and spread, an x-vector sex score and a
+  centered same-speaker score (VOICES.md has every number). Cast: LEAH vivian, CHEN D4,
+  ZHANG D3, LIU D1, ZHOU uncle_fu, MA D2, HUANG D1, NARRATOR serena, VARIOUS_F D2,
+  VARIOUS_M D2; Serena unchanged for syllables/words. Drift seen and rejected: designed
+  voices with low Mandarin probability (Leah D1 0.68 with 0.29 English), preset eric's
+  Sichuan accent, a "grandmother" that came out male. `tools/audio.py` (manifest → clone /
+  Serena carrier → Whisper pinyin + tone contour + pitch drift + speaker → −16 LUFS MP3 →
+  `audio/qa.json`): 13 sample clips (10 cast lines, a Serena line, word and syllable) pass;
+  272 Serena clips of the current manifest imported from the Tone Trainer / Sixty Radicals
+  after this course's checks; 73 left to record (most need Unit 1's final content).
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -138,8 +152,37 @@
   word lists, plus every glossed word); the default follows the level (All at HSK 1, New at
   HSK 2–3) until the learner chooses, then the choice is remembered everywhere.
 
+- **D28 Every story line is cloned from one locked reference per voice** (as in the Spanish
+  course), and preset voices are preferred where they fit (Leah = vivian, Zhōu Míng =
+  uncle_fu, narrator = serena): Qwen's presets are native Mandarin speakers, while designed
+  voices drifted: 3 of 29 designed references scored below 0.95 Mandarin probability.
+- **D29 The narrator is Serena**, the same preset Austin chose by ear for syllables and
+  words: one teacher voice for everything outside the story.
+- **D30 Voice IDs follow the engine** (`build/lib.mjs` PEOPLE: LEAH, CHEN, ZHANG, LIU, ZHOU,
+  MA, HUANG, NARRATOR, VARIOUS_F, VARIOUS_M, SERENA); reference lines for excitable roles
+  are calm, because a shouted reference makes every cloned line shouted (first round: men
+  at 230–350 Hz).
+- **D31 Same-speaker and sex checks use the TTS model's own x-vector**, centered on the
+  mean of the audition voices: raw cosines (0.95–0.99 for any two voices) can't tell people
+  apart, centered ones can (own clones 0.6–0.85, other cast voices ≤ 0.45).
+- **D32 Tone checks on words and syllables use pYIN with the Tone Trainer's settings**
+  (librosa in `.venv-audio`, no-deps on the Spanish venv's numpy/numba), so trainer clips
+  are judged by the rules that passed them; the frame-autocorrelation tracker (Spanish
+  course) is kept for pitch drift on lines. A per-syllable tone score on running speech was
+  tried and dropped: too noisy to rank voices.
+- **D33 Slow playback per voice** (`audio/tempo.json` "slow"): each voice slowed to about
+  3.5 syllables/s, clamped 0.75–0.85 (Austin chose 80 % in the Spanish course).
+- **D34 Polyphones read alone use a same-sound stand-in** keyed `字|pinyin` (还|hái → 孩;
+  Serena said huán on 3 of 4 seeds), extending Sixty Radicals' SPOKEN_AS.
+
 ## For Austin to review
-(none yet)
+- **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;
+  "Copy my choices" gives text to paste back). Cast: Leah = preset vivian, Chén Jìng =
+  designed D4, Zhāng āyí = D3, Liú Hào = D1, Zhōu Míng = preset uncle_fu, Mǎ shīfu = D2,
+  Dr. Huáng = D1, narrator = Serena, minor roles = VARIOUS_F D2 / VARIOUS_M D2. Chosen by
+  machine checks only. Worth an ear: Dr. Huáng (low voice, near-neutral sex score), Zhāng
+  āyí (designed from an English description), Zhōu Míng (uncle_fu may sound older than 45),
+  and whether the minor male says 您好 or 你好 in the samples section.
 
 ## Rubric questions
 (none yet)

@@ -38,13 +38,17 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
   SYLLABUS §1 "Tone gym": syllable sets, tone pairs from finished lessons' words with pitch
   pictures, sandhi drills, trouble spots, sprint, Your ear; links from tone focus boxes;
   tone errors in lessons/tests feed it; nav entry beside 复习 and 句型.
-- [ ] F7 **Audio pipeline**: manifest → Qwen3-TTS → Whisper (zh) transcript check against
+- [x] F7 **Audio pipeline**: manifest → Qwen3-TTS → Whisper (zh) transcript check against
   the characters and pypinyin readings → tone check on single words (Serena approach from
   the Chinese sites) → pitch drift → mastering −16 LUFS / TP ≤ −1.5 dBTP → MP3; build
-  refuses clips without a passing QA record; slow playback.
-- [ ] F8 **Voices**: audition ≥ 3 candidates per role (Leah, Chén Jìng, Zhāng āyí, Liú
+  refuses clips without a passing QA record; slow playback. Done: `tools/audio.py`
+  (contract in VOICES.md "Manifest"), `audio/tempo.json`, 13-clip sample passes; 272
+  Serena clips imported from the Tone Trainer / Sixty Radicals; 73 manifest clips left
+  to record with `tools/audio.py` when Unit 1's content is final.
+- [x] F8 **Voices**: audition ≥ 3 candidates per role (Leah, Chén Jìng, Zhāng āyí, Liú
   Hào, Zhōu Míng, Mǎ shīfu, Dr. Huáng, narrator, minor F, minor M; Serena for single
-  syllables/words); VOICES.md; audition listening page for Austin.
+  syllables/words); VOICES.md; audition listening page for Austin. Done: 38 candidates,
+  cast locked in `voices/ref/`, page `voices/auditions/index.html`.
 - [ ] F9 **Images**: style tests with the DESIGN §7 stem, fake-character check procedure,
   home hero; `art/scenes.json`.
 - [x] F10 **QA**: port `qa/crawl.mjs` (3 browsers × 2 sizes, links, console, overflow per
