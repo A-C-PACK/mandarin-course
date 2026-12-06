@@ -1,0 +1,100 @@
+{
+ "LEAH": {
+  "pick": "P1",
+  "why": "Qwen's native Mandarin preset vivian: the most confident Whisper reading of the reference (−0.06), Mandarin probability 0.998, every test line read exactly (toned pinyin 1.000), 230 Hz in the 27-year-old band, steady across seeds (0.6 st). Her lines are model answers (D4), so a preset made by native speakers is safer than a designed voice.",
+  "notes": {
+   "P1": "Chosen.",
+   "D2": "Runner-up: clean (toned 1.000, zh 0.997), a little higher (256 Hz) and less confident (−0.13). Also the closest designed voice to Chén Jìng D4 (0.45 similarity).",
+   "D1": "Rejected: accent drift. Whisper gave its reference only 0.68 Mandarin and 0.29 English, misheard 这儿 as 赵, and pitch (288 Hz) is above the band.",
+   "D3": "Rejected: designed from an English description; Mandarin probability of the reference 0.90 (drift sign)."
+  }
+ },
+ "CHEN": {
+  "pick": "D4",
+  "why": "Designed voice, in band at 222 Hz and the steadiest of the five (1.6 st across lines, 0.9 across seeds), Mandarin 0.998, confident reference (−0.10). Clearly a different person from Leah (vivian): centered speaker similarity 0.27 (a voice's own clones score 0.6–0.85).",
+  "notes": {
+   "D4": "Chosen.",
+   "D2": "Usable (257 Hz, toned 1.000), but Mandarin probability 0.98 on the reference, pitch swings 5.1 st between lines, and it sounds like the minor-female voice (similarity 0.51).",
+   "D1": "Rejected: Mandarin probability 0.80 on the reference (drift), 288 Hz.",
+   "D3": "Rejected: English description, reference zh 0.97 and the least confident Whisper score (−0.34); 284 Hz.",
+   "P1": "Strong (vivian), but vivian is Leah's voice."
+  }
+ },
+ "ZHANG": {
+  "pick": "D3",
+  "why": "The only candidate that is clearly an older woman and steady: 220 Hz (band 150–225), speaks slowest of the stable ones (4.5 syll/s), every line exact, speaker score clearly female. Re-auditioned on a calmer line after the first round came out excited.",
+  "notes": {
+   "D3": "Chosen. Designed from an English description, but no drift signs (zh 0.998, toned 1.000).",
+   "D1": "Runner-up: lower (178 Hz), warm, but the speaker-embedding sex score is neutral (−0.005), so it may read as male; seeds vary 2.4 st.",
+   "D2": "Rejected: came out as a man (106 Hz, sex score +0.023) despite '女声' in the description; least stable (6.0 st).",
+   "D4": "Rejected: sex score 0.000 (ambiguous), least steady clone similarity (0.59)."
+  }
+ },
+ "LIU": {
+  "pick": "D1",
+  "why": "Young man's voice that barely moves between lines and seeds (0.6 / 0.5 st), 114 Hz, every line exact, Mandarin 0.998. Re-auditioned: on the first, shouted line every candidate cloned at 230–300 Hz.",
+  "notes": {
+   "D1": "Chosen.",
+   "D2": "Good (102 Hz) but slow (3.7 syll/s) for a 20-year-old and sounds older.",
+   "D3": "English description; 100 Hz and very close to Zhōu Míng D1 (0.64): too old-sounding.",
+   "P1": "Preset dylan: young but drifts up when cloned (144→179 Hz), 3.6 st across lines; Beijing colouring.",
+   "P2": "Rejected: preset eric speaks Sichuan-accented Mandarin (Whisper heard 你这儿 for 离这儿, 抵贴 for 地铁; toned match down to 0.43)."
+  }
+ },
+ "ZHOU": {
+  "pick": "P1",
+  "why": "Preset uncle_fu: calm, deep (108 Hz), unhurried (3.8 syll/s, good for learners), the most confident reference of the male voices (−0.07), every line exact.",
+  "notes": {
+   "P1": "Chosen. Described by Qwen as a seasoned man, a little older than 45.",
+   "D1": "Fast (5.2 syll/s) with 5.7 st swings between lines; very close to Liú Hào D3.",
+   "D2": "Very deep (88 Hz, below the band); sounds older than 45."
+  }
+ },
+ "MA": {
+  "pick": "D2",
+  "why": "Only candidate in the male band once the shouting was removed: 118 Hz, hearty, every line exact, Mandarin 0.999, clearly male. Re-auditioned: the first round's loud line pushed all three to 250–350 Hz.",
+  "notes": {
+   "D2": "Chosen. Pitch varies 5.0 st between lines (lively delivery); the pipeline's drift check catches outliers.",
+   "D1": "Rejected: 180 Hz and 6.8 st between seeds (unstable).",
+   "D3": "English description, 185 Hz: too high for a 58-year-old.",
+   "P1": "Preset uncle_fu, 170 Hz on this line, 5.8 st between seeds; and uncle_fu is Zhōu Míng."
+  }
+ },
+ "HUANG": {
+  "pick": "D1",
+  "why": "Calm, measured doctor: among the steadiest voices in the audition (1.5 st across lines, 0.9 across seeds), most confident reading (−0.06), 164 Hz, 4.2 syll/s, every line exact.",
+  "notes": {
+   "D1": "Chosen. A low woman's voice; its embedding sex score is near neutral (−0.004), so it needs a human ear to confirm she reads as a woman.",
+   "D2": "Similar (169 Hz), less confident (−0.15) and close to Zhāng D4.",
+   "D3": "English description, 202 Hz; sounds like the minor-female voice (0.54)."
+  }
+ },
+ "NARRATOR": {
+  "pick": "F1",
+  "why": "Preset serena: Austin chose Serena by ear for syllables and words, so the narrator, who reads instructions and texts around those words, is the same teacher voice. Steady (1.5 st), 4.3 syll/s, every line exact.",
+  "notes": {
+   "F1": "Chosen.",
+   "F2": "Rejected: added words that aren't in the script (t1 came back with 我希望你能够帮我) and the reference was the least confident (−0.30).",
+   "M1": "A good slow male narrator (125 Hz, 3.7 syll/s), but the least stable clone (0.60 similarity) and the cast already has four men.",
+   "M2": "Rejected: 5.2 st between seeds."
+  }
+ },
+ "VARIOUS_F": {
+  "pick": "D2",
+  "why": "Shop assistant / receptionist voice: 219 Hz, clear, 4.6 syll/s, every line exact, distinct from Leah and Chén Jìng.",
+  "notes": {
+   "D2": "Chosen.",
+   "D1": "Fast (5.2 syll/s) for A1–A2 listening.",
+   "P1": "Preset vivian is Leah; it also carried 您 from its reference into a test line (said 您好 for 你好)."
+  }
+ },
+ "VARIOUS_M": {
+  "pick": "D2",
+  "why": "Middle-aged clerk / driver: 118 Hz, steady (2.7 / 1.0 st), clearly male, every line exact, distinct from Zhōu Míng and Mǎ shīfu.",
+  "notes": {
+   "D2": "Chosen.",
+   "D1": "Fast (5.2 syll/s), swings 4.5 st.",
+   "P1": "Preset dylan: 158 Hz (above the band) and carried 您 from its reference into a test line."
+  }
+ }
+}

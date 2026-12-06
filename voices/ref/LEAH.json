@@ -1,0 +1,10 @@
+{
+ "who": "LEAH",
+ "candidate": "P1",
+ "ref_text": "你好，我叫李雅，是美国人。我在成都工作，现在每天都学一点儿中文。请多关照！",
+ "source": {
+  "preset": "vivian",
+  "instruct": "用自然、友好的语气说话",
+  "seed": 11
+ }
+}

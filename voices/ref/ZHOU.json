@@ -1,0 +1,10 @@
+{
+ "who": "ZHOU",
+ "candidate": "P1",
+ "ref_text": "大家好，我们开始开会吧。这个项目下个月就要上线了，时间比较紧，有问题随时找我。",
+ "source": {
+  "preset": "uncle_fu",
+  "instruct": "用沉稳、干练的经理的语气说话",
+  "seed": 11
+ }
+}

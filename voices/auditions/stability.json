@@ -1,0 +1,634 @@
+{
+ "CHEN": [
+  {
+   "text": "好。",
+   "ok": false,
+   "heard": "哈?",
+   "toned": 0.0,
+   "f0": null,
+   "outlier": null,
+   "sim": null,
+   "fail": [
+    "transcript"
+   ]
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": false,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 143,
+   "outlier": "low",
+   "sim": null,
+   "fail": [
+    "pitch"
+   ]
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是三百四十五块。谢谢。",
+   "toned": 1.0,
+   "f0": 241,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯……我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 200,
+   "outlier": null,
+   "sim": 0.668,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐。再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 235,
+   "outlier": null,
+   "sim": 0.69,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 213,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "HUANG": [
+  {
+   "text": "好。",
+   "ok": false,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": 137,
+   "outlier": "low",
+   "sim": null,
+   "fail": [
+    "pitch"
+   ]
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了。",
+   "toned": 1.0,
+   "f0": 165,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 174,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 161,
+   "outlier": null,
+   "sim": 0.848,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐,再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 167,
+   "outlier": null,
+   "sim": 0.828,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 176,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "LEAH": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": 212,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 281,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 252,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 219,
+   "outlier": null,
+   "sim": 0.799,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐,再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 234,
+   "outlier": null,
+   "sim": 0.863,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 291,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "LIU": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": null,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": false,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 182,
+   "outlier": "high",
+   "sim": null,
+   "fail": [
+    "pitch"
+   ]
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 112,
+   "outlier": null,
+   "sim": 0.706,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯。我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 111,
+   "outlier": null,
+   "sim": 0.743,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐。再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 103,
+   "outlier": null,
+   "sim": 0.755,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 99,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "MA": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": 170,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 136,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块,谢谢。",
+   "toned": 1.0,
+   "f0": 122,
+   "outlier": null,
+   "sim": 0.644,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想。要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 101,
+   "outlier": null,
+   "sim": 0.752,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐,再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 116,
+   "outlier": null,
+   "sim": 0.772,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 105,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "VARIOUS_F": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": 178,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 291,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块,谢谢。",
+   "toned": 1.0,
+   "f0": 267,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想。要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 211,
+   "outlier": null,
+   "sim": 0.733,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐。再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 230,
+   "outlier": null,
+   "sim": 0.794,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 229,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "VARIOUS_M": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": null,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了。",
+   "toned": 1.0,
+   "f0": 179,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": false,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 154,
+   "outlier": "high",
+   "sim": null,
+   "fail": [
+    "pitch"
+   ]
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 106,
+   "outlier": null,
+   "sim": 0.772,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐,再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 123,
+   "outlier": null,
+   "sim": 0.82,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 92,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "NARRATOR": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": 164,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 271,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 232,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 219,
+   "outlier": null,
+   "sim": 0.715,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐,再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 219,
+   "outlier": null,
+   "sim": 0.793,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 222,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "ZHANG": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": null,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了!",
+   "toned": 1.0,
+   "f0": 239,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": true,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 229,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯……我想想……要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 180,
+   "outlier": null,
+   "sim": 0.549,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐,再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 198,
+   "outlier": null,
+   "sim": 0.628,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 222,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ],
+ "ZHOU": [
+  {
+   "text": "好。",
+   "ok": true,
+   "heard": "好。",
+   "toned": 1.0,
+   "f0": 120,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "真的吗？太好了！",
+   "ok": true,
+   "heard": "真的吗?太好了。",
+   "toned": 1.0,
+   "f0": 130,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  },
+  {
+   "text": "一共是三百四十五块，谢谢。",
+   "ok": false,
+   "heard": "一共是345块。谢谢。",
+   "toned": 1.0,
+   "f0": 140,
+   "outlier": "high",
+   "sim": null,
+   "fail": [
+    "pitch"
+   ]
+  },
+  {
+   "text": "嗯……我想想。要不我们明天下午再说吧？",
+   "ok": true,
+   "heard": "嗯,我想想,要不我们明天下午再说吧。",
+   "toned": 1.0,
+   "f0": 112,
+   "outlier": null,
+   "sim": 0.712,
+   "fail": []
+  },
+  {
+   "text": "从这儿一直往前走，到第二个路口往左拐，再走五分钟就到了，银行就在邮局对面。",
+   "ok": true,
+   "heard": "从这儿一直往前走,到第二个路口往左拐。再走五分钟就到了,银行就在邮局对面。",
+   "toned": 1.0,
+   "f0": 116,
+   "outlier": null,
+   "sim": 0.758,
+   "fail": []
+  },
+  {
+   "text": "你别着急，慢慢说。",
+   "ok": true,
+   "heard": "你别着急,慢慢说。",
+   "toned": 1.0,
+   "f0": 105,
+   "outlier": null,
+   "sim": null,
+   "fail": []
+  }
+ ]
+}

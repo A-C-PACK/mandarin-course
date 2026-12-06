@@ -1,0 +1,10 @@
+{
+ "who": "NARRATOR",
+ "candidate": "F1",
+ "ref_text": "第一课。请听对话，然后回答问题。李雅刚到成都，今天她要去看新的公寓。",
+ "source": {
+  "preset": "serena",
+  "instruct": "用平稳、清晰的播音语气朗读",
+  "seed": 11
+ }
+}

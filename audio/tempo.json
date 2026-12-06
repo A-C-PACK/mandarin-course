@@ -1,0 +1,30 @@
+{
+ "_note": "Per-voice tempo. 'master': atempo applied when the MP3 is encoded (1.0 = as recorded; none set). 'slow': the rate the site's slow-playback button uses for that voice (Austin chose 80 % for the Spanish course's fastest voice). Computed so slow playback lands near 3.5 syllables/s from each voice's measured audition rate ('rate', syllables/s), clamped to 0.75-0.85. 'default' applies to any voice not listed.",
+ "master": {},
+ "slow": {
+  "default": 0.8,
+  "LEAH": 0.75,
+  "CHEN": 0.75,
+  "ZHANG": 0.8,
+  "LIU": 0.8,
+  "ZHOU": 0.85,
+  "MA": 0.85,
+  "HUANG": 0.85,
+  "NARRATOR": 0.8,
+  "VARIOUS_F": 0.75,
+  "VARIOUS_M": 0.8,
+  "SERENA": 0.8
+ },
+ "rate": {
+  "LEAH": 4.62,
+  "CHEN": 4.78,
+  "ZHANG": 4.47,
+  "LIU": 4.51,
+  "ZHOU": 3.82,
+  "MA": 3.98,
+  "HUANG": 4.2,
+  "NARRATOR": 4.3,
+  "VARIOUS_F": 4.59,
+  "VARIOUS_M": 4.37
+ }
+}

@@ -1,0 +1,9419 @@
+{
+ "57c66fa24e0a": {
+  "who": "LEAH",
+  "kind": "line",
+  "text": "你好，我叫李雅。我是美国人，从波特兰来。",
+  "key": "51ff9eac06f2",
+  "heard": "你好,我叫李雅。我是美国人,从波特兰来。",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 211,
+  "low": 0.17,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.825,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.09,
+  "tp": -2.81,
+  "dur": 4.16,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "cfd6a8b3503a": {
+  "who": "ZHANG",
+  "kind": "line",
+  "text": "小李，你吃饭了吗？没吃的话，来我家吃吧！",
+  "key": "8919df8a331b",
+  "heard": "小李＝你吃饭了吗＝没吃的话＝来我家吃吧＝",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 203,
+  "low": 0.13,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.748,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.16,
+  "tp": -2.55,
+  "dur": 4.52,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a0ac61db9d70": {
+  "who": "CHEN",
+  "kind": "line",
+  "text": "我们公司在高新区，坐地铁大概二十分钟。",
+  "key": "7a86cc86163f",
+  "heard": "我们公司在高兴区,坐地铁大概二十分钟。",
+  "toneless": 0.941,
+  "toned": 0.941,
+  "chars": 0.941,
+  "diff": [
+   "xin1→xing4"
+  ],
+  "f0": 224,
+  "low": 0.15,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.683,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.14,
+  "tp": -2.75,
+  "dur": 3.02,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e96443d791b1": {
+  "who": "LIU",
+  "kind": "line",
+  "text": "外婆，我明天有考试，今天晚上得好好复习。",
+  "key": "9750efec10bf",
+  "heard": "外婆Ｂ我明天有考试,今天晚上得好好复习。",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 119,
+  "low": 0.99,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.799,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.12,
+  "tp": -2.74,
+  "dur": 4.29,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "cd4e3e9ae9e6": {
+  "who": "ZHOU",
+  "kind": "line",
+  "text": "这个设计不错，不过颜色还得再改一改。",
+  "key": "46b6ba5d7009",
+  "heard": "这个设计不错,不过颜色还得再改一改。",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 109,
+  "low": 0.76,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.759,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.26,
+  "tp": -2.74,
+  "dur": 3.75,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9553c417daea": {
+  "who": "MA",
+  "kind": "line",
+  "text": "一碗牛肉面，十五块。要不要加个鸡蛋？",
+  "key": "ae580d8cc50e",
+  "heard": "一碗牛肉面,15块,要不要加个鸡蛋?",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 113,
+  "low": 0.92,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.753,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.17,
+  "tp": -2.59,
+  "dur": 4.44,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7e0978450c57": {
+  "who": "HUANG",
+  "kind": "line",
+  "text": "你这是感冒了，多喝水，好好休息，三天以后再来看看。",
+  "key": "d6a9506d4749",
+  "heard": "你这是感冒了,多喝水,好好休息,三天以后再来看看。",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 165,
+  "low": 0.52,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.874,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.14,
+  "tp": -2.9,
+  "dur": 4.76,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ee9a47b1cd4c": {
+  "who": "NARRATOR",
+  "kind": "line",
+  "text": "第二课。请听录音，选择正确的答案。",
+  "key": "5f18925dabdf",
+  "heard": "第二课,请听录音,选择正确的答案。",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 198,
+  "low": 0.21,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.805,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.16,
+  "tp": -2.75,
+  "dur": 3.57,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "06c5931ddbab": {
+  "who": "VARIOUS_F",
+  "kind": "line",
+  "text": "您好，一共是三十八块五。您用微信还是支付宝？",
+  "key": "b614e89d75b4",
+  "heard": "您好,一共是三十八块五。您用微信还是支付宝?",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 258,
+  "low": 0.07,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.766,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.03,
+  "tp": -2.74,
+  "dur": 4.34,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7d5d87bc8852": {
+  "who": "VARIOUS_M",
+  "kind": "line",
+  "text": "您好，去哪儿？现在有点儿堵车，可能要二十分钟。",
+  "key": "b3b256e3bde4",
+  "heard": "你好,去哪儿?现在有点堵车,可能要二十分钟。",
+  "toneless": 0.941,
+  "toned": 0.941,
+  "chars": 0.941,
+  "diff": [
+   "nin2→ni3"
+  ],
+  "f0": 111,
+  "low": 0.95,
+  "drift": false,
+  "outlier": null,
+  "sim": 0.836,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.2,
+  "tp": -2.41,
+  "dur": 4.02,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "adf27d339bba": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "觉得",
+  "key": "84719daba109",
+  "heard": "这个词读作�绝的＝",
+  "seconds": 0.94,
+  "pinyin": [
+   "jue2",
+   "de5"
+  ],
+  "heard_cut": "绝的Ｂ",
+  "contours": [
+   [
+    -0.2,
+    -1.2,
+    -1.7,
+    1.1,
+    3.9
+   ],
+   [
+    7.6,
+    6.7,
+    4.8,
+    1.6,
+    -1.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "tone_checked": true,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -15.97,
+  "tp": -3.14,
+  "dur": 1.24,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "bfa181a9fcf4": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "还",
+  "key": "58ce82033a42",
+  "heard": "这个字读作 还。",
+  "seconds": 0.72,
+  "pinyin": [
+   "hai2"
+  ],
+  "contour": [
+   1.1,
+   -0.5,
+   -0.3,
+   3.9,
+   7.7
+  ],
+  "tone_checked": true,
+  "fail": [],
+  "seed": 23,
+  "attempt": 1,
+  "lufs": -15.96,
+  "tp": -3.33,
+  "dur": 1.03,
+  "tries": 2,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3ce3f2258e28": {
+  "who": "SERENA",
+  "kind": "line",
+  "text": "A：你叫什么名字？",
+  "key": "db3975cfdf09",
+  "heard": "你叫什么名字Ｂ?",
+  "toneless": 1.0,
+  "toned": 1.0,
+  "chars": 1.0,
+  "diff": [],
+  "f0": 195,
+  "low": 0.0,
+  "drift": false,
+  "outlier": null,
+  "sim": null,
+  "fail": [],
+  "seed": 11,
+  "attempt": 0,
+  "lufs": -16.16,
+  "tp": -2.73,
+  "dur": 1.38,
+  "tries": 1,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a2cf86eeb1d7": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "你好",
+  "key": "393e4f5baad7",
+  "heard": "你好",
+  "pinyin": [
+   "ni3",
+   "hao3"
+  ],
+  "contours": [
+   [
+    0.9,
+    0.9,
+    2.3,
+    4.7,
+    5.8
+   ],
+   [
+    0.2,
+    -1.6,
+    -2.6,
+    -2.2,
+    2.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/你好.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -2.74,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "bd4addf965e7": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "谢谢",
+  "key": "5375b2a1d66a",
+  "heard": "谢谢",
+  "pinyin": [
+   "xie4",
+   "xie5"
+  ],
+  "contours": [
+   [
+    9.4,
+    8.6,
+    5.9,
+    3.6,
+    1.2
+   ],
+   [
+    -2.3,
+    -3.6,
+    -5.8,
+    -3.5,
+    -2.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/谢谢.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.76,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5d3a80c5f393": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "再见",
+  "key": "dbadde8fd64d",
+  "heard": "再见",
+  "pinyin": [
+   "zai4",
+   "jian4"
+  ],
+  "contours": [
+   [
+    4.5,
+    3.4,
+    2.1,
+    1.2,
+    1.2
+   ],
+   [
+    6.6,
+    5.8,
+    2.6,
+    -1.6,
+    -1.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/再见.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.2,
+  "tp": -2.8,
+  "dur": 1.04,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "abd998e0a337": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "欢迎",
+  "key": "3eaeaf78e530",
+  "heard": "欢迎",
+  "pinyin": [
+   "huan1",
+   "ying2"
+  ],
+  "contours": [
+   [
+    5.7,
+    5.6,
+    5.9,
+    6.1,
+    6.2
+   ],
+   [
+    4.3,
+    -0.4,
+    -2.7,
+    -1.3,
+    3.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/欢迎.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -3.1,
+  "dur": 1.18,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b7fef002538c": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "认识",
+  "key": "a6038f13f408",
+  "heard": "认识",
+  "pinyin": [
+   "ren4",
+   "shi5"
+  ],
+  "contours": [
+   [
+    7.5,
+    8.7,
+    7.7,
+    3.6,
+    1.4
+   ],
+   [
+    -0.8,
+    -2.8,
+    -4.6,
+    -3.7,
+    -0.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/认识.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.59,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "bd6542a4dac3": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "高兴",
+  "key": "5d5a89fcf67c",
+  "heard": "高兴",
+  "pinyin": [
+   "gao1",
+   "xing4"
+  ],
+  "contours": [
+   [
+    5.4,
+    5.4,
+    5.7,
+    6.5,
+    7.1
+   ],
+   [
+    7.8,
+    3.9,
+    -0.2,
+    -4.7,
+    -3.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/高兴.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.2,
+  "dur": 0.96,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1380a98a18d7": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "名字",
+  "key": "d845731d0061",
+  "heard": "名字",
+  "pinyin": [
+   "ming2",
+   "zi5"
+  ],
+  "contours": [
+   [
+    0.0,
+    -1.4,
+    -4.3,
+    -3.3,
+    0.6
+   ],
+   [
+    7.8,
+    6.5,
+    4.0,
+    1.4,
+    0.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/名字.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.99,
+  "dur": 0.99,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a2851a673fdc": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "叫",
+  "key": "402bd5fbce38",
+  "heard": "这个字读作叫",
+  "pinyin": [
+   "jiao4"
+  ],
+  "contour": [
+   5.0,
+   3.0,
+   0.2,
+   -4.2,
+   -3.1
+  ],
+  "source": "radicals-site/src/audio/wav/叫.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.18,
+  "tp": -2.87,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e2e076fd3617": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "姓",
+  "key": "f1a7bfb95808",
+  "heard": "这个字读作性",
+  "pinyin": [
+   "xing4"
+  ],
+  "contour": [
+   7.3,
+   5.2,
+   1.5,
+   -2.8,
+   -3.1
+  ],
+  "source": "tone-trainer/src/audio/wav/姓.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.81,
+  "tp": -5.01,
+  "dur": 0.93,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5fdc179fefd0": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "你",
+  "key": "33404009da55",
+  "heard": "这个字读作你。",
+  "pinyin": [
+   "ni3"
+  ],
+  "contour": [
+   1.1,
+   0.3,
+   -2.9,
+   -2.2,
+   2.4
+  ],
+  "source": "radicals-site/src/audio/wav/你.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -4.4,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "42c67013cafa": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "他",
+  "key": "bd22d6d7905d",
+  "heard": "这个字读作他",
+  "pinyin": [
+   "ta1"
+  ],
+  "contour": [
+   4.0,
+   4.2,
+   4.0,
+   4.4,
+   5.1
+  ],
+  "source": "radicals-site/src/audio/wav/他.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.88,
+  "tp": -3.36,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "26aabc89506d": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "她",
+  "key": "e8b32f6ae888",
+  "heard": "这个字读作他",
+  "pinyin": [
+   "ta1"
+  ],
+  "contour": [
+   5.2,
+   5.3,
+   5.3,
+   5.5,
+   6.4
+  ],
+  "source": "radicals-site/src/audio/wav/她.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.43,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5be0c55e6dd6": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "是",
+  "key": "efe7ddf27464",
+  "heard": "这个字读作是",
+  "pinyin": [
+   "shi4"
+  ],
+  "contour": [
+   7.5,
+   4.7,
+   1.1,
+   -4.2,
+   -1.8
+  ],
+  "source": "tone-trainer/src/audio/wav/是.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -4.33,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3ac5f9e9b973": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "很",
+  "key": "44a61c9f79ad",
+  "heard": "这个字读作很",
+  "pinyin": [
+   "hen3"
+  ],
+  "contour": [
+   0.1,
+   -2.4,
+   -3.5,
+   -3.0,
+   2.1
+  ],
+  "source": "radicals-site/src/audio/wav/很.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.93,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "eb11fa4d1875": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "吗",
+  "key": "53005b934276",
+  "heard": "这个字读作吗?",
+  "pinyin": [
+   "ma5"
+  ],
+  "contour": [
+   3.7,
+   4.8,
+   5.0,
+   5.1,
+   6.0
+  ],
+  "source": "radicals-site/src/audio/wav/吗.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -5.11,
+  "dur": 0.86,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "fa24cf9cdccb": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "好",
+  "key": "dc6c8a112db9",
+  "heard": "这个字读作好。",
+  "pinyin": [
+   "hao3"
+  ],
+  "contour": [
+   -0.2,
+   -2.4,
+   -4.1,
+   -2.6,
+   1.9
+  ],
+  "source": "radicals-site/src/audio/wav/好.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.27,
+  "tp": -2.86,
+  "dur": 1.18,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f5ad527466a3": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "字",
+  "key": "3d101b25146f",
+  "heard": "这个字读作字",
+  "pinyin": [
+   "zi4"
+  ],
+  "contour": [
+   6.1,
+   5.1,
+   1.3,
+   -4.3,
+   -2.1
+  ],
+  "source": "radicals-site/src/audio/wav/字.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -3.85,
+  "dur": 0.83,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "dec16ccdacd3": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "妈",
+  "key": "a33aca06d0a5",
+  "heard": "这个字读作妈",
+  "pinyin": [
+   "ma1"
+  ],
+  "contour": [
+   2.5,
+   4.0,
+   4.6,
+   5.0,
+   5.6
+  ],
+  "source": "radicals-site/src/audio/wav/妈.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -4.74,
+  "dur": 0.83,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b4e87c9cf8e1": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "麻",
+  "key": "03f41ac8e251",
+  "heard": "这个字,独作,麻",
+  "pinyin": [
+   "ma2"
+  ],
+  "contour": [
+   0.1,
+   -0.9,
+   -1.7,
+   -0.2,
+   4.5
+  ],
+  "source": "tone-trainer/src/audio/wav/麻.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.84,
+  "tp": -3.1,
+  "dur": 0.92,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "71cc0fc47048": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "马",
+  "key": "84e56dcc4528",
+  "heard": "这个字读作马",
+  "pinyin": [
+   "ma3"
+  ],
+  "contour": [
+   2.7,
+   0.4,
+   -3.4,
+   -3.9,
+   0.8
+  ],
+  "source": "radicals-site/src/audio/wav/马.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.2,
+  "tp": -2.77,
+  "dur": 0.97,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "62c885ec515a": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "骂",
+  "key": "69dfadecce28",
+  "heard": "这个字读作骂。",
+  "pinyin": [
+   "ma4"
+  ],
+  "contour": [
+   8.0,
+   7.6,
+   4.3,
+   -2.0,
+   -2.5
+  ],
+  "source": "radicals-site/src/audio/wav/骂.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.94,
+  "tp": -2.64,
+  "dur": 0.78,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f693de7c4094": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "八",
+  "key": "f2bea78fab05",
+  "heard": "这个字 独作 八",
+  "pinyin": [
+   "ba1"
+  ],
+  "contour": [
+   4.7,
+   5.0,
+   4.9,
+   5.2,
+   6.8
+  ],
+  "source": "tone-trainer/src/audio/wav/八.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -3.11,
+  "dur": 0.84,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "47a50edbf176": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "把",
+  "key": "bd23c6026a8b",
+  "heard": "这个字读作把",
+  "pinyin": [
+   "ba3"
+  ],
+  "contour": [
+   0.4,
+   -2.0,
+   -4.9,
+   -5.2,
+   -2.3
+  ],
+  "source": "radicals-site/src/audio/wav/把.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.19,
+  "tp": -2.8,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a487bdb308bd": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "爸",
+  "key": "b827db5b9512",
+  "heard": "这个字读作吧",
+  "pinyin": [
+   "ba4"
+  ],
+  "contour": [
+   7.1,
+   6.3,
+   3.8,
+   -0.1,
+   -2.2
+  ],
+  "source": "radicals-site/src/audio/wav/爸.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -2.97,
+  "dur": 0.71,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "55b18fdc5f0d": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "搭",
+  "key": "a8ac4656aa14",
+  "heard": "这个字读作搭",
+  "pinyin": [
+   "da1"
+  ],
+  "contour": [
+   1.6,
+   0.9,
+   0.9,
+   0.9,
+   1.2
+  ],
+  "source": "tone-trainer/src/audio/wav/搭.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.0,
+  "dur": 0.94,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "db3879a56cca": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "达",
+  "key": "088711f93859",
+  "heard": "这个字读作答",
+  "pinyin": [
+   "da2"
+  ],
+  "contour": [
+   -0.9,
+   -2.3,
+   -2.4,
+   -0.6,
+   3.4
+  ],
+  "source": "tone-trainer/src/audio/wav/达.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -3.04,
+  "dur": 0.78,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9758dd87350c": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "打",
+  "key": "4ad682d922ad",
+  "heard": "这个字读作 打",
+  "pinyin": [
+   "da3"
+  ],
+  "contour": [
+   0.9,
+   -3.8,
+   -5.6,
+   -3.5,
+   1.5
+  ],
+  "source": "radicals-site/src/audio/wav/打.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -2.45,
+  "dur": 0.81,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c0929b6eb3a0": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "大",
+  "key": "2000abfa49f8",
+  "heard": "这个字读作大",
+  "pinyin": [
+   "da4"
+  ],
+  "contour": [
+   5.8,
+   4.2,
+   1.6,
+   -0.4,
+   1.0
+  ],
+  "source": "tone-trainer/src/audio/wav/大.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.82,
+  "dur": 0.81,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8d9435843b3e": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "汤",
+  "key": "0efd66bba2aa",
+  "heard": "这个字读作汤。",
+  "pinyin": [
+   "tang1"
+  ],
+  "contour": [
+   4.6,
+   4.9,
+   4.9,
+   5.3,
+   6.6
+  ],
+  "source": "radicals-site/src/audio/wav/汤.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.92,
+  "dur": 0.84,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b7ecceeb88c8": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "糖",
+  "key": "2a0c6df43d9d",
+  "heard": "这个字读作糖。",
+  "pinyin": [
+   "tang2"
+  ],
+  "contour": [
+   -1.4,
+   -1.8,
+   -2.8,
+   -0.3,
+   4.4
+  ],
+  "source": "radicals-site/src/audio/wav/糖.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -4.81,
+  "dur": 0.97,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "29ac8fe0c969": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "躺",
+  "key": "53cbc8f56611",
+  "heard": "这个字读作糖",
+  "pinyin": [
+   "tang3"
+  ],
+  "contour": [
+   15.4,
+   -1.9,
+   -4.2,
+   -4.0,
+   1.5
+  ],
+  "source": "tone-trainer/src/audio/wav/躺.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -3.54,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "272b5b585a58": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "烫",
+  "key": "6deddfa5a8ff",
+  "heard": "这个字读作烫。",
+  "pinyin": [
+   "tang4"
+  ],
+  "contour": [
+   15.8,
+   7.2,
+   3.7,
+   -3.5,
+   -2.2
+  ],
+  "source": "tone-trainer/src/audio/wav/烫.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.71,
+  "tp": -3.2,
+  "dur": 0.84,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "24bc8fc4da24": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "师",
+  "key": "6741322c4967",
+  "heard": "这个字读作诗。",
+  "pinyin": [
+   "shi1"
+  ],
+  "contour": [
+   4.2,
+   4.7,
+   5.0,
+   5.4,
+   6.5
+  ],
+  "source": "tone-trainer/src/audio/wav/师.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -4.21,
+  "dur": 1.11,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "afda8dd33a1f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "十",
+  "key": "89bfb871b13e",
+  "heard": "这个字读作时",
+  "pinyin": [
+   "shi2"
+  ],
+  "contour": [
+   -1.9,
+   -2.0,
+   -1.6,
+   0.7,
+   2.6
+  ],
+  "source": "tone-trainer/src/audio/wav/十.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -3.87,
+  "dur": 1.0,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4dc0250b4fd4": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "使",
+  "key": "bd9f6fba7a37",
+  "heard": "这个字读作使。",
+  "pinyin": [
+   "shi3"
+  ],
+  "contour": [
+   0.4,
+   -2.7,
+   -6.0,
+   -5.4,
+   -0.1
+  ],
+  "source": "tone-trainer/src/audio/wav/使.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -2.78,
+  "dur": 1.26,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "184cf72f767f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "衣",
+  "key": "10b043cbe945",
+  "heard": "这个字读作一。",
+  "pinyin": [
+   "yi1"
+  ],
+  "contour": [
+   4.1,
+   4.4,
+   4.8,
+   5.3,
+   6.5
+  ],
+  "source": "radicals-site/src/audio/wav/衣.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -6.3,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "85ea9d90851c": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "姨",
+  "key": "3b9eb5d9a2be",
+  "heard": "这个字读作一",
+  "pinyin": [
+   "yi2"
+  ],
+  "contour": [
+   -0.0,
+   -1.9,
+   -3.2,
+   0.2,
+   3.7
+  ],
+  "source": "tone-trainer/src/audio/wav/姨.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.95,
+  "tp": -3.78,
+  "dur": 0.8,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9fad8328486d": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "椅",
+  "key": "e9278a7e5c0c",
+  "heard": "这个字读作已",
+  "pinyin": [
+   "yi3"
+  ],
+  "contour": [
+   -1.9,
+   -3.8,
+   -5.8,
+   -4.0,
+   0.9
+  ],
+  "source": "radicals-site/src/audio/wav/椅.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.02,
+  "dur": 0.96,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f5be184bbd96": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "意",
+  "key": "cd3205c23f9b",
+  "heard": "这个字读作意",
+  "pinyin": [
+   "yi4"
+  ],
+  "contour": [
+   5.3,
+   4.6,
+   2.0,
+   -2.1,
+   -3.2
+  ],
+  "source": "tone-trainer/src/audio/wav/意.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -5.3,
+  "dur": 0.91,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9396ec001454": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "屋",
+  "key": "dc841d84e5c5",
+  "heard": "这个字,独作,乌",
+  "pinyin": [
+   "wu1"
+  ],
+  "contour": [
+   2.0,
+   2.4,
+   3.1,
+   3.6,
+   4.7
+  ],
+  "source": "tone-trainer/src/audio/wav/屋.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -4.31,
+  "dur": 0.79,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "687a846b19fa": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "无",
+  "key": "a005f39139bf",
+  "heard": "这个字读作无",
+  "pinyin": [
+   "wu2"
+  ],
+  "contour": [
+   0.1,
+   0.1,
+   0.7,
+   2.8,
+   5.0
+  ],
+  "source": "tone-trainer/src/audio/wav/无.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -5.17,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "cf4e7c1db63a": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "五",
+  "key": "16d9e0dbb672",
+  "heard": "这个字读作五。",
+  "pinyin": [
+   "wu3"
+  ],
+  "contour": [
+   -1.2,
+   -2.5,
+   -3.3,
+   -1.5,
+   2.4
+  ],
+  "source": "tone-trainer/src/audio/wav/五.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -3.1,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a20769545660": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "物",
+  "key": "c8f514755620",
+  "heard": "这个字读作物。",
+  "pinyin": [
+   "wu4"
+  ],
+  "contour": [
+   6.8,
+   6.4,
+   2.7,
+   -3.2,
+   -3.8
+  ],
+  "source": "radicals-site/src/audio/wav/物.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.7,
+  "tp": -3.03,
+  "dur": 0.75,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "22caa66cf7cc": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "飞",
+  "key": "322070226da7",
+  "heard": "这个字读作飞",
+  "pinyin": [
+   "fei1"
+  ],
+  "contour": [
+   5.8,
+   5.4,
+   5.7,
+   5.7,
+   6.6
+  ],
+  "source": "tone-trainer/src/audio/wav/飞.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.9,
+  "tp": -2.89,
+  "dur": 0.94,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "71b96a29031a": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "肥",
+  "key": "9ef1ffeedd8b",
+  "heard": "这个字读作肥。",
+  "pinyin": [
+   "fei2"
+  ],
+  "contour": [
+   -0.3,
+   -2.2,
+   -2.2,
+   1.7,
+   4.4
+  ],
+  "source": "radicals-site/src/audio/wav/肥.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.13,
+  "tp": -2.86,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "bad3ff83d410": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "匪",
+  "key": "79099e2cbfd6",
+  "heard": "这个字读作匪。",
+  "pinyin": [
+   "fei3"
+  ],
+  "contour": [
+   0.7,
+   -1.9,
+   -4.0,
+   -4.2,
+   2.7
+  ],
+  "source": "tone-trainer/src/audio/wav/匪.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.21,
+  "tp": -2.73,
+  "dur": 1.18,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5cc5766668a2": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "费",
+  "key": "24c3b2d7ce87",
+  "heard": "这个字,独作,肺。",
+  "pinyin": [
+   "fei4"
+  ],
+  "contour": [
+   7.4,
+   6.1,
+   2.4,
+   -3.9,
+   -4.1
+  ],
+  "source": "radicals-site/src/audio/wav/费.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.27,
+  "tp": -2.82,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "63dc49f70560": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "通",
+  "key": "eb7e2797fbf2",
+  "heard": "这个字读作通",
+  "pinyin": [
+   "tong1"
+  ],
+  "contour": [
+   6.7,
+   4.7,
+   4.7,
+   4.9,
+   6.3
+  ],
+  "source": "radicals-site/src/audio/wav/通.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -3.67,
+  "dur": 0.97,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "82a2388ef672": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "同",
+  "key": "f276c96ab3ef",
+  "heard": "这个字读作同",
+  "pinyin": [
+   "tong2"
+  ],
+  "contour": [
+   -0.6,
+   -1.2,
+   -0.8,
+   2.4,
+   7.4
+  ],
+  "source": "tone-trainer/src/audio/wav/同.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -3.05,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "2fd6872f93dd": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "桶",
+  "key": "4eb4a1eb63d3",
+  "heard": "这个字读作同。",
+  "pinyin": [
+   "tong3"
+  ],
+  "contour": [
+   0.1,
+   -2.5,
+   -6.0,
+   -2.9,
+   1.6
+  ],
+  "source": "tone-trainer/src/audio/wav/桶.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.23,
+  "tp": -2.94,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8a87b847287d": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "痛",
+  "key": "318efebd32bc",
+  "heard": "这个字读作痛",
+  "pinyin": [
+   "tong4"
+  ],
+  "contour": [
+   8.6,
+   6.8,
+   2.5,
+   -3.1,
+   -1.5
+  ],
+  "source": "radicals-site/src/audio/wav/痛.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.85,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "02c3f3ab1ecd": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "青",
+  "key": "f8bd144b0e92",
+  "heard": "这个字读作清",
+  "pinyin": [
+   "qing1"
+  ],
+  "contour": [
+   5.8,
+   5.6,
+   5.7,
+   6.0,
+   6.4
+  ],
+  "source": "radicals-site/src/audio/wav/青.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -3.05,
+  "dur": 0.9,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1c567bb32634": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "情",
+  "key": "64a40f75600b",
+  "heard": "这个字读作情",
+  "pinyin": [
+   "qing2"
+  ],
+  "contour": [
+   0.9,
+   -0.2,
+   -1.2,
+   -0.0,
+   3.8
+  ],
+  "source": "radicals-site/src/audio/wav/情.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.04,
+  "tp": -2.2,
+  "dur": 1.02,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d1bdae474a32": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "请",
+  "key": "1c23236d0795",
+  "heard": "这个字读作请。",
+  "pinyin": [
+   "qing3"
+  ],
+  "contour": [
+   -0.2,
+   -0.7,
+   -6.3,
+   -5.7,
+   -0.9
+  ],
+  "source": "radicals-site/src/audio/wav/请.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -2.3,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c9dbcbd5811f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "庆",
+  "key": "d23ca4b30b69",
+  "heard": "这个字读作庆",
+  "pinyin": [
+   "qing4"
+  ],
+  "contour": [
+   6.5,
+   5.3,
+   1.7,
+   -2.8,
+   -1.8
+  ],
+  "source": "tone-trainer/src/audio/wav/庆.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.75,
+  "tp": -2.93,
+  "dur": 0.83,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9570484ed7ef": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "接",
+  "key": "8aa1b53eeb3a",
+  "heard": "这个字读作接",
+  "pinyin": [
+   "jie1"
+  ],
+  "contour": [
+   4.3,
+   4.6,
+   4.9,
+   5.2,
+   5.8
+  ],
+  "source": "tone-trainer/src/audio/wav/接.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -2.84,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9668556797ad": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "节",
+  "key": "94021a881c1b",
+  "heard": "这个字读做结",
+  "pinyin": [
+   "jie2"
+  ],
+  "contour": [
+   -1.6,
+   -1.8,
+   -1.1,
+   1.4,
+   3.9
+  ],
+  "source": "tone-trainer/src/audio/wav/节.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.31,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "282860df1470": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "姐",
+  "key": "c715f3e3f97f",
+  "heard": "这个字读作解",
+  "pinyin": [
+   "jie3"
+  ],
+  "contour": [
+   -1.0,
+   -3.4,
+   -5.2,
+   -2.6,
+   0.2
+  ],
+  "source": "radicals-site/src/audio/wav/姐.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.76,
+  "dur": 1.0,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "08cdb298d7c0": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "借",
+  "key": "e711020f3c3b",
+  "heard": "这个字读作戒",
+  "pinyin": [
+   "jie4"
+  ],
+  "contour": [
+   7.6,
+   6.2,
+   1.3,
+   -4.0,
+   -2.0
+  ],
+  "source": "tone-trainer/src/audio/wav/借.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -2.9,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "0b150094914f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "先",
+  "key": "f49c393f779b",
+  "heard": "这个字读作仙",
+  "pinyin": [
+   "xian1"
+  ],
+  "contour": [
+   3.6,
+   3.6,
+   3.7,
+   4.2,
+   5.3
+  ],
+  "source": "tone-trainer/src/audio/wav/先.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -2.88,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5d74ee072e2d": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "咸",
+  "key": "4c903ad669b0",
+  "heard": "这个字读作弦。",
+  "pinyin": [
+   "xian2"
+  ],
+  "contour": [
+   -0.4,
+   -1.9,
+   -1.6,
+   1.5,
+   6.3
+  ],
+  "source": "tone-trainer/src/audio/wav/咸.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -3.5,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "03b9f4cbadd5": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "险",
+  "key": "5455379185e9",
+  "heard": "这个字读作显",
+  "pinyin": [
+   "xian3"
+  ],
+  "contour": [
+   0.6,
+   -2.2,
+   -4.8,
+   -3.1,
+   2.8
+  ],
+  "source": "radicals-site/src/audio/wav/险.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -1.86,
+  "dur": 1.28,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f643343c9298": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "线",
+  "key": "3d6cb63c2c8d",
+  "heard": "这个字读作现",
+  "pinyin": [
+   "xian4"
+  ],
+  "contour": [
+   7.0,
+   5.3,
+   0.8,
+   -3.2,
+   -1.3
+  ],
+  "source": "radicals-site/src/audio/wav/线.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.97,
+  "tp": -2.41,
+  "dur": 0.96,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "020f2a1fea02": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "锅",
+  "key": "22dcde9a0b97",
+  "heard": "这个字读作锅",
+  "pinyin": [
+   "guo1"
+  ],
+  "contour": [
+   5.2,
+   5.8,
+   5.8,
+   5.8,
+   6.4
+  ],
+  "source": "radicals-site/src/audio/wav/锅.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -4.31,
+  "dur": 0.86,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3afe76021c84": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "国",
+  "key": "de545edb05e2",
+  "heard": "这个字读作国",
+  "pinyin": [
+   "guo2"
+  ],
+  "contour": [
+   -0.6,
+   -1.8,
+   -1.6,
+   0.6,
+   4.9
+  ],
+  "source": "radicals-site/src/audio/wav/国.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -2.92,
+  "dur": 0.87,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "72f42196b8db": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "果",
+  "key": "c3b59d741f8b",
+  "heard": "这个字读作果",
+  "pinyin": [
+   "guo3"
+  ],
+  "contour": [
+   1.6,
+   0.1,
+   -2.7,
+   -2.7,
+   0.7
+  ],
+  "source": "radicals-site/src/audio/wav/果.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.97,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "da8ed010a9de": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "过",
+  "key": "cb1b14bcb1ef",
+  "heard": "这个字读作过",
+  "pinyin": [
+   "guo4"
+  ],
+  "contour": [
+   7.9,
+   6.2,
+   3.0,
+   -1.8,
+   -0.6
+  ],
+  "source": "tone-trainer/src/audio/wav/过.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.96,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "2240c609353f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "知",
+  "key": "0d73414feff9",
+  "heard": "这个字读作知",
+  "pinyin": [
+   "zhi1"
+  ],
+  "contour": [
+   5.1,
+   5.6,
+   6.4,
+   6.8,
+   7.6
+  ],
+  "source": "tone-trainer/src/audio/wav/知.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.05,
+  "tp": -2.76,
+  "dur": 0.78,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c6712b6a1aa6": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "直",
+  "key": "6dc6a9e83cb5",
+  "heard": "这个字读作直",
+  "pinyin": [
+   "zhi2"
+  ],
+  "contour": [
+   -1.2,
+   -1.4,
+   -0.8,
+   1.4,
+   5.8
+  ],
+  "source": "tone-trainer/src/audio/wav/直.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.04,
+  "tp": -4.05,
+  "dur": 0.86,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "fc1c86200dc9": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "纸",
+  "key": "0eeb42c17186",
+  "heard": "这个字读作指。",
+  "pinyin": [
+   "zhi3"
+  ],
+  "contour": [
+   0.2,
+   -3.0,
+   -5.1,
+   -2.9,
+   0.6
+  ],
+  "source": "tone-trainer/src/audio/wav/纸.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.05,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "46147928f35a": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "志",
+  "key": "acf71faf2d15",
+  "heard": "这个字独作智",
+  "pinyin": [
+   "zhi4"
+  ],
+  "contour": [
+   6.7,
+   5.3,
+   0.9,
+   -2.8,
+   -0.9
+  ],
+  "source": "tone-trainer/src/audio/wav/志.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -5.26,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c59895f8109d": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "灰",
+  "key": "ccf6f40cd895",
+  "heard": "这个字读作灰。",
+  "pinyin": [
+   "hui1"
+  ],
+  "contour": [
+   4.7,
+   4.8,
+   4.6,
+   4.6,
+   4.7
+  ],
+  "source": "tone-trainer/src/audio/wav/灰.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.11,
+  "tp": -2.94,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "39f665fc98a1": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "回",
+  "key": "6b45a53b1df6",
+  "heard": "这个字读作回。",
+  "pinyin": [
+   "hui2"
+  ],
+  "contour": [
+   -1.1,
+   -1.5,
+   -1.3,
+   2.4,
+   7.1
+  ],
+  "source": "radicals-site/src/audio/wav/回.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.19,
+  "tp": -2.85,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "71d97c734516": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "悔",
+  "key": "c0681dd0b40e",
+  "heard": "这个字读作悔",
+  "pinyin": [
+   "hui3"
+  ],
+  "contour": [
+   0.4,
+   -2.4,
+   -7.2,
+   -5.8,
+   -0.2
+  ],
+  "source": "radicals-site/src/audio/wav/悔.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.22,
+  "tp": -2.71,
+  "dur": 1.02,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e896837e65eb": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "会",
+  "key": "f74d24148b42",
+  "heard": "这个字读作会。",
+  "pinyin": [
+   "hui4"
+  ],
+  "contour": [
+   7.9,
+   7.0,
+   4.2,
+   0.2,
+   -5.1
+  ],
+  "source": "tone-trainer/src/audio/wav/会.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -3.12,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9469907f85a9": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "优",
+  "key": "2b6dc640b59c",
+  "heard": "这个字读作优",
+  "pinyin": [
+   "you1"
+  ],
+  "contour": [
+   5.0,
+   6.5,
+   6.6,
+   6.6,
+   6.3
+  ],
+  "source": "tone-trainer/src/audio/wav/优.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.94,
+  "tp": -2.98,
+  "dur": 0.74,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b26a509e6149": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "有",
+  "key": "66881d316f75",
+  "heard": "这个字读作有",
+  "pinyin": [
+   "you3"
+  ],
+  "contour": [
+   0.8,
+   -1.1,
+   -4.3,
+   -4.3,
+   1.1
+  ],
+  "source": "tone-trainer/src/audio/wav/有.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.15,
+  "tp": -2.81,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "40ec16b8c7ed": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "又",
+  "key": "0a72b0c65731",
+  "heard": "这个字读作幼",
+  "pinyin": [
+   "you4"
+  ],
+  "contour": [
+   5.8,
+   6.0,
+   3.7,
+   -1.4,
+   -3.6
+  ],
+  "source": "tone-trainer/src/audio/wav/又.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.9,
+  "dur": 0.8,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "85ae944efab8": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "穿",
+  "key": "be65b892d5bb",
+  "heard": "这个字读作穿",
+  "pinyin": [
+   "chuan1"
+  ],
+  "contour": [
+   4.4,
+   4.4,
+   4.2,
+   4.6,
+   6.7
+  ],
+  "source": "radicals-site/src/audio/wav/穿.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.87,
+  "dur": 0.87,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "eeefd64ce14e": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "船",
+  "key": "4c96f498d511",
+  "heard": "这个字读作船。",
+  "pinyin": [
+   "chuan2"
+  ],
+  "contour": [
+   -0.4,
+   -1.9,
+   -2.1,
+   0.8,
+   5.8
+  ],
+  "source": "tone-trainer/src/audio/wav/船.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.94,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "6ae662633623": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "喘",
+  "key": "2afdf46c1f61",
+  "heard": "这个字读作船。",
+  "pinyin": [
+   "chuan3"
+  ],
+  "contour": [
+   0.2,
+   -1.9,
+   -4.1,
+   -4.0,
+   1.6
+  ],
+  "source": "tone-trainer/src/audio/wav/喘.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.38,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "53838481e945": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "串",
+  "key": "f693e5f0e321",
+  "heard": "这个字读作串",
+  "pinyin": [
+   "chuan4"
+  ],
+  "contour": [
+   8.3,
+   6.0,
+   0.5,
+   -2.3,
+   1.1
+  ],
+  "source": "tone-trainer/src/audio/wav/串.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.05,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7ecaeec8684d": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "烟",
+  "key": "020732fc422a",
+  "heard": "这个字读作烟",
+  "pinyin": [
+   "yan1"
+  ],
+  "contour": [
+   4.4,
+   5.1,
+   5.4,
+   6.2,
+   6.8
+  ],
+  "source": "radicals-site/src/audio/wav/烟.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.92,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5a558f85e4b8": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "盐",
+  "key": "a6c7a864b7f6",
+  "heard": "这个字读作言。",
+  "pinyin": [
+   "yan2"
+  ],
+  "contour": [
+   -0.5,
+   -0.2,
+   -2.2,
+   -1.5,
+   6.0
+  ],
+  "source": "tone-trainer/src/audio/wav/盐.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.18,
+  "tp": -3.03,
+  "dur": 0.91,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "aaacf0d20e5a": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "眼",
+  "key": "d0c4f9d6c807",
+  "heard": "这个字读作演。",
+  "pinyin": [
+   "yan3"
+  ],
+  "contour": [
+   -0.1,
+   -0.9,
+   -4.1,
+   -4.0,
+   -1.2
+  ],
+  "source": "radicals-site/src/audio/wav/眼.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.29,
+  "tp": -2.87,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "25430da17ae4": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "验",
+  "key": "de4db2d71737",
+  "heard": "这个字读作燕。",
+  "pinyin": [
+   "yan4"
+  ],
+  "contour": [
+   6.0,
+   4.8,
+   0.8,
+   -3.9,
+   -3.3
+  ],
+  "source": "tone-trainer/src/audio/wav/验.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.15,
+  "tp": -2.79,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "005de7d9b016": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "书",
+  "key": "fa684d74dc12",
+  "heard": "这个字读作书",
+  "pinyin": [
+   "shu1"
+  ],
+  "contour": [
+   5.2,
+   5.0,
+   4.9,
+   5.3,
+   6.1
+  ],
+  "source": "tone-trainer/src/audio/wav/书.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -4.97,
+  "dur": 1.01,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "09f56d88de69": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "熟",
+  "key": "65bde50e1540",
+  "heard": "这个字读作熟",
+  "pinyin": [
+   "shu2"
+  ],
+  "contour": [
+   1.1,
+   0.2,
+   0.2,
+   3.2,
+   6.9
+  ],
+  "source": "tone-trainer/src/audio/wav/熟.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.97,
+  "tp": -3.54,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c2c71be0ae27": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "鼠",
+  "key": "b0c89ba4959f",
+  "heard": "这个字读作鼠",
+  "pinyin": [
+   "shu3"
+  ],
+  "contour": [
+   0.7,
+   -2.4,
+   -3.8,
+   -2.7,
+   2.1
+  ],
+  "source": "tone-trainer/src/audio/wav/鼠.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.41,
+  "dur": 1.17,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "995441930e24": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "树",
+  "key": "852cf28e1c89",
+  "heard": "这个字读作数。",
+  "pinyin": [
+   "shu4"
+  ],
+  "contour": [
+   8.8,
+   7.2,
+   3.8,
+   -1.5,
+   -4.0
+  ],
+  "source": "radicals-site/src/audio/wav/树.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.95,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ed209a7ba6ae": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "方",
+  "key": "68ca200a1809",
+  "heard": "这个字读作方。",
+  "pinyin": [
+   "fang1"
+  ],
+  "contour": [
+   3.9,
+   3.6,
+   4.0,
+   4.5,
+   4.9
+  ],
+  "source": "radicals-site/src/audio/wav/方.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.82,
+  "dur": 1.02,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a0c20522f540": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "房",
+  "key": "ef9d4ead0411",
+  "heard": "这个字读作房。",
+  "pinyin": [
+   "fang2"
+  ],
+  "contour": [
+   -2.5,
+   -4.2,
+   -3.0,
+   -1.6,
+   3.5
+  ],
+  "source": "radicals-site/src/audio/wav/房.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.22,
+  "tp": -2.8,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ea379af6b339": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "访",
+  "key": "e4f9874a7f2f",
+  "heard": "这个字读作仿",
+  "pinyin": [
+   "fang3"
+  ],
+  "contour": [
+   0.6,
+   -1.5,
+   -3.6,
+   -2.0,
+   0.6
+  ],
+  "source": "radicals-site/src/audio/wav/访.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.95,
+  "dur": 1.01,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8ac6580714ae": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "放",
+  "key": "7dc3c06439ff",
+  "heard": "这个字读作放",
+  "pinyin": [
+   "fang4"
+  ],
+  "contour": [
+   7.2,
+   5.6,
+   2.2,
+   -2.0,
+   0.8
+  ],
+  "source": "radicals-site/src/audio/wav/放.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.13,
+  "tp": -2.66,
+  "dur": 0.9,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "6c495f02640c": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "逼",
+  "key": "5728d0c5bc36",
+  "heard": "这个字读作B",
+  "pinyin": [
+   "bi1"
+  ],
+  "contour": [
+   4.7,
+   4.6,
+   4.6,
+   5.0,
+   5.5
+  ],
+  "source": "tone-trainer/src/audio/wav/逼.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.97,
+  "tp": -4.63,
+  "dur": 0.78,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "42a28ca78dca": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "鼻",
+  "key": "6a9c4f74d31f",
+  "heard": "这个字读作鼻",
+  "pinyin": [
+   "bi2"
+  ],
+  "contour": [
+   1.3,
+   0.0,
+   0.8,
+   4.3,
+   9.8
+  ],
+  "source": "tone-trainer/src/audio/wav/鼻.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -5.01,
+  "dur": 0.8,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "288dd01b8b43": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "笔",
+  "key": "0421554fb543",
+  "heard": "这个字读作笔",
+  "pinyin": [
+   "bi3"
+  ],
+  "contour": [
+   2.1,
+   -2.1,
+   -3.9,
+   -2.1,
+   3.4
+  ],
+  "source": "radicals-site/src/audio/wav/笔.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.04,
+  "tp": -3.01,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "af7cedba2b52": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "必",
+  "key": "4186045bf304",
+  "heard": "这个字读作B",
+  "pinyin": [
+   "bi4"
+  ],
+  "contour": [
+   7.7,
+   5.6,
+   1.1,
+   -2.3,
+   -1.1
+  ],
+  "source": "tone-trainer/src/audio/wav/必.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -3.15,
+  "dur": 0.8,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "706874d259c3": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "温",
+  "key": "52f5e5198e65",
+  "heard": "这个字读作温",
+  "pinyin": [
+   "wen1"
+  ],
+  "contour": [
+   4.3,
+   5.6,
+   5.5,
+   6.8,
+   7.9
+  ],
+  "source": "radicals-site/src/audio/wav/温.wav",
+  "seed": 23,
+  "fail": [
+   "tone"
+  ],
+  "tone_checked": true,
+  "lufs": -16.27,
+  "tp": -2.82,
+  "dur": 0.75,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": false
+ },
+ "e09821e536e0": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "文",
+  "key": "8cdf9281fb27",
+  "heard": "这个字读作文。",
+  "pinyin": [
+   "wen2"
+  ],
+  "contour": [
+   -1.2,
+   -1.3,
+   -2.6,
+   -1.3,
+   5.0
+  ],
+  "source": "tone-trainer/src/audio/wav/文.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -2.91,
+  "dur": 0.9,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ec52a447ac22": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "吻",
+  "key": "72546da2841a",
+  "heard": "这个字读作吻。",
+  "pinyin": [
+   "wen3"
+  ],
+  "contour": [
+   -0.7,
+   -1.3,
+   -4.1,
+   -4.2,
+   -0.9
+  ],
+  "source": "tone-trainer/src/audio/wav/吻.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.83,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f04a93ee0c73": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "问",
+  "key": "fe4ef18af13a",
+  "heard": "这个字读作问。",
+  "pinyin": [
+   "wen4"
+  ],
+  "contour": [
+   3.5,
+   6.6,
+   3.2,
+   -2.8,
+   -0.6
+  ],
+  "source": "tone-trainer/src/audio/wav/问.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.28,
+  "tp": -2.63,
+  "dur": 0.86,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "44be43c6e65b": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "腰",
+  "key": "701ea9bf3a59",
+  "heard": "这个字读作妖",
+  "pinyin": [
+   "yao1"
+  ],
+  "contour": [
+   4.3,
+   4.4,
+   4.4,
+   4.5,
+   5.0
+  ],
+  "source": "tone-trainer/src/audio/wav/腰.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -4.99,
+  "dur": 0.82,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9264058fef91": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "咬",
+  "key": "923ea82afca0",
+  "heard": "这个字读作咬。",
+  "pinyin": [
+   "yao3"
+  ],
+  "contour": [
+   -0.5,
+   -0.6,
+   -3.2,
+   -4.6,
+   -2.1
+  ],
+  "source": "radicals-site/src/audio/wav/咬.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.18,
+  "tp": -2.78,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8304ee300102": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "药",
+  "key": "29c6485d00dc",
+  "heard": "这个字读作要",
+  "pinyin": [
+   "yao4"
+  ],
+  "contour": [
+   5.7,
+   5.5,
+   2.3,
+   -3.3,
+   -0.3
+  ],
+  "source": "tone-trainer/src/audio/wav/药.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.96,
+  "dur": 0.8,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b90007f3959f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "七",
+  "key": "5e8814fd90dc",
+  "heard": "这个字读作七",
+  "pinyin": [
+   "qi1"
+  ],
+  "contour": [
+   5.1,
+   5.2,
+   5.1,
+   5.5,
+   5.9
+  ],
+  "source": "tone-trainer/src/audio/wav/七.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -2.17,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f29c27a72dd8": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "骑",
+  "key": "833102770fab",
+  "heard": "这个字读作齐",
+  "pinyin": [
+   "qi2"
+  ],
+  "contour": [
+   -1.1,
+   -2.1,
+   -1.9,
+   1.1,
+   3.9
+  ],
+  "source": "radicals-site/src/audio/wav/骑.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.24,
+  "tp": -1.99,
+  "dur": 1.01,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d41efe7c1cd1": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "起",
+  "key": "d66153ca7f04",
+  "heard": "这个字读作起",
+  "pinyin": [
+   "qi3"
+  ],
+  "contour": [
+   -1.4,
+   -5.4,
+   -5.9,
+   -3.2,
+   0.0
+  ],
+  "source": "radicals-site/src/audio/wav/起.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.23,
+  "tp": -2.42,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "64864e956842": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "气",
+  "key": "d52e16dac8be",
+  "heard": "这个字读作气。",
+  "pinyin": [
+   "qi4"
+  ],
+  "contour": [
+   7.3,
+   5.3,
+   1.0,
+   -3.8,
+   -3.8
+  ],
+  "source": "tone-trainer/src/audio/wav/气.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.96,
+  "tp": -3.95,
+  "dur": 0.93,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ca3c0f5d3907": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "西",
+  "key": "c327908678ea",
+  "heard": "这个字读作西",
+  "pinyin": [
+   "xi1"
+  ],
+  "contour": [
+   5.2,
+   5.3,
+   5.6,
+   6.0,
+   6.2
+  ],
+  "source": "tone-trainer/src/audio/wav/西.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.96,
+  "tp": -5.6,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4c59ad34df64": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "习",
+  "key": "b5e34beb7b5e",
+  "heard": "这个字读作习。",
+  "pinyin": [
+   "xi2"
+  ],
+  "contour": [
+   0.3,
+   -1.2,
+   0.1,
+   4.0,
+   7.1
+  ],
+  "source": "tone-trainer/src/audio/wav/习.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -2.7,
+  "dur": 1.04,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c7e9e45a17ea": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "洗",
+  "key": "3532d773ed8d",
+  "heard": "这个字读作喜。",
+  "pinyin": [
+   "xi3"
+  ],
+  "contour": [
+   0.3,
+   -2.6,
+   -5.3,
+   -3.1,
+   1.8
+  ],
+  "source": "radicals-site/src/audio/wav/洗.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.53,
+  "dur": 1.26,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d2724df4098e": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "细",
+  "key": "d0a8a1e1096a",
+  "heard": "这个字读作系",
+  "pinyin": [
+   "xi4"
+  ],
+  "contour": [
+   7.4,
+   5.8,
+   0.1,
+   -5.1,
+   -3.6
+  ],
+  "source": "tone-trainer/src/audio/wav/细.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.41,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a45f55a439de": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "猪",
+  "key": "51341bc945e3",
+  "heard": "这个字读作猪",
+  "pinyin": [
+   "zhu1"
+  ],
+  "contour": [
+   5.3,
+   5.4,
+   5.4,
+   5.8,
+   7.5
+  ],
+  "source": "radicals-site/src/audio/wav/猪.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -5.04,
+  "dur": 0.81,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "217f630ac0e1": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "竹",
+  "key": "8936fdaf7e09",
+  "heard": "这个字读作竹",
+  "pinyin": [
+   "zhu2"
+  ],
+  "contour": [
+   0.7,
+   -1.0,
+   -0.7,
+   1.4,
+   4.5
+  ],
+  "source": "radicals-site/src/audio/wav/竹.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -5.46,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7064c959bf78": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "主",
+  "key": "e76f53ab5e1e",
+  "heard": "这个字读作主",
+  "pinyin": [
+   "zhu3"
+  ],
+  "contour": [
+   -0.2,
+   -2.6,
+   -3.6,
+   -2.3,
+   3.0
+  ],
+  "source": "radicals-site/src/audio/wav/主.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.18,
+  "tp": -3.02,
+  "dur": 1.04,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1205eb8b8519": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "住",
+  "key": "4e7b9cd3837a",
+  "heard": "这个字,独作,住",
+  "pinyin": [
+   "zhu4"
+  ],
+  "contour": [
+   6.6,
+   4.7,
+   0.9,
+   -4.2,
+   -1.5
+  ],
+  "source": "radicals-site/src/audio/wav/住.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -4.48,
+  "dur": 0.83,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "cacc50237f22": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "鸡",
+  "key": "bf9be8c5cd16",
+  "heard": "这个字读作机。",
+  "pinyin": [
+   "ji1"
+  ],
+  "contour": [
+   3.5,
+   4.7,
+   5.2,
+   5.7,
+   6.2
+  ],
+  "source": "radicals-site/src/audio/wav/鸡.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.08,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b0022894c4d7": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "急",
+  "key": "7a48e4038c45",
+  "heard": "这个字读作疾",
+  "pinyin": [
+   "ji2"
+  ],
+  "contour": [
+   -0.8,
+   -0.8,
+   0.6,
+   4.4,
+   7.8
+  ],
+  "source": "tone-trainer/src/audio/wav/急.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -2.37,
+  "dur": 0.9,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4594c93e5a49": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "几",
+  "key": "27d2ba47a115",
+  "heard": "这个字读作挤",
+  "pinyin": [
+   "ji3"
+  ],
+  "contour": [
+   0.8,
+   -2.7,
+   -4.6,
+   -2.9,
+   1.9
+  ],
+  "source": "tone-trainer/src/audio/wav/几.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.48,
+  "dur": 1.11,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "0ce37478a631": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "记",
+  "key": "039b2a89ae9b",
+  "heard": "这个字读作记",
+  "pinyin": [
+   "ji4"
+  ],
+  "contour": [
+   6.2,
+   4.9,
+   1.0,
+   -3.7,
+   -2.8
+  ],
+  "source": "tone-trainer/src/audio/wav/记.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.94,
+  "tp": -3.65,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4f9b215fa1fb": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "夫",
+  "key": "808067bf9020",
+  "heard": "这个字读作夫。",
+  "pinyin": [
+   "fu1"
+  ],
+  "contour": [
+   3.2,
+   4.2,
+   4.2,
+   4.5,
+   6.4
+  ],
+  "source": "tone-trainer/src/audio/wav/夫.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.94,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "74547714355c": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "福",
+  "key": "292bf8b03f7d",
+  "heard": "这个字读作福",
+  "pinyin": [
+   "fu2"
+  ],
+  "contour": [
+   -2.0,
+   -2.6,
+   -1.9,
+   1.1,
+   4.7
+  ],
+  "source": "radicals-site/src/audio/wav/福.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.96,
+  "tp": -4.64,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "afac6740d9f6": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "府",
+  "key": "08a64cec2e25",
+  "heard": "这个字读作福",
+  "pinyin": [
+   "fu3"
+  ],
+  "contour": [
+   -0.2,
+   -3.0,
+   -3.4,
+   -1.1,
+   3.5
+  ],
+  "source": "radicals-site/src/audio/wav/府.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.7,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "01053f3d0c06": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "父",
+  "key": "a3c0eed945c1",
+  "heard": "这个字读作负",
+  "pinyin": [
+   "fu4"
+  ],
+  "contour": [
+   7.1,
+   5.9,
+   0.9,
+   -4.2,
+   -2.1
+  ],
+  "source": "tone-trainer/src/audio/wav/父.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -3.04,
+  "dur": 0.93,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9dc3590989f1": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "弯",
+  "key": "529b35e53f5b",
+  "heard": "这个字读作弯。",
+  "pinyin": [
+   "wan1"
+  ],
+  "contour": [
+   3.4,
+   5.2,
+   5.3,
+   5.9,
+   6.4
+  ],
+  "source": "radicals-site/src/audio/wav/弯.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.9,
+  "dur": 0.92,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "de10df62cb04": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "玩",
+  "key": "fab5878074f9",
+  "heard": "这个字读作完",
+  "pinyin": [
+   "wan2"
+  ],
+  "contour": [
+   -1.2,
+   -1.2,
+   -1.9,
+   -1.0,
+   5.3
+  ],
+  "source": "tone-trainer/src/audio/wav/玩.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.96,
+  "dur": 0.94,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c00fee29f397": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "晚",
+  "key": "a09365b6465a",
+  "heard": "这个字读作碗。",
+  "pinyin": [
+   "wan3"
+  ],
+  "contour": [
+   1.1,
+   -0.2,
+   -2.3,
+   -2.1,
+   1.5
+  ],
+  "source": "radicals-site/src/audio/wav/晚.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.27,
+  "tp": -2.9,
+  "dur": 1.12,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c070278846c9": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "万",
+  "key": "857761570afe",
+  "heard": "这个字读作万。",
+  "pinyin": [
+   "wan4"
+  ],
+  "contour": [
+   5.0,
+   6.2,
+   2.2,
+   -3.1,
+   -0.9
+  ],
+  "source": "tone-trainer/src/audio/wav/万.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.89,
+  "dur": 0.9,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "6c08347c2980": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "英",
+  "key": "b14a0bc08560",
+  "heard": "这个字读作应",
+  "pinyin": [
+   "ying1"
+  ],
+  "contour": [
+   4.8,
+   6.2,
+   7.0,
+   7.3,
+   7.9
+  ],
+  "source": "tone-trainer/src/audio/wav/英.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.77,
+  "tp": -4.39,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e121e04dc7f8": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "赢",
+  "key": "6c8441bf838a",
+  "heard": "这个字读作赢",
+  "pinyin": [
+   "ying2"
+  ],
+  "contour": [
+   -1.5,
+   -0.9,
+   -0.6,
+   1.9,
+   7.6
+  ],
+  "source": "tone-trainer/src/audio/wav/赢.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -5.96,
+  "dur": 1.01,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1cea50077520": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "影",
+  "key": "5230cbddb223",
+  "heard": "这个字读作影",
+  "pinyin": [
+   "ying3"
+  ],
+  "contour": [
+   0.0,
+   -0.1,
+   -3.1,
+   -4.5,
+   1.5
+  ],
+  "source": "tone-trainer/src/audio/wav/影.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -2.89,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "edb725ebe651": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "硬",
+  "key": "6e39dc25660e",
+  "heard": "这个字读作应",
+  "pinyin": [
+   "ying4"
+  ],
+  "contour": [
+   6.1,
+   6.5,
+   1.9,
+   -2.5,
+   -0.3
+  ],
+  "source": "radicals-site/src/audio/wav/硬.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -2.76,
+  "dur": 0.79,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8c346d477b26": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "冤",
+  "key": "238d80d9a034",
+  "heard": "这个字读作冤",
+  "pinyin": [
+   "yuan1"
+  ],
+  "contour": [
+   4.0,
+   5.8,
+   5.4,
+   5.4,
+   6.2
+  ],
+  "source": "tone-trainer/src/audio/wav/冤.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.67,
+  "dur": 0.92,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d7cebd655f27": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "园",
+  "key": "d20beb0a81e1",
+  "heard": "这个字读作圆。",
+  "pinyin": [
+   "yuan2"
+  ],
+  "contour": [
+   -1.1,
+   -1.9,
+   -3.1,
+   -0.5,
+   4.7
+  ],
+  "source": "radicals-site/src/audio/wav/园.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.05,
+  "tp": -2.83,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3d4d95364ecd": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "远",
+  "key": "981446e548ce",
+  "heard": "这个字读作远。",
+  "pinyin": [
+   "yuan3"
+  ],
+  "contour": [
+   1.7,
+   0.4,
+   -2.1,
+   -2.5,
+   2.5
+  ],
+  "source": "radicals-site/src/audio/wav/远.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.15,
+  "tp": -2.76,
+  "dur": 1.14,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5212f4aa04db": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "院",
+  "key": "d1d7b9cb4c9e",
+  "heard": "这个字读作愿",
+  "pinyin": [
+   "yuan4"
+  ],
+  "contour": [
+   6.2,
+   6.8,
+   4.0,
+   -3.4,
+   -1.9
+  ],
+  "source": "radicals-site/src/audio/wav/院.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.78,
+  "dur": 0.91,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "698d108c6a71": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "多",
+  "key": "25367220581a",
+  "heard": "这个字读作多",
+  "pinyin": [
+   "duo1"
+  ],
+  "contour": [
+   4.7,
+   4.8,
+   5.1,
+   5.1,
+   5.9
+  ],
+  "source": "tone-trainer/src/audio/wav/多.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.72,
+  "tp": -4.31,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1d39d8e4ac72": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "夺",
+  "key": "22c6866a8acf",
+  "heard": "这个字读作夺",
+  "pinyin": [
+   "duo2"
+  ],
+  "contour": [
+   -0.7,
+   -1.7,
+   -1.4,
+   2.2,
+   6.3
+  ],
+  "source": "tone-trainer/src/audio/wav/夺.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.77,
+  "tp": -2.97,
+  "dur": 0.83,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4e1e0b2e9759": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "朵",
+  "key": "ae736080b15a",
+  "heard": "这个字读作躲",
+  "pinyin": [
+   "duo3"
+  ],
+  "contour": [
+   0.6,
+   -2.8,
+   -4.4,
+   -3.1,
+   1.2
+  ],
+  "source": "tone-trainer/src/audio/wav/朵.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.23,
+  "tp": -2.81,
+  "dur": 0.94,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3b896a4801e7": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "剁",
+  "key": "9350aa58bb5a",
+  "heard": "这个字读作舵",
+  "pinyin": [
+   "duo4"
+  ],
+  "contour": [
+   8.7,
+   5.9,
+   3.6,
+   -5.2,
+   -3.0
+  ],
+  "source": "tone-trainer/src/audio/wav/剁.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -3.02,
+  "dur": 0.72,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d84ba7a45973": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "低",
+  "key": "b72f1630b301",
+  "heard": "这个字读作滴",
+  "pinyin": [
+   "di1"
+  ],
+  "contour": [
+   4.7,
+   5.2,
+   5.6,
+   5.8,
+   6.4
+  ],
+  "source": "tone-trainer/src/audio/wav/低.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -5.44,
+  "dur": 0.76,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "64a1c67fb0eb": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "敌",
+  "key": "d46d6acc3f4b",
+  "heard": "这个字读作敌",
+  "pinyin": [
+   "di2"
+  ],
+  "contour": [
+   -0.5,
+   -2.8,
+   -2.4,
+   0.5,
+   5.1
+  ],
+  "source": "tone-trainer/src/audio/wav/敌.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.81,
+  "tp": -3.49,
+  "dur": 0.84,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7922bc5aa220": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "底",
+  "key": "84b7c5019e01",
+  "heard": "这个字读作底",
+  "pinyin": [
+   "di3"
+  ],
+  "contour": [
+   0.6,
+   -3.2,
+   -6.8,
+   -3.6,
+   0.3
+  ],
+  "source": "tone-trainer/src/audio/wav/底.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.61,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "532c0ce62b1c": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "弟",
+  "key": "9beae481f5a7",
+  "heard": "这个字读作地",
+  "pinyin": [
+   "di4"
+  ],
+  "contour": [
+   7.5,
+   5.7,
+   0.9,
+   -4.1,
+   -2.5
+  ],
+  "source": "tone-trainer/src/audio/wav/弟.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -3.76,
+  "dur": 0.86,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "db31ed9f195c": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "梯",
+  "key": "5fed2d409d04",
+  "heard": "这个字读作T",
+  "pinyin": [
+   "ti1"
+  ],
+  "contour": [
+   5.8,
+   6.0,
+   6.2,
+   6.6,
+   7.1
+  ],
+  "source": "tone-trainer/src/audio/wav/梯.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -5.31,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "dad722f3eea7": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "题",
+  "key": "33a7188fb01d",
+  "heard": "这个字读做题",
+  "pinyin": [
+   "ti2"
+  ],
+  "contour": [
+   -0.5,
+   -1.5,
+   -2.0,
+   -0.7,
+   2.0
+  ],
+  "source": "tone-trainer/src/audio/wav/题.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -4.11,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "67cec76d1e02": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "体",
+  "key": "943855876815",
+  "heard": "这个字读作体。",
+  "pinyin": [
+   "ti3"
+  ],
+  "contour": [
+   0.2,
+   -3.5,
+   -5.2,
+   -2.2,
+   1.1
+  ],
+  "source": "tone-trainer/src/audio/wav/体.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -3.25,
+  "dur": 0.99,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c15989be8a37": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "替",
+  "key": "a503f33bb9b8",
+  "heard": "这个字读作T",
+  "pinyin": [
+   "ti4"
+  ],
+  "contour": [
+   8.0,
+   6.9,
+   3.9,
+   -0.3,
+   -2.7
+  ],
+  "source": "tone-trainer/src/audio/wav/替.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.05,
+  "tp": -4.9,
+  "dur": 0.7,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "810e1aeabdb6": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "星",
+  "key": "31191a06602f",
+  "heard": "这个字读作星",
+  "pinyin": [
+   "xing1"
+  ],
+  "contour": [
+   6.8,
+   6.7,
+   6.2,
+   6.7,
+   7.0
+  ],
+  "source": "tone-trainer/src/audio/wav/星.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -3.15,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8cb77d6e857e": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "形",
+  "key": "a7e8b6933c22",
+  "heard": "这个字读作行",
+  "pinyin": [
+   "xing2"
+  ],
+  "contour": [
+   0.6,
+   -0.2,
+   -0.5,
+   0.5,
+   5.6
+  ],
+  "source": "tone-trainer/src/audio/wav/形.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -3.63,
+  "dur": 0.99,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4e8e2814f15b": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "醒",
+  "key": "09d0d40cad5c",
+  "heard": "这个字读作醒",
+  "pinyin": [
+   "xing3"
+  ],
+  "contour": [
+   -0.4,
+   -2.1,
+   -5.1,
+   -3.0,
+   -0.6
+  ],
+  "source": "tone-trainer/src/audio/wav/醒.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.04,
+  "tp": -1.53,
+  "dur": 1.11,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4bedbd8ebc7f": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "眯",
+  "key": "1ac87ea816e7",
+  "heard": "这个字读作咪",
+  "pinyin": [
+   "mi1"
+  ],
+  "contour": [
+   5.0,
+   6.1,
+   6.3,
+   6.4,
+   6.7
+  ],
+  "source": "tone-trainer/src/audio/wav/眯.wav",
+  "seed": 41,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -5.82,
+  "dur": 0.75,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "956550975712": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "迷",
+  "key": "b0eff7810921",
+  "heard": "这个字读作谜。",
+  "pinyin": [
+   "mi2"
+  ],
+  "contour": [
+   -0.1,
+   -0.5,
+   -0.9,
+   -0.7,
+   4.8
+  ],
+  "source": "tone-trainer/src/audio/wav/迷.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -6.43,
+  "dur": 0.94,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "65b19bc9d0ae": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "米",
+  "key": "72ddc5c950dc",
+  "heard": "这个字读作米。",
+  "pinyin": [
+   "mi3"
+  ],
+  "contour": [
+   1.1,
+   0.2,
+   -5.2,
+   -3.0,
+   1.6
+  ],
+  "source": "radicals-site/src/audio/wav/米.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.05,
+  "tp": -3.03,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4c1fa2b2feab": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "蜜",
+  "key": "dad66b480482",
+  "heard": "這個字獨作密",
+  "pinyin": [
+   "mi4"
+  ],
+  "contour": [
+   6.1,
+   6.0,
+   3.4,
+   -1.6,
+   -2.4
+  ],
+  "source": "radicals-site/src/audio/wav/蜜.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -3.75,
+  "dur": 0.72,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8aec11f6d233": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "妈妈",
+  "key": "b75037732bd5",
+  "heard": "妈妈",
+  "pinyin": [
+   "ma1",
+   "ma5"
+  ],
+  "contours": [
+   [
+    4.0,
+    5.1,
+    5.8,
+    6.3,
+    5.9
+   ],
+   [
+    5.6,
+    3.7,
+    0.5,
+    -4.5,
+    -2.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/妈妈.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.97,
+  "tp": -3.32,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "902903f614a0": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "哥哥",
+  "key": "d8a0f003cbd0",
+  "heard": "哥哥",
+  "pinyin": [
+   "ge1",
+   "ge5"
+  ],
+  "contours": [
+   [
+    8.3,
+    9.1,
+    9.5,
+    9.5,
+    8.7
+   ],
+   [
+    2.6,
+    0.1,
+    -1.9,
+    -2.8,
+    -2.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/哥哥.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.28,
+  "tp": -2.68,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "58b7c5feae39": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "桌子",
+  "key": "9a3df70c71ba",
+  "heard": "桌子",
+  "pinyin": [
+   "zhuo1",
+   "zi5"
+  ],
+  "contours": [
+   [
+    7.1,
+    7.4,
+    8.0,
+    8.5,
+    8.7
+   ],
+   [
+    0.0,
+    -1.9,
+    -4.1,
+    -2.7,
+    -1.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/桌子.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.76,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "953709ed438e": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "衣服",
+  "key": "721936ebc928",
+  "heard": "衣服",
+  "pinyin": [
+   "yi1",
+   "fu5"
+  ],
+  "contours": [
+   [
+    9.1,
+    9.1,
+    10.1,
+    10.5,
+    11.1
+   ],
+   [
+    3.5,
+    2.0,
+    -0.3,
+    -2.8,
+    0.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/衣服.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.27,
+  "tp": -2.81,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a5873ec36933": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "东西",
+  "key": "670eb0e498e0",
+  "heard": "东西",
+  "pinyin": [
+   "dong1",
+   "xi5"
+  ],
+  "contours": [
+   [
+    8.1,
+    8.2,
+    9.1,
+    10.0,
+    10.6
+   ],
+   [
+    0.2,
+    -1.8,
+    -4.8,
+    -3.9,
+    -1.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/东西.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.1,
+  "dur": 0.97,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "fd50270cc0c8": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "休息",
+  "key": "52ba053f2aed",
+  "heard": "休息",
+  "pinyin": [
+   "xiu1",
+   "xi5"
+  ],
+  "contours": [
+   [
+    6.3,
+    6.7,
+    7.3,
+    7.8,
+    8.1
+   ],
+   [
+    0.9,
+    -0.7,
+    -4.0,
+    -4.3,
+    -1.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/休息.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.36,
+  "dur": 1.15,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "52ef2af6fda6": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "今天",
+  "key": "23de2e6a8739",
+  "heard": "今天",
+  "pinyin": [
+   "jin1",
+   "tian1"
+  ],
+  "contours": [
+   [
+    6.2,
+    5.8,
+    5.9,
+    6.5,
+    6.5
+   ],
+   [
+    6.3,
+    6.1,
+    6.2,
+    6.4,
+    7.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/今天.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.92,
+  "dur": 1.21,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "aebbc7cbe0c6": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "咖啡",
+  "key": "588518699c78",
+  "heard": "咖啡",
+  "pinyin": [
+   "ka1",
+   "fei1"
+  ],
+  "contours": [
+   [
+    3.9,
+    4.2,
+    4.3,
+    4.4,
+    4.3
+   ],
+   [
+    6.0,
+    5.8,
+    5.6,
+    5.9,
+    6.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/咖啡.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.26,
+  "tp": -2.87,
+  "dur": 0.89,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "caccdb74eb74": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "飞机",
+  "key": "f3486ea9e35e",
+  "heard": "飞机",
+  "pinyin": [
+   "fei1",
+   "ji1"
+  ],
+  "contours": [
+   [
+    6.4,
+    6.2,
+    6.1,
+    6.4,
+    6.2
+   ],
+   [
+    4.7,
+    4.8,
+    4.9,
+    5.0,
+    6.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/飞机.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.5,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "29a5df6f495a": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "星期",
+  "key": "0aab7e0304ef",
+  "heard": "星期",
+  "pinyin": [
+   "xing1",
+   "qi1"
+  ],
+  "contours": [
+   [
+    4.8,
+    5.0,
+    5.2,
+    5.8,
+    5.8
+   ],
+   [
+    5.8,
+    5.6,
+    5.6,
+    5.9,
+    6.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/星期.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.05,
+  "tp": -4.0,
+  "dur": 1.23,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "28213f870167": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "公司",
+  "key": "9175305c931c",
+  "heard": "公司",
+  "pinyin": [
+   "gong1",
+   "si1"
+  ],
+  "contours": [
+   [
+    5.2,
+    4.6,
+    4.8,
+    5.8,
+    5.9
+   ],
+   [
+    4.6,
+    4.9,
+    5.5,
+    5.8,
+    7.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/公司.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -2.86,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "2efad741b0f5": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "沙发",
+  "key": "0343e1e2066b",
+  "heard": "沙发",
+  "pinyin": [
+   "sha1",
+   "fa1"
+  ],
+  "contours": [
+   [
+    4.9,
+    4.1,
+    4.1,
+    4.6,
+    5.0
+   ],
+   [
+    4.6,
+    4.0,
+    4.2,
+    5.1,
+    6.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/沙发.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.3,
+  "dur": 1.16,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1bb4702d3411": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "中国",
+  "key": "cb38013ee3d2",
+  "heard": "中国",
+  "pinyin": [
+   "zhong1",
+   "guo2"
+  ],
+  "contours": [
+   [
+    7.8,
+    8.0,
+    8.6,
+    8.8,
+    7.5
+   ],
+   [
+    1.5,
+    -0.9,
+    -1.9,
+    -0.3,
+    3.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/中国.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.94,
+  "dur": 1.27,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5b47be0c365d": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "喝茶",
+  "key": "1b27103c718b",
+  "heard": "喝茶",
+  "pinyin": [
+   "he1",
+   "cha2"
+  ],
+  "contours": [
+   [
+    11.6,
+    11.5,
+    9.1,
+    9.3,
+    9.6
+   ],
+   [
+    1.1,
+    -0.5,
+    -1.1,
+    1.6,
+    4.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/喝茶.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.47,
+  "dur": 1.25,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "166f5b8ded45": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "公园",
+  "key": "e1a2139839a0",
+  "heard": "公園",
+  "pinyin": [
+   "gong1",
+   "yuan2"
+  ],
+  "contours": [
+   [
+    7.9,
+    8.1,
+    8.8,
+    9.1,
+    8.6
+   ],
+   [
+    5.6,
+    1.0,
+    -2.0,
+    -0.2,
+    5.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/公园.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.11,
+  "tp": -2.81,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "eff056367f23": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "非常",
+  "key": "6d5ccf4333e1",
+  "heard": "非常",
+  "pinyin": [
+   "fei1",
+   "chang2"
+  ],
+  "contours": [
+   [
+    7.3,
+    6.5,
+    6.7,
+    7.2,
+    7.2
+   ],
+   [
+    -0.6,
+    -1.8,
+    -3.0,
+    -1.1,
+    5.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/非常.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.46,
+  "dur": 1.51,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9fd304704dcc": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "喝水",
+  "key": "437e3b63af34",
+  "heard": "喝水",
+  "pinyin": [
+   "he1",
+   "shui3"
+  ],
+  "contours": [
+   [
+    11.2,
+    11.8,
+    12.5,
+    13.0,
+    13.2
+   ],
+   [
+    2.7,
+    -1.0,
+    -5.2,
+    -4.8,
+    -0.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/喝水.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.68,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a10993d78341": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "身体",
+  "key": "e28c417b1dc2",
+  "heard": "身体",
+  "pinyin": [
+   "shen1",
+   "ti3"
+  ],
+  "contours": [
+   [
+    6.9,
+    7.0,
+    7.3,
+    8.2,
+    7.7
+   ],
+   [
+    -0.9,
+    -2.6,
+    -4.8,
+    -4.4,
+    -4.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/身体.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -2.49,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d5fd0fcb13c5": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "机场",
+  "key": "f8d9691b253d",
+  "heard": "机场",
+  "pinyin": [
+   "ji1",
+   "chang3"
+  ],
+  "contours": [
+   [
+    8.1,
+    8.7,
+    9.0,
+    9.1,
+    9.2
+   ],
+   [
+    0.9,
+    -1.6,
+    -3.7,
+    0.9,
+    2.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/机场.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.05,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d618360681c7": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "铅笔",
+  "key": "600f44765677",
+  "heard": "铅笔",
+  "pinyin": [
+   "qian1",
+   "bi3"
+  ],
+  "contours": [
+   [
+    8.4,
+    9.2,
+    9.6,
+    9.8,
+    9.6
+   ],
+   [
+    5.1,
+    1.4,
+    -5.3,
+    -5.6,
+    -3.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/铅笔.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.31,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a4db9ea545da": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "方法",
+  "key": "313ae49ceaec",
+  "heard": "方法",
+  "pinyin": [
+   "fang1",
+   "fa3"
+  ],
+  "contours": [
+   [
+    3.8,
+    3.8,
+    4.4,
+    5.4,
+    5.0
+   ],
+   [
+    2.4,
+    -0.5,
+    -6.4,
+    -3.8,
+    -2.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/方法.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.21,
+  "tp": -2.83,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4da9253c8a43": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "开始",
+  "key": "aa68baf8b28c",
+  "heard": "开始",
+  "pinyin": [
+   "kai1",
+   "shi3"
+  ],
+  "contours": [
+   [
+    6.6,
+    7.3,
+    7.7,
+    8.2,
+    8.9
+   ],
+   [
+    -2.0,
+    -3.9,
+    -4.4,
+    -3.1,
+    -0.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/开始.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.85,
+  "dur": 1.21,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "6ac7cd5bb669": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "吃饭",
+  "key": "b75824f0a426",
+  "heard": "吃饭",
+  "pinyin": [
+   "chi1",
+   "fan4"
+  ],
+  "contours": [
+   [
+    5.0,
+    5.0,
+    5.3,
+    5.5,
+    5.3
+   ],
+   [
+    6.2,
+    4.2,
+    -0.1,
+    -3.4,
+    -1.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/吃饭.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -2.95,
+  "dur": 1.39,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e35befaeeff5": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "商店",
+  "key": "a37bee373218",
+  "heard": "商店",
+  "pinyin": [
+   "shang1",
+   "dian4"
+  ],
+  "contours": [
+   [
+    5.8,
+    5.2,
+    4.9,
+    5.2,
+    5.8
+   ],
+   [
+    6.2,
+    4.3,
+    -0.2,
+    -3.0,
+    -0.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/商店.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.05,
+  "tp": -3.09,
+  "dur": 1.01,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "fb82c03ff2da": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "天气",
+  "key": "4b3cbc19b142",
+  "heard": "天气",
+  "pinyin": [
+   "tian1",
+   "qi4"
+  ],
+  "contours": [
+   [
+    7.0,
+    6.8,
+    6.8,
+    7.7,
+    8.1
+   ],
+   [
+    5.7,
+    4.0,
+    1.3,
+    -1.0,
+    -2.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/天气.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.04,
+  "tp": -1.7,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c7acecf4d528": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "音乐",
+  "key": "364856c020db",
+  "heard": "音乐",
+  "pinyin": [
+   "yin1",
+   "yue4"
+  ],
+  "contours": [
+   [
+    5.7,
+    7.2,
+    7.3,
+    7.3,
+    7.4
+   ],
+   [
+    8.2,
+    7.6,
+    5.2,
+    0.2,
+    -1.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/音乐.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.26,
+  "tp": -2.94,
+  "dur": 0.87,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "aa47ab658225": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "工作",
+  "key": "863a728abaf4",
+  "heard": "工作",
+  "pinyin": [
+   "gong1",
+   "zuo4"
+  ],
+  "contours": [
+   [
+    4.8,
+    5.3,
+    6.0,
+    6.7,
+    7.0
+   ],
+   [
+    7.3,
+    5.5,
+    3.6,
+    -4.4,
+    -3.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/工作.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.79,
+  "dur": 0.97,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d3a6bd14d4d4": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "朋友",
+  "key": "189ff0c73bdf",
+  "heard": "朋友",
+  "pinyin": [
+   "peng2",
+   "you5"
+  ],
+  "contours": [
+   [
+    -0.7,
+    -1.6,
+    1.1,
+    6.6,
+    6.4
+   ],
+   [
+    4.8,
+    3.6,
+    2.7,
+    2.6,
+    1.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/朋友.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -4.85,
+  "dur": 0.96,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "744ce94b1b02": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "房子",
+  "key": "7f6c7c1f3080",
+  "heard": "房子",
+  "pinyin": [
+   "fang2",
+   "zi5"
+  ],
+  "contours": [
+   [
+    -2.0,
+    -4.5,
+    -4.0,
+    -0.9,
+    2.0
+   ],
+   [
+    7.7,
+    6.1,
+    4.1,
+    1.8,
+    1.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/房子.wav",
+  "seed": 53,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.25,
+  "tp": -2.47,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "973cc79cf878": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "裙子",
+  "key": "a97cf3dcbef7",
+  "heard": "裙子",
+  "pinyin": [
+   "qun2",
+   "zi5"
+  ],
+  "contours": [
+   [
+    -1.0,
+    -2.1,
+    -2.8,
+    -0.9,
+    1.0
+   ],
+   [
+    7.9,
+    6.6,
+    3.5,
+    -0.2,
+    0.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/裙子.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.06,
+  "tp": -2.15,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "799c1186d681": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "孩子",
+  "key": "bc780cfd79d9",
+  "heard": "孩子",
+  "pinyin": [
+   "hai2",
+   "zi5"
+  ],
+  "contours": [
+   [
+    -0.7,
+    -1.6,
+    -1.6,
+    1.1,
+    4.1
+   ],
+   [
+    5.7,
+    3.8,
+    1.4,
+    -1.0,
+    -0.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/孩子.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -2.92,
+  "dur": 1.48,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7361121066a8": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "明天",
+  "key": "399398062eae",
+  "heard": "明天",
+  "pinyin": [
+   "ming2",
+   "tian1"
+  ],
+  "contours": [
+   [
+    0.1,
+    -0.4,
+    -1.4,
+    -0.8,
+    1.5
+   ],
+   [
+    6.8,
+    6.8,
+    7.0,
+    7.6,
+    8.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/明天.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.45,
+  "dur": 1.09,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "0b4a07e3029c": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "房间",
+  "key": "f662db9b9851",
+  "heard": "房间",
+  "pinyin": [
+   "fang2",
+   "jian1"
+  ],
+  "contours": [
+   [
+    -0.5,
+    -1.5,
+    -1.9,
+    -0.4,
+    0.9
+   ],
+   [
+    4.8,
+    4.8,
+    4.8,
+    5.4,
+    6.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/房间.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.8,
+  "dur": 1.12,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "086777c1c4d1": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "时间",
+  "key": "94c52d81ac11",
+  "heard": "时间",
+  "pinyin": [
+   "shi2",
+   "jian1"
+  ],
+  "contours": [
+   [
+    -1.8,
+    -0.7,
+    0.6,
+    1.6,
+    1.2
+   ],
+   [
+    7.0,
+    7.5,
+    8.0,
+    8.8,
+    10.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/时间.wav",
+  "seed": 67,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -2.38,
+  "dur": 1.19,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "6537da530142": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "昨天",
+  "key": "e8cc1bbfcfbf",
+  "heard": "昨天",
+  "pinyin": [
+   "zuo2",
+   "tian1"
+  ],
+  "contours": [
+   [
+    -0.2,
+    -2.4,
+    -3.6,
+    -3.7,
+    -0.5
+   ],
+   [
+    6.8,
+    7.0,
+    7.6,
+    7.8,
+    8.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/昨天.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.59,
+  "dur": 1.22,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c6d018892f77": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "国家",
+  "key": "9347b5ab13c9",
+  "heard": "国家",
+  "pinyin": [
+   "guo2",
+   "jia1"
+  ],
+  "contours": [
+   [
+    0.8,
+    -0.2,
+    -0.4,
+    1.0,
+    2.0
+   ],
+   [
+    6.3,
+    6.2,
+    6.2,
+    6.8,
+    8.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/国家.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -2.85,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "95b6bda6b990": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "结婚",
+  "key": "6bfef8c39a9e",
+  "heard": "结婚",
+  "pinyin": [
+   "jie2",
+   "hun1"
+  ],
+  "contours": [
+   [
+    -1.9,
+    -2.5,
+    -2.5,
+    -1.7,
+    -0.4
+   ],
+   [
+    5.1,
+    5.1,
+    5.2,
+    6.4,
+    7.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/结婚.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.83,
+  "dur": 1.16,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ceb53886e5f0": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "学习",
+  "key": "6845b0fa78a6",
+  "heard": "学习",
+  "pinyin": [
+   "xue2",
+   "xi2"
+  ],
+  "contours": [
+   [
+    2.2,
+    2.7,
+    3.5,
+    5.7,
+    7.5
+   ],
+   [
+    0.6,
+    0.1,
+    1.8,
+    4.8,
+    7.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/学习.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.61,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "df666e140e2b": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "银行",
+  "key": "a01042170171",
+  "heard": "银行",
+  "pinyin": [
+   "yin2",
+   "hang2"
+  ],
+  "contours": [
+   [
+    -0.6,
+    -0.9,
+    1.2,
+    5.1,
+    7.9
+   ],
+   [
+    -0.6,
+    -1.3,
+    -1.5,
+    0.5,
+    4.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/银行.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -3.7,
+  "dur": 1.26,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1ee327b66cb9": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "同学",
+  "key": "b8105938683b",
+  "heard": "同学",
+  "pinyin": [
+   "tong2",
+   "xue2"
+  ],
+  "contours": [
+   [
+    -0.4,
+    -0.9,
+    0.1,
+    3.6,
+    6.2
+   ],
+   [
+    -0.2,
+    -1.1,
+    -1.7,
+    0.1,
+    3.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/同学.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -2.17,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "752c87eb7826": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "回答",
+  "key": "43bb6130dd23",
+  "heard": "回答",
+  "pinyin": [
+   "hui2",
+   "da2"
+  ],
+  "contours": [
+   [
+    15.8,
+    8.3,
+    -0.2,
+    1.0,
+    6.6
+   ],
+   [
+    2.3,
+    -1.5,
+    -2.7,
+    -1.6,
+    3.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/回答.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.22,
+  "tp": -2.78,
+  "dur": 1.45,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5d8d8e7afeeb": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "足球",
+  "key": "ea6f248972c6",
+  "heard": "足球",
+  "pinyin": [
+   "zu2",
+   "qiu2"
+  ],
+  "contours": [
+   [
+    -0.7,
+    -0.4,
+    0.9,
+    3.2,
+    5.4
+   ],
+   [
+    -0.3,
+    -0.3,
+    -1.9,
+    -1.2,
+    2.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/足球.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.19,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e59364b074d1": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "邮局",
+  "key": "f67df365d712",
+  "heard": "油菊",
+  "pinyin": [
+   "you2",
+   "ju2"
+  ],
+  "contours": [
+   [
+    0.8,
+    0.2,
+    1.9,
+    5.1,
+    6.9
+   ],
+   [
+    -0.9,
+    -1.8,
+    -2.0,
+    1.0,
+    4.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/邮局.wav",
+  "seed": 53,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.58,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c9977bc90cf8": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "苹果",
+  "key": "cb9a19dcc9a6",
+  "heard": "苹果",
+  "pinyin": [
+   "ping2",
+   "guo3"
+  ],
+  "contours": [
+   [
+    -0.3,
+    -0.8,
+    1.4,
+    5.4,
+    5.6
+   ],
+   [
+    3.2,
+    1.7,
+    -1.2,
+    -5.8,
+    -7.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/苹果.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -3.01,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1e3b9232d1a0": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "游泳",
+  "key": "45bc2ada18e5",
+  "heard": "游泳",
+  "pinyin": [
+   "you2",
+   "yong3"
+  ],
+  "contours": [
+   [
+    0.7,
+    1.4,
+    1.5,
+    3.7,
+    5.6
+   ],
+   [
+    5.6,
+    2.4,
+    -0.9,
+    -1.2,
+    4.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/游泳.wav",
+  "seed": 79,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.95,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "188a7c830a7d": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "词典",
+  "key": "3e17ac956f41",
+  "heard": "词典",
+  "pinyin": [
+   "ci2",
+   "dian3"
+  ],
+  "contours": [
+   [
+    0.3,
+    1.8,
+    4.9,
+    7.0,
+    6.7
+   ],
+   [
+    1.0,
+    -2.5,
+    -5.4,
+    -4.6,
+    -0.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/词典.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.11,
+  "tp": -1.81,
+  "dur": 1.35,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "64ad8564a762": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "啤酒",
+  "key": "4824329a874d",
+  "heard": "啤酒",
+  "pinyin": [
+   "pi2",
+   "jiu3"
+  ],
+  "contours": [
+   [
+    1.4,
+    1.8,
+    3.1,
+    5.6,
+    6.6
+   ],
+   [
+    3.0,
+    -1.1,
+    -5.2,
+    -3.4,
+    1.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/啤酒.wav",
+  "seed": 79,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.86,
+  "dur": 1.14,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3c73fea88157": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "没有",
+  "key": "98aecb590ec0",
+  "heard": "没有",
+  "pinyin": [
+   "mei2",
+   "you3"
+  ],
+  "contours": [
+   [
+    0.6,
+    0.8,
+    4.0,
+    5.3,
+    3.1
+   ],
+   [
+    -2.3,
+    -3.0,
+    -1.9,
+    0.6,
+    2.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/没有.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -2.94,
+  "dur": 0.97,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "4eb9c28655ca": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "学校",
+  "key": "c6ccf9fa175b",
+  "heard": "学校",
+  "pinyin": [
+   "xue2",
+   "xiao4"
+  ],
+  "contours": [
+   [
+    -1.0,
+    -1.8,
+    -1.6,
+    -0.3,
+    1.1
+   ],
+   [
+    8.0,
+    5.2,
+    1.2,
+    -1.6,
+    -1.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/学校.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -3.93,
+  "dur": 1.22,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b3c7dc51253b": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "颜色",
+  "key": "a177bc86506b",
+  "heard": "颜色",
+  "pinyin": [
+   "yan2",
+   "se4"
+  ],
+  "contours": [
+   [
+    -0.9,
+    -1.7,
+    -3.5,
+    -3.8,
+    -0.3
+   ],
+   [
+    8.0,
+    7.5,
+    6.2,
+    4.4,
+    2.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/颜色.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.21,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d99ce56d38f9": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "同事",
+  "key": "91136761e848",
+  "heard": "同事",
+  "pinyin": [
+   "tong2",
+   "shi4"
+  ],
+  "contours": [
+   [
+    -0.4,
+    -1.2,
+    -1.1,
+    0.8,
+    2.3
+   ],
+   [
+    8.2,
+    7.6,
+    3.3,
+    1.2,
+    1.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/同事.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.94,
+  "tp": -3.54,
+  "dur": 1.04,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c6cf2e7259c6": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "邮票",
+  "key": "0caf0bc857b7",
+  "heard": "邮票",
+  "pinyin": [
+   "you2",
+   "piao4"
+  ],
+  "contours": [
+   [
+    0.8,
+    -0.2,
+    -1.4,
+    -0.1,
+    0.9
+   ],
+   [
+    9.1,
+    8.9,
+    5.8,
+    4.8,
+    2.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/邮票.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.85,
+  "dur": 0.94,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "97c18871a91f": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "然后",
+  "key": "3ce6882d6eab",
+  "heard": "然后",
+  "pinyin": [
+   "ran2",
+   "hou4"
+  ],
+  "contours": [
+   [
+    1.4,
+    -1.1,
+    -2.3,
+    -1.7,
+    0.2
+   ],
+   [
+    9.2,
+    8.7,
+    8.2,
+    7.5,
+    -2.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/然后.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.18,
+  "tp": -2.88,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "412931917777": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "游戏",
+  "key": "ab09cb43dd64",
+  "heard": "游戏",
+  "pinyin": [
+   "you2",
+   "xi4"
+  ],
+  "contours": [
+   [
+    0.3,
+    0.2,
+    -0.6,
+    1.0,
+    3.6
+   ],
+   [
+    7.4,
+    6.6,
+    2.4,
+    -1.6,
+    -2.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/游戏.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -2.94,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "113c3ae69498": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "喜欢",
+  "key": "03f85ff59ad3",
+  "heard": "喜欢",
+  "pinyin": [
+   "xi3",
+   "huan5"
+  ],
+  "contours": [
+   [
+    1.1,
+    -1.3,
+    -3.8,
+    -4.6,
+    -4.2
+   ],
+   [
+    2.4,
+    3.0,
+    3.2,
+    3.7,
+    5.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/喜欢.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.11,
+  "tp": -2.27,
+  "dur": 1.35,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ab32fed664d4": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "姐姐",
+  "key": "ef7c5048fe42",
+  "heard": "姐姐",
+  "pinyin": [
+   "jie3",
+   "jie5"
+  ],
+  "contours": [
+   [
+    1.1,
+    -1.2,
+    -4.5,
+    -6.7,
+    -6.5
+   ],
+   [
+    1.7,
+    2.4,
+    3.6,
+    4.8,
+    6.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/姐姐.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.79,
+  "dur": 1.3,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ed855bf84c2f": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "早上",
+  "key": "1e4a1461d9b5",
+  "heard": "早上",
+  "pinyin": [
+   "zao3",
+   "shang5"
+  ],
+  "contours": [
+   [
+    -0.5,
+    -2.2,
+    -5.7,
+    -4.1,
+    -1.4
+   ],
+   [
+    2.0,
+    2.4,
+    3.1,
+    3.9,
+    5.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/早上.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -1.91,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "565a5de7b4e6": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "椅子",
+  "key": "3c4791b195b2",
+  "heard": "椅子",
+  "pinyin": [
+   "yi3",
+   "zi5"
+  ],
+  "contours": [
+   [
+    1.6,
+    -0.1,
+    -3.0,
+    -5.5,
+    -6.8
+   ],
+   [
+    -0.6,
+    0.1,
+    0.9,
+    2.2,
+    4.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/椅子.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.15,
+  "tp": -2.74,
+  "dur": 0.95,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7e65b64dfdbc": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "我们",
+  "key": "63a08cb7fc86",
+  "heard": "我们",
+  "pinyin": [
+   "wo3",
+   "men5"
+  ],
+  "contours": [
+   [
+    -0.1,
+    0.5,
+    -0.7,
+    -2.0,
+    -4.1
+   ],
+   [
+    -4.2,
+    -2.5,
+    -1.2,
+    1.6,
+    5.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/我们.wav",
+  "seed": 79,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.22,
+  "tp": -2.91,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "0c2dbdf4bb72": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "奶奶",
+  "key": "e7e680d8cadb",
+  "heard": "奶奶",
+  "pinyin": [
+   "nai3",
+   "nai5"
+  ],
+  "contours": [
+   [
+    0.7,
+    -0.1,
+    -2.2,
+    -4.4,
+    -6.2
+   ],
+   [
+    -4.4,
+    -0.7,
+    1.7,
+    3.2,
+    4.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/奶奶.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -2.57,
+  "dur": 1.28,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "328aff753e8b": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "老师",
+  "key": "eec08e214ab8",
+  "heard": "老师",
+  "pinyin": [
+   "lao3",
+   "shi1"
+  ],
+  "contours": [
+   [
+    -0.0,
+    -2.2,
+    -4.8,
+    -6.7,
+    -4.8
+   ],
+   [
+    4.9,
+    5.8,
+    6.5,
+    7.2,
+    7.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/老师.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -3.6,
+  "dur": 1.16,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b1d732fdf970": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "北京",
+  "key": "014bdc555009",
+  "heard": "北京",
+  "pinyin": [
+   "bei3",
+   "jing1"
+  ],
+  "contours": [
+   [
+    0.5,
+    -1.8,
+    -4.0,
+    -5.2,
+    -4.1
+   ],
+   [
+    3.8,
+    4.5,
+    5.0,
+    5.9,
+    6.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/北京.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.33,
+  "dur": 1.02,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "942f9bbd184e": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "手机",
+  "key": "0e83e0dc7b80",
+  "heard": "手机",
+  "pinyin": [
+   "shou3",
+   "ji1"
+  ],
+  "contours": [
+   [
+    -1.1,
+    -2.8,
+    -5.2,
+    -6.3,
+    -6.8
+   ],
+   [
+    2.7,
+    3.1,
+    3.5,
+    4.4,
+    6.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/手机.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.55,
+  "dur": 1.19,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7ed2bf1645bf": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "好吃",
+  "key": "979e26b9d0e1",
+  "heard": "好吃!",
+  "pinyin": [
+   "hao3",
+   "chi1"
+  ],
+  "contours": [
+   [
+    1.1,
+    -0.8,
+    -1.9,
+    -3.9,
+    -4.5
+   ],
+   [
+    5.4,
+    5.9,
+    6.6,
+    7.0,
+    7.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/好吃.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.13,
+  "dur": 1.18,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9f686896c1cc": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "火车",
+  "key": "51985846df89",
+  "heard": "火车",
+  "pinyin": [
+   "huo3",
+   "che1"
+  ],
+  "contours": [
+   [
+    0.4,
+    -1.0,
+    -2.8,
+    -5.9,
+    -6.4
+   ],
+   [
+    4.1,
+    4.8,
+    5.4,
+    5.5,
+    6.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/火车.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -3.0,
+  "dur": 1.29,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "cbb62fb3f763": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "每天",
+  "key": "4db5c1e1e9b6",
+  "heard": "每天",
+  "pinyin": [
+   "mei3",
+   "tian1"
+  ],
+  "contours": [
+   [
+    0.6,
+    -0.1,
+    -1.5,
+    -3.5,
+    -5.5
+   ],
+   [
+    3.9,
+    4.6,
+    4.9,
+    5.5,
+    6.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/每天.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.22,
+  "tp": -2.62,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "6038285e0a82": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "旅游",
+  "key": "ca73c8d9349b",
+  "heard": "旅游",
+  "pinyin": [
+   "lü3",
+   "you2"
+  ],
+  "contours": [
+   [
+    1.5,
+    -0.1,
+    -0.7,
+    -2.4,
+    -3.4
+   ],
+   [
+    -2.0,
+    -2.2,
+    -2.9,
+    -2.1,
+    3.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/旅游.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -2.87,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a1f996c6b410": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "起床",
+  "key": "985604cb59c2",
+  "heard": "起床",
+  "pinyin": [
+   "qi3",
+   "chuang2"
+  ],
+  "contours": [
+   [
+    0.9,
+    0.4,
+    -0.3,
+    -0.8,
+    -1.6
+   ],
+   [
+    0.3,
+    -0.9,
+    -1.2,
+    1.6,
+    5.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/起床.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -1.89,
+  "dur": 1.21,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "e8c44935f373": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "女孩",
+  "key": "c5d71554b6ce",
+  "heard": "女孩",
+  "pinyin": [
+   "nü3",
+   "hai2"
+  ],
+  "contours": [
+   [
+    -0.6,
+    -0.9,
+    -3.0,
+    -4.4,
+    -4.0
+   ],
+   [
+    -2.6,
+    -3.1,
+    -3.3,
+    -2.4,
+    2.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/女孩.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.86,
+  "dur": 1.25,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "49e09c198089": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "网球",
+  "key": "ba3326ad2284",
+  "heard": "网秋",
+  "pinyin": [
+   "wang3",
+   "qiu2"
+  ],
+  "contours": [
+   [
+    1.5,
+    1.1,
+    -0.7,
+    -3.1,
+    -4.0
+   ],
+   [
+    0.1,
+    -0.8,
+    -1.2,
+    0.0,
+    4.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/网球.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.2,
+  "tp": -2.62,
+  "dur": 1.28,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9d1beb741c76": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "美国",
+  "key": "0c2557dd03e3",
+  "heard": "美国",
+  "pinyin": [
+   "mei3",
+   "guo2"
+  ],
+  "contours": [
+   [
+    3.1,
+    1.0,
+    0.0,
+    -2.9,
+    -3.4
+   ],
+   [
+    -1.8,
+    -1.9,
+    -1.7,
+    -0.5,
+    4.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/美国.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.67,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "627194995211": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "小时",
+  "key": "839724831c12",
+  "heard": "小时",
+  "pinyin": [
+   "xiao3",
+   "shi2"
+  ],
+  "contours": [
+   [
+    0.3,
+    -0.7,
+    -2.7,
+    -2.9,
+    -3.4
+   ],
+   [
+    -1.9,
+    -2.4,
+    -1.9,
+    1.7,
+    4.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/小时.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -1.99,
+  "dur": 1.3,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5355a05385e7": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "水果",
+  "key": "99ad5cb65a99",
+  "heard": "水果",
+  "pinyin": [
+   "shui3",
+   "guo3"
+  ],
+  "contours": [
+   [
+    -0.8,
+    -1.8,
+    -1.2,
+    1.2,
+    3.4
+   ],
+   [
+    3.6,
+    0.8,
+    -3.3,
+    -3.0,
+    0.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/水果.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.74,
+  "dur": 1.15,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "396be71d5981": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "手表",
+  "key": "37a86ce5d0cc",
+  "heard": "手表",
+  "pinyin": [
+   "shou3",
+   "biao3"
+  ],
+  "contours": [
+   [
+    1.1,
+    0.8,
+    2.5,
+    5.2,
+    6.8
+   ],
+   [
+    2.9,
+    -0.1,
+    -5.4,
+    -6.2,
+    -2.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/手表.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.27,
+  "tp": -2.83,
+  "dur": 1.12,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "54544eb15a2b": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "可以",
+  "key": "2cb90af690a2",
+  "heard": "可以",
+  "pinyin": [
+   "ke3",
+   "yi3"
+  ],
+  "contours": [
+   [
+    2.9,
+    3.3,
+    3.9,
+    6.6,
+    6.2
+   ],
+   [
+    3.2,
+    -1.9,
+    -3.0,
+    -0.8,
+    2.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/可以.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.2,
+  "tp": -2.85,
+  "dur": 1.02,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "39b3368b62f7": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "雨伞",
+  "key": "edbb9e97d3e2",
+  "heard": "雨傘",
+  "pinyin": [
+   "yu3",
+   "san3"
+  ],
+  "contours": [
+   [
+    -0.9,
+    -0.9,
+    1.0,
+    6.4,
+    8.1
+   ],
+   [
+    1.4,
+    -5.1,
+    -7.1,
+    -4.5,
+    -1.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/雨伞.wav",
+  "seed": 41,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.13,
+  "tp": -1.94,
+  "dur": 1.12,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "bab999c4b5fd": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "洗澡",
+  "key": "ae0d36716f42",
+  "heard": "洗澡",
+  "pinyin": [
+   "xi3",
+   "zao3"
+  ],
+  "contours": [
+   [
+    -0.8,
+    -0.7,
+    0.8,
+    3.9,
+    5.7
+   ],
+   [
+    3.2,
+    -3.9,
+    -6.0,
+    -4.8,
+    -2.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/洗澡.wav",
+  "seed": 37,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.13,
+  "tp": -2.74,
+  "dur": 1.39,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "64443b60c1e9": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "老板",
+  "key": "0223298180d8",
+  "heard": "老板",
+  "pinyin": [
+   "lao3",
+   "ban3"
+  ],
+  "contours": [
+   [
+    0.8,
+    -0.4,
+    -1.8,
+    3.8,
+    4.7
+   ],
+   [
+    -4.5,
+    -4.8,
+    -3.0,
+    -0.6,
+    1.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/老板.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.85,
+  "dur": 1.08,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "59725489b751": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "好看",
+  "key": "5635a69073a0",
+  "heard": "好看。",
+  "pinyin": [
+   "hao3",
+   "kan4"
+  ],
+  "contours": [
+   [
+    1.5,
+    0.2,
+    -1.4,
+    -4.3,
+    -5.1
+   ],
+   [
+    6.8,
+    9.0,
+    8.5,
+    1.2,
+    -1.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/好看.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.22,
+  "tp": -2.77,
+  "dur": 1.29,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "926bbe3807fe": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "米饭",
+  "key": "05192f36c938",
+  "heard": "米饭",
+  "pinyin": [
+   "mi3",
+   "fan4"
+  ],
+  "contours": [
+   [
+    0.8,
+    -0.4,
+    -2.7,
+    -4.9,
+    -4.8
+   ],
+   [
+    6.7,
+    6.9,
+    5.6,
+    1.9,
+    -0.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/米饭.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.03,
+  "tp": -3.08,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "7199c0a0fd30": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "可乐",
+  "key": "a0064d9ad77a",
+  "heard": "可乐",
+  "pinyin": [
+   "ke3",
+   "le4"
+  ],
+  "contours": [
+   [
+    0.8,
+    -1.7,
+    -3.9,
+    -4.5,
+    -1.2
+   ],
+   [
+    8.6,
+    8.9,
+    6.9,
+    0.5,
+    0.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/可乐.wav",
+  "seed": 41,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.29,
+  "tp": -2.66,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d11b00d10f45": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "考试",
+  "key": "9c87e00a018e",
+  "heard": "考试",
+  "pinyin": [
+   "kao3",
+   "shi4"
+  ],
+  "contours": [
+   [
+    -4.6,
+    -4.7,
+    -4.2,
+    -4.3,
+    -4.8
+   ],
+   [
+    9.0,
+    8.2,
+    3.4,
+    0.7,
+    -2.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/考试.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -2.78,
+  "dur": 1.1,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "00ebe9b196b3": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "眼镜",
+  "key": "5d0e2433ea92",
+  "heard": "眼镜",
+  "pinyin": [
+   "yan3",
+   "jing4"
+  ],
+  "contours": [
+   [
+    0.7,
+    0.1,
+    -2.1,
+    -5.9,
+    -8.6
+   ],
+   [
+    7.2,
+    6.7,
+    2.9,
+    -0.3,
+    -1.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/眼镜.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.14,
+  "tp": -2.01,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "08e22cf149f4": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "爸爸",
+  "key": "8b14bdb5b17c",
+  "heard": "爸爸",
+  "pinyin": [
+   "ba4",
+   "ba5"
+  ],
+  "contours": [
+   [
+    9.1,
+    7.6,
+    3.9,
+    1.2,
+    0.4
+   ],
+   [
+    -0.2,
+    -2.4,
+    -3.0,
+    -4.3,
+    -2.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/爸爸.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.21,
+  "tp": -2.68,
+  "dur": 0.96,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9e5c6174e312": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "弟弟",
+  "key": "f612292f37a8",
+  "heard": "地地",
+  "pinyin": [
+   "di4",
+   "di5"
+  ],
+  "contours": [
+   [
+    7.3,
+    5.4,
+    1.6,
+    -2.2,
+    -2.3
+   ],
+   [
+    -2.5,
+    -4.8,
+    -6.2,
+    -4.9,
+    -2.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/弟弟.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -2.91,
+  "dur": 1.05,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ec3c4955dc73": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "妹妹",
+  "key": "cf1bab3cd8d0",
+  "heard": "妹妹",
+  "pinyin": [
+   "mei4",
+   "mei5"
+  ],
+  "contours": [
+   [
+    7.8,
+    7.7,
+    5.7,
+    1.1,
+    -2.6
+   ],
+   [
+    -4.3,
+    -5.0,
+    -4.7,
+    -3.9,
+    -3.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/妹妹.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -4.25,
+  "dur": 0.87,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "074ba02e29d5": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "面包",
+  "key": "f5bbdf3110c2",
+  "heard": "面包",
+  "pinyin": [
+   "mian4",
+   "bao1"
+  ],
+  "contours": [
+   [
+    3.9,
+    3.7,
+    1.1,
+    -3.8,
+    -3.3
+   ],
+   [
+    2.5,
+    3.1,
+    3.8,
+    4.7,
+    6.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/面包.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.81,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "2e80205a16cb": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "汽车",
+  "key": "7f517be7e2c4",
+  "heard": "汽车",
+  "pinyin": [
+   "qi4",
+   "che1"
+  ],
+  "contours": [
+   [
+    5.6,
+    4.6,
+    3.1,
+    2.4,
+    0.9
+   ],
+   [
+    5.0,
+    5.5,
+    5.8,
+    5.9,
+    7.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/汽车.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.04,
+  "dur": 1.2,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f2a67ea0c1c8": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "上班",
+  "key": "0f90df80b687",
+  "heard": "上班",
+  "pinyin": [
+   "shang4",
+   "ban1"
+  ],
+  "contours": [
+   [
+    3.7,
+    1.3,
+    -2.2,
+    -3.1,
+    -2.5
+   ],
+   [
+    2.3,
+    3.5,
+    4.3,
+    5.5,
+    6.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/上班.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.66,
+  "dur": 1.17,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "dc444d799548": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "唱歌",
+  "key": "9df0a77e11f0",
+  "heard": "唱歌",
+  "pinyin": [
+   "chang4",
+   "ge1"
+  ],
+  "contours": [
+   [
+    4.8,
+    3.8,
+    1.0,
+    -0.2,
+    -1.1
+   ],
+   [
+    4.1,
+    5.6,
+    6.3,
+    6.6,
+    7.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/唱歌.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.94,
+  "tp": -3.02,
+  "dur": 1.0,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "cebe1ef67ebd": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "电梯",
+  "key": "85cdcea1fd3a",
+  "heard": "电梯",
+  "pinyin": [
+   "dian4",
+   "ti1"
+  ],
+  "contours": [
+   [
+    5.6,
+    4.6,
+    2.9,
+    0.2,
+    -0.3
+   ],
+   [
+    5.0,
+    5.3,
+    6.3,
+    7.2,
+    8.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/电梯.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.21,
+  "tp": -2.48,
+  "dur": 0.93,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3064e6c4c669": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "大学",
+  "key": "e6399a23cd95",
+  "heard": "大学",
+  "pinyin": [
+   "da4",
+   "xue2"
+  ],
+  "contours": [
+   [
+    5.2,
+    4.7,
+    3.2,
+    2.2,
+    1.5
+   ],
+   [
+    -1.0,
+    -1.9,
+    -2.6,
+    -0.7,
+    2.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/大学.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -3.01,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "edbd49d14722": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "去年",
+  "key": "524f9f6af4ea",
+  "heard": "去年",
+  "pinyin": [
+   "qu4",
+   "nian2"
+  ],
+  "contours": [
+   [
+    7.7,
+    4.4,
+    1.1,
+    -1.6,
+    -1.9
+   ],
+   [
+    -0.5,
+    0.6,
+    1.3,
+    1.9,
+    2.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/去年.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.99,
+  "tp": -4.17,
+  "dur": 1.35,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "587abc819df2": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "问题",
+  "key": "dfc8ce3af352",
+  "heard": "問題",
+  "pinyin": [
+   "wen4",
+   "ti2"
+  ],
+  "contours": [
+   [
+    9.3,
+    10.0,
+    9.7,
+    5.4,
+    2.6
+   ],
+   [
+    0.1,
+    -0.3,
+    -0.2,
+    0.6,
+    2.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/问题.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.52,
+  "dur": 1.11,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "857b07326d84": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "地图",
+  "key": "e0f53c8f533d",
+  "heard": "地图",
+  "pinyin": [
+   "di4",
+   "tu2"
+  ],
+  "contours": [
+   [
+    8.6,
+    8.1,
+    6.4,
+    4.7,
+    1.7
+   ],
+   [
+    -0.3,
+    -1.2,
+    -1.1,
+    0.9,
+    4.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/地图.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -2.51,
+  "dur": 1.02,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ac3defe67e47": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "面条",
+  "key": "a334e96b5ec5",
+  "heard": "面条",
+  "pinyin": [
+   "mian4",
+   "tiao2"
+  ],
+  "contours": [
+   [
+    8.5,
+    7.6,
+    4.5,
+    1.4,
+    0.2
+   ],
+   [
+    -0.1,
+    -0.9,
+    -1.9,
+    -0.3,
+    4.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/面条.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.12,
+  "tp": -2.57,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "f56b449b7178": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "复习",
+  "key": "584a90c3e10b",
+  "heard": "复习",
+  "pinyin": [
+   "fu4",
+   "xi2"
+  ],
+  "contours": [
+   [
+    10.5,
+    9.8,
+    8.3,
+    6.2,
+    4.3
+   ],
+   [
+    -1.1,
+    -2.2,
+    -3.2,
+    0.0,
+    4.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/复习.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.02,
+  "tp": -1.86,
+  "dur": 1.18,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "d6e93b4e0e58": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "电脑",
+  "key": "f750d9b0ce42",
+  "heard": "电脑",
+  "pinyin": [
+   "dian4",
+   "nao3"
+  ],
+  "contours": [
+   [
+    10.4,
+    10.6,
+    6.7,
+    1.7,
+    -2.3
+   ],
+   [
+    -3.5,
+    -3.1,
+    -0.9,
+    0.9,
+    3.5
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/电脑.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.09,
+  "tp": -2.51,
+  "dur": 1.03,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3e417c9736ae": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "上海",
+  "key": "3137d2d5bd7c",
+  "heard": "上海",
+  "pinyin": [
+   "shang4",
+   "hai3"
+  ],
+  "contours": [
+   [
+    6.7,
+    5.8,
+    3.3,
+    1.9,
+    0.8
+   ],
+   [
+    -0.3,
+    -2.5,
+    -5.0,
+    -5.2,
+    -1.1
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/上海.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.11,
+  "tp": -2.75,
+  "dur": 1.25,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "ec8f2d089e9a": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "汉语",
+  "key": "9881804fc655",
+  "heard": "汉语",
+  "pinyin": [
+   "han4",
+   "yu3"
+  ],
+  "contours": [
+   [
+    9.2,
+    7.8,
+    2.5,
+    -1.3,
+    -3.5
+   ],
+   [
+    -6.2,
+    -6.8,
+    -6.5,
+    -5.4,
+    -3.3
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/汉语.wav",
+  "seed": 79,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.26,
+  "tp": -2.8,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "acac64ed24e4": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "地铁",
+  "key": "b3c835dcb29b",
+  "heard": "地铁",
+  "pinyin": [
+   "di4",
+   "tie3"
+  ],
+  "contours": [
+   [
+    7.5,
+    7.1,
+    5.8,
+    4.7,
+    3.2
+   ],
+   [
+    -2.4,
+    -4.2,
+    -5.3,
+    -5.5,
+    -3.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/地铁.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.08,
+  "tp": -2.4,
+  "dur": 1.0,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "c02478092033": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "下雨",
+  "key": "5833d31a2622",
+  "heard": "下雨",
+  "pinyin": [
+   "xia4",
+   "yu3"
+  ],
+  "contours": [
+   [
+    6.3,
+    -0.3,
+    -1.8,
+    -3.0,
+    -5.8
+   ],
+   [
+    -4.6,
+    -3.3,
+    -1.8,
+    -1.1,
+    -0.8
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/下雨.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.48,
+  "dur": 1.43,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "0086ad20687c": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "跳舞",
+  "key": "748b59ac6e4f",
+  "heard": "跳舞",
+  "pinyin": [
+   "tiao4",
+   "wu3"
+  ],
+  "contours": [
+   [
+    8.1,
+    6.1,
+    2.9,
+    -1.1,
+    -4.1
+   ],
+   [
+    -4.6,
+    -4.0,
+    -3.1,
+    -2.3,
+    0.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/跳舞.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -2.73,
+  "dur": 1.17,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "29ae1960a72f": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "电话",
+  "key": "7ce9a0981b89",
+  "heard": "电话",
+  "pinyin": [
+   "dian4",
+   "hua4"
+  ],
+  "contours": [
+   [
+    4.9,
+    3.5,
+    1.6,
+    -0.2,
+    0.0
+   ],
+   [
+    6.0,
+    5.2,
+    2.1,
+    -2.3,
+    -1.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/电话.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.17,
+  "tp": -2.74,
+  "dur": 0.92,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "8222d08dcc3b": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "现在",
+  "key": "6d71f5f90853",
+  "heard": "现在",
+  "pinyin": [
+   "xian4",
+   "zai4"
+  ],
+  "contours": [
+   [
+    7.9,
+    6.4,
+    3.8,
+    3.0,
+    2.8
+   ],
+   [
+    7.4,
+    6.8,
+    3.9,
+    0.9,
+    0.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/现在.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.01,
+  "tp": -2.69,
+  "dur": 0.98,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "02916c8e70be": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "睡觉",
+  "key": "c668c9867c72",
+  "heard": "睡觉",
+  "pinyin": [
+   "shui4",
+   "jiao4"
+  ],
+  "contours": [
+   [
+    6.0,
+    5.0,
+    2.9,
+    0.6,
+    -1.1
+   ],
+   [
+    6.0,
+    4.9,
+    2.9,
+    -3.5,
+    -2.9
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/睡觉.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.43,
+  "dur": 1.07,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "9d0c55429f11": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "电视",
+  "key": "2524debcb10f",
+  "heard": "電視",
+  "pinyin": [
+   "dian4",
+   "shi4"
+  ],
+  "contours": [
+   [
+    6.9,
+    5.8,
+    4.2,
+    3.0,
+    2.8
+   ],
+   [
+    7.1,
+    5.3,
+    2.1,
+    -2.8,
+    -0.2
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/电视.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.98,
+  "tp": -2.65,
+  "dur": 1.13,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "66c7762643b4": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "教室",
+  "key": "7eb3ad1dec17",
+  "heard": "教室",
+  "pinyin": [
+   "jiao4",
+   "shi4"
+  ],
+  "contours": [
+   [
+    7.8,
+    5.9,
+    3.5,
+    2.4,
+    2.3
+   ],
+   [
+    5.8,
+    2.6,
+    0.5,
+    -2.0,
+    -1.4
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/教室.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.07,
+  "tp": -3.12,
+  "dur": 1.17,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1c161a9efb85": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "拔",
+  "key": "8e3bc717e590",
+  "heard": "这个字读作拔",
+  "pinyin": [
+   "ba2"
+  ],
+  "contour": [
+   -1.0,
+   -1.8,
+   -1.6,
+   -0.6,
+   3.1
+  ],
+  "source": "tone-trainer/src/audio/wav/拔.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.91,
+  "tp": -2.81,
+  "dur": 0.85,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "a5647c58c73a": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "油",
+  "key": "c32e16097ffc",
+  "heard": "这个字读作油。",
+  "pinyin": [
+   "you2"
+  ],
+  "contour": [
+   -1.0,
+   -1.1,
+   -2.4,
+   -1.9,
+   3.7
+  ],
+  "source": "tone-trainer/src/audio/wav/油.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.96,
+  "dur": 0.93,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3c820114c1b2": {
+  "who": "SERENA",
+  "kind": "syllable",
+  "text": "摇",
+  "key": "9162402957cc",
+  "heard": "这个字读作谣",
+  "pinyin": [
+   "yao2"
+  ],
+  "contour": [
+   -0.9,
+   -0.7,
+   -2.0,
+   -1.9,
+   2.6
+  ],
+  "source": "tone-trainer/src/audio/wav/摇.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.15,
+  "tp": -2.8,
+  "dur": 0.82,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "22d4e5c9bcd8": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "生活",
+  "key": "9488b7e8077e",
+  "heard": "生活",
+  "pinyin": [
+   "sheng1",
+   "huo2"
+  ],
+  "contours": [
+   [
+    8.1,
+    8.2,
+    8.5,
+    8.9,
+    8.9
+   ],
+   [
+    0.6,
+    -0.9,
+    -3.2,
+    -2.6,
+    5.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/生活.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.11,
+  "tp": -2.97,
+  "dur": 1.25,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "3d35a3b9997d": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "爷爷",
+  "key": "32a107a9fcb7",
+  "heard": "爷爷",
+  "pinyin": [
+   "ye2",
+   "ye5"
+  ],
+  "contours": [
+   [
+    2.0,
+    -0.2,
+    -2.9,
+    -3.3,
+    0.5
+   ],
+   [
+    5.5,
+    8.6,
+    8.1,
+    5.7,
+    3.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/爷爷.wav",
+  "seed": 23,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -15.96,
+  "tp": -2.89,
+  "dur": 0.88,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "92eb9716c2ed": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "牛奶",
+  "key": "9873c522bc47",
+  "heard": "牛奶",
+  "pinyin": [
+   "niu2",
+   "nai3"
+  ],
+  "contours": [
+   [
+    1.7,
+    2.3,
+    3.7,
+    8.3,
+    8.6
+   ],
+   [
+    1.6,
+    -2.3,
+    -2.1,
+    1.5,
+    7.0
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/牛奶.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.0,
+  "tp": -3.39,
+  "dur": 1.18,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "1c015ac1870e": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "礼物",
+  "key": "bfd9e9dfa07f",
+  "heard": "礼物",
+  "pinyin": [
+   "li3",
+   "wu4"
+  ],
+  "contours": [
+   [
+    0.9,
+    0.4,
+    -2.5,
+    -3.8,
+    -4.4
+   ],
+   [
+    -1.4,
+    3.9,
+    5.3,
+    1.8,
+    -0.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/礼物.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.1,
+  "tp": -2.93,
+  "dur": 1.06,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "b6a1aba6b57e": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "漂亮",
+  "key": "86adb429648f",
+  "heard": "漂亮",
+  "pinyin": [
+   "piao4",
+   "liang5"
+  ],
+  "contours": [
+   [
+    9.5,
+    9.3,
+    7.4,
+    1.9,
+    -2.1
+   ],
+   [
+    -5.4,
+    -4.1,
+    -3.8,
+    -2.3,
+    -0.7
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/漂亮.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.29,
+  "tp": -2.63,
+  "dur": 0.9,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ },
+ "5e7d388ef348": {
+  "who": "SERENA",
+  "kind": "word",
+  "text": "蛋糕",
+  "key": "2ef165caae30",
+  "heard": "蛋糕",
+  "pinyin": [
+   "dan4",
+   "gao1"
+  ],
+  "contours": [
+   [
+    4.1,
+    3.2,
+    0.8,
+    -1.9,
+    -2.8
+   ],
+   [
+    1.6,
+    2.1,
+    2.8,
+    3.6,
+    5.6
+   ]
+  ],
+  "fits": [
+   true,
+   true
+  ],
+  "source": "tone-trainer/src/audio/wav/蛋糕.wav",
+  "seed": 11,
+  "fail": [],
+  "tone_checked": true,
+  "lufs": -16.16,
+  "tp": -2.9,
+  "dur": 0.87,
+  "tries": 0,
+  "date": "2026-12-05",
+  "ok": true
+ }
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "id": "57c66fa24e0a",
+  "text": "你好，我叫李雅。我是美国人，从波特兰来。",
+  "who": "LEAH",
+  "kind": "line"
+ },
+ {
+  "id": "cfd6a8b3503a",
+  "text": "小李，你吃饭了吗？没吃的话，来我家吃吧！",
+  "who": "ZHANG",
+  "kind": "line"
+ },
+ {
+  "id": "a0ac61db9d70",
+  "text": "我们公司在高新区，坐地铁大概二十分钟。",
+  "who": "CHEN",
+  "kind": "line"
+ },
+ {
+  "id": "e96443d791b1",
+  "text": "外婆，我明天有考试，今天晚上得好好复习。",
+  "who": "LIU",
+  "kind": "line"
+ },
+ {
+  "id": "cd4e3e9ae9e6",
+  "text": "这个设计不错，不过颜色还得再改一改。",
+  "who": "ZHOU",
+  "kind": "line"
+ },
+ {
+  "id": "9553c417daea",
+  "text": "一碗牛肉面，十五块。要不要加个鸡蛋？",
+  "who": "MA",
+  "kind": "line"
+ },
+ {
+  "id": "7e0978450c57",
+  "text": "你这是感冒了，多喝水，好好休息，三天以后再来看看。",
+  "who": "HUANG",
+  "kind": "line"
+ },
+ {
+  "id": "ee9a47b1cd4c",
+  "text": "第二课。请听录音，选择正确的答案。",
+  "who": "NARRATOR",
+  "kind": "line"
+ },
+ {
+  "id": "06c5931ddbab",
+  "text": "您好，一共是三十八块五。您用微信还是支付宝？",
+  "who": "VARIOUS_F",
+  "kind": "line"
+ },
+ {
+  "id": "7d5d87bc8852",
+  "text": "您好，去哪儿？现在有点儿堵车，可能要二十分钟。",
+  "who": "VARIOUS_M",
+  "kind": "line"
+ },
+ {
+  "id": "adf27d339bba",
+  "text": "觉得",
+  "who": "SERENA",
+  "kind": "word",
+  "pinyin": "jué de"
+ },
+ {
+  "id": "bfa181a9fcf4",
+  "text": "还",
+  "who": "SERENA",
+  "kind": "syllable",
+  "pinyin": "hái"
+ },
+ {
+  "id": "3ce3f2258e28",
+  "text": "A：你叫什么名字？",
+  "who": "SERENA",
+  "kind": "line",
+  "pinyin": "A: Nǐ jiào shénme míngzi?"
+ }
+]

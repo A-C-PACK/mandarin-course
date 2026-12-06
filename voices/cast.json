@@ -1,0 +1,290 @@
+{
+ "_note": "The course's voice cast (RUBRIC criterion 8). Each role is auditioned (tools/voices.py audition WHO), measured (report), locked (lock WHO CAND); every course line is cloned from voices/ref/<WHO>.wav. 'design' = Qwen VoiceDesign from a description + seed; 'preset' = a built-in Chinese speaker (+ optional instruct). f0 = the expected median pitch band (Hz) for the role's sex and age. See VOICES.md.",
+ "LEAH": {
+  "character": "Leah Carter 李雅, 27, UX researcher from Portland; her lines are the learner's model answers, so the voice is fluent native Putonghua (D4)",
+  "sex": "f",
+  "age": 27,
+  "f0": [
+   180,
+   260
+  ],
+  "line": "你好，我叫李雅，是美国人。我在成都工作，现在每天都学一点儿中文。请多关照！",
+  "candidates": {
+   "D1": {
+    "design": "二十七岁的年轻女性，用户体验研究员，声音清亮、自然、友好，说一口标准的普通话，吐字清楚，语速适中，发音像普通话水平测试一级甲等一样标准",
+    "seed": 101
+   },
+   "D2": {
+    "design": "一位二十多岁的女性，性格开朗、细心，声音柔和明亮，说标准普通话，发音准确，语速自然",
+    "seed": 202
+   },
+   "D3": {
+    "design": "a woman in her late twenties, a friendly UX researcher, clear bright voice, speaking perfect standard Mainland Mandarin (Putonghua) like a native Beijing broadcaster, natural pace",
+    "seed": 303
+   },
+   "P1": {
+    "preset": "vivian",
+    "instruct": "用自然、友好的语气说话",
+    "seed": 11
+   }
+  }
+ },
+ "CHEN": {
+  "character": "陈静 Chén Jìng, 29, game designer from Hangzhou, Leah's colleague and language-exchange partner; lively, quick, funny",
+  "sex": "f",
+  "age": 29,
+  "f0": [
+   180,
+   270
+  ],
+  "line": "李雅，你今天怎么这么早？走吧，我们先去楼下买杯咖啡，然后再开会。",
+  "candidates": {
+   "D1": {
+    "design": "二十九岁的杭州姑娘，游戏设计师，性格活泼爽快，声音甜美有活力，语速稍快，说标准普通话",
+    "seed": 111
+   },
+   "D2": {
+    "design": "一位快三十岁的年轻女性，声音略低、温暖、有点俏皮，说话干脆利落，说标准普通话",
+    "seed": 222
+   },
+   "D3": {
+    "design": "a lively woman of 29 from Hangzhou, a game designer, quick witty speech, warm medium-pitched voice, native standard Mandarin Chinese",
+    "seed": 333
+   },
+   "P1": {
+    "preset": "vivian",
+    "instruct": "语气活泼、热情，语速稍快",
+    "seed": 11
+   },
+   "D4": {
+    "design": "二十九岁的女性，游戏设计师，杭州人，声音中等偏低、清脆、有活力，说话快而清楚，说标准普通话",
+    "seed": 444
+   }
+  }
+ },
+ "ZHANG": {
+  "character": "张阿姨 Zhāng āyí (Zhāng Shūfēn), 67, retired primary-school teacher born in Chengdu, Leah's landlady; warm, talkative, motherly",
+  "sex": "f",
+  "age": 67,
+  "f0": [
+   150,
+   225
+  ],
+  "line": "小李，你回来了？外面冷不冷？快进来坐吧，我刚包了饺子，你也尝尝。",
+  "candidates": {
+   "D1": {
+    "design": "一位六十七岁的退休小学老师，女性，声音温暖、略带沙哑，说标准普通话，语速稍慢，热情亲切",
+    "seed": 131
+   },
+   "D2": {
+    "design": "一位将近七十岁的老奶奶，女声，声音苍老、偏低，慈祥、爱唠叨，说标准普通话，语速不快",
+    "seed": 232
+   },
+   "D3": {
+    "design": "a Chinese grandmother in her late sixties, retired schoolteacher, warm slightly husky older female voice, lively and kind, standard Mandarin, unhurried",
+    "seed": 333
+   },
+   "D4": {
+    "design": "六十多岁的女性，退休教师，声音成熟、低沉、和蔼，说话慢条斯理，说标准普通话",
+    "seed": 434
+   }
+  }
+ },
+ "LIU": {
+  "character": "刘浩 Liú Hào, 20, computer-science student at Sichuan University, Zhāng āyí's grandson; relaxed, casual",
+  "sex": "m",
+  "age": 20,
+  "f0": [
+   105,
+   175
+  ],
+  "line": "外婆，我回来了。今天课特别多，有点儿累。晚上吃什么？我都饿了。",
+  "candidates": {
+   "D1": {
+    "design": "二十岁的男大学生，学计算机的，男声，声音年轻、清爽、语气平和随意，说标准普通话，语速自然",
+    "seed": 141
+   },
+   "D2": {
+    "design": "一个二十岁左右的小伙子，男声，音色偏低、温和，说话轻松，说标准普通话",
+    "seed": 242
+   },
+   "D3": {
+    "design": "a 20-year-old Chinese male university student, relaxed casual young man's voice, medium-low pitch, calm, native standard Mandarin",
+    "seed": 343
+   },
+   "P1": {
+    "preset": "dylan",
+    "instruct": "用平静、随意的语气说话，说标准普通话",
+    "seed": 11
+   },
+   "P2": {
+    "preset": "eric",
+    "instruct": "用标准普通话，平静随意地说话",
+    "seed": 11
+   }
+  }
+ },
+ "ZHOU": {
+  "character": "周明 Zhōu Míng, 45, Leah's manager, from Harbin; steady, dry humor",
+  "sex": "m",
+  "age": 45,
+  "f0": [
+   90,
+   150
+  ],
+  "line": "大家好，我们开始开会吧。这个项目下个月就要上线了，时间比较紧，有问题随时找我。",
+  "candidates": {
+   "D1": {
+    "design": "四十五岁的男性，公司项目经理，东北人，声音浑厚、沉稳、有点幽默，说标准普通话，语速适中",
+    "seed": 151
+   },
+   "D2": {
+    "design": "一位中年男性经理，四十多岁，声音低沉有力、干练，说话清楚，说标准普通话",
+    "seed": 252
+   },
+   "P1": {
+    "preset": "uncle_fu",
+    "instruct": "用沉稳、干练的经理的语气说话",
+    "seed": 11
+   }
+  }
+ },
+ "MA": {
+  "character": "马师傅 Mǎ shīfu (Mǎ Wénjūn), 58, Hui, from Lanzhou, runs the beef-noodle shop; loud, hearty, generous",
+  "sex": "m",
+  "age": 58,
+  "f0": [
+   80,
+   140
+  ],
+  "line": "来了！您要一碗牛肉面，是吧？要细的还是宽的？辣椒多放点儿吗？好，马上就好。",
+  "candidates": {
+   "D1": {
+    "design": "五十八岁的男性面馆老板，西北人，男声，声音低沉、厚实、略带沙哑，热情爽快，说普通话，语速中等",
+    "seed": 161
+   },
+   "D2": {
+    "design": "一位快六十岁的男性，男声，嗓音粗犷、浑厚、低沉，说话豪爽实在，说标准普通话",
+    "seed": 262
+   },
+   "D3": {
+    "design": "a Chinese man in his late fifties who runs a noodle shop, deep warm slightly gravelly male voice, hearty and friendly, standard Mandarin, medium pace",
+    "seed": 363
+   },
+   "P1": {
+    "preset": "uncle_fu",
+    "instruct": "像一位热情、实在的面馆老板，语气爽快但不喊叫",
+    "seed": 11
+   }
+  }
+ },
+ "HUANG": {
+  "character": "黄医生 Dr. Huáng Lì, 52, community-clinic doctor from Guangzhou (Cantonese her first language); calm, precise, reassuring",
+  "sex": "f",
+  "age": 52,
+  "f0": [
+   155,
+   230
+  ],
+  "line": "你好，请坐。哪里不舒服？发烧几天了？先量一下体温，别担心，问题不大。",
+  "candidates": {
+   "D1": {
+    "design": "五十二岁的女医生，声音沉稳、温和、令人安心，说话清楚有条理，说标准普通话，语速稍慢",
+    "seed": 171
+   },
+   "D2": {
+    "design": "一位五十多岁的女性社区医生，广州人，声音成熟、柔和，耐心细致，说普通话",
+    "seed": 272
+   },
+   "D3": {
+    "design": "a calm female doctor in her early fifties, mature warm reassuring voice, clear and measured, standard Mandarin Chinese",
+    "seed": 373
+   }
+  }
+ },
+ "NARRATOR": {
+  "character": "Narrator: lesson and exercise instructions, reading texts, announcements; clear, even, unhurried textbook voice",
+  "sex": "any",
+  "age": 35,
+  "f0": [
+   85,
+   260
+  ],
+  "line": "第一课。请听对话，然后回答问题。李雅刚到成都，今天她要去看新的公寓。",
+  "candidates": {
+   "F1": {
+    "preset": "serena",
+    "instruct": "用平稳、清晰的播音语气朗读",
+    "seed": 11
+   },
+   "F2": {
+    "design": "一位三十多岁的女播音员，声音清晰、平稳、亲切，说标准普通话，语速适中偏慢，适合语言教材录音",
+    "seed": 181
+   },
+   "M1": {
+    "design": "一位三十多岁的男播音员，声音清晰、温和、稳重，说标准普通话，语速适中偏慢，适合语言教材录音",
+    "seed": 282
+   },
+   "M2": {
+    "design": "四十岁左右的男老师，声音浑厚清楚，正在朗读课文，说标准普通话，语速偏慢",
+    "seed": 383
+   }
+  }
+ },
+ "VARIOUS_F": {
+  "character": "Minor female roles 25-45: shop assistant, waitress, receptionist, pharmacist, announcer",
+  "sex": "f",
+  "age": 35,
+  "f0": [
+   175,
+   260
+  ],
+  "line": "您好，欢迎光临！请问您需要点儿什么？这件衣服现在打八折。",
+  "candidates": {
+   "D1": {
+    "design": "三十多岁的女性服务员，声音清楚、礼貌、热情，说标准普通话，语速自然",
+    "seed": 191
+   },
+   "D2": {
+    "design": "一位三十五岁左右的女性营业员，声音明亮干脆，说标准普通话",
+    "seed": 292
+   },
+   "P1": {
+    "preset": "vivian",
+    "instruct": "用礼貌、热情的服务员语气说话",
+    "seed": 11
+   }
+  }
+ },
+ "VARIOUS_M": {
+  "character": "Minor male roles 35-55: ticket clerk, taxi driver, police officer, waiter, receptionist",
+  "sex": "m",
+  "age": 45,
+  "f0": [
+   90,
+   155
+  ],
+  "line": "您好，请出示一下您的护照。您要去哪儿？请往这边走。",
+  "candidates": {
+   "D1": {
+    "design": "四十岁左右的男性工作人员，声音清楚、礼貌、平和，说标准普通话，语速自然",
+    "seed": 195
+   },
+   "D2": {
+    "design": "一位中年男性出租车司机，四十多岁，声音爽朗，说标准普通话",
+    "seed": 296
+   },
+   "P1": {
+    "preset": "dylan",
+    "instruct": "用礼貌、平和的工作人员语气说话",
+    "seed": 11
+   }
+  }
+ },
+ "SERENA": {
+  "character": "Single syllables and isolated words (character cards, tone drills, tone gym): Qwen preset serena, chosen by Austin by ear for Sixty Radicals (2026-11-09); not cloned, read in a carrier sentence and cut",
+  "sex": "f",
+  "preset": "serena",
+  "approved": true
+ }
+}
