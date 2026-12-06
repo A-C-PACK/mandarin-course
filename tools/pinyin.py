@@ -37,10 +37,10 @@ TONES = {"a": "āáǎà", "e": "ēéěè", "i": "īíǐì", "o": "ōóǒò", "u"
 MARK2 = {ch: (b, t + 1) for b, row in TONES.items() for t, ch in enumerate(row)}
 SYLLABLES = None  # loaded lazily (for splitting override pinyin)
 
-HAN = re.compile(r"[㐀-䶿一-鿿豈-﫿]")
-NUMERAL_DIGITS = "零〇一二三四五六七八九"
-NUMERAL_CHARS = set("零〇一二三四五六七八九十百千万亿两")
-DIGIT_VAL = {c: i for i, c in enumerate("零一二三四五六七八九")} | {"〇": 0, "两": 2}
+HAN = re.compile(r"[〇㐀-䶿一-鿿豈-﫿]")
+NUMERAL_DIGITS = "零〇一二三四五六七八九幺"  # 幺 yāo: "one" in phone and room numbers
+NUMERAL_CHARS = set("零〇一二三四五六七八九幺十百千万亿两")
+DIGIT_VAL = {c: i for i, c in enumerate("零一二三四五六七八九")} | {"〇": 0, "两": 2, "幺": 1}
 PUNCT = {"，": ",", "。": ".", "？": "?", "！": "!", "、": ",", "：": ":", "；": ";", "（": "(",
          "）": ")", "“": "\"", "”": "\"", "‘": "'", "’": "'", "《": "\"", "》": "\"", "…": "...",
          "—": "-", "·": "-", "～": "~", "「": "\"", "」": "\""}
@@ -344,7 +344,7 @@ def _number_nums(s):
     nums = []
     for c in s:
         nums.append({"零": "ling2", "〇": "ling2", "一": "yi1", "二": "er4", "三": "san1", "四": "si4",
-                     "五": "wu3", "六": "liu4", "七": "qi1", "八": "ba1", "九": "jiu3", "十": "shi2",
+                     "五": "wu3", "六": "liu4", "七": "qi1", "八": "ba1", "九": "jiu3", "幺": "yao1", "十": "shi2",
                      "百": "bai3", "千": "qian1", "万": "wan4", "亿": "yi4", "两": "liang3"}[c])
     return nums
 
@@ -520,12 +520,38 @@ def annotate(text, lex=None):
     return [_render(t) for t in toks]
 
 
+def _given_name(run, lex):
+    """叫王芳 -> Wáng Fāng: surname + given name (1-2 characters), each capitalized (GB/T 16159)."""
+    nums = [mark_to_num(SURNAMES[run[0]])]
+    for c in run[1:]:
+        rd = lex.chars.get(c)
+        if not rd:
+            return None
+        nums.append(mark_to_num(rd[0]))
+    nums[1] = nums[1][:1].upper() + nums[1][1:]
+    m = Tok(run, nums, src="rule", pos=["name"])
+    m.starts, m.hyph, m.proper = [0, 1], [False, False], True
+    return m
+
+
 def _merge(toks, lex):
     out = []
     k = 0
     while k < len(toks):
         t = toks[k]
         nxt = toks[k + 1] if k + 1 < len(toks) else None
+        prv = out[-1] if out and out[-1].zh else None
+        # digit strings (phone and room numbers) are read digit by digit: yāo sān bā; years stay joined
+        if t.zh and t.src == "number" and len(t.text) >= 3 and all(c in NUMERAL_DIGITS for c in t.text) and \
+                not (nxt and nxt.zh and nxt.text[:1] == "年"):
+            t.starts, t.hyph = list(range(len(t.text))), [False] * len(t.text)
+        # 姓 + surname: 我姓李 -> xìng Lǐ
+        if t.zh and t.text in SURNAMES and prv and prv.text.endswith("姓"):
+            m = Tok(t.text, [mark_to_num(SURNAMES[t.text])], src="rule", pos=["name"])
+            m.proper = True
+            out.append(m)
+            k += 1
+            continue
         # 第 + number -> dì-yī
         if t.zh and t.text == "第" and nxt and nxt.zh and (nxt.src == "number" or
                                                           (len(nxt.text) == 1 and nxt.text in NUMERAL_CHARS)):
@@ -544,6 +570,19 @@ def _merge(toks, lex):
             out.append(m)
             k += 1
             continue
+        # 叫 + surname + given name (not a known name, no title): 我叫王芳 -> Wáng Fāng
+        if t.zh and t.text[:1] in SURNAMES and prv and prv.text == "叫" and \
+                not (t.nums and t.nums[0][:1].isupper()):
+            j, run = k, ""
+            while j < len(toks) and toks[j].zh and len(run + toks[j].text) <= 3 and toks[j].text not in TITLES:
+                run += toks[j].text
+                j += 1
+            if 2 <= len(run) <= 3 and (j == len(toks) or not toks[j].zh):
+                m = _given_name(run, lex)
+                if m:
+                    out.append(m)
+                    k = j
+                    continue
         if t.zh and t.text in ("小", "老") and nxt and nxt.zh and nxt.text in SURNAMES and \
                 not (k + 2 < len(toks) and toks[k + 2].zh and toks[k + 2].text in TITLES):
             m = Tok(t.text + nxt.text, [("Xiao3" if t.text == "小" else "Lao3"),

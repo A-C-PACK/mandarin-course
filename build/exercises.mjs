@@ -67,11 +67,14 @@ export function transcript(lines, title = "Transcript: characters, pinyin and En
   }).join("")}</dl></div></details>`;
 }
 
+/** Playback speed: normal or slow. "Slow" plays each clip at its voice's rate from audio/tempo.json (F12). */
+export function speedButtons() {
+  return `<span class="speed" role="group" aria-label="Playback speed"><button type="button" data-rate="1" aria-pressed="true">1×</button><button type="button" data-rate="slow" aria-pressed="false" title="Slower: each voice slowed to about 3.5 syllables a second">Slow</button></span>`;
+}
 export function player(ids, level, { label = "Play all", zhOff = false, vocab = false } = {}) {
-  const slow = level === "hsk3" ? "0.85" : "0.75";
   return `<div class="player" data-player="${ids.join(",")}">
   <button class="btn btn-primary btn-sm" type="button" data-play-all aria-pressed="false">${icon("play")} ${label}</button>
-  <span class="speed" role="group" aria-label="Playback speed"><button type="button" data-rate="1" aria-pressed="true">1×</button><button type="button" data-rate="${slow}" aria-pressed="false">${slow}×</button></span>
+  ${speedButtons()}
   <span class="spacer"></span>
   ${vocab ? "" : `<button class="toggle" type="button" data-toggle-zh aria-pressed="${zhOff ? "false" : "true"}">${icon("text")} Characters</button>
   <button class="toggle" type="button" data-toggle-pyl aria-pressed="false"><span lang="zh-Latn-pinyin">Pīnyīn</span> line</button>`}

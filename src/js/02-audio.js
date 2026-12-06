@@ -15,7 +15,14 @@ var Audio_ = (function () {
     }
     return el;
   }
-  function rate() { return Store.load().settings.rate || 1; }
+  // Speed mode: 1 (normal) or "slow". Slow plays each clip at its voice's rate (audio/tempo.json "slow",
+  // written into each page as window.SLOW = {d: default, r: {clip id: rate}}); an old numeric setting < 1 means slow.
+  function mode() { var r = Store.load().settings.rate; return r === "slow" || (typeof r === "number" && r < 1) ? "slow" : 1; }
+  function rate(id) {
+    if (mode() !== "slow") return 1;
+    var S = window.SLOW || {};
+    return (S.r && S.r[id]) || S.d || 0.8;
+  }
   function has(id) { return id && !MISSING[id]; }
   function stopUI() {
     document.querySelectorAll(".play.playing").forEach(function (b) { b.classList.remove("playing"); });
@@ -31,7 +38,7 @@ var Audio_ = (function () {
     current = id;
     onStart = started || null;
     a.src = root + "audio/" + id + ".mp3";
-    a.playbackRate = rate();
+    a.playbackRate = rate(id);
     if ("preservesPitch" in a) a.preservesPitch = true;
     document.querySelectorAll('[data-audio="' + id + '"]').forEach(function (b) { b.classList.add("playing"); });
     var line = document.querySelector('[data-line="' + id + '"]');
@@ -58,9 +65,10 @@ var Audio_ = (function () {
   }
   function stop() { queue = []; if (el) el.pause(); stopUI(); current = null; }
   function setRate(r) {
+    r = r === "slow" ? "slow" : 1;
     var s = Store.load(); s.settings.rate = r; Store.save();
-    if (el) el.playbackRate = r;
-    document.querySelectorAll("[data-rate]").forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.rate === r)); });
+    if (el && current) el.playbackRate = rate(current);
+    document.querySelectorAll("[data-rate]").forEach(function (b) { b.setAttribute("aria-pressed", String(String(b.dataset.rate) === String(r))); });
   }
   function init(r) {
     root = r;
@@ -70,12 +78,10 @@ var Audio_ = (function () {
       var all = e.target.closest("[data-play-all]");
       if (all) { var pl = all.closest("[data-player]"); playAll(pl.dataset.player.split(",").filter(Boolean), pl); return; }
       var rt = e.target.closest("[data-rate]");
-      if (rt) setRate(+rt.dataset.rate);
+      if (rt) setRate(rt.dataset.rate);
     });
-    var r0 = rate();
-    document.querySelectorAll("[data-rate]").forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.rate === r0)); });
-    var offered = Array.prototype.map.call(document.querySelectorAll("[data-rate]"), function (b) { return +b.dataset.rate; });
-    if (offered.length && offered.indexOf(r0) < 0) setRate(r0 < 1 ? Math.min.apply(null, offered) : 1);
+    var m = String(mode());
+    document.querySelectorAll("[data-rate]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.rate === m)); });
   }
   return { init: init, play: play, playAll: playAll, stop: stop, has: has };
 })();

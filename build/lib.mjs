@@ -62,7 +62,8 @@ export function person(who) {
   if (who.includes("/")) {
     const [voice, name, av] = who.split("/");
     if (!/^VARIOUS_[FM]$/.test(voice)) throw new Error(`unknown voice ${voice} in ${who}`);
-    return { voice, name, nameLang: "en", av: av || "人", key: "OTHER" };
+    const nameLang = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(name) ? "zh-Latn-pinyin" : "en";   // "Wáng Fāng" is pinyin
+    return { voice, name, nameLang, av: av || "人", key: "OTHER" };
   }
   const p = PEOPLE[who];
   if (!p) throw new Error(`unknown speaker ${who}`);

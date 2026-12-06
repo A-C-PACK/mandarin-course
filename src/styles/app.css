@@ -761,6 +761,11 @@ details.transcript { margin-bottom: var(--s4); }
 .cc-parts { list-style: none; padding: 0; margin: 0 0 var(--s2); display: grid; gap: 4px; }
 .cc-parts li { display: grid; grid-template-columns: 2.2em 1fr; gap: var(--s2); align-items: baseline; margin: 0; font-size: var(--fs-sm); }
 .cc-part { font-size: 1.6rem; line-height: 1.2; color: var(--cinnabar); }
+.cc-facts { margin: 0 0 var(--s2); display: grid; gap: 2px; font-size: var(--fs-sm); }
+.cc-facts > div { display: grid; grid-template-columns: 6.6em minmax(0, 1fr); gap: var(--s2); }
+.cc-facts dt { color: var(--ink-3); font-weight: 600; }
+.cc-facts dd { margin: 0; color: var(--ink-2); }
+.cc-facts [lang="zh-Hans"] { font-size: 1.1em; }
 .cc-memory { display: flex; gap: var(--s2); font-size: var(--fs-sm); color: var(--ink-2); margin: 0 0 var(--s2); }
 .cc-memory svg { width: 18px; height: 18px; color: var(--gold-text); flex: none; margin-top: 2px; }
 .cc-meta { font-size: var(--fs-xs); color: var(--ink-3); margin: 0 0 var(--s2); }

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, duration, icon, writeFile, words, shuffle, isMissing, pySpan } from "./lib.mjs";
 import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, readings, wordEntry, tclass, isHan } from "./zh.mjs";
-import { checkChoice, exercise, resetExercises, exerciseData, resetShown, setShown, play, dialogue, player, transcript, tonePic, toneOptions, hwData } from "./exercises.mjs";
+import { checkChoice, exercise, resetExercises, exerciseData, resetShown, setShown, play, dialogue, player, transcript, tonePic, toneOptions, hwData, speedButtons } from "./exercises.mjs";
 
 export const STEPS = [
   ["listen", "听", "Listen"],
@@ -104,23 +104,71 @@ const HANDWRITING = (() => {
   return s;
 })();
 export const isHandwriting = (c) => HANDWRITING.has(c);
-const HANZI = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "hanzi.json"), "utf8")); } catch { return {}; } })();
+const HANZI = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "hanzi.json"), "utf8")).chars || {}; } catch { return {}; } })();
+// sound families (Sixty Radicals): family id → member characters, HSK characters first
+const FAMILY = (() => {
+  const f = {};
+  for (const [c, x] of Object.entries(HANZI)) if (x.family) (f[x.family.id] ||= []).push([c, x.level || 9]);
+  for (const k in f) f[k] = f[k].sort((a, b) => a[1] - b[1]).map((x) => x[0]);
+  return f;
+})();
+const MATCH = { same: "it sounds the same", tone: "same syllable, different tone", rhyme: "only the rhyme matches", initial: "only the first consonant matches", far: "the hint no longer works" };
+const ROLE = { meaning: "meaning", sound: "sound", "sound+meaning": "meaning and sound", form: "shape", iconic: "picture" };
+
+/** The facts a character card shows. Content wins over data/hanzi.json field by field:
+ *  parts [[comp, note]], radical "note" | false, sound "note" | false, family false, memory "note". */
+export function charFacts(c) {
+  const ch = c.ch, info = HANZI[ch] || {};
+  const comps = info.components || [];
+  const parts = c.parts || comps.map((k) => [k.c, `${k.gloss || ""}${k.role && ROLE[k.role] ? ` (${ROLE[k.role]}${k.py && k.role !== "meaning" ? ` <<${k.py}>>` : ""})` : ""}`]);
+  let radical = null;
+  if (c.radical !== false) {
+    if (typeof c.radical === "string") radical = c.radical;
+    else if (info.radical && info.radical !== ch) {
+      const rn = info.radicalName;
+      const g = (comps.find((k) => k.c === info.radical) || {}).gloss || (rn && rn.name) || "";
+      // a "…旁" name is for the left-side form; don't give it when the radical sits elsewhere (您: 心 below)
+      const dec = info.decomposition || "";
+      const nameFits = rn && rn.cn && (!rn.cn.endsWith("旁") || (dec[0] === "⿰" && [...dec][1] === info.radical));
+      radical = `[[=${info.radical}]] ${g}${nameFits ? `, called [[=${rn.cn}]] <<${rn.cnPy}>>` : ""}`;
+    }
+  }
+  let sound = null;
+  if (c.sound !== false) {
+    if (typeof c.sound === "string") sound = c.sound;
+    else if (info.phonetic && info.phonetic.part) {
+      const ph = info.phonetic;
+      sound = `[[=${ph.part}]] <<${ph.py}>> → <<${(info.readings || [""])[0]}>>: ${MATCH[ph.match] || "a partial hint"}`;
+    }
+  }
+  let family = null;
+  if (c.family !== false && info.family && FAMILY[info.family.id] && FAMILY[info.family.id].length > 1) {
+    family = { part: info.family.part, py: info.family.py, members: FAMILY[info.family.id].slice(0, 6) };
+  }
+  return { parts, radical, sound, family, memory: c.memory || info.memory || null, strokes: info.strokes || null, gloss: info.gloss };
+}
 
 function charCard(c, L, ctx) {
   const ch = c.ch;
   const hw = hwData(ch);
-  const info = HANZI[ch] || {};
+  const F = charFacts(c);
   const py = c.py || readings(ch)[0] || "";
-  const parts = c.parts || info.parts || [];
-  const strokes = hw ? hw.strokes.length : info.strokes || null;
+  const mean = c.mean || F.gloss || "";
+  const strokes = hw ? hw.strokes.length : F.strokes;
   const inWords = ctx.wordsWith(ch, L.id).slice(0, 6);
   const id = audio("SERENA", c.word ? c.word : `{${ch}|${py}}`, c.word ? "word" : "syllable");
+  const facts = [
+    F.radical ? ["Radical", F.radical] : null,
+    F.sound ? ["Sound part", F.sound] : null,
+    F.family ? ["Sound family", `${F.family.members.map((m) => `[[=${m}]]`).join(" ")} (all with [[=${F.family.part}]] <<${F.family.py}>>)`] : null,
+  ].filter(Boolean);
   return `<article class="charcard" id="cc-${esc(ch)}">
 <div class="cc-big"><span class="kai" lang="zh-Hans">${esc(ch)}</span>${hw ? `<div class="cc-anim" data-hw="${esc(ch)}" hidden></div>` : ""}</div>
 <div class="cc-body">
-  <p class="cc-head"><span class="py cc-py" lang="zh-Latn-pinyin"><span class="${tclass(py)}">${esc(py)}</span></span> ${play(id, "Listen: " + c.mean)} <span class="cc-mean">${md(c.mean)}</span></p>
-  ${parts.length ? `<ul class="cc-parts">${parts.map(([p, note]) => `<li><span class="kai cc-part" lang="zh-Hans">${esc(p)}</span><span>${md(note)}</span></li>`).join("")}</ul>` : ""}
-  ${c.memory ? `<p class="cc-memory">${icon("tip")}<span>${md(c.memory)}</span></p>` : ""}
+  <p class="cc-head"><span class="py cc-py" lang="zh-Latn-pinyin"><span class="${tclass(py)}">${esc(py)}</span></span> ${play(id, "Listen: " + plain(mean))} <span class="cc-mean">${md(mean)}</span></p>
+  ${F.parts.length ? `<ul class="cc-parts">${F.parts.map(([p, note]) => `<li><span class="kai cc-part" lang="zh-Hans">${esc(p)}</span><span>${md(note)}</span></li>`).join("")}</ul>` : ""}
+  ${facts.length ? `<dl class="cc-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join("")}</dl>` : ""}
+  ${F.memory ? `<p class="cc-memory">${icon("tip")}<span>${md(F.memory)}</span></p>` : ""}
   <p class="cc-meta">${strokes ? `${strokes} strokes` : ""}${inWords.length ? ` · In this course: ${inWords.map((w) => zhs(w)).join("、")}` : ""}</p>
   <div class="btn-row cc-actions">${hw ? `<button class="btn btn-secondary btn-sm" type="button" data-strokes="${esc(ch)}">${icon("brush")} Show strokes</button>` : ""}${HANDWRITING.has(ch) && (L.chars.write || []).includes(ch) ? `<a class="btn btn-ghost btn-sm" href="#write-${esc(ch)}">${icon("pen")} Write it</a>` : ""}</div>
 </div></article>`;
@@ -224,7 +272,7 @@ ${C.write && C.write.length ? exercise({ type: "write", title: "Write it: trace,
   resetShown();
   sec.read = `<p class="situation">${md(L.read.intro)}</p>
 <div class="reading"><div class="genre-label">${esc(L.read.label || L.read.genre)}</div>${readingDoc(L.read, ctx, L.read.voice !== false)}
-${readAudio ? `<div class="player" data-player="${readAudio}" style="margin-top:var(--s3)"><button class="btn btn-secondary btn-sm" type="button" data-play-all>${icon("play")} Listen to the text</button><span class="speed" role="group" aria-label="Playback speed"><button type="button" data-rate="1" aria-pressed="true">1×</button><button type="button" data-rate="${L.level === "hsk3" ? "0.85" : "0.75"}" aria-pressed="false">${L.level === "hsk3" ? "0.85" : "0.75"}×</button></span></div>` : ""}
+${readAudio ? `<div class="player" data-player="${readAudio}" style="margin-top:var(--s3)"><button class="btn btn-secondary btn-sm" type="button" data-play-all>${icon("play")} Listen to the text</button>${speedButtons()}</div>` : ""}
 <p class="small muted" style="margin-top:var(--s2)">Words with a dotted underline have a translation: tap or hover.</p></div>
 ${exercise({ type: "choice", title: "Answer the questions about the text.", items: L.read.questions }, ctx)}`;
 

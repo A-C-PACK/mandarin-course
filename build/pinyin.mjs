@@ -19,10 +19,10 @@ const TONES = { a: "āáǎà", e: "ēéěè", i: "īíǐì", o: "ōóǒò", u: "
 const MARK2 = {};
 for (const [b, row] of Object.entries(TONES)) [...row].forEach((ch, t) => { MARK2[ch] = [b, t + 1]; });
 
-const HAN = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
-const NUMERAL_DIGITS = "零〇一二三四五六七八九";
-const NUMERAL_CHARS = new Set("零〇一二三四五六七八九十百千万亿两");
-const DIGIT_VAL = { 零: 0, 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 〇: 0, 两: 2 };
+const HAN = /[\u3007\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
+const NUMERAL_DIGITS = "零〇一二三四五六七八九幺";   // 幺 yāo: "one" in phone and room numbers
+const NUMERAL_CHARS = new Set("零〇一二三四五六七八九幺十百千万亿两");
+const DIGIT_VAL = { 零: 0, 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 〇: 0, 两: 2, 幺: 1 };
 const PUNCT = { "，": ",", "。": ".", "？": "?", "！": "!", "、": ",", "：": ":", "；": ";", "（": "(",
   "）": ")", "“": "\"", "”": "\"", "‘": "'", "’": "'", "《": "\"", "》": "\"", "…": "...",
   "—": "-", "·": "-", "～": "~", "「": "\"", "」": "\"" };
@@ -258,7 +258,7 @@ function tok(text, nums = null, src = "lexicon", pos = [], zh = true) {
 }
 
 const NUM_READ = { 零: "ling2", 〇: "ling2", 一: "yi1", 二: "er4", 三: "san1", 四: "si4", 五: "wu3", 六: "liu4", 七: "qi1",
-  八: "ba1", 九: "jiu3", 十: "shi2", 百: "bai3", 千: "qian1", 万: "wan4", 亿: "yi4", 两: "liang3" };
+  八: "ba1", 九: "jiu3", 幺: "yao1", 十: "shi2", 百: "bai3", 千: "qian1", 万: "wan4", 亿: "yi4", 两: "liang3" };
 const numberNums = (s) => [...s].map((c) => NUM_READ[c]);
 
 function numberGroups(s) {
@@ -390,11 +390,38 @@ export function annotate(text, lex = lexicon()) {
   return toks.map(render);
 }
 
+/** 叫王芳 → Wáng Fāng: surname + given name (1–2 characters), each capitalized (GB/T 16159). */
+function givenName(run, lex) {
+  const cs = [...run];
+  const nums = [markToNum(SURNAMES[cs[0]])];
+  for (const c of cs.slice(1)) {
+    const rd = lex.chars[c];
+    if (!rd) return null;
+    nums.push(markToNum(rd[0]));
+  }
+  nums[1] = nums[1][0].toUpperCase() + nums[1].slice(1);
+  const m = tok(run, nums, "rule", ["name"]);
+  m.starts = [0, 1]; m.hyph = [false, false];
+  return m;
+}
+
 function merge(toks, lex) {
   const out = [];
   let k = 0;
   while (k < toks.length) {
     const t = toks[k], nxt = k + 1 < toks.length ? toks[k + 1] : null;
+    const prv = out.length && out[out.length - 1].zh ? out[out.length - 1] : null;
+    // digit strings (phone and room numbers) are read digit by digit: yāo sān bā; years stay joined
+    if (t.zh && t.src === "number" && [...t.text].length >= 3 && [...t.text].every((c) => NUMERAL_DIGITS.includes(c)) &&
+      !(nxt && nxt.zh && nxt.text.startsWith("年"))) {
+      t.starts = [...t.text].map((_, i) => i); t.hyph = [...t.text].map(() => false);
+    }
+    // 姓 + surname: 我姓李 → xìng Lǐ
+    if (t.zh && SURNAMES[t.text] && prv && prv.text.endsWith("姓")) {
+      out.push(tok(t.text, [markToNum(SURNAMES[t.text])], "rule", ["name"]));
+      k += 1;
+      continue;
+    }
     if (t.zh && t.text === "第" && nxt && nxt.zh && (nxt.src === "number" || ([...nxt.text].length === 1 && NUMERAL_CHARS.has(nxt.text)))) {
       const nn = nxt.nums || numberNums(nxt.text);
       const m = tok("第" + nxt.text, ["di4", ...nn], "number", ["num"]);
@@ -409,6 +436,16 @@ function merge(toks, lex) {
       out.push(tok(t.text, [markToNum(SURNAMES[t.text])], "rule", ["name"]));
       k += 1;
       continue;
+    }
+    // 叫 + surname + given name (not a known name, no title): 我叫王芳 → Wáng Fāng
+    if (t.zh && SURNAMES[[...t.text][0]] && prv && prv.text === "叫" && !(t.nums && /^[A-Z]/.test(t.nums[0]))) {
+      let j = k, run = "";
+      while (j < toks.length && toks[j].zh && [...(run + toks[j].text)].length <= 3 && !TITLES.has(toks[j].text)) { run += toks[j].text; j++; }
+      const n = [...run].length;
+      if (n >= 2 && n <= 3 && (j === toks.length || !toks[j].zh)) {
+        const m = givenName(run, lex);
+        if (m) { out.push(m); k = j; continue; }
+      }
     }
     if (t.zh && (t.text === "小" || t.text === "老") && nxt && nxt.zh && SURNAMES[nxt.text] &&
       !(k + 2 < toks.length && toks[k + 2].zh && TITLES.has(toks[k + 2].text))) {

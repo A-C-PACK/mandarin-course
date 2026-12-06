@@ -123,6 +123,22 @@ export function crumbs(depth, items) {
     i === items.length - 1 ? `<li><span aria-current="page">${label}</span></li>` : `<li><a href="${r}${href}">${label}</a></li>`).join("")}</ol></nav>`;
 }
 const PY_DEFAULT = { hsk1: "all", hsk2: "new", hsk3: "new" };
+// Slow playback per voice (F12): audio/tempo.json "slow" gives each voice's rate; a page carries the
+// rates of its own clips that differ from the default, as window.SLOW = {d, r: {id: rate}}.
+const TEMPO = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "audio", "tempo.json"), "utf8")).slow || {}; } catch { return {}; } })();
+const SLOW_DEFAULT = TEMPO.default || 0.8;
+function slowScript(body) {
+  const r = {};
+  for (const m of body.matchAll(/data-(?:audio|player|line|card)="([^"]+)"/g)) {
+    for (const id of m[1].split(",")) {
+      const e = audioManifest.get(id);
+      if (!e) continue;
+      const v = TEMPO[e.who];
+      if (v && v !== SLOW_DEFAULT) r[id] = v;
+    }
+  }
+  return `<script>window.SLOW=${JSON.stringify({ d: SLOW_DEFAULT, r })}</script>`;
+}
 function layout({ title, depth = 0, page, current, body, desc = "", data = {}, level = "", hw = false, extraScripts = [] }) {
   const r = rel(depth);
   const dataAttrs = Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join("");
@@ -148,6 +164,7 @@ ${body}
 </main>
 ${footer(depth)}
 <div class="toast" role="status" aria-live="polite" hidden></div>
+${slowScript(body)}
 ${hw ? `<script src="${r}assets/hanzi-writer.min.js" defer></script>\n` : ""}${extraScripts.map((s) => `<script src="${r}${s}?v=${VERSION}" defer></script>\n`).join("")}<script src="${r}assets/app.js?v=${VERSION}" defer></script>
 </body>
 </html>
