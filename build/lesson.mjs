@@ -113,32 +113,40 @@ const FAMILY = (() => {
   return f;
 })();
 const MATCH = { same: "it sounds the same", tone: "same syllable, different tone", rhyme: "only the rhyme matches", initial: "only the first consonant matches", far: "the hint no longer works" };
-const ROLE = { meaning: "meaning", sound: "sound", "sound+meaning": "meaning and sound", form: "shape", iconic: "picture" };
 
 /** The facts a character card shows. Content wins over data/hanzi.json field by field:
  *  parts [[comp, note]], radical "note" | false, sound "note" | false, family false, memory "note". */
 export function charFacts(c) {
   const ch = c.ch, info = HANZI[ch] || {};
-  const comps = info.components || [];
-  const parts = c.parts || comps.map((k) => [k.c, `${k.gloss || ""}${k.role && ROLE[k.role] ? ` (${ROLE[k.role]}${k.py && k.role !== "meaning" ? ` <<${k.py}>>` : ""})` : ""}`]);
+  // The data's components and sound parts sometimes come from the traditional form (習 彗, 電 雨, 會 合);
+  // show only parts that are visible in the simplified character's decomposition.
+  const dec = info.decomposition || "";
+  const visible = (x) => !dec || dec.includes(x);
+  const toned = (x) => { const r = (HANZI[x] && HANZI[x].readings) || []; return r.find((y) => /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(y)) || r[0] || ""; };
+  const comps = (info.components || []).filter((k) => visible(k.c));
+  // the radical and sound rows below say which part does what, so a part's line is just its meaning (+ sound)
+  const parts = c.parts || comps.map((k) => [k.c, `${k.gloss || ""}${k.role && k.role.includes("sound") && (toned(k.c) || k.py) ? ` <<${toned(k.c) || k.py}>>` : ""}`]);
   let radical = null;
   if (c.radical !== false) {
     if (typeof c.radical === "string") radical = c.radical;
-    else if (info.radical && info.radical !== ch) {
+    else if (info.radical && info.radical !== ch && visible(info.radical)) {
       const rn = info.radicalName;
       const g = (comps.find((k) => k.c === info.radical) || {}).gloss || (rn && rn.name) || "";
       // a "…旁" name is for the left-side form; don't give it when the radical sits elsewhere (您: 心 below)
-      const dec = info.decomposition || "";
       const nameFits = rn && rn.cn && (!rn.cn.endsWith("旁") || (dec[0] === "⿰" && [...dec][1] === info.radical));
-      radical = `[[=${info.radical}]] ${g}${nameFits ? `, called [[=${rn.cn}]] <<${rn.cnPy}>>` : ""}`;
+      // a radical with no meaning to give (丿, 亅, 匸 …) is a dictionary-lookup fact, not a learning aid: skip it
+      if (g || nameFits) radical = `[[=${info.radical}]] ${g}${nameFits ? `, called [[=${rn.cn}]] <<${rn.cnPy}>>` : ""}`;
     }
   }
   let sound = null;
   if (c.sound !== false) {
     if (typeof c.sound === "string") sound = c.sound;
-    else if (info.phonetic && info.phonetic.part) {
+    else if (info.phonetic && info.phonetic.part && visible(info.phonetic.part)) {
       const ph = info.phonetic;
-      sound = `[[=${ph.part}]] <<${ph.py}>> → <<${(info.readings || [""])[0]}>>: ${MATCH[ph.match] || "a partial hint"}`;
+      const from = toned(ph.part) || ph.py, to = c.py || toned(ch);
+      const bare = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      const m = from === to ? "same" : bare(from) === bare(to) ? "tone" : ph.match;
+      sound = `[[=${ph.part}]] <<${from}>> → <<${to}>>: ${MATCH[m] || "a partial hint"}`;
     }
   }
   let family = null;

@@ -732,8 +732,8 @@ def to_line(text, lex=None):
                     out += " "
                 out += run
                 glue = False
-    out = re.sub(r"\s+", " ", out).strip()
-    out = re.sub(r"(^[(\"]?|[.?!:]\s+[(\"]?)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
+    out = re.sub(r"\s+", " ", out).strip().replace("......", "...")
+    out = re.sub(r"(^[(\"]?|(?<!\.\.)[.?!:]\s+[(\"]?)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
                  lambda m: m.group(1) + m.group(2).upper(), out)
     return out
 

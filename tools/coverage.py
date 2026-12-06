@@ -109,6 +109,8 @@ def strip_markup(s):
     glossed = GLOSSED.findall(s)
     glossed += [m.group(1) for m in re.finditer(r"\{([^{}|]+)\|([A-ZĀÁǍÀĒÉĚÈŌÓǑÒ][^{}]*)\}", s)]
     s = GLOSSED.sub(" ", s)
+    # a name fixed with capitalized pinyin is cut out whole, so segmentation can't split it (王芳 → 王 + 芳)
+    s = re.sub(r"\{([^{}|]+)\|([A-ZĀÁǍÀĒÉĚÈŌÓǑÒ][^{}]*)\}", " ", s)
     s = OVERRIDE.sub(r"\1", s)
     s = re.sub(r"\(\(.*?\)\)|<<.*?>>", " ", s)
     s = s.replace("**", "").replace("^^", "")

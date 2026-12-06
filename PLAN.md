@@ -56,10 +56,19 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
   traditional characters, pinyin/character mismatch, 一/不 tone marks, US English word
   list), `qa/lang_check.mjs`.
 - [ ] F11 **Status dashboard + phone snapshot** (`tools/status.py --snapshot`).
+- [x] F12 **Engine leftovers** (from the F1–F10 report): slow speed reads per-voice
+  `audio/tempo.json`; character cards read components, radical names (Sixty Radicals)
+  and families from `data/hanzi.json` instead of lesson content; surname after 姓
+  capitalized by `build/pinyin.mjs` + `tools/pinyin.py` (我姓李 → *xìng Lǐ*). Done 2026-12-06: per-voice
+  *Slow* button (window.SLOW per page), cards from `data/hanzi.json` filtered to parts
+  visible in the simplified form, 姓/叫 + name capitalized, digit strings with 幺 read digit
+  by digit; content ids follow VOICES.md (D30), D35–D37.
 
 ## Model unit
-- [ ] U1 **Unit 1 · 你好！** (1.1–1.3 + Unit 1 test) built to full rubric quality, all
-  audio and images. Becomes the model for the rest.
+- [~] U1 **Unit 1 · 你好！** (1.1–1.3 + Unit 1 test) built to full rubric quality, all
+  audio and images. Becomes the model for the rest. **Content done 2026-12-06** (not draft;
+  coverage --strict 0 forward uses; independent review fixed, D38–D44); waiting on images
+  (F9: l1-1, l1-2, l1-3, u01) and on the audio clips that failed QA (see PROGRESS log).
 - [ ] AUDIT 01
 
 ## Remaining units (in order; audit after each unit)

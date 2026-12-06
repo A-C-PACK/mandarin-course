@@ -177,7 +177,7 @@ pronunciation · functions · culture · skills · assessment · reuse.
   第 G1-68.
 - **Vocabulary:** greetings, names and titles, countries and nationalities, jobs, numbers,
   phone and WeChat.
-- **Characters:** ~45.
+- **Characters:** 82 (37 + 19 + 26; the exact lists are in `data/plan/assignment.json` and the lessons' `teaches.chars`).
 - **Pronunciation:** 是/四/十 contrasts; question intonation with 吗.
 - **Functions:** greet, introduce oneself, ask names politely (您贵姓？), ask for and give
   personal information.

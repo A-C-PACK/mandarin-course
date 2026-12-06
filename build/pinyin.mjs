@@ -554,6 +554,6 @@ export function toLine(text, lex = lexicon()) {
       }
     }
   }
-  out = out.replace(/\s+/g, " ").trim();
-  return out.replace(/(^[("]?|[.?!:]\s+[("]?)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, b) => a + b.toUpperCase());
+  out = out.replace(/\s+/g, " ").trim().replace(/\.{6}/g, "...");
+  return out.replace(/(^[("]?|(?<!\.\.)[.?!:]\s+[("]?)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, b) => a + b.toUpperCase());
 }

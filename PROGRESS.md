@@ -50,6 +50,23 @@
   `audio/qa.json`): 13 sample clips (10 cast lines, a Serena line, word and syllable) pass;
   272 Serena clips of the current manifest imported from the Tone Trainer / Sixty Radicals
   after this course's checks; 73 left to record (most need Unit 1's final content).
+- **2026-12-06** F12 + Unit 1 content. **F12:** per-voice *Slow* playback from
+  `audio/tempo.json`; character cards built from `data/hanzi.json` (components, radical with
+  its Sixty Radicals name, sound part with how well it hints, sound family, memory note),
+  content overriding field by field; pinyin generator (`tools/pinyin.py` + `build/pinyin.mjs`,
+  172/172 shared cases): 姓 + surname and 叫 + name capitalized, digit strings with 幺 read
+  digit by digit, 〇 as Han, "……" → "...", 哪里 *nǎli*. **Unit 1:** lessons 1.1–1.3 and the
+  Unit 1 test rewritten as final content (`draft` removed), all nine steps; `docs/TIMELINE.md`
+  started. Coverage: 79 HSK words, 80 HSK characters (82 taught incl. 维 幺), 19 grammar
+  points; `coverage.py --strict` 0 forward uses in Chinese text; lint 0, langcheck 0.
+  Independent reviewer (a subagent that hadn't seen the build) listed ~40 points: fixed
+  Chén Jìng's two phone numbers, Leah's WeChat ID (IDs start with a letter), the apartment
+  number (幺零八), the 不是/叫 mismatch (now 我叫他周明，好吗？ / 不不不), 您贵姓 asked of
+  the young learner (now a receptionist), missing cards (欢 迎 贵 维 扫 幺), 哪里 reading,
+  我的问题很多 → 我有很多问题, the doubled 你们好, Gāo Fēng's English, card facts taken from
+  traditional forms (now filtered), 很/少/医/是/题/今/码 notes, 们/它们, US English
+  (elevator, around), long task instructions, the form-filling output (1.3 writing is now a
+  field-by-field form), question intonation with 吗 (1.1 grammar box).
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -174,6 +191,36 @@
   3.5 syllables/s, clamped 0.75–0.85 (Austin chose 80 % in the Spanish course).
 - **D34 Polyphones read alone use a same-sound stand-in** keyed `字|pinyin` (还|hái → 孩;
   Serena said huán on 3 of 4 seeds), extending Sixty Radicals' SPOKEN_AS.
+- **D35 Content speakers use the engine's voice ids** (D30: LEAH, CHEN, ZHANG, LIU, ZHOU, MA,
+  HUANG, NARRATOR, SERENA; minor roles `VARIOUS_F/Name/avatar`, `VARIOUS_M/…`), so a line's
+  `who` is the voice that records it; a minor name written in pinyin gets `lang` pinyin.
+- **D36 One *Slow* button**: each clip plays at its voice's `slow` rate (tempo.json), written
+  into each page for its own clips (`window.SLOW`); the setting is stored as `"slow"`.
+- **D37 Character-card facts: data first, content overrides per field** (`parts`, `radical`,
+  `sound`, `family`, `memory`). Data parts and sound parts are shown only when visible in
+  the simplified form's decomposition (hanzi.json mixes in traditional components: 習 彗,
+  電 雨, 會 合); radicals with nothing to teach (丿 亅 匸) are skipped; a "…旁" name only for
+  a radical on the left; the sound match is recomputed from the readings.
+- **D38 Numbers read aloud**: phone and apartment numbers are written in characters with 幺
+  for 1 and shown syllable by syllable (*yāo sān bā*), grouped 3-4-4 with commas; years
+  stay joined; forms and cards use Arabic numerals, as real ones do.
+- **D39 Unit 1 pulls forward or adds** 欢迎 (15-3), 啊 (7-3, to 1.2), 扫 (12-1, to 1.3) and
+  the chunks 贵姓, 哪国人, 一点, 多大, 幺, 二维码, with cards for 欢 迎 贵 维 扫 幺: a first
+  day needs 欢迎, SYLLABUS asks for 您贵姓, and phone numbers and the WeChat QR code (the
+  1.3 culture point) need 幺, 二维码, 扫. Unit 1 teaches 82 characters (SYLLABUS updated).
+- **D40 Lexicon additions**: 哪里 *nǎli* (现代汉语词典), 一点, 哪国人 (*nǎ guó rén*, not 哪 +
+  国人). `coverage.py` now cuts a capitalized name override out whole before segmenting.
+- **D41 Option shuffle uses mulberry32**: the LCG put the key in position B about half the
+  time; items whose options keep their order (numbers, fixed) are placed by hand.
+- **D42 Leah's WeChat ID is leah_pdx, found by her cell number** (她说“也是这个号码”): real
+  WeChat IDs must start with a letter, and "search my number" is what people actually say.
+- **D43 One reading genre per lesson**: 1.1 WeChat chat, 1.2 WeChat profile, 1.3 sign-up
+  form; the staff card is the Unit 1 test reading.
+- **D44 Reviewer points not taken** (independent review, 2026-12-06): introductions with
+  她是… (not 这是…) stay, because 这 is taught in 1.3 and pointing with 她是 is natural;
+  李雅，好名字！ and 你叫我孙老师 stay (natural from an older speaker); the measure word the
+  lexicon shows beside a noun in word lists (位, 家, 部) is reference, not forward use;
+  test section labels (听力 …) are course labels shown with English (D19).
 
 ## For Austin to review
 - **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;

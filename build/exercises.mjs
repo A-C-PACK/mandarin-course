@@ -140,7 +140,9 @@ function mixOptions(it) {
   if (it.fixed || o.length < 3 || o.some((x) => ORDERED.test(plain(x).trim())) || o.every((x) => /^[\d\s:.,¥%–-]+$/.test(plain(x)))) return it;
   let s = [...String(it.q || "") + String(it.text || "") + String(it.zh || "") + o.join("|")].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 11);
   const idx = o.map((_, k) => k);
-  for (let i = idx.length - 1; i > 0; i--) { s = (s * 1103515245 + 12345) >>> 0; const j = (s >>> 8) % (i + 1); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+  // mulberry32 steps: the plain LCG put the key in position B about half the time with three options
+  const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
   return { ...it, options: idx.map((k) => o[k]), answer: idx.indexOf(it.answer), whyWrong: it.whyWrong ? idx.map((k) => it.whyWrong[k]) : it.whyWrong };
 }
 const fb = () => `<div class="fb" aria-live="polite"></div>`;

@@ -140,7 +140,7 @@
 1:那个|nàge|pron|| that (one)
 1:哪个|nǎge|pron|| which (one)
 1:那里|nàlǐ|pron|| there
-1:哪里|nǎlǐ|pron|| where
+1:哪里|nǎli|pron|| where
 1:男|nán|adj|| male
 1:男朋友|nánpéngyou|n|个| boyfriend
 1:那儿|nàr|pron|| there

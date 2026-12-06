@@ -230,10 +230,17 @@ var Exercises = (function () {
           onLoadCharDataError: function () { status.textContent = "Stroke data isn't available: copy it on paper instead."; } }, opts));
         return writer;
       }
-      make({ showOutline: true, showCharacter: false });
+      // stroke data is fetched only when the card comes near the screen (keeps page load light)
+      var started = false;
+      function start() { if (!started) { started = true; make({ showOutline: true, showCharacter: false }); } }
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: "300px" });
+        io.observe(card);
+      } else start();
       card.addEventListener("click", function (e) {
         var b = e.target.closest("[data-wmode]");
         if (!b) return;
+        started = true;
         var m = b.dataset.wmode;
         if (m === "anim") {
           if (reduceMotion()) { strokeFrames(pad, ch, ROOT); status.textContent = "The strokes in order, one frame each."; return; }
