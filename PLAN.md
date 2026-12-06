@@ -1,0 +1,73 @@
+# PLAN: ordered build backlog
+
+Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go in the
+**Fixes** section at the top and are done before the next backlog item.
+
+## Fixes (from audits)
+(none yet)
+
+## Foundation
+- [x] F0 Curriculum design: SYLLABUS.md, DESIGN.md, PLAN.md, PROGRESS.md; HSK 2026 lists
+  in `data/raw/` with sources and licences.
+- [ ] F1 **Tooling**: port the Spanish build (`build/*.mjs`, `tools/serve.mjs`,
+  package.json, Playwright + axe in node_modules); Python tools run on the Spanish
+  course's venv read-only (Decision D9); README with one-command build.
+- [ ] F2 **Language data**: `data/lexicon.json` (HSK 2026 words: pinyin, gloss, POS,
+  measure word; CC-CEDICT for non-HSK words), `data/hanzi.json` (Make Me a Hanzi:
+  decomposition, radical, strokes; Sixty Radicals names; sound families), pinyin generator
+  with the SYLLABUS display policy (一/不 sandhi, word spacing) and `{字|pīn}` overrides;
+  `tools/coverage.py` (HSK words / characters / grammar per lesson; forward-use check;
+  can-do ↔ lesson ↔ test map).
+- [ ] F3 **Content format**: lesson/test schema for Chinese (`content/lessons/<u>-<n>.js`):
+  every Chinese string is markup that the build turns into ruby + `lang`; English and
+  pinyin spans explicit; per-lesson `teaches: {words, chars, grammar, patterns}`; whyWrong
+  required on every choice item; seeded option shuffle; key-length balance check.
+  `docs/CONTENT_GUIDE.md`.
+- [ ] F4 **Site shell and design system**: tokens and components from DESIGN.md; subset
+  CJK fonts (Noto Sans SC, Noto Serif SC, LXGW WenKai); top bar with pinyin setting;
+  course map, How it works, My progress (export/import), credits, 404; `qa/contrast.mjs`
+  with measured values written back into DESIGN.md.
+- [ ] F5 **New exercise types**: tone ID, pinyin ↔ character, write it (Hanzi Writer,
+  vendored, offline), say (`zh-CN` speech recognition, mic fills the box, graceful
+  fallback); character card; tone focus box with pitch contours.
+- [ ] F6 **Review and patterns**: 复习 (Leitner; words, characters, patterns, missed
+  items) and 句型 page (24 patterns, shown only for published lessons).
+- [ ] F7 **Audio pipeline**: manifest → Qwen3-TTS → Whisper (zh) transcript check against
+  the characters and pypinyin readings → tone check on single words (Serena approach from
+  the Chinese sites) → pitch drift → mastering −16 LUFS / TP ≤ −1.5 dBTP → MP3; build
+  refuses clips without a passing QA record; slow playback.
+- [ ] F8 **Voices**: audition ≥ 3 candidates per role (Leah, Chén Jìng, Zhāng āyí, Liú
+  Hào, Zhōu Míng, Mǎ shīfu, Dr. Huáng, narrator, minor F, minor M; Serena for single
+  syllables/words); VOICES.md; audition listening page for Austin.
+- [ ] F9 **Images**: style tests with the DESIGN §7 stem, fake-character check procedure,
+  home hero; `art/scenes.json`.
+- [ ] F10 **QA**: port `qa/crawl.mjs` (3 browsers × 2 sizes, links, console, overflow per
+  step, axe, throttled 3G, walk-through), `qa/zh_lint.mjs` (full-width punctuation,
+  traditional characters, pinyin/character mismatch, 一/不 tone marks, US English word
+  list), `qa/lang_check.mjs`.
+- [ ] F11 **Status dashboard + phone snapshot** (`tools/status.py --snapshot`).
+
+## Model unit
+- [ ] U1 **Unit 1 · 你好！** (1.1–1.3 + Unit 1 test) built to full rubric quality, all
+  audio and images. Becomes the model for the rest.
+- [ ] AUDIT 01
+
+## Remaining units (in order; audit after each unit)
+- [ ] U0 Unit 0 · 声音 (0.1, 0.2)
+- [ ] U2 Unit 2 · 我的家 + test
+- [ ] U3 Unit 3 · 吃饭了吗？ + test
+- [ ] U4 Unit 4 · 我的一天 + test
+- [ ] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam
+- [ ] U6 Unit 6 · 怎么走？ + test
+- [ ] U7 Unit 7 · 买东西 + test
+- [ ] U8 Unit 8 · 一起去吧 + test
+- [ ] U9 Unit 9 · 怎么了？ + test
+- [ ] U10 Unit 10 · 复习二 (10.1) + HSK 2 mock exam
+- [ ] U11 Unit 11 · 工作和学习 + test
+- [ ] U12 Unit 12 · 麻烦了 + test
+- [ ] U13 Unit 13 · 去旅行 + test
+- [ ] U14 Unit 14 · 我的看法 + test
+- [ ] U15 Unit 15 · 故事和将来 + test
+- [ ] U16 Unit 16 · 复习三 (16.1) + HSK 3 mock exam
+- [ ] FINAL coverage report (100 % HSK 2026 levels 1–3 or documented gaps), summary at the
+  top of PROGRESS.md
