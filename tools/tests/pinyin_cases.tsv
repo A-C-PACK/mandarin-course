@@ -1,0 +1,161 @@
+# input <TAB> expected line (or ERROR:<chars> for an AmbiguousReading listing those characters)
+# 一 sandhi
+一个人	Yí ge rén
+一天	Yì tiān
+一年	Yì nián
+一本书	Yì běn shū
+一起去	Yìqǐ qù
+一下	Yíxià
+等一下	Děng yíxià
+看一看	Kàn yi kàn
+试一试	Shì yi shì
+第一	Dì-yī
+第一次	Dì-yī cì
+一月一号	Yīyuè yī hào
+十一	Shíyī
+星期一	Xīngqīyī
+一百	Yìbǎi
+一千	Yìqiān
+一万	Yíwàn
+一百一十	Yìbǎi yīshí
+一九九八年	Yījiǔjiǔbā nián
+我们一起吃饭吧。	Wǒmen yìqǐ chīfàn ba.
+一样	Yíyàng
+一定	Yídìng
+一共	Yígòng
+一边	Yìbiān
+有一点儿累	Yǒu yìdiǎnr lèi
+统一	Tǒngyī
+一	Yī
+一、二、三	Yī, èr, sān
+万一	Wànyī
+# 不 sandhi
+不是	Bú shì
+不对	Bú duì
+不去	Bú qù
+不好	Bù hǎo
+不来	Bù lái
+不吃	Bù chī
+是不是	Shì bu shì
+好不好	Hǎo bu hǎo
+喜不喜欢	Xǐ bu xǐhuan
+不客气	Bú kèqi
+对不起	Duìbuqǐ
+差不多	Chàbuduō
+不要	Búyào
+不用	Búyòng
+不错	Búcuò
+不过	Búguò
+我不会说中文。	Wǒ bú huì shuō Zhōngwén.
+来不及	Láibují
+不	Bù
+# third tone (not marked) and neutral tone
+你好	Nǐ hǎo
+我很好。	Wǒ hěn hǎo.
+可以	Kěyǐ
+洗手间	Xǐshǒujiān
+妈妈	Māma
+朋友	Péngyou
+东西	Dōngxi
+桌子	Zhuōzi
+我们	Wǒmen
+什么	Shénme
+看看	Kànkan
+谢谢	Xièxie
+这个	Zhège
+三个人	Sān ge rén
+两个	Liǎng ge
+他是个好人。	Tā shì ge hǎorén.
+桌子上有一本书。	Zhuōzi shang yǒu yì běn shū.
+# polyphones
+我得走了。	Wǒ děi zǒu le.
+他跑得很快。	Tā pǎo de hěn kuài.
+我觉得很好。	Wǒ juéde hěn hǎo.
+我要睡觉了。	Wǒ yào shuìjiào le.
+他还在睡觉。	Tā hái zài shuìjiào.
+我还你钱。	Wǒ huán nǐ qián.
+银行	Yínháng
+不行	Bùxíng
+行	Xíng
+{行|háng}	Háng
+一行字	Yì háng zì
+长城很长。	Chángchéng hěn cháng.
+他长得很高。	Tā zhǎng de hěn gāo.
+校长	Xiàozhǎng
+我们都是学生。	Wǒmen dōu shì xuésheng.
+慢慢地走	Mànmàn de zǒu
+他坐在地上。	Tā zuò zài dìshang.
+我的书	Wǒ de shū
+门开着。	Mén kāi zhe.
+别着急。	Bié zháojí.
+我的爱好	Wǒ de àihào
+很重	Hěn zhòng
+重要	Zhòngyào
+重新	Chóngxīn
+很便宜	Hěn piányi
+很方便	Hěn fāngbiàn
+音乐	Yīnyuè
+生日快乐！	Shēngrì kuàilè!
+这只猫	Zhè zhī māo
+两只狗	Liǎng zhī gǒu
+我只喝水。	Wǒ zhǐ hē shuǐ.
+为什么？	Wèi shénme?
+我认为不对。	Wǒ rènwéi bú duì.
+多少钱？	Duōshao qián?
+头发	Tóufa
+一种	Yì zhǒng
+这种水果	Zhè zhǒng shuǐguǒ
+教室	Jiàoshì
+她教中文。	Tā jiāo Zhōngwén.
+数学	Shùxué
+当然	Dāngrán
+应该	Yīnggāi
+你有空吗？	Nǐ yǒu kòng ma?
+空调	Kōngtiáo
+很差	Hěn chà
+相信	Xiāngxìn
+照相	Zhàoxiàng
+他去过北京。	Tā qù guo Běijīng.
+我们过马路吧。	Wǒmen guò mǎlù ba.
+得	ERROR:得
+长	ERROR:长
+地	ERROR:地
+相	ERROR:相
+{长|zhǎng}	Zhǎng
+# names and places
+张阿姨	Zhāng āyí
+李雅	Lǐ Yǎ
+陈静是我的同事。	Chén Jìng shì wǒ de tóngshì.
+马师傅	Mǎ shīfu
+黄医生	Huáng yīshēng
+小陈	Xiǎo Chén
+老王	Lǎo Wáng
+我是美国人。	Wǒ shì Měiguó rén.
+我住在成都。	Wǒ zhù zài Chéngdū.
+峨眉山	Éméi Shān
+西安	Xī'ān
+女儿	Nǚ'ér
+{王小明|Wáng Xiǎomíng}	Wáng Xiǎomíng
+{中国|Zhōngguó}	Zhōngguó
+# numbers
+二十七岁	Èrshíqī suì
+一百零八	Yìbǎi líng bā
+一千零八十块	Yìqiān líng bāshí kuài
+两三个	Liǎng-sān ge
+三十五	Sānshíwǔ
+十二月	Shí'èryuè
+三点半	Sān diǎn bàn
+# 儿化
+一点儿	Yìdiǎnr
+哪儿	Nǎr
+这儿	Zhèr
+好玩儿	Hǎowánr
+一会儿	Yíhuìr
+花儿	Huār
+小孩儿	Xiǎoháir
+面条儿	Miàntiáor
+聊天儿	Liáotiānr
+# punctuation and capitals
+你好！我叫李雅。	Nǐ hǎo! Wǒ jiào Lǐ Yǎ.
+你呢？	Nǐ ne?
+他说：“你好。”	Tā shuō: "Nǐ hǎo."

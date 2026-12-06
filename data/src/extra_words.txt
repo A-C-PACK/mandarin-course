@@ -1,0 +1,60 @@
+# Course words CC-CEDICT lacks or reads in a way the course doesn't want (curated).
+# word | pinyin | pos | mw | gloss.  一 keeps yī in months, dates, floors and ordinals.
+一月|yīyuè|time|| January
+二月|èryuè|time|| February
+三月|sānyuè|time|| March
+四月|sìyuè|time|| April
+五月|wǔyuè|time|| May
+六月|liùyuè|time|| June
+七月|qīyuè|time|| July
+八月|bāyuè|time|| August
+九月|jiǔyuè|time|| September
+十月|shíyuè|time|| October
+十一月|shíyīyuè|time|| November
+十二月|shí'èryuè|time|| December
+星期一|xīngqīyī|time|| Monday
+星期二|xīngqī'èr|time|| Tuesday
+星期三|xīngqīsān|time|| Wednesday
+星期四|xīngqīsì|time|| Thursday
+星期五|xīngqīwǔ|time|| Friday
+星期六|xīngqīliù|time|| Saturday
+周一|zhōuyī|time|| Monday
+周二|zhōu'èr|time|| Tuesday
+周三|zhōusān|time|| Wednesday
+周四|zhōusì|time|| Thursday
+周五|zhōuwǔ|time|| Friday
+周六|zhōuliù|time|| Saturday
+周日|zhōurì|time|| Sunday
+一号|yī hào|time|| the first (of the month); number one
+一楼|yī lóu|place|| first floor
+一等座|yīděngzuò|n|个| first-class seat (on a train)
+二等座|èrděngzuò|n|个| second-class seat (on a train)
+一年级|yī niánjí|n|| first grade, first year
+牛肉面|niúròumiàn|n|碗| beef noodles
+牛肉|niúròu|n|斤| beef
+汉堡|hànbǎo|n|个| hamburger
+火锅|huǒguō|n|个| hotpot
+鸳鸯锅|yuānyangguō|n|个| split hotpot (spicy and mild)
+麻辣|málà|adj|| numbing and spicy
+辣|là|adj|| spicy, hot
+清真|qīngzhēn|adj|| halal (Muslim)
+小卖部|xiǎomàibù|n|个| small shop, corner store
+广场舞|guǎngchǎngwǔ|n|| square dancing
+外婆|wàipó|n|个| grandma (mother's mother)
+外公|wàigōng|n|个| grandpa (mother's father)
+月饼|yuèbing|n|块| mooncake
+地铁站|dìtiězhàn|n|个| subway station
+服务员|fúwùyuán|n|位| server, attendant
+师傅|shīfu|n|位| master (polite address for a skilled worker, driver or cook)
+多大|duō dà|phrase|| how old; how big
+贵姓|guìxìng|n|| (polite) your surname
+二维码|èrwéimǎ|n|个| QR code
+快递|kuàidì|n|个| express delivery, package
+外国人|wàiguó rén|n|个| foreigner
+一会儿见|yíhuìr jiàn|phrase|| see you soon
+大夫|dàifu|n|位| doctor
+地道|dìdao|adj|| authentic, genuine
+有空|yǒu kòng|phrase|| be free, have time
+没空|méi kòng|phrase|| be busy, have no time
+还书|huán shū|phrase|| return a book
+还钱|huán qián|phrase|| pay back money
