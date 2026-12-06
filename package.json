@@ -1,0 +1,21 @@
+{
+  "name": "kaikou-shuo",
+  "version": "0.1.0",
+  "description": "开口说 Kāikǒu shuō · Chinese out loud: a zero-to-HSK 3 Mandarin self-study course",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "draft": "node build/build.mjs --draft",
+    "serve": "node tools/serve.mjs",
+    "test": "PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS=1 node qa/crawl.mjs",
+    "lint": "node qa/zh_lint.mjs",
+    "contrast": "node qa/contrast.mjs",
+    "langcheck": "node qa/lang_check.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "playwright": "^1.64.0"
+  }
+}

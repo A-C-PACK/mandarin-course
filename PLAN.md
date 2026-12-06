@@ -9,7 +9,7 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 ## Foundation
 - [x] F0 Curriculum design: SYLLABUS.md, DESIGN.md, PLAN.md, PROGRESS.md; HSK 2026 lists
   in `data/raw/` with sources and licences.
-- [ ] F1 **Tooling**: port the Spanish build (`build/*.mjs`, `tools/serve.mjs`,
+- [x] F1 **Tooling**: port the Spanish build (`build/*.mjs`, `tools/serve.mjs`,
   package.json, Playwright + axe in node_modules); Python tools run on the Spanish
   course's venv read-only (Decision D9); README with one-command build.
 - [x] F2 **Language data**: `data/lexicon.json` (HSK 2026 words: pinyin, gloss, POS,
@@ -19,20 +19,25 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
   `tools/coverage.py` (HSK words / characters / grammar per lesson; forward-use check;
   can-do ↔ lesson ↔ test map). Done 2026-12-05: also `build/pinyin.mjs`, `data/hanzi.json`,
   `data/hsk2026.json`, `data/plan/assignment.json`; see `docs/LANGUAGE_DATA.md`, D11–D18.
-- [ ] F3 **Content format**: lesson/test schema for Chinese (`content/lessons/<u>-<n>.js`):
+- [x] F3 **Content format**: lesson/test schema for Chinese (`content/lessons/<u>-<n>.js`):
   every Chinese string is markup that the build turns into ruby + `lang`; English and
   pinyin spans explicit; per-lesson `teaches: {words, chars, grammar, patterns}`; whyWrong
   required on every choice item; seeded option shuffle; key-length balance check.
   `docs/CONTENT_GUIDE.md`.
-- [ ] F4 **Site shell and design system**: tokens and components from DESIGN.md; subset
+- [x] F4 **Site shell and design system**: tokens and components from DESIGN.md; subset
   CJK fonts (Noto Sans SC, Noto Serif SC, LXGW WenKai); top bar with pinyin setting;
   course map, How it works, My progress (export/import), credits, 404; `qa/contrast.mjs`
   with measured values written back into DESIGN.md.
-- [ ] F5 **New exercise types**: tone ID, pinyin ↔ character, write it (Hanzi Writer,
+- [x] F5 **New exercise types**: tone ID, pinyin ↔ character, write it (Hanzi Writer,
   vendored, offline), say (`zh-CN` speech recognition, mic fills the box, graceful
   fallback); character card; tone focus box with pitch contours.
-- [ ] F6 **Review and patterns**: 复习 (Leitner; words, characters, patterns, missed
+- [x] F6 **Review and patterns**: 复习 (Leitner; words, characters, patterns, missed
   items) and 句型 page (24 patterns, shown only for published lessons).
+- [x] F6b **声调 Tone gym** (Austin, 2026-12-05): port the Mandarin Tone Trainer's
+  rounds (`../tone-trainer/src/app`, content.json) into a course page (`tones.html`) per
+  SYLLABUS §1 "Tone gym": syllable sets, tone pairs from finished lessons' words with pitch
+  pictures, sandhi drills, trouble spots, sprint, Your ear; links from tone focus boxes;
+  tone errors in lessons/tests feed it; nav entry beside 复习 and 句型.
 - [ ] F7 **Audio pipeline**: manifest → Qwen3-TTS → Whisper (zh) transcript check against
   the characters and pypinyin readings → tone check on single words (Serena approach from
   the Chinese sites) → pitch drift → mastering −16 LUFS / TP ≤ −1.5 dBTP → MP3; build
@@ -42,7 +47,7 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
   syllables/words); VOICES.md; audition listening page for Austin.
 - [ ] F9 **Images**: style tests with the DESIGN §7 stem, fake-character check procedure,
   home hero; `art/scenes.json`.
-- [ ] F10 **QA**: port `qa/crawl.mjs` (3 browsers × 2 sizes, links, console, overflow per
+- [x] F10 **QA**: port `qa/crawl.mjs` (3 browsers × 2 sizes, links, console, overflow per
   step, axe, throttled 3G, walk-through), `qa/zh_lint.mjs` (full-width punctuation,
   traditional characters, pinyin/character mismatch, 一/不 tone marks, US English word
   list), `qa/lang_check.mjs`.

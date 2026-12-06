@@ -1,0 +1,1191 @@
+{
+ "singles": [
+  {
+   "syl": "ma",
+   "chars": [
+    "妈",
+    "麻",
+    "马",
+    "骂"
+   ],
+   "means": [
+    "mom",
+    "hemp",
+    "horse",
+    "to scold"
+   ]
+  },
+  {
+   "syl": "ba",
+   "chars": [
+    "八",
+    "拔",
+    "把",
+    "爸"
+   ],
+   "means": [
+    "eight",
+    "to pull out",
+    "to hold",
+    "dad"
+   ]
+  },
+  {
+   "syl": "da",
+   "chars": [
+    "搭",
+    "达",
+    "打",
+    "大"
+   ],
+   "means": [
+    "to put up",
+    "to reach",
+    "to hit",
+    "big"
+   ]
+  },
+  {
+   "syl": "tang",
+   "chars": [
+    "汤",
+    "糖",
+    "躺",
+    "烫"
+   ],
+   "means": [
+    "soup",
+    "sugar",
+    "to lie down",
+    "scalding"
+   ]
+  },
+  {
+   "syl": "shi",
+   "chars": [
+    "师",
+    "十",
+    "使",
+    "是"
+   ],
+   "means": [
+    "teacher",
+    "ten",
+    "to make",
+    "to be"
+   ]
+  },
+  {
+   "syl": "yi",
+   "chars": [
+    "衣",
+    "姨",
+    "椅",
+    "意"
+   ],
+   "means": [
+    "clothes",
+    "aunt",
+    "chair",
+    "idea"
+   ]
+  },
+  {
+   "syl": "wu",
+   "chars": [
+    "屋",
+    "无",
+    "五",
+    "物"
+   ],
+   "means": [
+    "room",
+    "without",
+    "five",
+    "thing"
+   ]
+  },
+  {
+   "syl": "fei",
+   "chars": [
+    "飞",
+    "肥",
+    "匪",
+    "费"
+   ],
+   "means": [
+    "to fly",
+    "fat",
+    "bandit",
+    "fee"
+   ]
+  },
+  {
+   "syl": "tong",
+   "chars": [
+    "通",
+    "同",
+    "桶",
+    "痛"
+   ],
+   "means": [
+    "through",
+    "same",
+    "bucket",
+    "pain"
+   ]
+  },
+  {
+   "syl": "qing",
+   "chars": [
+    "青",
+    "情",
+    "请",
+    "庆"
+   ],
+   "means": [
+    "blue-green",
+    "feeling",
+    "please",
+    "to celebrate"
+   ]
+  },
+  {
+   "syl": "jie",
+   "chars": [
+    "接",
+    "节",
+    "姐",
+    "借"
+   ],
+   "means": [
+    "to receive",
+    "festival",
+    "older sister",
+    "to borrow"
+   ]
+  },
+  {
+   "syl": "xian",
+   "chars": [
+    "先",
+    "咸",
+    "险",
+    "线"
+   ],
+   "means": [
+    "first",
+    "salty",
+    "danger",
+    "thread"
+   ]
+  },
+  {
+   "syl": "guo",
+   "chars": [
+    "锅",
+    "国",
+    "果",
+    "过"
+   ],
+   "means": [
+    "pot",
+    "country",
+    "fruit",
+    "to pass"
+   ]
+  },
+  {
+   "syl": "zhi",
+   "chars": [
+    "知",
+    "直",
+    "纸",
+    "志"
+   ],
+   "means": [
+    "to know",
+    "straight",
+    "paper",
+    "will"
+   ]
+  },
+  {
+   "syl": "hui",
+   "chars": [
+    "灰",
+    "回",
+    "悔",
+    "会"
+   ],
+   "means": [
+    "grey",
+    "to return",
+    "to regret",
+    "can"
+   ]
+  },
+  {
+   "syl": "you",
+   "chars": [
+    "优",
+    "油",
+    "有",
+    "又"
+   ],
+   "means": [
+    "excellent",
+    "oil",
+    "to have",
+    "again"
+   ]
+  },
+  {
+   "syl": "chuan",
+   "chars": [
+    "穿",
+    "船",
+    "喘",
+    "串"
+   ],
+   "means": [
+    "to wear",
+    "boat",
+    "to pant",
+    "a string of"
+   ]
+  },
+  {
+   "syl": "yan",
+   "chars": [
+    "烟",
+    "盐",
+    "眼",
+    "验"
+   ],
+   "means": [
+    "smoke",
+    "salt",
+    "eye",
+    "to test"
+   ]
+  },
+  {
+   "syl": "shu",
+   "chars": [
+    "书",
+    "熟",
+    "鼠",
+    "树"
+   ],
+   "means": [
+    "book",
+    "ripe",
+    "mouse",
+    "tree"
+   ]
+  },
+  {
+   "syl": "fang",
+   "chars": [
+    "方",
+    "房",
+    "访",
+    "放"
+   ],
+   "means": [
+    "square",
+    "house",
+    "to visit",
+    "to put"
+   ]
+  },
+  {
+   "syl": "bi",
+   "chars": [
+    "逼",
+    "鼻",
+    "笔",
+    "必"
+   ],
+   "means": [
+    "to force",
+    "nose",
+    "pen",
+    "must"
+   ]
+  },
+  {
+   "syl": "wen",
+   "chars": [
+    "温",
+    "文",
+    "吻",
+    "问"
+   ],
+   "means": [
+    "warm",
+    "writing",
+    "kiss",
+    "to ask"
+   ]
+  },
+  {
+   "syl": "yao",
+   "chars": [
+    "腰",
+    "摇",
+    "咬",
+    "药"
+   ],
+   "means": [
+    "waist",
+    "to shake",
+    "to bite",
+    "medicine"
+   ]
+  },
+  {
+   "syl": "qi",
+   "chars": [
+    "七",
+    "骑",
+    "起",
+    "气"
+   ],
+   "means": [
+    "seven",
+    "to ride",
+    "to rise",
+    "air"
+   ]
+  },
+  {
+   "syl": "xi",
+   "chars": [
+    "西",
+    "习",
+    "洗",
+    "细"
+   ],
+   "means": [
+    "west",
+    "to practise",
+    "to wash",
+    "thin"
+   ]
+  },
+  {
+   "syl": "zhu",
+   "chars": [
+    "猪",
+    "竹",
+    "主",
+    "住"
+   ],
+   "means": [
+    "pig",
+    "bamboo",
+    "host",
+    "to live"
+   ]
+  },
+  {
+   "syl": "ji",
+   "chars": [
+    "鸡",
+    "急",
+    "几",
+    "记"
+   ],
+   "means": [
+    "chicken",
+    "urgent",
+    "how many",
+    "to remember"
+   ]
+  },
+  {
+   "syl": "fu",
+   "chars": [
+    "夫",
+    "福",
+    "府",
+    "父"
+   ],
+   "means": [
+    "husband",
+    "good fortune",
+    "mansion",
+    "father"
+   ]
+  },
+  {
+   "syl": "wan",
+   "chars": [
+    "弯",
+    "玩",
+    "晚",
+    "万"
+   ],
+   "means": [
+    "bend",
+    "to play",
+    "late",
+    "ten thousand"
+   ]
+  },
+  {
+   "syl": "ying",
+   "chars": [
+    "英",
+    "赢",
+    "影",
+    "硬"
+   ],
+   "means": [
+    "hero",
+    "to win",
+    "shadow",
+    "hard"
+   ]
+  },
+  {
+   "syl": "yuan",
+   "chars": [
+    "冤",
+    "园",
+    "远",
+    "院"
+   ],
+   "means": [
+    "injustice",
+    "garden",
+    "far",
+    "courtyard"
+   ]
+  },
+  {
+   "syl": "duo",
+   "chars": [
+    "多",
+    "夺",
+    "朵",
+    "剁"
+   ],
+   "means": [
+    "many",
+    "to seize",
+    "measure word for flowers",
+    "to chop"
+   ]
+  },
+  {
+   "syl": "di",
+   "chars": [
+    "低",
+    "敌",
+    "底",
+    "弟"
+   ],
+   "means": [
+    "low",
+    "enemy",
+    "bottom",
+    "younger brother"
+   ]
+  },
+  {
+   "syl": "ti",
+   "chars": [
+    "梯",
+    "题",
+    "体",
+    "替"
+   ],
+   "means": [
+    "ladder",
+    "question",
+    "body",
+    "to replace"
+   ]
+  },
+  {
+   "syl": "xing",
+   "chars": [
+    "星",
+    "形",
+    "醒",
+    "姓"
+   ],
+   "means": [
+    "star",
+    "shape",
+    "to wake",
+    "surname"
+   ]
+  },
+  {
+   "syl": "mi",
+   "chars": [
+    "眯",
+    "迷",
+    "米",
+    "蜜"
+   ],
+   "means": [
+    "to squint",
+    "lost",
+    "rice",
+    "honey"
+   ]
+  }
+ ],
+ "pairs": {
+  "11": [
+   [
+    "今天",
+    "jīn tiān",
+    "today"
+   ],
+   [
+    "咖啡",
+    "kā fēi",
+    "coffee"
+   ],
+   [
+    "飞机",
+    "fēi jī",
+    "plane"
+   ],
+   [
+    "星期",
+    "xīng qī",
+    "week"
+   ],
+   [
+    "公司",
+    "gōng sī",
+    "company"
+   ],
+   [
+    "沙发",
+    "shā fā",
+    "sofa"
+   ]
+  ],
+  "12": [
+   [
+    "中国",
+    "Zhōng guó",
+    "China"
+   ],
+   [
+    "喝茶",
+    "hē chá",
+    "to drink tea"
+   ],
+   [
+    "公园",
+    "gōng yuán",
+    "park"
+   ],
+   [
+    "欢迎",
+    "huān yíng",
+    "welcome"
+   ],
+   [
+    "非常",
+    "fēi cháng",
+    "very"
+   ],
+   [
+    "生活",
+    "shēng huó",
+    "life"
+   ]
+  ],
+  "13": [
+   [
+    "喝水",
+    "hē shuǐ",
+    "to drink water"
+   ],
+   [
+    "身体",
+    "shēn tǐ",
+    "body"
+   ],
+   [
+    "机场",
+    "jī chǎng",
+    "airport"
+   ],
+   [
+    "铅笔",
+    "qiān bǐ",
+    "pencil"
+   ],
+   [
+    "方法",
+    "fāng fǎ",
+    "method"
+   ],
+   [
+    "开始",
+    "kāi shǐ",
+    "to begin"
+   ]
+  ],
+  "14": [
+   [
+    "高兴",
+    "gāo xìng",
+    "happy"
+   ],
+   [
+    "吃饭",
+    "chī fàn",
+    "to eat a meal"
+   ],
+   [
+    "商店",
+    "shāng diàn",
+    "shop"
+   ],
+   [
+    "天气",
+    "tiān qì",
+    "weather"
+   ],
+   [
+    "音乐",
+    "yīn yuè",
+    "music"
+   ],
+   [
+    "工作",
+    "gōng zuò",
+    "work"
+   ]
+  ],
+  "21": [
+   [
+    "明天",
+    "míng tiān",
+    "tomorrow"
+   ],
+   [
+    "房间",
+    "fáng jiān",
+    "room"
+   ],
+   [
+    "时间",
+    "shí jiān",
+    "time"
+   ],
+   [
+    "昨天",
+    "zuó tiān",
+    "yesterday"
+   ],
+   [
+    "国家",
+    "guó jiā",
+    "country"
+   ],
+   [
+    "结婚",
+    "jié hūn",
+    "to marry"
+   ]
+  ],
+  "22": [
+   [
+    "学习",
+    "xué xí",
+    "to study"
+   ],
+   [
+    "银行",
+    "yín háng",
+    "bank"
+   ],
+   [
+    "同学",
+    "tóng xué",
+    "classmate"
+   ],
+   [
+    "回答",
+    "huí dá",
+    "to answer"
+   ],
+   [
+    "足球",
+    "zú qiú",
+    "football"
+   ],
+   [
+    "邮局",
+    "yóu jú",
+    "post office"
+   ]
+  ],
+  "23": [
+   [
+    "苹果",
+    "píng guǒ",
+    "apple"
+   ],
+   [
+    "牛奶",
+    "niú nǎi",
+    "milk"
+   ],
+   [
+    "游泳",
+    "yóu yǒng",
+    "to swim"
+   ],
+   [
+    "词典",
+    "cí diǎn",
+    "dictionary"
+   ],
+   [
+    "啤酒",
+    "pí jiǔ",
+    "beer"
+   ],
+   [
+    "没有",
+    "méi yǒu",
+    "to not have"
+   ]
+  ],
+  "24": [
+   [
+    "学校",
+    "xué xiào",
+    "school"
+   ],
+   [
+    "颜色",
+    "yán sè",
+    "colour"
+   ],
+   [
+    "同事",
+    "tóng shì",
+    "colleague"
+   ],
+   [
+    "邮票",
+    "yóu piào",
+    "stamp"
+   ],
+   [
+    "然后",
+    "rán hòu",
+    "after that"
+   ],
+   [
+    "游戏",
+    "yóu xì",
+    "game"
+   ]
+  ],
+  "31": [
+   [
+    "老师",
+    "lǎo shī",
+    "teacher"
+   ],
+   [
+    "北京",
+    "Běi jīng",
+    "Beijing"
+   ],
+   [
+    "手机",
+    "shǒu jī",
+    "mobile phone"
+   ],
+   [
+    "好吃",
+    "hǎo chī",
+    "tasty"
+   ],
+   [
+    "火车",
+    "huǒ chē",
+    "train"
+   ],
+   [
+    "每天",
+    "měi tiān",
+    "every day"
+   ]
+  ],
+  "32": [
+   [
+    "旅游",
+    "lǚ yóu",
+    "to travel"
+   ],
+   [
+    "起床",
+    "qǐ chuáng",
+    "to get up"
+   ],
+   [
+    "女孩",
+    "nǚ hái",
+    "girl"
+   ],
+   [
+    "网球",
+    "wǎng qiú",
+    "tennis"
+   ],
+   [
+    "美国",
+    "Měi guó",
+    "the USA"
+   ],
+   [
+    "小时",
+    "xiǎo shí",
+    "hour"
+   ]
+  ],
+  "33": [
+   [
+    "你好",
+    "nǐ hǎo",
+    "hello"
+   ],
+   [
+    "水果",
+    "shuǐ guǒ",
+    "fruit"
+   ],
+   [
+    "手表",
+    "shǒu biǎo",
+    "watch"
+   ],
+   [
+    "可以",
+    "kě yǐ",
+    "may, can"
+   ],
+   [
+    "雨伞",
+    "yǔ sǎn",
+    "umbrella"
+   ],
+   [
+    "洗澡",
+    "xǐ zǎo",
+    "to bathe"
+   ],
+   [
+    "老板",
+    "lǎo bǎn",
+    "boss"
+   ]
+  ],
+  "34": [
+   [
+    "好看",
+    "hǎo kàn",
+    "good-looking"
+   ],
+   [
+    "米饭",
+    "mǐ fàn",
+    "cooked rice"
+   ],
+   [
+    "可乐",
+    "kě lè",
+    "cola"
+   ],
+   [
+    "礼物",
+    "lǐ wù",
+    "gift"
+   ],
+   [
+    "考试",
+    "kǎo shì",
+    "exam"
+   ],
+   [
+    "眼镜",
+    "yǎn jìng",
+    "glasses"
+   ]
+  ],
+  "41": [
+   [
+    "面包",
+    "miàn bāo",
+    "bread"
+   ],
+   [
+    "汽车",
+    "qì chē",
+    "car"
+   ],
+   [
+    "上班",
+    "shàng bān",
+    "to go to work"
+   ],
+   [
+    "唱歌",
+    "chàng gē",
+    "to sing"
+   ],
+   [
+    "蛋糕",
+    "dàn gāo",
+    "cake"
+   ],
+   [
+    "电梯",
+    "diàn tī",
+    "lift"
+   ]
+  ],
+  "42": [
+   [
+    "大学",
+    "dà xué",
+    "university"
+   ],
+   [
+    "去年",
+    "qù nián",
+    "last year"
+   ],
+   [
+    "问题",
+    "wèn tí",
+    "question"
+   ],
+   [
+    "地图",
+    "dì tú",
+    "map"
+   ],
+   [
+    "面条",
+    "miàn tiáo",
+    "noodles"
+   ],
+   [
+    "复习",
+    "fù xí",
+    "to revise"
+   ]
+  ],
+  "43": [
+   [
+    "电脑",
+    "diàn nǎo",
+    "computer"
+   ],
+   [
+    "上海",
+    "Shàng hǎi",
+    "Shanghai"
+   ],
+   [
+    "汉语",
+    "Hàn yǔ",
+    "the Chinese language"
+   ],
+   [
+    "地铁",
+    "dì tiě",
+    "metro"
+   ],
+   [
+    "下雨",
+    "xià yǔ",
+    "to rain"
+   ],
+   [
+    "跳舞",
+    "tiào wǔ",
+    "to dance"
+   ]
+  ],
+  "44": [
+   [
+    "再见",
+    "zài jiàn",
+    "goodbye"
+   ],
+   [
+    "电话",
+    "diàn huà",
+    "telephone"
+   ],
+   [
+    "现在",
+    "xiàn zài",
+    "now"
+   ],
+   [
+    "睡觉",
+    "shuì jiào",
+    "to sleep"
+   ],
+   [
+    "电视",
+    "diàn shì",
+    "television"
+   ],
+   [
+    "教室",
+    "jiào shì",
+    "classroom"
+   ]
+  ],
+  "10": [
+   [
+    "妈妈",
+    "mā ma",
+    "mom"
+   ],
+   [
+    "哥哥",
+    "gē ge",
+    "older brother"
+   ],
+   [
+    "桌子",
+    "zhuō zi",
+    "table"
+   ],
+   [
+    "衣服",
+    "yī fu",
+    "clothes"
+   ],
+   [
+    "东西",
+    "dōng xi",
+    "thing"
+   ],
+   [
+    "休息",
+    "xiū xi",
+    "to rest"
+   ]
+  ],
+  "20": [
+   [
+    "朋友",
+    "péng you",
+    "friend"
+   ],
+   [
+    "房子",
+    "fáng zi",
+    "house"
+   ],
+   [
+    "裙子",
+    "qún zi",
+    "skirt"
+   ],
+   [
+    "名字",
+    "míng zi",
+    "name"
+   ],
+   [
+    "孩子",
+    "hái zi",
+    "child"
+   ],
+   [
+    "爷爷",
+    "yé ye",
+    "grandpa"
+   ]
+  ],
+  "30": [
+   [
+    "喜欢",
+    "xǐ huan",
+    "to like"
+   ],
+   [
+    "姐姐",
+    "jiě jie",
+    "older sister"
+   ],
+   [
+    "早上",
+    "zǎo shang",
+    "morning"
+   ],
+   [
+    "椅子",
+    "yǐ zi",
+    "chair"
+   ],
+   [
+    "我们",
+    "wǒ men",
+    "we"
+   ],
+   [
+    "奶奶",
+    "nǎi nai",
+    "grandma"
+   ]
+  ],
+  "40": [
+   [
+    "爸爸",
+    "bà ba",
+    "dad"
+   ],
+   [
+    "谢谢",
+    "xiè xie",
+    "thanks"
+   ],
+   [
+    "漂亮",
+    "piào liang",
+    "pretty"
+   ],
+   [
+    "弟弟",
+    "dì di",
+    "younger brother"
+   ],
+   [
+    "妹妹",
+    "mèi mei",
+    "younger sister"
+   ],
+   [
+    "认识",
+    "rèn shi",
+    "to know someone"
+   ]
+  ]
+ }
+}

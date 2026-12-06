@@ -1,0 +1,12 @@
+.venv*/
+__pycache__/
+node_modules/
+dist/
+preview/
+.cache/
+qa/out/
+
+# audio (F7/F8): WAV masters and bulk audition takes stay local; chosen auditions are force-added
+/audio/wav/
+/voices/auditions/*/*.wav
+/voices/logs/

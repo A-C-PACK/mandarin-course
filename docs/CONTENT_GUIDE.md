@@ -1,0 +1,150 @@
+# Content guide: how to write a lesson or a test
+
+Read this, SYLLABUS.md (scope and sequence), DESIGN.md §8 (lesson template) and RUBRIC.md
+first. The sample lesson is `content/lessons/1-1.js` and the sample test `content/tests/u01.js`
+(both `draft: true`: they show the format, their content is provisional). Check your work with:
+
+```
+npm run draft        # must build with no ERROR lines (warnings about draft content are expected)
+npm run lint         # qa/zh_lint.mjs: must report 0 issues
+node qa/lang_check.mjs   # language of parts, on the built site
+```
+
+## 1. The rules that the build enforces
+- **Every choice item explains every wrong option.** Choice, listen and pinyin↔character items
+  need `why` (for the key) and `whyWrong`: one entry per option, `null` for the key, a real
+  sentence for each wrong option. The build fails without it, in draft mode too.
+- **Options are shuffled at build time with a seed** (same order on every build). Two-option
+  items, yes/no or true/false sets, letter keys, all-number options and items with
+  `fixed: true` keep their written order.
+- **Key-length balance:** on each page, the key may be the strictly longest option in at most
+  a third of the items with three or more options. Write distractors as long as the key.
+- **Every Chinese string must get pinyin.** The engine segments it and reads it from the
+  lexicon; an unknown character or an unresolved polyphone (多音字) is an error in a full build
+  (a warning in a draft). Fix it with `{字|pīnyīn}`.
+- **Draft content can't be published:** a full build (`npm run build`) refuses `draft: true`,
+  missing audio and missing images.
+
+## 2. Markup
+Content strings are either **Chinese** (dialogue lines, options in `lang: "zh"` exercises, word
+lists, readings, models, `zh` fields) or **English** (instructions, explanations, feedback,
+culture notes). Never write raw HTML.
+
+In a **Chinese** string:
+
+| Markup | Meaning |
+|---|---|
+| `你好` | plain characters: segmented into words, pinyin from `data/lexicon.json`, the display policy applied |
+| `{行|háng}` | fix the reading of a polyphone (多音字) |
+| `{李雅|Lǐ Yǎ}` | force a word and its pinyin (names, words not in the lexicon, a surname after 姓: `我姓{李|Lǐ}`) |
+| `{{咖啡馆|café}}` | a glossed word in a reading: pinyin always shown, tap for the English |
+| `((English))` | English inside Chinese → `lang="en"` |
+| `<<nǐ hǎo>>` | pinyin only → `lang="zh-Latn-pinyin"` |
+| `**粗**`, `^^重点^^` | bold, highlighted form |
+
+In an **English** string:
+
+| Markup | Meaning |
+|---|---|
+| `[[中文]]` | Chinese inside English, with ruby pinyin (all the Chinese markup works inside) |
+| `[[=亻]]` | Chinese inside English **without** pinyin: radicals, components, characters discussed as shapes |
+| `<<pīnyīn>>` | pinyin inside English, in tone colors |
+| `_[Title]_`, `**bold**`, `^^form^^` | italic title, bold, highlight |
+
+Any Chinese character in an English string outside `[[…]]` is a lint error (it would be read
+with the wrong language). Use typographic quotes freely; escape `"` as `\"` in JS strings.
+
+**Pinyin display policy** (SYLLABUS §1, D5; applied by `build/pinyin.mjs`): 一 and 不 written
+with their spoken tones (*yí ge, bú shì*, but *dì-yī*, *shíyī*), third-tone sandhi not
+marked (*nǐ hǎo*), neutral tones unmarked, erhua as *-r*. When you write pinyin by hand
+(`<<…>>`, overrides), follow the same policy; the lint checks 一/不 before a fourth tone.
+
+**Punctuation:** Chinese text uses full-width punctuation (，。？！：；“”《》、…), no spaces
+between characters. English uses US spelling (the lint has a word list).
+
+## 3. Characters and voices
+Speaker keys for dialogue lines (`[WHO, 中文, English]`): `LEAH` (李雅, the learner's model;
+her lines are correct Putonghua), `CHEN` (陈静), `ZHANG` (张阿姨), `LIU` (刘浩), `ZHOU`
+(周明), `MA` (马师傅), `HUANG` (黄医生), `NARRATOR`, `SERENA` (single words and syllables).
+Minor roles: `VARIOUS_F/<Name>/<avatar char>` and `VARIOUS_M/<Name>/<avatar char>`, e.g.
+`"VARIOUS_F/Wáng Fāng/王"`. Facts about the cast live in SYLLABUS §1 and `docs/TIMELINE.md`.
+
+## 4. Lesson file (`content/lessons/<unit>-<n>.js`)
+```js
+export default {
+  draft: true,                                   // provisional content; a full build refuses it
+  scales: [...],                                 // optional; defaults to the course map's CEFR scales
+  register: "English, with [[你]]/[[您]] marked",
+  image: { id: "l1-1", alt: "what the picture shows, as it matters" },
+  teaches: { words: ["你好", …], chars: ["你", …], grammar: ["G1-09", …], patterns: [2] },
+  summary: { grammar: [...], vocab: [...], culture: [...] },          // shown on the unit page
+  instructions: { listen: "…" },                                     // optional per-step overrides
+  listen: { situation, gist: {q, options, answer, why, whyWrong}, lines: [[WHO, zh, en], …],
+            questions: [choice items], more: [{ title, situation, lines, questions }] },
+  notice: {
+    grammar: [{ title, formula: "Subject + [[叫]] + name", body, table?: {head, rows, zhCols, caption},
+                examples: [[WHO, zh, en]], watch }],
+    tone: { title, contours: [[3], [3, 3]], body, words: [[zh, en]], check: ["你好", …],
+            drill: "p-33", drillLabel },        // tone gym route: p-<pair>, s-<syllable>, sandhi, mix…
+  },
+  practice: [exercises…],
+  words: [{ zh: "问候", group: "Greetings", items: [[zh, en, {pos, mw}?], …] }],
+  chars: { intro?, cards: [{ ch, mean, py?, parts: [[component, note]], memory, word? }],
+           spotlight: { title, body, chars: [[component, note]] }, check: [pychar items], write: ["你", …] },
+  read: { genre, label, intro, doc, questions, voice?: false },
+  culture: { title, body: [para…], elsewhere?, sources: [...], check?: [choice items] },
+  turn: { roleplay: { title, situation, you: [...], partner: {name, steps}, model: [[WHO, zh, en]],
+                      ai: { name, role, scene, lead, recast, twist, start } },
+          writing: { title, task, min, max, model: [zh…], modelEn?, checklist: [...] } },
+  selfCheck: ["I can …", …],                     // 3–5 bullets for 我会了吗
+};
+```
+- **listen.lines:** 8–16 lines (register stated). Examples in `notice.grammar` are copied
+  **exactly** from the lines (same WHO and text: they reuse the same audio).
+- **words:** 12–34 items in 2–4 groups; items enter 复习. Measure words come from the lexicon
+  (`mw`) or `{mw}` in the third element.
+- **chars.cards:** parts are `[component, note]`; notes are English with `[[=字]]` for shapes.
+  Stroke data comes from `src/vendor/hanzi-writer-data/` (fetched once by the build). `write`
+  lists handwriting-list characters only (D7).
+- **read.genre:** `chat` ({title, messages: [{from, who, me?, text, time}]}: every message
+  needs `who`, its sender's voice), `profile` ({initial, name, lines}), `form`/`card`
+  ({title, fields: [[label, value]], note}), `notice`/`sign` ({title, paras}), `text`
+  ({title?, paras}). Length: HSK 1 60–120 characters, HSK 2 120–250, HSK 3 250–400.
+- **turn.roleplay.model:** the learner's part is spoken by `LEAH`. The AI prompt plays one
+  person only; the page adds the 帮助/help and 结束/finish rules.
+
+## 5. Exercises
+| type | fields |
+|---|---|
+| `choice` | `lang: "zh"` when options are Chinese; items `{q, zhq?, options, answer, why, whyWrong, card?}` |
+| `listen` | items `{who, text (zh), q?, lang?: "en", options, answer, why, whyWrong}` |
+| `gap` | `pinyin: true` to accept pinyin (Units 0–2); items `{text: "我___李。", answers: ["姓"] or [["姓"],["叫"]], en, why}` |
+| `order` | items `{tiles: ["你","叫","什么","名字"], end: "？", en, why, alt?: [[…]]}` |
+| `match` | `pairs: [[zh, en], …]` |
+| `say` | items `{en, zh: [accepted answers…], who?, note?}`: the microphone (zh-CN) fills the box, the learner corrects it and checks |
+| `build` | `{task, model: [zh…], checklist}` |
+| `tone` | items `{zh, who?, q?}`: one row of tone buttons per syllable; answers come from the pinyin (3 + 3: the first may be 2 or 3) |
+| `pychar` | items `{zh, show: "py" | "zh", options, answer, why, whyWrong}`: show the pinyin and choose characters, or the reverse |
+| `write` | `{chars: ["你", …]}`: Hanzi Writer, watch / trace / from memory |
+
+Practice (step 3): 4–6 exercises, controlled → freer, including one typed in characters,
+one listening, one tone or pinyin item and a final `build`.
+
+## 6. Tests (`content/tests/uNN.js`, `hsk1.js` …)
+`{ draft?, title (zh), en, intro, sections: [{ skill (zh: 听力, 阅读, 语言, 汉字, 写作, 口语), en,
+cando: ["1-1", …], tasks: [exercises], reading?, writing?, speaking? }] }`. Cover every
+lesson's can-do, include tone and character items, a writing task (model + checklist) and a
+speaking task (`prompts`, `model` lines, `checklist`). Add `card: [zh, en]` to auto-scored
+items (missed items go to 复习; gap items with `en` and listen items get one automatically).
+
+## 7. 句型 patterns and the tone gym
+`content/patterns.js`: `{n, formula, en, lesson, examples: [{en, zh: [accepted…]}]}`; a pattern
+appears once its lesson is published. `content/tonegym/trainer.json` is the Mandarin Tone
+Trainer's syllable sets and starter words; `content/tonegym/sandhi.js` the 一/不/3+3 drills.
+Two-syllable words from each lesson's word list join the gym's tone pairs automatically.
+
+## 8. Audio
+The build registers every clip and (draft builds) writes `audio/manifest.json`:
+`{id, who, text, pinyin, kind: "line" | "word" | "syllable"}`, the contract of
+`tools/audio.py`. A clip is published only with `audio/<id>.mp3` and a passing record in
+`audio/qa.json` whose `key` matches (text unchanged since recording).

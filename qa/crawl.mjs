@@ -1,0 +1,211 @@
+// npm test: the whole-site check.
+//   node qa/crawl.mjs [--browsers chromium,firefox,webkit] [--shots] [--only lesson/1-1]
+// Ported from the Spanish course (qa/crawl.mjs). In a draft build (dist/build.json draft: true) clips
+// that aren't recorded yet are expected: their buttons carry data-missing and aren't counted as broken.
+// 1. Static link check: every href/src in dist/ resolves to a file (and #fragment to an id).
+// 2. Every page in Chromium, Firefox and WebKit at 390×844 and 1440×900: console errors,
+//    page errors, failed requests, horizontal overflow; lesson pages are walked step by step.
+// 3. axe-core (WCAG 2.2 A/AA rules) on every page and lesson step, both sizes (Chromium).
+// 4. Load time of the home page and one lesson on a throttled connection (Chromium).
+// 5. A smoke test of the interactive parts (audio, exercises, progress export/import).
+// Writes qa/out/report.json (+ screenshots with --shots) and exits 1 on any failure.
+import fs from "node:fs";
+import path from "node:path";
+import { chromium, firefox, webkit } from "playwright";
+import AxeBuilder from "@axe-core/playwright";
+import { serve } from "../tools/serve.mjs";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const DIST = path.join(ROOT, "dist");
+const OUT = path.join(ROOT, "qa", "out");
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const BROWSERS = arg("--browsers", "chromium,firefox,webkit").split(",");
+const SHOTS = process.argv.includes("--shots");
+const ONLY = arg("--only", "");
+const PORT = 8811;
+const BASE = `http://127.0.0.1:${PORT}/`;
+const DRAFT = JSON.parse(fs.readFileSync(path.join(DIST, "build.json"), "utf8")).draft;
+const MISSING = new Set();
+const SIZES = { phone: { width: 390, height: 844 }, desktop: { width: 1440, height: 900 } };
+
+fs.mkdirSync(path.join(OUT, "shots"), { recursive: true });
+const report = { at: new Date().toISOString(), links: [], pages: {}, axe: {}, perf: {}, smoke: [], failures: [] };
+const fail = (msg) => { report.failures.push(msg); };
+
+// ---------- 1. static links ----------
+const pages = [];
+(function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (f.endsWith(".html")) pages.push(path.relative(DIST, p)); } })(DIST);
+pages.sort();
+const ids = {};
+for (const p of pages) ids[p] = new Set([...fs.readFileSync(path.join(DIST, p), "utf8").matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
+let linkCount = 0;
+for (const p of pages) {
+  const html = fs.readFileSync(path.join(DIST, p), "utf8");
+  for (const m of html.matchAll(/\s(?:href|src|srcset)="([^"]+)"/g)) {
+    for (let ref of m[1].split(",").map((s) => s.trim().split(/\s+/)[0])) {
+      if (!ref || /^(https?:|mailto:|data:|javascript:)/.test(ref)) continue;
+      linkCount++;
+      const [file, frag] = ref.split("#");
+      const clean = file.split("?")[0];
+      const target = clean ? path.normalize(path.join(path.dirname(p), clean)) : p;
+      if (!fs.existsSync(path.join(DIST, target))) { report.links.push(`${p}: broken ${ref}`); continue; }
+      if (frag && target.endsWith(".html") && !ids[target]?.has(frag) && !/^step-\d$/.test(frag) && !/^lv-/.test(frag) && !target.endsWith("tones.html")) report.links.push(`${p}: missing anchor ${ref}`);
+    }
+  }
+  // audio ids referenced by data-audio / data-player must exist
+  for (const m of html.matchAll(/data-(?:audio|player)="([^"]*)"/g)) for (const id of m[1].split(",").filter(Boolean)) {
+    linkCount++;
+    if (!fs.existsSync(path.join(DIST, "audio", `${id}.mp3`))) { if (DRAFT) MISSING.add(id); else report.links.push(`${p}: missing audio ${id}`); }
+  }
+}
+// exercise sections are named landmarks: the same title twice on a page breaks landmark-unique,
+// even when the duplicates sit in different steps (axe only sees the visible one)
+for (const p of pages) {
+  const titles = [...fs.readFileSync(path.join(DIST, p), "utf8").matchAll(/<h3 id="ex\d+-t">([\s\S]*?)<\/h3>|<h2 id="sec-\d+">([\s\S]*?)<\/h2>/g)].map((m) => (m[1] || m[2]).replace(/<[^>]+>/g, ""));
+  const dup = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
+  if (dup.length) fail(`duplicate exercise titles on ${p}: ${dup.join(" | ")}`);
+}
+report.links.forEach((l) => fail(`link: ${l}`));
+console.log(`links: ${linkCount} checked, ${report.links.length} broken${DRAFT ? `, ${MISSING.size} clips not recorded yet (draft)` : ""}`);
+
+// ---------- 2–3. browsers ----------
+const server = await serve(PORT);
+const engines = { chromium, firefox, webkit };
+const target = pages.filter((p) => !ONLY || p.includes(ONLY));
+
+async function visit(browser, bname, size, p, page) {
+  const errs = [];
+  page.removeAllListeners("console"); page.removeAllListeners("pageerror"); page.removeAllListeners("requestfailed"); page.removeAllListeners("response");
+  page.on("console", (m) => { if (m.type() === "error") errs.push(`console: ${m.text()}`); });
+  page.on("pageerror", (e) => errs.push(`pageerror: ${e.message}`));
+  page.on("requestfailed", (r) => { if (!/\.mp3/.test(r.url()) || !/abort/i.test(r.failure()?.errorText || "")) errs.push(`requestfailed: ${r.url()} ${r.failure()?.errorText}`); });
+  page.on("response", (r) => { if (r.status() >= 400) errs.push(`HTTP ${r.status()}: ${r.url()}`); });
+  await page.goto(BASE + p, { waitUntil: "load" });
+  await page.waitForTimeout(150);
+  const steps = p.startsWith("lesson/") ? 9 : 1;
+  const res = { errors: errs, overflow: [] };
+  for (let s = 1; s <= steps; s++) {
+    if (steps > 1) { await page.evaluate((n) => { location.hash = "step-" + n; }, s); await page.waitForTimeout(120); }
+    const ov = await page.evaluate(() => {
+      const w = document.documentElement.clientWidth, bad = [];
+      if (document.documentElement.scrollWidth > w + 1) bad.push(`page scrollWidth ${document.documentElement.scrollWidth} > ${w}`);
+      for (const el of document.querySelectorAll("main *")) {
+        const r = el.getBoundingClientRect();
+        if (r.width && el.offsetParent !== null && r.right > w + 1 && !el.closest(".gtable-wrap, .prompt-box, .pair-wrap, [hidden]")) { bad.push(`${el.tagName.toLowerCase()}.${[...el.classList].join(".")} right=${Math.round(r.right)}`); if (bad.length > 4) break; }
+      }
+      return bad;
+    });
+    if (ov.length) res.overflow.push({ step: s, ov });
+    const tag = `${bname}-${size}-${p.replace(/[\/.]/g, "_")}${steps > 1 ? "-step" + s : ""}`;
+    if (SHOTS && bname === "chromium") await page.screenshot({ path: path.join(OUT, "shots", tag + ".png"), fullPage: true });
+    if (bname === "chromium") {
+      const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]).analyze();
+      const serious = axe.violations.filter((v) => ["serious", "critical"].includes(v.impact));
+      const minor = axe.violations.filter((v) => !["serious", "critical"].includes(v.impact));
+      if (axe.violations.length) report.axe[tag] = axe.violations.map((v) => ({ id: v.id, impact: v.impact, n: v.nodes.length, help: v.help, targets: v.nodes.slice(0, 3).map((n) => n.target.join(" ")) }));
+      serious.forEach((v) => fail(`axe ${v.impact} ${v.id} (${v.nodes.length}) on ${tag}: ${v.help}`));
+      minor.forEach((v) => report.axe[tag] && 0);
+    }
+  }
+  return res;
+}
+
+for (const bname of BROWSERS) {
+  const browser = await engines[bname].launch();
+  for (const [size, vp] of Object.entries(SIZES)) {
+    const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1 });
+    const page = await ctx.newPage();
+    for (const p of target) {
+      let res;
+      try { res = await visit(browser, bname, size, p, page); }
+      catch (e) { res = { errors: [`crawl error: ${e.message.split("\n")[0]}`], overflow: [] }; }
+      report.pages[`${bname} ${size} ${p}`] = res;
+      res.errors.forEach((e) => fail(`${bname} ${size} ${p}: ${e}`));
+      res.overflow.forEach((o) => fail(`${bname} ${size} ${p} step ${o.step}: overflow ${o.ov.join("; ")}`));
+    }
+    await ctx.close();
+  }
+  await browser.close();
+  console.log(`${bname}: ${target.length} pages × 2 sizes done`);
+}
+
+// ---------- 3b. markup sweep: reveal every feedback, then look for raw content markup ----------
+if (BROWSERS.includes("chromium")) {
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: SIZES.phone });
+  const page = await ctx.newPage();
+  const RAW = /\[\[|\]\]|\{\{|\}\}|\(\(|\)\)|\^\^|\*\*|<<|>>|\{[^{}|]+\|[^{}]+\}/;
+  let swept = 0;
+  for (const p of target) {
+    await page.goto(BASE + p, { waitUntil: "load" });
+    if (p.startsWith("lesson/") || p.startsWith("test/")) {
+      await page.evaluate(() => {
+        document.querySelectorAll(".step").forEach((s) => s.classList.add("active"));
+        document.querySelectorAll(".item").forEach((it, i) => { const o = it.querySelectorAll(".opt"); if (o.length) o[i % o.length].click(); });
+        document.querySelectorAll(".gap").forEach((g) => { g.value = "x"; });
+        document.querySelectorAll("[data-check]").forEach((b) => b.click());
+        document.querySelectorAll("[data-reveal]").forEach((b) => b.click());
+        document.querySelectorAll("details").forEach((d) => { d.open = true; });
+      });
+      swept++;
+    }
+    const bad = await page.evaluate((src) => {
+      const re = new RegExp(src);
+      const out = [];
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) { const t = walker.currentNode.nodeValue; if (re.test(t) && !walker.currentNode.parentElement.closest("script, .prompt-box")) out.push(t.trim().slice(0, 80)); }
+      return out.slice(0, 5);
+    }, RAW.source);
+    bad.forEach((b) => fail(`raw markup visible on ${p}: «${b}»`));
+    // table scroll-shadow covers must be the colour of what the table sits on (Audit 02: white bands)
+    const covers = await page.evaluate(() => [...document.querySelectorAll(".gtable-wrap")].map((w) => {
+      const probe = document.createElement("i"); probe.style.background = "var(--cover)"; w.appendChild(probe);
+      const cover = getComputedStyle(probe).backgroundColor; probe.remove();
+      let a = w.parentElement, under = "rgb(255, 255, 255)";
+      while (a) { const c = getComputedStyle(a).backgroundColor; if (c && c !== "rgba(0, 0, 0, 0)" && c !== "transparent") { under = c; break; } a = a.parentElement; }
+      return cover === under ? null : `${w.getAttribute("aria-label")}: cover ${cover} on ${under}`;
+    }).filter(Boolean));
+    covers.forEach((c) => fail(`table cover mismatch on ${p}: ${c}`));
+  }
+  await browser.close();
+  console.log(`markup sweep: ${target.length} pages (${swept} with all feedback revealed)`);
+}
+
+// ---------- 4. throttled load (one page of every type) ----------
+if (BROWSERS.includes("chromium") && !ONLY) {
+  const browser = await chromium.launch();
+  const types = ["index.html", "review.html", "patterns.html", "tones.html", "progress.html", "how-it-works.html"];
+  for (const pre of ["unit/", "lesson/", "test/"]) { const x = pages.filter((q) => q.startsWith(pre)); if (x.length) types.push(x[x.length - 1]); }
+  for (const p of types) {
+    const ctx = await browser.newContext({ viewport: SIZES.phone });
+    const page = await ctx.newPage();
+    const cdp = await ctx.newCDPSession(page);
+    // "Fast 3G"-like profile: 1.6 Mb/s down, 750 kb/s up, 150 ms latency, cold cache
+    await cdp.send("Network.enable");
+    await cdp.send("Network.emulateNetworkConditions", { offline: false, latency: 150, downloadThroughput: 1.6e6 / 8, uploadThroughput: 750e3 / 8 });
+    const t0 = Date.now();
+    await page.goto(BASE + p, { waitUntil: "load" });
+    const ms = Date.now() - t0;
+    const lcp = await page.evaluate(() => new Promise((ok) => { new PerformanceObserver((l) => { const e = l.getEntries(); ok(Math.round(e[e.length - 1].startTime)); }).observe({ type: "largest-contentful-paint", buffered: true }); setTimeout(() => ok(null), 1500); }));
+    report.perf[p] = { loadMs: ms, lcpMs: lcp };
+    if (ms > 2000) fail(`perf: ${p} took ${ms} ms to load on throttled 3G`);
+    await ctx.close();
+  }
+  await browser.close();
+  console.log("perf:", JSON.stringify(report.perf));
+}
+
+// ---------- 5. smoke test of interactions (Chromium, phone) ----------
+if (BROWSERS.includes("chromium") && !ONLY) {
+  const { smoke } = await import("./smoke.mjs");
+  try { report.smoke = await smoke(BASE, pages, DRAFT); } catch (e) { report.smoke = [`smoke crashed: ${e.message}`]; }
+  report.smoke.filter((s) => !s.startsWith("ok")).forEach((s) => fail(`smoke: ${s}`));
+  console.log("smoke:", report.smoke.length, "checks");
+}
+
+server.close();
+fs.writeFileSync(path.join(OUT, "report.json"), JSON.stringify(report, null, 1));
+const axeMinor = Object.values(report.axe).flat().filter((v) => !["serious", "critical"].includes(v.impact)).length;
+console.log(`\n${report.failures.length} failures; ${axeMinor} minor/moderate axe findings (see qa/out/report.json)`);
+for (const f of report.failures.slice(0, 60)) console.log(" ✗", f);
+process.exit(report.failures.length ? 1 : 0);

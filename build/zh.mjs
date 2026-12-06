@@ -1,0 +1,420 @@
+// Chinese text engine: segmentation, pinyin, display policy, ruby markup.
+//
+// LEXICON INTERFACE (data/lexicon.json, written by the language-data tools; until it exists the
+// build falls back to build/fixtures/lexicon.stub.json):
+//   {
+//     "words": { "中国": { "py": "Zhōngguó", "en": "China", "pos": "n", "mw": "个", "hsk": 1 }, … },
+//     "chars": { "中": ["zhōng", "zhòng"], "国": ["guó"], … }
+//   }
+//   - words[w].py: tone-marked pinyin of the word as a dictionary writes it (citation tones for
+//     一 and 不; neutral tones unmarked; erhua as -r: 哪儿 "nǎr"). Spaces are allowed and kept in
+//     the full-line pinyin ("nǐ hǎo"); syllables are split automatically ("Zhōngguó").
+//     A word may also be stored with its spoken tones (一个 "yí ge"): the policy leaves those alone.
+//   - chars[c]: every reading of a character, most common first. A character met outside any
+//     known word must have exactly one reading, or the content must fix it with {字|pīnyīn}.
+//   Other fields (en, pos, mw, hsk…) are passed through to the glossary, vocabulary and gloss tips.
+//
+// DISPLAY POLICY (SYLLABUS §1, Decision D5), applied here in applyPolicy():
+//   - 一 and 不 are written with their spoken tone: 不 before a 4th tone → bú; 一 before a 4th
+//     tone → yí, before 1st/2nd/3rd → yì; 一 stays yī in numbers, dates, ordinals (第一), at the
+//     end of a phrase, and when the content fixes it ({一|yī}).
+//   - Third-tone sandhi is not marked (nǐ hǎo). Neutral tones are unmarked (as in the lexicon).
+//   If tools/pinyin.py (the data tools) ever writes display pinyin into the lexicon, words that
+//   already carry yí/yì/bú pass through unchanged, so the two never fight.
+//
+// CONTENT MARKUP inside a Chinese string (see docs/CONTENT_GUIDE.md):
+//   你好                 plain characters: segmented by longest match, pinyin from the lexicon
+//   {行|háng}            fix the reading of a polyphone
+//   {李雅|Lǐ Yǎ}         force a word (names, words not in the lexicon)
+//   {{咖啡馆|café}}       a glossed word (pinyin always shown, tap for the English)
+//   ((English))          English inside Chinese → lang="en"
+//   <<nǐ hǎo>>           pinyin only → lang="zh-Latn-pinyin"
+//   **粗**  ^^重点^^       bold, highlighted form
+import fs from "node:fs";
+import path from "node:path";
+import { ROOT, esc } from "./lib.mjs";
+// When data/lexicon.json exists, segmentation and the display policy come from build/pinyin.mjs (the data
+// tools' JS port of tools/pinyin.py: frequency-weighted segmentation, 一/不 rules, names and titles,
+// polyphone resolution). This module keeps the content markup, ruby rendering and a small fallback
+// segmenter (longest match + applyPolicy) used with the stub lexicon or when pinyin.mjs can't read a run.
+import * as PY from "./pinyin.mjs";
+const REAL = fs.existsSync(path.join(path.dirname(new URL(import.meta.url).pathname), "..", "data", "lexicon.json")) && process.env.ZH_LEXICON !== "stub";   // ZH_LEXICON=stub tests the fallback
+
+// ---------- lexicon ----------
+let LEX = null;
+export let LEXICON_SOURCE = "";
+export function lexicon() {
+  if (LEX) return LEX;
+  const real = path.join(ROOT, "data", "lexicon.json");
+  const stub = path.join(ROOT, "build", "fixtures", "lexicon.stub.json");
+  const f = fs.existsSync(real) && process.env.ZH_LEXICON !== "stub" ? real : stub;
+  LEXICON_SOURCE = path.relative(ROOT, f);
+  const raw = JSON.parse(fs.readFileSync(f, "utf8"));
+  const words = new Map(Object.entries(raw.words || {}));
+  const chars = new Map(Object.entries(raw.chars || {}).map(([k, v]) => [k, [].concat(v)]));
+  // a stub may extend the real lexicon with course-only words (names) when both exist
+  const extra = path.join(ROOT, "content", "lexicon.extra.json");
+  if (fs.existsSync(extra)) {
+    const x = JSON.parse(fs.readFileSync(extra, "utf8"));
+    for (const [k, v] of Object.entries(x.words || {})) if (!words.has(k)) words.set(k, v);
+    for (const [k, v] of Object.entries(x.chars || {})) if (!chars.has(k)) chars.set(k, [].concat(v));
+  }
+  let maxLen = 1;
+  for (const w of words.keys()) maxLen = Math.max(maxLen, [...w].length);
+  LEX = { words, chars, maxLen };
+  return LEX;
+}
+
+// ---------- pinyin syllables ----------
+const SYL = new Set(`a ai an ang ao ba bai ban bang bao bei ben beng bi bian biao bie bin bing bo bu ca cai can cang cao ce cen ceng
+cha chai chan chang chao che chen cheng chi chong chou chu chua chuai chuan chuang chui chun chuo ci cong cou cu cuan cui cun cuo
+da dai dan dang dao de dei den deng di dia dian diao die ding diu dong dou du duan dui dun duo e ei en eng er
+fa fan fang fei fen feng fo fou fu ga gai gan gang gao ge gei gen geng gong gou gu gua guai guan guang gui gun guo
+ha hai han hang hao he hei hen heng hong hou hu hua huai huan huang hui hun huo ji jia jian jiang jiao jie jin jing jiong jiu ju juan jue jun
+ka kai kan kang kao ke kei ken keng kong kou ku kua kuai kuan kuang kui kun kuo la lai lan lang lao le lei leng li lia lian liang liao lie lin ling liu lo long lou lu luan lun luo lü lüe
+ma mai man mang mao me mei men meng mi mian miao mie min ming miu mo mou mu na nai nan nang nao ne nei nen neng ni nian niang niao nie nin ning niu nong nou nu nuan nuo nü nüe
+o ou pa pai pan pang pao pei pen peng pi pian piao pie pin ping po pou pu qi qia qian qiang qiao qie qin qing qiong qiu qu quan que qun
+ran rang rao re ren reng ri rong rou ru rua ruan rui run ruo sa sai san sang sao se sen seng sha shai shan shang shao she shei shen sheng shi shou shu shua shuai shuan shuang shui shun shuo si song sou su suan sui sun suo
+ta tai tan tang tao te teng ti tian tiao tie ting tong tou tu tuan tui tun tuo wa wai wan wang wei wen weng wo wu xi xia xian xiang xiao xie xin xing xiong xiu xu xuan xue xun
+ya yan yang yao ye yi yin ying yo yong you yu yuan yue yun za zai zan zang zao ze zei zen zeng zha zhai zhan zhang zhao zhe zhei zhen zheng zhi zhong zhou zhu zhua zhuai zhuan zhuang zhui zhun zhuo zi zong zou zu zuan zui zun zuo
+m n ng hm hng r`.split(/\s+/));
+
+const MARKED = { ā: ["a", 1], á: ["a", 2], ǎ: ["a", 3], à: ["a", 4], ē: ["e", 1], é: ["e", 2], ě: ["e", 3], è: ["e", 4],
+  ī: ["i", 1], í: ["i", 2], ǐ: ["i", 3], ì: ["i", 4], ō: ["o", 1], ó: ["o", 2], ǒ: ["o", 3], ò: ["o", 4],
+  ū: ["u", 1], ú: ["u", 2], ǔ: ["u", 3], ù: ["u", 4], ǖ: ["ü", 1], ǘ: ["ü", 2], ǚ: ["ü", 3], ǜ: ["ü", 4], ü: ["ü", 0] };
+const MARKS = { a: "āáǎà", e: "ēéěè", i: "īíǐì", o: "ōóǒò", u: "ūúǔù", ü: "ǖǘǚǜ" };
+
+function bare(s) { return [...s.normalize("NFC").toLowerCase()].map((c) => (MARKED[c] ? MARKED[c][0] : c === "v" ? "ü" : c)).join(""); }
+/** Tone of one syllable: 1–4, or 0 for the neutral tone. */
+export function toneOf(syl) {
+  for (const c of syl.normalize("NFC").toLowerCase()) if (MARKED[c] && MARKED[c][1]) return MARKED[c][1];
+  return 0;
+}
+/** Put a tone on a bare syllable: ("yi", 4) → "yì". */
+export function withTone(syl, tone) {
+  const b = bare(syl);
+  if (!tone) return b;
+  let at = ["a", "o", "e"].map((v) => b.indexOf(v)).find((i) => i >= 0);
+  if (b.includes("ou")) at = b.indexOf("o");
+  if (at == null || at < 0) { at = -1; for (let i = 0; i < b.length; i++) if ("iuü".includes(b[i])) at = i; }
+  if (at < 0) return b;
+  const out = b.slice(0, at) + MARKS[b[at]][tone - 1] + b.slice(at + 1);
+  return syl[0] !== syl[0].toLowerCase() ? out[0].toUpperCase() + out.slice(1) : out;
+}
+
+/** Split tone-marked pinyin into exactly n syllables ("Zhōngguó", 2 → ["Zhōng", "guó"]); erhua: lastR. */
+export function splitPinyin(py, n, { lastR = false } = {}) {
+  const chunks = py.normalize("NFC").trim().split(/[\s'’\-]+/).filter(Boolean);
+  const out = [];
+  for (const chunk of chunks) {
+    const b = bare(chunk);
+    const parts = [];
+    const dfs = (i) => {
+      if (i === b.length) return true;
+      for (let L = Math.min(6, b.length - i); L >= 1; L--) {
+        const s = b.slice(i, i + L);
+        if (SYL.has(s) && s !== "r") { parts.push([i, i + L]); if (dfs(i + L)) return true; parts.pop(); }
+        // erhua inside a chunk: "nǎr" = nǎ + r
+        if (s.endsWith("r") && s.length > 1 && SYL.has(s.slice(0, -1)) && i + L === b.length) { parts.push([i, i + L - 1], [i + L - 1, i + L]); if (dfs(i + L)) return true; parts.pop(); parts.pop(); }
+      }
+      return false;
+    };
+    if (!dfs(0)) return null;
+    for (const [a, z] of parts) out.push(chunk.slice(a, z));
+  }
+  if (out.length === n) return out;
+  return null;
+}
+
+// ---------- segmentation ----------
+const HAN = /\p{Script=Han}/u;
+export const isHan = (c) => HAN.test(c);
+const NUMERALS = "零〇一二两三四五六七八九十百千万亿";
+
+export class ZhError extends Error {}
+const problems = [];
+let DRAFT_MODE = false;
+export function setDraft(v) { DRAFT_MODE = v; }
+export function zhProblems() { return problems; }
+function problem(msg) {
+  if (!problems.includes(msg)) problems.push(msg);
+}
+
+/**
+ * Segment a plain run of text (no markup) into tokens:
+ *   { t: "中国", py: ["Zhōng", "guó"], han: true, word: "中国", fixed?: true } or { t: "，", han: false }
+ */
+function segmentRun(text, where) {
+  const { words, chars, maxLen } = lexicon();
+  const out = [];
+  const cs = [...text];
+  let i = 0;
+  while (i < cs.length) {
+    if (!isHan(cs[i])) {
+      let j = i;
+      while (j < cs.length && !isHan(cs[j])) j++;
+      out.push({ t: cs.slice(i, j).join(""), han: false });
+      i = j;
+      continue;
+    }
+    let hit = null;
+    for (let L = Math.min(maxLen, cs.length - i); L >= 1; L--) {
+      const w = cs.slice(i, i + L).join("");
+      if (!words.has(w)) continue;
+      const e = words.get(w);
+      const py = splitPinyin(String(e.py), L, {}) || (w.endsWith("儿") && L > 1 ? erhua(String(e.py), L) : null);
+      if (!py) { problem(`lexicon: can't split pinyin "${e.py}" of ${w} into ${L} syllables`); continue; }
+      hit = { t: w, py, han: true, word: w };
+      break;
+    }
+    if (!hit) {
+      const c = cs[i];
+      const r = chars.get(c);
+      if (!r || !r.length) { problem(`no reading for ${c} in «${where}»: add it to the lexicon or write {${c}|pīnyīn}`); hit = { t: c, py: [""], han: true, word: c }; }
+      else {
+        if (r.length > 1 && !NO_AMBIG.has(c)) problem(`ambiguous reading for ${c} (${r.join(", ")}) in «${where}»: write {${c}|${r[0]}}`);
+        hit = { t: c, py: [r[0]], han: true, word: c };
+      }
+    }
+    out.push(hit);
+    i += [...hit.t].length;
+  }
+  return out;
+}
+// characters whose extra readings are literary or rare enough that the first one is always right in this course
+const NO_AMBIG = new Set();
+function erhua(py, n) {
+  const s = splitPinyin(py, n - 1);
+  if (!s) return null;
+  const last = s[s.length - 1];
+  if (!/r$/i.test(last)) return null;
+  return [...s.slice(0, -1), last.slice(0, -1), "r"];
+}
+
+/** Apply the display policy (一/不 tone changes) to a token list in place. */
+export function applyPolicy(tokens) {
+  const flat = [];   // [token, index] for every Han syllable
+  tokens.forEach((tk) => { if (tk.han) [...tk.t].forEach((_, k) => flat.push([tk, k])); });
+  const charAt = (j) => (j >= 0 && j < flat.length ? [...flat[j][0].t][flat[j][1]] : null);
+  const citeTone = (j) => {
+    const [tk, k] = flat[j];
+    const t = toneOf(tk.py[k]);
+    if (t) return t;
+    const r = lexicon().chars.get(charAt(j));      // a neutral syllable takes its character's own tone (一个 → yí ge)
+    return r && r.length ? toneOf(r[0]) : 0;
+  };
+  for (let j = 0; j < flat.length; j++) {
+    const [tk, k] = flat[j];
+    if (tk.fixed) continue;
+    const c = charAt(j), syl = tk.py[k];
+    if (c !== "不" && c !== "一") continue;
+    if (!/^(bù|yī)$/i.test(syl)) continue;
+    // the next syllable must follow directly in the same run of Chinese
+    const next = j + 1 < flat.length && adjacent(tokens, flat[j], flat[j + 1]) ? j + 1 : -1;
+    if (next < 0) continue;
+    const nt = citeTone(next);
+    if (c === "不") { if (nt === 4) tk.py[k] = keepCase(syl, "bú"); continue; }
+    const prev = j > 0 && adjacent(tokens, flat[j - 1], flat[j]) ? charAt(j - 1) : null;
+    const nc = charAt(next);
+    if (prev && (NUMERALS.includes(prev) || prev === "第")) continue;
+    if (NUMERALS.includes(nc) || "月号日楼".includes(nc)) continue;
+    if (nt === 4) tk.py[k] = keepCase(syl, "yí");
+    else if (nt >= 1) tk.py[k] = keepCase(syl, "yì");
+  }
+  return tokens;
+}
+function keepCase(old, neu) { return old[0] !== old[0].toLowerCase() ? neu[0].toUpperCase() + neu.slice(1) : neu; }
+// two syllables are adjacent when no non-Han token (punctuation, Latin) stands between them
+function adjacent(tokens, a, b) {
+  const ia = tokens.indexOf(a[0]), ib = tokens.indexOf(b[0]);
+  if (ia === ib) return true;
+  for (let i = ia + 1; i < ib; i++) if (!tokens[i].han) return false;
+  return true;
+}
+
+// ---------- markup parsing ----------
+// Returns a list of nodes: {k:"zh", tokens} | {k:"en", text} | {k:"py", text} | {k:"b"|"hl", kids} | {k:"gloss", tokens, gloss}
+function parse(src, where) {
+  const nodes = [];
+  let buf = "";
+  const flush = () => { if (buf) { nodes.push({ k: "raw", text: buf }); buf = ""; } };
+  let i = 0;
+  while (i < src.length) {
+    const rest = src.slice(i);
+    let m;
+    if ((m = rest.match(/^\{\{([^|{}]+)\|([^{}]+)\}\}/))) { flush(); nodes.push({ k: "gloss", word: m[1], gloss: m[2] }); i += m[0].length; continue; }
+    if ((m = rest.match(/^\{([^|{}]+)\|([^{}]+)\}/))) { flush(); nodes.push({ k: "fix", word: m[1], py: m[2] }); i += m[0].length; continue; }
+    if ((m = rest.match(/^\(\((.+?)\)\)/))) { flush(); nodes.push({ k: "en", text: m[1] }); i += m[0].length; continue; }
+    if ((m = rest.match(/^<<(.+?)>>/))) { flush(); nodes.push({ k: "py", text: m[1] }); i += m[0].length; continue; }
+    if ((m = rest.match(/^\*\*(.+?)\*\*/))) { flush(); nodes.push({ k: "b", kids: parse(m[1], where) }); i += m[0].length; continue; }
+    if ((m = rest.match(/^\^\^(.+?)\^\^/))) { flush(); nodes.push({ k: "hl", kids: parse(m[1], where) }); i += m[0].length; continue; }
+    buf += src[i];
+    i++;
+  }
+  flush();
+  return nodes;
+}
+
+/** One run of plain Chinese (with {字|pīnyīn} overrides) → tokens, via pinyin.mjs or the fallback. */
+function annotateRun(src, where) {
+  if (REAL) {
+    try {
+      return PY.annotate(src).map((t) => (t.zh ? { t: t.text, py: t.syl, han: true, word: t.text, wpy: t.py, fixed: t.src === "override", done: true } : { t: t.text, han: false }));
+    } catch (e) { problem(`${e.message.split("  [")[0]} in «${where}»`); }
+  }
+  const out = [];
+  let pos = 0;
+  for (const m of src.matchAll(/\{([^|{}]+)\|([^{}]+)\}/g)) {
+    if (m.index > pos) out.push(...segmentRun(src.slice(pos, m.index), where));
+    out.push(fixToken(m[1], m[2]));
+    pos = m.index + m[0].length;
+  }
+  if (pos < src.length) out.push(...segmentRun(src.slice(pos), where));
+  return out;
+}
+function fixToken(word, py) {
+  const cs = [...word];
+  const sy = splitPinyin(py, cs.length) || (word.endsWith("儿") ? erhua(py, cs.length) : null);
+  if (!sy) problem(`can't split {${word}|${py}} into ${cs.length} syllables`);
+  return { t: word, py: sy || cs.map(() => ""), han: true, word, fixed: true, wpy: py };
+}
+
+/** Turn parsed nodes into a flat token list (for policy and pinyin), keeping structure markers. */
+function tokenize(nodes, where) {
+  const out = [];
+  let run = "";
+  const flush = () => { if (run) { out.push(...annotateRun(run, where)); run = ""; } };
+  for (const n of nodes) {
+    if (n.k === "raw") { run += n.text; continue; }
+    if (n.k === "fix") { run += `{${n.word}|${n.py}}`; continue; }
+    flush();
+    if (n.k === "gloss") {
+      const inner = annotateRun(n.word, where);
+      const py = inner.flatMap((x) => (x.han ? x.py : []));
+      out.push({ t: n.word, py, han: true, word: n.word, gloss: n.gloss, spaced: inner.filter((x) => x.han).length > 1, wpy: inner.filter((x) => x.han).map((x) => x.wpy || x.py.join("")).join(" "), done: true });
+    } else if (n.k === "en") out.push({ t: n.text, han: false, en: true });
+    else if (n.k === "py") out.push({ t: n.text, han: false, pyOnly: true });
+    else if (n.k === "b" || n.k === "hl") {
+      out.push({ open: n.k });
+      out.push(...tokenize(n.kids, where));
+      out.push({ close: n.k });
+    }
+  }
+  flush();
+  return out;
+}
+
+// ---------- rendering ----------
+const USED = new Set();       // every Han character rendered anywhere (font subsetting reads dist/ too)
+export const usedChars = () => USED;
+let CTX = { newWords: new Set() };
+/** Words that count as "new" (pinyin shown in the New setting): the current unit's words. */
+export function setZhContext(ctx) { CTX = { newWords: new Set(), ...ctx }; }
+
+export function tclass(syl) { return "t" + (toneOf(syl) || 5); }
+// A word written as several pinyin words (names "Wáng Fāng", "nǐ hǎo", "dì-yī") gets one <ruby> per
+// written word, so its pinyin keeps the space instead of running together ("WángFāng").
+function groups(tk) {
+  const n = [...tk.t].length;
+  if (!tk.wpy || !/[\s-]/.test(tk.wpy) || tk.gloss) return [n];
+  const sizes = [];
+  for (const chunk of tk.wpy.trim().split(/[\s-]+/)) {
+    let k = 0;
+    for (let m = 1; m <= 6 && !k; m++) if (splitPinyin(chunk, m)) k = m;
+    if (!k) return [n];
+    sizes.push(k);
+  }
+  return sizes.reduce((a, b) => a + b, 0) === n ? sizes : [n];
+}
+function rubyWord(tk) {
+  const cs = [...tk.t];
+  cs.forEach((c) => USED.add(c));
+  const isNew = CTX.newWords.has(tk.word) || tk.gloss;
+  let i = 0;
+  return groups(tk).map((g) => {
+    const pairs = cs.slice(i, i + g).map((c, k) => `${esc(c)}<rt lang="zh-Latn-pinyin" aria-hidden="true" class="${tclass(tk.py[i + k] || "")}">${esc(tk.py[i + k] || "")}</rt>`).join("");
+    i += g;
+    return `<ruby class="w${isNew ? " nw" : ""}">${pairs}</ruby>`;
+  }).join("");
+}
+function pySpan(text) {
+  return `<span class="py" lang="zh-Latn-pinyin">${text.split(/(\s+)/).map((s) => (/\S/.test(s) ? `<span class="${tclass(s)}">${esc(s)}</span>` : s)).join("")}</span>`;
+}
+
+function render(tokens) {
+  let html = "";
+  for (const tk of tokens) {
+    if (tk.open) { html += tk.open === "b" ? "<b>" : '<b class="hl">'; continue; }
+    if (tk.close) { html += "</b>"; continue; }
+    if (tk.en) { html += `<span lang="en">${esc(tk.t)}</span>`; continue; }
+    if (tk.pyOnly) { html += pySpan(tk.t); continue; }
+    if (!tk.han) { html += esc(tk.t); continue; }
+    if (tk.gloss) {
+      html += `<span class="gloss" tabindex="0" role="button" aria-label="${esc(tk.t)}: ${esc(tk.gloss)}">${rubyWord(tk)}<span class="tip" lang="en" role="tooltip">${esc(tk.py.join(" "))} · ${esc(tk.gloss)}</span></span>`;
+      continue;
+    }
+    html += rubyWord(tk);
+  }
+  return html;
+}
+
+function tokensOf(text, where = text) {
+  const toks = tokenize(parse(String(text ?? ""), where), where);
+  if (!REAL) applyPolicy(toks.filter((t) => !t.open && !t.close));
+  return toks;
+}
+
+/** Chinese markup → inner HTML with ruby (no lang wrapper). */
+export function zh(text) { return render(tokensOf(text)); }
+/** Chinese markup → <span lang="zh-Hans" class="zh">…</span>. */
+export function zhs(text, cls = "") { return `<span class="zh${cls ? " " + cls : ""}" lang="zh-Hans">${zh(text)}</span>`; }
+/** Characters without ruby (tone ID prompts, headings in the tab title). */
+export function zhBare(text) {
+  const p = plainZh(text);
+  [...p].forEach((c) => isHan(c) && USED.add(c));
+  return esc(p);
+}
+
+/** Plain characters, for audio and aria-labels: markup removed, English and pinyin spans dropped. */
+export function plainZh(text) {
+  return String(text ?? "").replace(/\{\{([^|{}]+)\|[^{}]+\}\}/g, "$1").replace(/\{([^|{}]+)\|[^{}]+\}/g, "$1")
+    .replace(/\(\((.+?)\)\)/g, "$1").replace(/<<(.+?)>>/g, "$1").replace(/\*\*|\^\^/g, "");
+}
+
+const PUNCT = { "，": ", ", "。": ". ", "？": "? ", "！": "! ", "、": ", ", "：": ": ", "；": "; ", "“": " “", "”": "” ", "‘": " ‘", "’": "’ ",
+  "（": " (", "）": ") ", "《": " “", "》": "” ", "…": "… ", "……": "… ", "—": " — ", "——": " — ", "·": " · ", "～": "~" };
+/** Full-line pinyin as text (transcripts, screen readers): words spaced, punctuation converted, sentences capitalized. */
+export function pinyinLine(text) {
+  if (REAL) {
+    const src = String(text ?? "").replace(/\{\{([^|{}]+)\|[^{}]+\}\}/g, "$1").replace(/\(\((.+?)\)\)/g, "$1").replace(/<<(.+?)>>/g, "$1").replace(/\*\*|\^\^/g, "");
+    try { return PY.toLine(src); } catch { /* reported by zh(); fall through */ }
+  }
+  const toks = tokensOf(text).filter((t) => !t.open && !t.close);
+  let s = "";
+  for (const tk of toks) {
+    if (tk.han) {
+      const e = lexicon().words.get(tk.word);
+      const spaced = tk.spaced || (e && /\s/.test(String(e.py)) && !tk.fixed);
+      let w = tk.py.join(spaced ? " " : "");
+      if (tk.fixed && /\s/.test(tk.py.join(""))) w = tk.py.join(" ");
+      w = w.replace(/ r$/, "r").replace(/([a-zü])r\b/gi, "$1r");
+      s += " " + w;
+    } else if (tk.en || tk.pyOnly) s += " " + tk.t;
+    else s += [...tk.t].map((c) => PUNCT[c] ?? c).join("");
+  }
+  s = s.replace(/\s+/g, " ").replace(/\s+([,.?!:;)”’…])/g, "$1").replace(/([(“‘])\s+/g, "$1").trim();
+  s = s.replace(/(^|[.?!…]\s+|“)(\p{Ll})/gu, (m, a, b) => a + b.toUpperCase());
+  return s;
+}
+
+/** Han characters of a string. */
+export function hanChars(text) { return [...plainZh(text)].filter(isHan); }
+/** Words of a string as segmented (for coverage reports). */
+export function wordsOf(text) { return tokensOf(text).filter((t) => t.han).map((t) => t.word); }
+/** Pinyin syllables (display policy applied) and tones of a string's Han characters. */
+export function syllables(text) {
+  return tokensOf(text).filter((t) => t.han).flatMap((t) => t.py);
+}
+/** The readings a lexicon gives for one character. */
+export function readings(c) { return lexicon().chars.get(c) || []; }
+export function wordEntry(w) { return lexicon().words.get(w) || null; }

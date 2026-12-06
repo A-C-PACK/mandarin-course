@@ -1,0 +1,15 @@
+{
+  "_note": "Course-only words the HSK lexicon won't have: the cast's names and places in the story. Read by build/zh.mjs after data/lexicon.json (which wins on conflicts).",
+  "words": {
+    "李雅": { "py": "Lǐ Yǎ", "en": "Lǐ Yǎ (Leah's Chinese name)" },
+    "陈静": { "py": "Chén Jìng", "en": "Chén Jìng" },
+    "张阿姨": { "py": "Zhāng āyí", "en": "Auntie Zhāng" },
+    "刘浩": { "py": "Liú Hào", "en": "Liú Hào" },
+    "周明": { "py": "Zhōu Míng", "en": "Zhōu Míng" },
+    "马师傅": { "py": "Mǎ shīfu", "en": "Master Mǎ" },
+    "黄医生": { "py": "Huáng yīshēng", "en": "Dr. Huáng" },
+    "王芳": { "py": "Wáng Fāng", "en": "Wáng Fāng" },
+    "成都": { "py": "Chéngdū", "en": "Chengdu" }
+  },
+  "chars": {}
+}

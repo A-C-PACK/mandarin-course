@@ -23,44 +23,49 @@ A Chengdu palette, restrained: ink and rice paper for structure, **cinnabar** (t
 a name seal and of Sichuan chili) for action, **bamboo** green for success, **brocade
 indigo** (蜀锦, Shu brocade) for links and structure, and **tea gold** as decoration only.
 Contrast is measured against `--paper` and `--surface` by `qa/contrast.mjs`, which checks
-every pair in use (all text pairs ≥ 4.5:1; UI ≥ 3:1). Values below are targets; the
-script's measured numbers are recorded here when the shell is built.
+every pair in use (all text pairs ≥ 4.5:1; UI ≥ 3:1): 98 pairs, all pass (measured
+2026-12-05 when the shell was built; the column below is paper / white).
 
-| Token | Value | Use |
-|---|---|---|
-| `--paper` | `#FAF7F2` | page background (rice paper) |
-| `--surface` | `#FFFFFF` | cards, panels |
-| `--surface-2` | `#F2EDE4` | sunken areas, table stripes |
-| `--line` | `#E2DACD` | borders, dividers (decorative) |
-| `--line-strong` | `#8A8175` | input borders (UI ≥ 3:1) |
-| `--ink` | `#1C1A17` | body text |
-| `--ink-2` | `#47423B` | secondary text |
-| `--ink-3` | `#676057` | captions, meta |
-| `--indigo` | `#24477A` | links, headings accent, focus ring |
-| `--indigo-tint` | `#E6EDF7` | info callouts, selected |
-| `--cinnabar` | `#B3261E` | primary buttons, current step |
-| `--cinnabar-dark` | `#8C1C16` | button hover |
-| `--cinnabar-tint` | `#FBE9E6` | highlighted Chinese (new words) |
-| `--gold` | `#D9A441` | decorative rules, icons only (never text) |
-| `--gold-text` | `#7A5300` | gold-colored text (rare) |
-| `--gold-tint` | `#FBF1DC` | culture cards |
-| `--bamboo` | `#2B6E4B` | correct, *我会了* |
-| `--bamboo-tint` | `#E4F2EA` | correct feedback background |
-| `--error` | `#A3261F` with ✕ icon | incorrect (always with icon + text) |
-| `--error-tint` | `#FCE8E5` | incorrect feedback background |
+| Token | Value | Use | Measured contrast |
+|---|---|---|---|
+| `--paper` | `#FAF7F2` | page background (rice paper) | — |
+| `--surface` | `#FFFFFF` | cards, panels | — |
+| `--surface-2` | `#F2EDE4` | sunken areas, table stripes | — |
+| `--line` | `#E2DACD` | borders, dividers (decorative) | — |
+| `--line-strong` | `#8A8175` | input borders (UI ≥ 3:1) | 3.59 / 3.83 (UI ≥ 3) |
+| `--ink` | `#1C1A17` | body text | 16.25 / 17.36 |
+| `--ink-2` | `#47423B` | secondary text | 9.31 / 9.95 |
+| `--ink-3` | `#676057` | captions, meta | 5.80 / 6.20 |
+| `--indigo` | `#24477A` | links, headings accent, focus ring | 8.71 / 9.30 |
+| `--indigo-tint` | `#E6EDF7` | info callouts, selected | — |
+| `--cinnabar` | `#B3261E` | primary buttons, current step | 6.12 / 6.54 |
+| `--cinnabar-dark` | `#8C1C16` | button hover | 8.57 / 9.16 |
+| `--cinnabar-tint` | `#FBE9E6` | highlighted Chinese (new words) | — |
+| `--gold` | `#D9A441` | decorative rules, icons only (never text) | — |
+| `--gold-text` | `#7A5300` | gold-colored text (rare) | 6.41 / 6.85 |
+| `--gold-tint` | `#FBF1DC` | culture cards | — |
+| `--bamboo` | `#2B6E4B` | correct, *我会了* | 5.72 / 6.11 |
+| `--bamboo-tint` | `#E4F2EA` | correct feedback background | — |
+| `--error` | `#A3261F` with ✕ icon | incorrect (always with icon + text) | 6.88 / 7.36 |
+| `--error-tint` | `#FCE8E5` | incorrect feedback background | — |
 
 **Levels:** Level 1 `--bamboo`, Level 2 `--indigo`, Level 3 `--cinnabar`, always paired
 with the label "HSK 1 / HSK 2 / HSK 3" (never color alone).
 
-**Characters** (avatar ring + name label; the name is always written): Leah, Chén Jìng,
-Zhāng āyí, Liú Hào, Zhōu Míng, Mǎ shīfu, Dr. Huáng, others; each a distinct hue ≥ 4.5:1 on
-white, fixed when the shell is built and listed here.
+**Characters** (avatar ring with the surname character in white + name label; the name is
+always written). Fixed when the shell was built; white on each, measured: Leah `#24477A`
+(9.30), Chén Jìng `#B3261E` (6.54), Zhāng āyí `#7A4E9C` (6.18), Liú Hào `#2B6E4B` (6.11),
+Zhōu Míng `#6B4F2A` (7.56), Mǎ shīfu `#A04A10` (6.03), Dr. Huáng `#245F73` (7.10), narrator,
+Serena and minor roles `#5B5550` (7.34).
 
 **Tone colors** (pinyin only, never on characters by default; a setting turns them off,
 and they are off in tests that ask for the tone): T1 `#C0261F` red, T2 `#A35200` amber,
 T3 `#2A7A33` green, T4 `#1F5BA6` blue, neutral `#6B655D` grey. This follows the Pleco
 convention many learners already know. Tone marks are always present, so color is a
-second cue, never the only one.
+second cue, never the only one. Measured as text (pinyin) on every background it meets:
+lowest T1 4.91, T2 4.61, T3 4.53, T4 5.59, neutral 4.76 (on the chat bubble and tints);
+on white T1 5.94, T2 5.58, T3 5.34, T4 6.76, neutral 5.76. The "me" chat bubble was
+lightened to `#E2F6D5` so T3 passes on it.
 
 Feedback is never color alone: correct = ✓ icon + "Correct", wrong = ✕ icon + the
 explanation.
@@ -80,19 +85,28 @@ explanation.
   License), which is also 楷 style.
 - **Subsetting:** the build collects every character used on the site and subsets each CJK
   font to that set (WOFF2, `font-display: swap`); fallback `system-ui`, "PingFang SC",
-  "Microsoft YaHei". Budget: ≤ 600 KB of CJK fonts for the whole site.
+  "Microsoft YaHei". Budget: ≤ 600 KB of CJK fonts for the whole site. As built
+  (`build/fonts.mjs`): Sans 400 covers every character in the HTML and JS data; Sans 700
+  only characters in bold contexts (b, strong, h1–h4); Serif 600 only `.zh-title`/`.serif`;
+  WenKai only `.kai` (character cards, review cards, tone gym). Each face declares a
+  `unicode-range` of exactly its characters, so a character missing from the 700 subset
+  falls back to the 400 face (synthetic bold), not to another font. The build fails over
+  budget. First measurement (draft lesson 1.1 + tone gym): 62 + 13 + 5 + 74 = 155 KB.
+- **Pinyin is always set in Source Sans 3**, never Fraunces: the Fraunces subset has no
+  ǎ ǐ ǒ ǔ ǖ ǘ ǜ (the course re-subset Source Sans 3 from upstream to include Latin
+  Extended-A and B's pinyin vowels; the Spanish course's subset lacked them).
 
 | Token | Size (rem) | Line height | Use |
 |---|---|---|---|
-| `--fs-xs` | 0.8125 | 1.4 | meta, tags |
-| `--fs-sm` | 0.9375 | 1.45 | captions, translations |
-| `--fs-md` | 1.0625 | 1.6 | English body (17 px) |
-| `--fs-zh` | 1.375 | 1.9 (2.4 with pinyin) | Chinese lines in dialogues and examples (22 px) |
-| `--fs-py` | 0.75em of the Chinese | 1 | pinyin `rt` |
-| `--fs-xl` | 1.5 | 1.3 | h3 |
-| `--fs-2xl` | clamp(1.6, 4vw, 2) | 1.2 | h2 |
-| `--fs-3xl` | clamp(2, 6vw, 3) | 1.1 | h1 |
-| `--fs-card` | clamp(5, 18vw, 7.5) | 1 | the big character on a character card |
+| `--fs-xs` | 0.8125 | 1.4 | meta, tags | — |
+| `--fs-sm` | 0.9375 | 1.45 | captions, translations | — |
+| `--fs-md` | 1.0625 | 1.6 | English body (17 px) | — |
+| `--fs-zh` | 1.375 | 1.9 (2.4 with pinyin) | Chinese lines in dialogues and examples (22 px) | — |
+| `--fs-py` | 0.62em of the Chinese | 1 | pinyin `rt` (0.75em, the first target, spread two-character words apart on a phone; 0.62em gives 13.6 px pinyin over 22 px characters) | — |
+| `--fs-xl` | 1.5 | 1.3 | h3 | — |
+| `--fs-2xl` | clamp(1.6, 4vw, 2) | 1.2 | h2 | — |
+| `--fs-3xl` | clamp(2, 6vw, 3) | 1.1 | h1 | — |
+| `--fs-card` | clamp(5, 18vw, 7.5) | 1 | the big character on a character card | — |
 
 Chinese is never smaller than 18 px anywhere, because complex characters blur below that.
 Measure: English body max 68ch; Chinese body max 34 characters per line.

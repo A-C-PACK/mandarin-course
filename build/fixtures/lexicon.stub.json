@@ -1,0 +1,572 @@
+{
+"_note": "STUB for the site engine only (build/zh.mjs uses it when data/lexicon.json is missing). Covers the draft sample lesson 1.1 and Unit 1 test.",
+"words": {
+"你好": {
+"py": "nǐ hǎo",
+"en": "hello"
+},
+"您好": {
+"py": "nín hǎo",
+"en": "hello (polite)"
+},
+"请问": {
+"py": "qǐngwèn",
+"en": "excuse me, may I ask"
+},
+"谢谢": {
+"py": "xièxie",
+"en": "thank you"
+},
+"不客气": {
+"py": "bù kèqi",
+"en": "you're welcome"
+},
+"再见": {
+"py": "zàijiàn",
+"en": "goodbye"
+},
+"欢迎": {
+"py": "huānyíng",
+"en": "welcome"
+},
+"认识": {
+"py": "rènshi",
+"en": "to know, to meet"
+},
+"高兴": {
+"py": "gāoxìng",
+"en": "glad, happy"
+},
+"名字": {
+"py": "míngzi",
+"en": "name"
+},
+"叫": {
+"py": "jiào",
+"en": "to be called"
+},
+"姓": {
+"py": "xìng",
+"en": "surname"
+},
+"贵姓": {
+"py": "guìxìng",
+"en": "your surname (polite)"
+},
+"什么": {
+"py": "shénme",
+"en": "what"
+},
+"英文": {
+"py": "Yīngwén",
+"en": "English"
+},
+"中文": {
+"py": "Zhōngwén",
+"en": "Chinese (language)"
+},
+"经理": {
+"py": "jīnglǐ",
+"en": "manager"
+},
+"我": {
+"py": "wǒ",
+"en": "I, me"
+},
+"你": {
+"py": "nǐ",
+"en": "you"
+},
+"您": {
+"py": "nín",
+"en": "you (polite)"
+},
+"他": {
+"py": "tā",
+"en": "he"
+},
+"她": {
+"py": "tā",
+"en": "she"
+},
+"是": {
+"py": "shì",
+"en": "to be"
+},
+"也": {
+"py": "yě",
+"en": "also"
+},
+"很": {
+"py": "hěn",
+"en": "very"
+},
+"吗": {
+"py": "ma",
+"en": "question particle"
+},
+"的": {
+"py": "de",
+"en": "possessive particle"
+},
+"这": {
+"py": "zhè",
+"en": "this"
+},
+"对了": {
+"py": "duì le",
+"en": "by the way"
+},
+"好": {
+"py": "hǎo",
+"en": "good"
+},
+"走": {
+"py": "zǒu",
+"en": "to go, to walk"
+},
+"吧": {
+"py": "ba",
+"en": "suggestion particle"
+},
+"周": {
+"py": "Zhōu",
+"en": "Zhou (surname)"
+},
+"李": {
+"py": "Lǐ",
+"en": "Li (surname)"
+},
+"雅": {
+"py": "yǎ",
+"en": "elegant"
+},
+"陈": {
+"py": "Chén",
+"en": "Chen (surname)"
+},
+"静": {
+"py": "jìng",
+"en": "quiet"
+},
+"王": {
+"py": "Wáng",
+"en": "Wang (surname)"
+},
+"张": {
+"py": "Zhāng",
+"en": "Zhang (surname)"
+},
+"刘": {
+"py": "Liú",
+"en": "Liu (surname)"
+},
+"老师": {
+"py": "lǎoshī",
+"en": "teacher"
+},
+"小": {
+"py": "xiǎo",
+"en": "small"
+},
+"没有": {
+"py": "méiyǒu",
+"en": "not have"
+},
+"明天": {
+"py": "míngtiān",
+"en": "tomorrow"
+},
+"见": {
+"py": "jiàn",
+"en": "to see"
+},
+"你们": {
+"py": "nǐmen",
+"en": "you (plural)"
+},
+"大家": {
+"py": "dàjiā",
+"en": "everyone"
+},
+"我们": {
+"py": "wǒmen",
+"en": "we"
+},
+"人": {
+"py": "rén",
+"en": "person"
+},
+"贵": {
+"py": "guì",
+"en": "expensive; honorable"
+},
+"女": {
+"py": "nǚ",
+"en": "woman"
+},
+"子": {
+"py": "zǐ",
+"en": "child"
+},
+"心": {
+"py": "xīn",
+"en": "heart"
+},
+"口": {
+"py": "kǒu",
+"en": "mouth"
+},
+"生": {
+"py": "shēng",
+"en": "to be born"
+},
+"夕": {
+"py": "xī",
+"en": "evening"
+},
+"宀": {
+"py": "mián",
+"en": "roof radical"
+},
+"亻": {
+"py": "rén",
+"en": "person radical"
+},
+"尔": {
+"py": "ěr",
+"en": "you (old)"
+},
+"戈": {
+"py": "gē",
+"en": "dagger-axe"
+},
+"丩": {
+"py": "jiū",
+"en": "(component)"
+},
+"芳": {
+"py": "fāng",
+"en": "fragrant"
+},
+"明": {
+"py": "míng",
+"en": "bright"
+},
+"名": {
+"py": "míng",
+"en": "name"
+},
+"字": {
+"py": "zì",
+"en": "character"
+},
+"问候": {
+"py": "wènhòu",
+"en": "greetings"
+},
+"第": {
+"py": "dì",
+"en": "ordinal prefix"
+},
+"一": {
+"py": "yī",
+"en": "one"
+},
+"单元": {
+"py": "dānyuán",
+"en": "unit"
+},
+"测试": {
+"py": "cèshì",
+"en": "test"
+},
+"开口": {
+"py": "kāikǒu",
+"en": "to open one's mouth"
+},
+"说": {
+"py": "shuō",
+"en": "to speak"
+},
+"不": {
+"py": "bù",
+"en": "not"
+},
+"哦": {
+"py": "ó",
+"en": "oh"
+},
+"朋友": {
+"py": "péngyou",
+"en": "friend"
+},
+"单人旁": {
+"py": "dānrénpáng",
+"en": "person radical"
+}
+},
+"chars": {
+"叫": [
+"jiào"
+],
+"姓": [
+"xìng"
+],
+"我": [
+"wǒ"
+],
+"你": [
+"nǐ"
+],
+"您": [
+"nín"
+],
+"他": [
+"tā"
+],
+"她": [
+"tā"
+],
+"是": [
+"shì"
+],
+"也": [
+"yě"
+],
+"很": [
+"hěn"
+],
+"吗": [
+"ma"
+],
+"的": [
+"de",
+"dí",
+"dì"
+],
+"这": [
+"zhè"
+],
+"好": [
+"hǎo",
+"hào"
+],
+"走": [
+"zǒu"
+],
+"吧": [
+"ba"
+],
+"周": [
+"zhōu"
+],
+"李": [
+"lǐ"
+],
+"雅": [
+"yǎ"
+],
+"陈": [
+"chén"
+],
+"静": [
+"jìng"
+],
+"王": [
+"wáng"
+],
+"张": [
+"zhāng"
+],
+"刘": [
+"liú"
+],
+"小": [
+"xiǎo"
+],
+"见": [
+"jiàn",
+"xiàn"
+],
+"人": [
+"rén"
+],
+"贵": [
+"guì"
+],
+"女": [
+"nǚ"
+],
+"子": [
+"zǐ",
+"zi"
+],
+"心": [
+"xīn"
+],
+"口": [
+"kǒu"
+],
+"生": [
+"shēng"
+],
+"夕": [
+"xī"
+],
+"宀": [
+"mián"
+],
+"亻": [
+"rén"
+],
+"尔": [
+"ěr"
+],
+"戈": [
+"gē"
+],
+"丩": [
+"jiū"
+],
+"芳": [
+"fāng"
+],
+"明": [
+"míng"
+],
+"名": [
+"míng"
+],
+"字": [
+"zì"
+],
+"第": [
+"dì"
+],
+"一": [
+"yī"
+],
+"说": [
+"shuō"
+],
+"不": [
+"bù"
+],
+"哦": [
+"ó"
+],
+"什": [
+"shén",
+"shí"
+],
+"了": [
+"le",
+"liǎo"
+],
+"么": [
+"me"
+],
+"识": [
+"shí",
+"shi"
+],
+"气": [
+"qì"
+],
+"客": [
+"kè"
+],
+"兴": [
+"xìng",
+"xīng"
+],
+"认": [
+"rèn"
+],
+"欢": [
+"huān"
+],
+"迎": [
+"yíng"
+],
+"谢": [
+"xiè"
+],
+"再": [
+"zài"
+],
+"请": [
+"qǐng"
+],
+"问": [
+"wèn"
+],
+"英": [
+"yīng"
+],
+"文": [
+"wén"
+],
+"中": [
+"zhōng",
+"zhòng"
+],
+"经": [
+"jīng"
+],
+"理": [
+"lǐ"
+],
+"对": [
+"duì"
+],
+"老": [
+"lǎo"
+],
+"师": [
+"shī"
+],
+"没": [
+"méi",
+"mò"
+],
+"有": [
+"yǒu"
+],
+"天": [
+"tiān"
+],
+"们": [
+"men"
+],
+"大": [
+"dà",
+"dài"
+],
+"家": [
+"jiā"
+],
+"候": [
+"hòu"
+],
+"单": [
+"dān"
+],
+"元": [
+"yuán"
+],
+"测": [
+"cè"
+],
+"试": [
+"shì"
+],
+"开": [
+"kāi"
+],
+"旁": [
+"páng"
+]
+}
+}

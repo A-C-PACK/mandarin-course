@@ -20,6 +20,22 @@
   handwriting characters** (100 + 150), not 652 / 248 as SYLLABUS.md and D1/D7 say (D17);
   SYLLABUS.md cites no lesson for grammar points **G1-42, G1-46, G1-48, G3-25, G3-33**
   (`tools/coverage.py` lists them); now placed: G1-42, G1-46, G1-48 in 1.1, G3-33 in 12.1, G3-25 in 13.2.
+- **2026-12-05** Site engine built (F1, F3, F4, F5, F6, F6b, F10): the Spanish build ported
+  (`build/`, `src/`, `qa/`, `tools/serve.mjs`, `npm run build/draft/serve/test/lint`), Chinese
+  content markup → per-word ruby with `lang` (`build/zh.mjs` on the data tools' `pinyin.mjs`),
+  the DESIGN system (tokens, subset CJK fonts 155 KB, pinyin setting All/New/Off + tone
+  colors, every §6 component, 9-step lesson, course map, How it works, My progress with
+  export/import, credits, 404), new exercises (tone ID, pinyin ↔ character, write it with
+  vendored Hanzi Writer, say with zh-CN recognition), 复习, 句型 and the 声调 tone gym
+  (Tone Trainer rounds woven in). QA: crawl in Chromium/Firefox/WebKit at 390×844 and
+  1440×900 → 0 failures (links, console, overflow per step, axe 0 findings, 3G loads
+  1.3–1.8 s, 25-step walk-through), `zh_lint` 0, `lang_check` 0, contrast 98/98 pairs.
+  **Placeholder content:** `content/lessons/1-1.js` and `content/tests/u01.js` are
+  `draft: true` samples written to prove the engine; rewrite both when Unit 1 is built
+  (PLAN U1). A full build refuses them (and missing audio/images) by design.
+- Note for the data tools: `pinyin.mjs` writes the surname after 姓 lowercase (我姓李 →
+  *xìng lǐ*); the sample content uses `{李|Lǐ}`. A rule "姓 + surname → capitalized" would
+  save every lesson an override.
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -79,6 +95,48 @@
 - **D18 Forward use inside English explanations is reported apart** (`[[贵]]` in a "watch
   out" note is explained by the English around it) and does not fail `coverage.py
   --strict`; forward use in Chinese text does.
+
+- **D19 Routes and labels in English** (`lesson/<u>-<n>.html`, `unit/<n>.html`,
+  `test/unit-<n>.html`, `test/hsk<n>.html`, `review.html`, `patterns.html`, `tones.html`,
+  `progress.html`, `how-it-works.html`, `credits.html`); course concepts keep their Chinese
+  labels with English beside them (DESIGN §9). Under 720 px the main navigation moves to a
+  bottom tab bar (5 items + the review badge); the top bar keeps the brand and the pinyin
+  setting, so the way home is never hidden.
+- **D20 Ruby per written word, `rt` per character at 0.62 em**: a word written as several
+  pinyin words (names, *nǐ hǎo*, *dì-yī*) gets one `<ruby>` per written word so its pinyin
+  keeps the space; ruby never breaks inside a word. 0.75 em (the first target) spread
+  two-character words apart on a phone. Each `rt` is `aria-hidden` with
+  `lang="zh-Latn-pinyin"` (D8); each line's full pinyin is in the transcript panel as text; `lang` fonts use attribute selectors so a
+  heading's serif isn't overridden by its ruby children.
+- **D21 Segmentation and the display policy live in one place**: `build/zh.mjs` parses the
+  content markup and renders; `build/pinyin.mjs` (the data tools' port of `tools/pinyin.py`)
+  segments and applies 一/不, neutral 个, names and polyphone rules. `zh.mjs` keeps a
+  longest-match fallback and its own policy only for the stub lexicon.
+- **D22 Font subsets per role with exact `unicode-range`**: Sans 400 = every character on
+  the site, Sans 700 = bold contexts only, Serif 600 = titles, WenKai = character cards,
+  review and gym; the build fails over 600 KB. Source Sans 3 and Fraunces were re-subset
+  from upstream with the pinyin vowels (the Spanish files lack ǎ ǐ ǒ ǔ ǖ-ǜ); pinyin is
+  never set in Fraunces.
+- **D23 Full build = publishable, draft build = writable.** A full build fails on draft
+  content, on any clip without a matching passing record in `audio/qa.json` (key = who,
+  kind, text, pinyin, say), on missing images, unread Chinese, missing whyWrong or key
+  imbalance. A draft builds without audio/images: clips not recorded are `data-missing`
+  (the button says so), and the crawl lists them instead of counting them as broken.
+- **D24 Key-length balance: at most a third** of a page's 3+-option items may have the key
+  as the strictly longest option (the Spanish audits found authors make the key longest).
+- **D25 The microphone fills the box, the learner presses Check** (Austin's standing
+  decision): recognition (zh-CN) never grades by itself, so a misheard word can be fixed.
+  Typed answers accept characters, and pinyin with marks or numbers where the exercise
+  allows it (Units 0–2); right syllables with wrong tones get "almost: check the tones".
+- **D26 Tone gym = the Tone Trainer's rounds on the course's data**: its 36 sets and 121
+  starter words, plus every two-syllable word of each lesson the learner has finished;
+  characters drawn as WenKai text, not the trainer's stroke outlines (same 楷 shapes, no
+  outline payload); scores live in the course store, so tone ID errors in lessons and tests
+  feed Trouble spots and Your ear, export/import carries them, and a gym word missed three
+  times joins 复习.
+- **D27 "New words" pinyin = the current unit's words** (its lessons' `teaches.words` and
+  word lists, plus every glossed word); the default follows the level (All at HSK 1, New at
+  HSK 2–3) until the learner chooses, then the choice is remembered everywhere.
 
 ## For Austin to review
 (none yet)
