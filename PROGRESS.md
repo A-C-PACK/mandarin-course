@@ -1,5 +1,71 @@
 # PROGRESS
 
+## SUMMARY: STUCK on C3 (Chinese accuracy), 2026-12-07
+
+The build loop stopped under START_PROMPT's STUCK rule. Criterion 3 scored 2 in all four audits (the
+gate is 3+ Chinese errors → max 2). The rule needs three audits in a row without improvement, despite
+fixes aimed at it. The "Rubric questions" entry set audit 04 as the deciding audit.
+
+**Scores across audits**
+
+| # | Criterion | 01 | 02 | 03 | 04 |
+|---|---|---|---|---|---|
+| 1 | Coverage (gate: units unbuilt) | 1 | 1 | 1 | 1 |
+| 2 | Progression | 4 | 3 | 4 | 4 |
+| 3 | Chinese accuracy (gate) | 2 (3 errors) | 2 (4) | 2 (4) | **2 (11)** |
+| 4 | Teaching design | 4 | 4 | 4 | 4 |
+| 5 | Assessment | 4 | 4 | 5 | 4 |
+| 6 | UI and visual design | 3 | 3 | 4 | 3 (390 px Chromium wrap bug) |
+| 7 | Navigation | 4 | 4 | 5 | 5 |
+| 8 | Audio | 3 | 3 | 4 | 4 |
+| 9 | Accessibility | 4 | 4 | 4 | 5 |
+| 10 | Technical quality | 4 | 4 | 4 | 5 |
+| 11 | Culture | 4 | 5 | 4 | 5 |
+
+Audits covered Units 0–1, 0–2, 0–3, then 0–4.
+
+**What's built**
+- Units 0–4 (Level 1 through 我的一天) are complete: 14 lessons and 4 unit tests, with content, images and audio.
+- Audio: 1,338 clips, all passing machine QA, 0 waivers.
+- One-command clean build: about 25–45 s.
+- npm test: 0 failures in Chromium, Firefox and WebKit at both sizes.
+- axe: 0 violations. Slowest page: about 1.47 s on throttled 3G.
+- Unit 5 (review and HSK 1 mock exam) was in progress when the loop stopped. Its state is in PLAN.md.
+- Not started: Units 6–16, the HSK 2 and HSK 3 mocks, and the final exams.
+
+**What's weakest, and why C3 doesn't move**
+- **Every listed error gets fixed and stays fixed; each audit finds new ones.** None of the 22 errors in
+  audits 01–04 came back. As the course grows, the sample grows, and the error density holds at roughly
+  2–3 per sampled lesson.
+- **Several of audit 04's 11 errors are systematic** (one cause, several pages), and a sweep should have
+  caught them:
+  - The build reads a bare polyphone (只 as a measure word) from the lexicon default.
+  - 儿化 is counted as a second syllable in the tone-ID items.
+  - The build lowercases proper nouns in pinyin prompts.
+  - A `{{word|gloss}}` markup bypasses the light-tone rule (床上).
+  - A j/x "same sound" equivalence in the sound-part matcher.
+- **The rest are classes no automated check covers:**
+  - character-etymology claims on cards (国, 分, 朋, 现; the same class as 欢 in audit 01);
+  - meaning mismatches (今天是二〇二六年);
+  - answer keys that reject what natives say (有点辣).
+  LLM reviewers, the strict "native editor" pass included, catch some of these but not all, and the
+  auditor samples where the reviewers didn't look.
+- **The blocker is verification, not effort.** Reaching 0–2 errors per audit needs a check that
+  matches a native editor's: a human native Mainland editor, or a curated reference for the claims the
+  course makes (component roles from 说文/汉字源流 rather than decomposition data, and light tones from
+  现汉 entries rather than inference).
+
+**With more time or better tools**
+1. Fix audit 04's E1–E11 and the systematic causes above. Most are one-line build fixes plus a
+   course-wide sweep.
+2. Restrict character cards to claims backed by a cited source. Drop the "sound part / hint no longer
+   works" rows unless the source marks the component as phonetic.
+3. Have a native Mainland speaker read the built Units 0–4, about 14 hours, and make their sign-off the
+   C3 gate for each unit before it is audited.
+4. Then resume at Unit 5 with that review built into each unit.
+5. Austin's listening items are still open: docs/AUDIO_LISTEN.md, the six new minor voices, and the
+   李雅 clip in 4.1.
+
 ## Log
 - **2026-12-05** Project started at Austin's request ("make a Chinese course like the
   Spanish course we made"); he chose zero → HSK 3 / B1, Mainland simplified, fully
@@ -932,5 +998,5 @@
   tone against CC-CEDICT/现汉, every Q/A pair and every story fact, and the Unit-writing agents
   follow the swept conventions. If audit 04 still finds 3+ errors in C3, that is STUCK and gets
   written up.
+- **C3 after audit 04: STUCK.** Audit 04 found 11 errors (C3 = 2 for the fourth time). See the summary at the top.
 
-(none yet)
