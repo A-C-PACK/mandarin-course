@@ -94,6 +94,28 @@
   at the first `] }`); fixed, plus a "units complete" card. `status/snapshot.html` is one
   self-contained file (~175 KB, thumbnails inlined). Images still to make: u00, l0-1, l0-2
   (Unit 0, now written) and each later unit's with that unit.
+- **2026-12-07** Unit 0 content: lessons 0.1 (四个声调: initials by place of articulation,
+  four tones + light tone, tone marks and tone numbers, numbers 一–十, 妈妈/马, stroke basics,
+  Mandarin/Putonghua/汉语/中文) and 0.2 (拼音和汉字: greetings in pairs, finals and spelling
+  habits, 3+3 / 不 / 一 sandhi, installing a pinyin keyboard on iOS/Android/Windows/Mac, 19
+  characters, simplified vs traditional), all nine steps, adapted from Pinyin Starter and the
+  Tone Trainer; tone boxes link to the gym (`s-ma`, `sandhi-home`). Story: 22 Aug arrival
+  (Hú lǎoshī's voice lesson, the taxi rank, Zhāng āyí's door, a WeChat chat), TIMELINE updated.
+  Unit 1 test now also covers the 0.1/0.2 can-dos (two pychar items, can-do tags). Checks:
+  draft build clean, lint 0, langcheck 0, coverage --strict 0 forward uses in Chinese text.
+  Independent review (fresh subagent, RUBRIC only): no pinyin/tone errors in 639 ruby pairs;
+  fixed: glossed words inside answer buttons (axe nested-interactive), 再 stroke order, the
+  tone-mark rule for o, j q x mislabeled "flat tongue" (平舌 = z c s), 对 etymology marked as a
+  memory aid, 客气 gloss, missing j/ch/r descriptions, 马 added to the write list, build task
+  vs model vs checklist, 一个 example (个 = gè), "through Unit 2", 大 distractor dài→dǎ,
+  taxi ride about an hour, role-play model now has the sorry/没关系 exchange, "1 strokes",
+  literal asterisks, doubled colon; naturalness: 哪里哪里 → 没有没有, 是 → 对，是我, 太晚了 →
+  这么晚了, late-night chat ends 早点休息，晚安, 你会写中文啊. **Audio not recorded** (TTS busy):
+  about 75 new clips (lines for LEAH, ZHANG, VARIOUS_F Hú lǎoshī / woman in line, VARIOUS_M
+  driver, NARRATOR reading; Serena words 一 二 三 六 九 对不起 没关系 中文 中国人 人 口 and
+  card syllables 谢 客 再 见 对 没 关 系 中) plus 13 Serena clips that exist and passed but now
+  register as kind `word` / joined pinyin first (五 七 八 妈 马 大 气 起 文 妈妈 再见 谢谢 中国):
+  `tools/audio.py` trainer import re-keys them without TTS.
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -263,6 +285,34 @@
   `art/scenes.json` (written after the render is checked); a lesson's alt stays in its
   content file and is checked against the render when the image is accepted.
 
+- **D47 Unit 0 is a full nine-step lesson pair** (DESIGN §8 allowed a reduced step list; the
+  engine and the rubric expect all nine): 读 is a counting rhyme and tongue twisters (0.1) and a
+  WeChat chat (0.2), shorter than level-1 readings because the learner knows only ~30 words;
+  most context words are glossed ({{…}}), which is what lets a zero-beginner dialogue sound real.
+- **D48 Unit 0 words follow the assignment, plus 妈妈 and 马 in 0.1** (the classic tone pair;
+  妈妈 pulled forward from 2.1, 马 from 12.1) and 中国人 in 0.2; 0.2's can-do now says
+  "recognize the characters of these greetings" (31 characters in Unit 0, not "first ten").
+- **D49 `[[#…]]` markup for traditional forms** (lang="zh-Hant", no pinyin), the only place the
+  lint accepts traditional characters; needed for the simplified/traditional culture note.
+- **D50 Unit 0 is assessed in the Unit 1 test** (SYLLABUS): listening (tone ID) tagged 0-1,
+  characters tagged 0-2 with 谢谢 and 国 items.
+- **D51 Answer options never contain glossed {{…}} words** (they are focusable: axe
+  nested-interactive inside option buttons).
+- **D52 Reviewer points not taken (Unit 0 review, 2026-12-07):** 0.2's load (19 characters)
+  stays: they are the characters of the greetings, taught for recognition, and moving them
+  would break the assignment that Unit 1 relies on; 人/口/中国人 stay word-list and card items
+  without a listening line. "Light tone" stays the course term, introduced once as "also
+  called the neutral tone". Engine-wide ruby spacing for multi-syllable glossed words,
+  pinyin shown twice in explanations ("七 qī"), 8 px sender-name ruby in chats, the gap
+  hint example (xìng), the register chip wrap and cramped 4-column tables at 390 px are
+  site-wide UI matters for the next audit's fix list, not Unit 0 content. 去哪儿 stays
+  (Putonghua standard). Writing in 0.1 stays a pinyin list (the role play is the output).
+- **D56 The smoke walk-through follows the first lesson whatever it is** (`qa/smoke.mjs`):
+  Unit 0 made 0.1 the first lesson, and four checks assumed 1.1 (a visible first `rt`, the
+  answer "shen2me5", the phrase 你叫什么名字, a finished lesson with a pattern). Now the
+  checks read their answers from the page's own lesson data (gap answer converted to tone
+  numbers, say-it answer without punctuation), look for a visible ruby, and finish the first
+  lesson that teaches a pattern before opening 句型 practice.
 ## For Austin to review
 - **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;
   "Copy my choices" gives text to paste back). Cast: Leah = preset vivian, Chén Jìng =

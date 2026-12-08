@@ -26,7 +26,7 @@ for (const p of pages) {
       if (!t || el.closest("script, style, template, svg")) continue;
       const lang = el.closest("[lang]")?.getAttribute("lang") || "";
       const tag = `<${el.tagName.toLowerCase()}${el.className && typeof el.className === "string" ? "." + el.className.split(" ")[0] : ""}>`;
-      if (HAN.test(t) && lang !== "zh-Hans") res.push(`${lang || "?"}→zh ${tag}: ${t.slice(0, 80)}`);
+      if (HAN.test(t) && lang !== "zh-Hans" && !(lang === "zh-Hant" && el.closest(".trad"))) res.push(`${lang || "?"}→zh ${tag}: ${t.slice(0, 80)}`);
       else if (lang === "zh-Latn-pinyin" && HAN.test(t)) res.push(`pinyin span holds characters ${tag}: ${t.slice(0, 80)}`);
       else if (lang === "zh-Hans" && (t.match(EN) || []).length >= 2) res.push(`zh→en ${tag}: ${t.slice(0, 80)}`);
     }

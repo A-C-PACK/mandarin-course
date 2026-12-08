@@ -9,10 +9,10 @@ Saturday 6 February 2027).
 
 | Who | Voice | Facts fixed so far |
 |---|---|---|
-| Leah Carter 李雅 Lǐ Yǎ | LEAH | 27, UX researcher from Portland, Oregon; transferred to the studio's international team for a year. Chinese name given by her Mandarin teacher in Portland (李 for the L of Leah; 雅 "elegant"). Says "我在公司工作" at A1. Cell 138 2657 0418 (幺三八，二六五七，零四幺八); WeChat ID leah_pdx, and her WeChat can be found by that cell number ("也是这个号码"). Lives in Yùlín from 22 Aug 2026. |
+| Leah Carter 李雅 Lǐ Yǎ | LEAH | 27, UX researcher from Portland, Oregon; transferred to the studio's international team for a year. Chinese name given by her Mandarin teacher in Portland, Hú lǎoshī (李 for the L of Leah; 雅 "elegant"); arrives knowing only the sounds (Unit 0). Says "我在公司工作" at A1. Cell 138 2657 0418 (幺三八，二六五七，零四幺八); WeChat ID leah_pdx, and her WeChat can be found by that cell number ("也是这个号码"). Lives in Yùlín from 22 Aug 2026. |
 | 陈静 Chén Jìng | CHEN | 29, game designer at the studio, from Hangzhou; lives in Yùlín. Leah's colleague and language-exchange partner. Uses her Chinese name in English too (no English name). Cell 136 0828 5571, WeChat ID chenjing_hz (u01 staff card). Speaks a little English. |
 | 周明 Zhōu Míng | ZHOU | 45, Leah's manager, from Harbin. Leah calls him 周经理 and uses 您. |
-| 张阿姨 Zhāng āyí (Zhāng Shūfēn) | ZHANG | 67, Leah's landlady across the landing in Yùlín. Not yet on stage in Unit 1. |
+| 张阿姨 Zhāng āyí (Zhāng Shūfēn) | ZHANG | 67, Leah's landlady across the landing in Yùlín. On stage in 0.2: welcomes Leah at her door (uses 你 with Leah; Leah uses 您), left a plate of fruit in Leah's kitchen; they are WeChat contacts from 22 Aug. |
 | 刘浩 Liú Hào | LIU | 20, Zhāng āyí's grandson, CS student at Sichuan University. Not yet on stage. |
 | 马师傅 Mǎ shīfu | MA | 58, noodle shop downstairs. Not yet on stage. |
 | 黄医生 Dr. Huáng Lì | HUANG | 52, community-clinic doctor. Not yet on stage. |
@@ -20,6 +20,9 @@ Saturday 6 February 2027).
 ### Minor characters (VARIOUS_F / VARIOUS_M voices)
 | Who | Voice | Where | Facts |
 |---|---|---|---|
+| 胡老师 Hú lǎoshī | VARIOUS_F | Portland (voice lesson, video call, WeChat), 0.1, 0.2 writing | about 50, from Beijing, Leah's Mandarin teacher in Portland; gave Leah her Chinese name; recorded voice lessons for her trip |
+| taxi driver | VARIOUS_M | airport taxi rank → Yùlín, 0.2 | about 50, Chengdu taxi driver; compliments Leah's Chinese |
+| woman in line | VARIOUS_F | airport taxi line, 0.2 | Leah's backpack bumps her: 没关系 |
 | 王阿姨 Wáng āyí | (no lines) | studio, 1.1 | an older woman who works at the studio; Chén Jìng greets her with 您好 |
 | 孙老师 Sūn lǎoshī | VARIOUS_M | Leah's building, 1.1, 1.3 | about 60, a teacher; neighbor in Leah's building; apartment 108 (幺零八) |
 | 赵阿姨 Zhào āyí | VARIOUS_F | Leah's building, 1.1 role play, u01 | about 60, retired neighbor |
@@ -36,7 +39,11 @@ Saturday 6 February 2027).
 
 | Date (2026) | Where | What | Lesson |
 |---|---|---|---|
-| Sat 22 Aug | Chengdu Tianfu airport, taxi to Yùlín | Leah arrives, moves into Zhāng āyí's apartment | Unit 0 |
+| Sat 22 Aug, 2:10 p.m. | Chengdu Tianfu airport, arrivals hall | Leah lands; repeats Hú lǎoshī's recorded voice lesson while waiting for her suitcase | 0.1 |
+| Sat 22 Aug, 3:30 p.m. | airport taxi rank, then taxi to Yùlín (about 40 minutes) | the driver lifts her suitcase; she bumps a woman in line | 0.2 |
+| Sat 22 Aug, 4:20 p.m. | Zhāng āyí's door, Yùlín | Zhāng āyí welcomes her; Leah moves into the apartment across the landing | 0.2 (more) |
+| Sat 22 Aug, 22:38 | WeChat | Leah thanks Zhāng āyí for the fruit; types with her new pinyin keyboard | 0.2 read |
+| (late Aug, before 24 Aug) | video call | number drill with Hú lǎoshī | 0.1 role play |
 | Mon 24 Aug, 9:30 | the game studio (Hi-Tech Zone), front desk | first day: meets Chén Jìng, Manager Zhōu, Wáng āyí | 1.1 |
 | Mon 24 Aug, evening | elevator of Leah's building in Yùlín | meets her neighbor Sūn lǎoshī | 1.1 (more) |
 | Mon 24 Aug, 19:02 | WeChat | first messages with Chén Jìng | 1.1 read |

@@ -253,7 +253,7 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
   } else if (ex.type === "write") {
     body = `<div class="write-grid">${ex.chars.map((c) => {
       const hw = hwData(c);
-      return `<div class="write-card" id="write-${esc(c)}" data-write="${esc(c)}"${hw ? "" : " data-nohw"}><div class="write-head"><span class="kai write-model" lang="zh-Hans">${zhBare(c)}</span><span class="py" lang="zh-Latn-pinyin"><span class="${tclass(syllables(c)[0])}">${esc(syllables(c)[0])}</span></span>${hw ? `<span class="small muted">${hw.strokes.length} strokes</span>` : ""}</div>
+      return `<div class="write-card" id="write-${esc(c)}" data-write="${esc(c)}"${hw ? "" : " data-nohw"}><div class="write-head"><span class="kai write-model" lang="zh-Hans">${zhBare(c)}</span><span class="py" lang="zh-Latn-pinyin"><span class="${tclass(syllables(c)[0])}">${esc(syllables(c)[0])}</span></span>${hw ? `<span class="small muted">${hw.strokes.length} stroke${hw.strokes.length === 1 ? "" : "s"}</span>` : ""}</div>
 <div class="write-pad" data-pad role="img" aria-label="Writing area for ${esc(c)}"></div>
 <div class="btn-row write-btns"><button class="btn btn-secondary btn-sm" type="button" data-wmode="anim">${icon("brush")} Watch</button><button class="btn btn-secondary btn-sm" type="button" data-wmode="trace">Trace</button><button class="btn btn-primary btn-sm" type="button" data-wmode="memory">From memory</button></div>
 <p class="small write-status" aria-live="polite" data-wstatus></p></div>`;

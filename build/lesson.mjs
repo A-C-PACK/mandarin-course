@@ -177,7 +177,7 @@ function charCard(c, L, ctx) {
   ${F.parts.length ? `<ul class="cc-parts">${F.parts.map(([p, note]) => `<li><span class="kai cc-part" lang="zh-Hans">${esc(p)}</span><span>${md(note)}</span></li>`).join("")}</ul>` : ""}
   ${facts.length ? `<dl class="cc-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join("")}</dl>` : ""}
   ${F.memory ? `<p class="cc-memory">${icon("tip")}<span>${md(F.memory)}</span></p>` : ""}
-  <p class="cc-meta">${strokes ? `${strokes} strokes` : ""}${inWords.length ? ` · In this course: ${inWords.map((w) => zhs(w)).join("、")}` : ""}</p>
+  <p class="cc-meta">${strokes ? `${strokes} stroke${strokes === 1 ? "" : "s"}` : ""}${inWords.length ? ` · In this course: ${inWords.map((w) => zhs(w)).join("、")}` : ""}</p>
   <div class="btn-row cc-actions">${hw ? `<button class="btn btn-secondary btn-sm" type="button" data-strokes="${esc(ch)}">${icon("brush")} Show strokes</button>` : ""}${HANDWRITING.has(ch) && (L.chars.write || []).includes(ch) ? `<a class="btn btn-ghost btn-sm" href="#write-${esc(ch)}">${icon("pen")} Write it</a>` : ""}</div>
 </div></article>`;
 }

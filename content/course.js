@@ -14,7 +14,7 @@ export const course = {
       units: [
         { n: 0, title: "声音", en: "Sounds", place: "Chengdu airport", image: "u00", lessons: [
           { id: "0-1", title: "四个声调", en: "The four tones", cd: "P1", cando: "I can hear and say the four tones and the neutral tone, and read a syllable written in pinyin.", scales: ["Phonological control A1", "Overall oral comprehension A1"] },
-          { id: "0-2", title: "拼音和汉字", en: "Pinyin and first characters", cd: "P2", cando: "I can read pinyin aloud, say hello, thank you and goodbye, and recognize my first ten characters.", scales: ["Phonological control A1", "Sociolinguistic appropriateness A1"] },
+          { id: "0-2", title: "拼音和汉字", en: "Pinyin and first characters", cd: "P2", cando: "I can read pinyin aloud, say hello, thank you, sorry and goodbye, and recognize the characters of these greetings.", scales: ["Phonological control A1", "Sociolinguistic appropriateness A1"] },
         ] },
         { n: 1, title: "你好！", en: "Hello!", place: "The studio and the language-exchange café", image: "u01", lessons: [
           { id: "1-1", title: "你叫什么名字？", en: "What's your name?", cd: "L1-01", cando: "I can greet people, give my name and ask theirs, choosing [[你]] or [[您]] and the right title.", scales: ["Sociolinguistic appropriateness A1", "Overall spoken interaction A1"] },

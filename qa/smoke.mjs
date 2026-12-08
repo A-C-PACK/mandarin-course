@@ -23,7 +23,7 @@ export async function smoke(BASE, pages, draft) {
 
   // pinyin setting: Off hides the ruby, the choice is remembered
   await page.goto(BASE + lesson);
-  ok(await page.locator("#step-1 rt").first().isVisible(), "pinyin shows over the characters at HSK 1 by default");
+  ok(await page.locator("#step-1 rt >> visible=true").count() > 0, "pinyin shows over the characters at HSK 1 by default");
   await page.locator("[data-pyset-toggle]").click();
   await page.locator('input[name="pyset"][value="off"]').check();
   await page.reload();
@@ -73,14 +73,19 @@ export async function smoke(BASE, pages, draft) {
     await gapEx.locator("[data-retry]").click();
     const g2 = page.locator("#step-3 .exercise[data-type=gap]").first();
     const item = g2.locator(".item").nth(1);
-    await item.locator(".gap").fill("shen2me5");
+    // the item's own answer, in pinyin with tone numbers (works for any first lesson: Unit 0 or Unit 1)
+    const exi = Number(await g2.getAttribute("data-ex"));
+    const pyAns = await page.evaluate((i) => JSON.parse(document.getElementById("lesson-data").textContent).exercises[i].items[1].py[0][0], exi);
+    await item.locator(".gap").fill(toneNumbers(pyAns));
     await g2.locator("[data-check]").click();
     ok(await item.locator(".feedback.ok").isVisible(), "pinyin with tone numbers is accepted where the exercise allows it");
   }
   const sayEx = page.locator("#step-3 .exercise[data-type=say]").first();
   if (await sayEx.count()) {
     const it = sayEx.locator(".item").nth(1);
-    await it.locator("input").fill("你叫什么名字");
+    const exs = Number(await sayEx.getAttribute("data-ex"));
+    const zhAns = await page.evaluate((i) => JSON.parse(document.getElementById("lesson-data").textContent).exercises[i].items[1].zh[0], exs);
+    await it.locator("input").fill(zhAns.replace(/[，。！？、：；,.!?\s]/g, ""));
     await it.locator("[data-check-say]").click();
     ok(await it.locator(".feedback.ok").isVisible(), "a typed say-it answer in characters is checked (punctuation ignored)");
   }
@@ -112,6 +117,18 @@ export async function smoke(BASE, pages, draft) {
   for (let i = 0; i < await chips.count(); i++) await chips.nth(i).click();
   await page.locator("[data-finish]").click();
   ok(await page.locator("[data-summary]").isVisible(), "finishing the lesson shows the summary and next step");
+
+  // pattern practice needs a finished lesson that teaches a pattern (Unit 0 teaches none): finish the first one
+  for (const lp of pages.filter((p) => p.startsWith("lesson/"))) {
+    await page.goto(BASE + lp + "#step-9");
+    await page.waitForTimeout(150);
+    const pats = await page.evaluate(() => JSON.parse(document.getElementById("lesson-data").textContent).patterns.length);
+    if (!pats) continue;
+    const c2 = page.locator("#step-9 .chip.c-yes");
+    for (let i = 0; i < await c2.count(); i++) await c2.nth(i).click();
+    await page.locator("[data-finish]").click();
+    break;
+  }
 
   await page.goto(BASE + "index.html");
   ok(await page.locator("[data-continue]").isVisible(), "home offers 'continue where you left off'");
@@ -164,4 +181,15 @@ export async function smoke(BASE, pages, draft) {
   ok(errors.length === 0, `no page errors during the walk-through${errors.length ? ": " + errors.join(" | ") : ""}`);
   await browser.close();
   return out;
+}
+
+// "Shénme?" → "shen2me5": tone marks to tone numbers, syllable by syllable (light tone = 5)
+function toneNumbers(py) {
+  const MARK = { "\u0304": 1, "\u0301": 2, "\u030c": 3, "\u0300": 4 };
+  const t = py.toLowerCase().replace(/[.?!,]/g, "").normalize("NFD");
+  return t.split(/\s+/).map((w) => {
+    // split a written word into syllables: each syllable carries at most one mark
+    const syl = w.match(/[^aeiouü\u0300-\u030c\u0308]*[aeiouü\u0308]+[\u0300-\u030c]?[aeiouü\u0308]*(?:ng|n(?![aeiouü])|r(?![aeiouü]))?/g) || [w];
+    return syl.map((x) => { const m = x.match(/[\u0300\u0301\u0304\u030c]/); return x.replace(/[\u0300\u0301\u0304\u030c]/g, "").replace(/u\u0308/g, "v") + (m ? MARK[m[0]] : 5); }).join("");
+  }).join("");
 }

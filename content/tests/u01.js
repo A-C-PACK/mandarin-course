@@ -3,10 +3,10 @@
 export default {
   title: "第一单元测试",
   en: "Unit 1 test: names and titles, where you're from, numbers, age and contact details",
-  intro: "This test checks the three goals of Unit 1: greeting people and giving names with [[你]] or [[您]] and the right title (1.1); saying where you're from and what you do (1.2); and giving your age, phone number and WeChat ID (1.3). Take it without looking back at the lessons.",
+  intro: "This test checks the sounds of Unit 0 (tones, pinyin and your first characters) and the three goals of Unit 1: greeting people and giving names with [[你]] or [[您]] and the right title (1.1); saying where you're from and what you do (1.2); and giving your age, phone number and WeChat ID (1.3). Take it without looking back at the lessons.",
   sections: [
     {
-      skill: "听力", en: "Listening", cando: ["1-1", "1-2", "1-3"],
+      skill: "听力", en: "Listening", cando: ["0-1", "1-1", "1-2", "1-3"],
       tasks: [
         {
           type: "listen", title: "Listen and choose the best reply.",
@@ -121,11 +121,13 @@ export default {
       ],
     },
     {
-      skill: "汉字", en: "Characters", cando: ["1-1", "1-2", "1-3"],
+      skill: "汉字", en: "Characters", cando: ["0-2", "1-1", "1-2", "1-3"],
       tasks: [
         {
           type: "pychar", title: "Which pinyin? Which characters?",
           items: [
+            { zh: "谢谢", show: "py", options: ["谢谢", "再见", "没关系"], answer: 0, why: "<<xièxie>> = [[谢谢]], thank you: speech ([[=讠]]) on the left.", whyWrong: [null, "[[再见]] is <<zàijiàn>>, goodbye.", "[[没关系]] is <<méi guānxi>>, that's all right."], card: ["谢谢", "thank you"] },
+            { zh: "国", show: "zh", options: ["guó", "guǒ", "kuó"], answer: 0, why: "[[国]] = <<guó>>, country: a rising tone, as in [[中国]].", whyWrong: [null, "Right syllable, wrong tone: [[国]] rises, <<guó>>.", "<<k>> has a puff of air; [[国]] starts with the unpuffed <<g>>."], card: ["国", "country"] },
             { zh: "姓", show: "zh", options: ["xìng", "jiào", "shéi"], answer: 0, why: "[[姓]] = <<xìng>>, surname.", whyWrong: [null, "<<jiào>> is [[叫]].", "<<shéi>> is [[谁]]."], card: ["姓", "surname"] },
             { zh: "您", show: "py", options: ["您", "你", "们"], answer: 0, why: "<<nín>> = [[您]], with a heart ([[=心]]) underneath.", whyWrong: [null, "[[你]] is <<nǐ>>, without the heart.", "[[们]] is <<men>>, the plural ending."], card: ["您", "you (polite)"] },
             { zh: "说", show: "zh", options: ["shuō", "shì", "suì"], answer: 0, why: "[[说]] = <<shuō>>, to speak.", whyWrong: [null, "<<shì>> is [[是]].", "<<suì>> is [[岁]]."], card: ["说", "to speak"] },

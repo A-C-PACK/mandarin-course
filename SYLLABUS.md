@@ -149,11 +149,11 @@ pronunciation · functions · culture · skills · assessment · reuse.
 | Lesson | Can-do | CEFR CV scale |
 |---|---|---|
 | 0.1 四个声调 The four tones | **P1** I can hear and say the four tones and the neutral tone, and read a syllable written in pinyin. | Phonological control A1; Overall oral comprehension A1 |
-| 0.2 拼音和汉字 Pinyin and first characters | **P2** I can read pinyin aloud, say hello, thank you and goodbye, and recognize my first ten characters. | Phonological control A1; Sociolinguistic appropriateness A1 |
+| 0.2 拼音和汉字 Pinyin and first characters | **P2** I can read pinyin aloud, say hello, thank you, sorry and goodbye, and recognize the characters of these greetings. | Phonological control A1; Sociolinguistic appropriateness A1 |
 
 - **Grammar:** none formally; greetings as chunks (你好、谢谢、不客气、再见、对不起、没关系).
-- **Vocabulary:** numbers 一 to 十 (as tone material), greetings, 中国、中文、人.
-- **Characters:** ~14 (一 二 三 … 十, 人, 中, 口, 大), with how strokes and stroke order work.
+- **Vocabulary:** numbers 一 to 十 (as tone material) and the tone words 妈妈、马 (0.1); greetings, 中国、中文、中国人、人、大、口 (0.2).
+- **Characters:** 31: 一 to 十, 妈, 马 (0.1); the 19 characters of the 0.2 words (你 好 谢 不 客 气 再 见 对 起 没 关 系 中 国 文 人 大 口); how strokes and stroke order work (0.1) and meaning parts (0.2).
 - **Pronunciation:** initials and finals (the x/sh/s, q/ch/c, j/zh/z, ü sets), tones,
   tone pairs, third-tone sandhi, 一/不 sandhi, how pinyin spells (yi, wu, yu; ü after j q x).
 - **Culture:** what "Mandarin", Putonghua and 汉语/中文 mean; simplified vs traditional; how to

@@ -4,7 +4,9 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 **Fixes** section at the top and are done before the next backlog item.
 
 ## Fixes (from audits)
-(none yet)
+- [ ] UI from the Unit 0 review (D52): ruby spacing on multi-syllable glossed words; no ruby where
+  the pinyin follows inline ("七 qī"); chat sender-name ruby ≥ 11 px or hidden; gap hint example
+  per unit (Unit 0: sān / san1); 4-column tables stacked as cards under 480 px.
 
 ## Foundation
 - [x] F0 Curriculum design: SYLLABUS.md, DESIGN.md, PLAN.md, PROGRESS.md; HSK 2026 lists
@@ -79,7 +81,10 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 - [ ] AUDIT 01
 
 ## Remaining units (in order; audit after each unit)
-- [ ] U0 Unit 0 · 声音 (0.1, 0.2)
+- [~] U0 Unit 0 · 声音 (0.1, 0.2). **Content done 2026-12-07** (not draft; coverage --strict 0 forward
+  uses; independent review fixed, D47–D52); Unit 0 can-dos tested in the Unit 1 test (tone and
+  pinyin/character items). Waiting on audio (new clips + trainer re-imports, see PROGRESS log) and
+  images (l0-1, l0-2, u00).
 - [ ] U2 Unit 2 · 我的家 + test
 - [ ] U3 Unit 3 · 吃饭了吗？ + test
 - [ ] U4 Unit 4 · 我的一天 + test

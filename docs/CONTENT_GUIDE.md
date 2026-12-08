@@ -48,6 +48,7 @@ In an **English** string:
 |---|---|
 | `[[中文]]` | Chinese inside English, with ruby pinyin (all the Chinese markup works inside) |
 | `[[=亻]]` | Chinese inside English **without** pinyin: radicals, components, characters discussed as shapes |
+| `[[#國語]]` | **traditional** characters inside English, as shapes (`lang="zh-Hant"`, no pinyin): only where the text labels them as traditional, Taiwan or Hong Kong usage (the lint allows traditional forms nowhere else) |
 | `<<pīnyīn>>` | pinyin inside English, in tone colors |
 | `_[Title]_`, `**bold**`, `^^form^^` | italic title, bold, highlight |
 

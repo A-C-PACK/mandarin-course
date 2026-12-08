@@ -13,6 +13,7 @@ export function esc(s) {
 
 /* Inline markup in ENGLISH content strings (instructions, explanations, feedback, culture):
    [[=字]]         Chinese inside English without pinyin (radicals, components, characters being discussed as shapes)
+   [[#國語]]       traditional characters, shown as shapes (lang="zh-Hant", no pinyin); the lint allows traditional forms only here
    [[中文]]        Chinese inside English → <span lang="zh-Hans"> with ruby pinyin (all Chinese markup works inside)
    <<pīnyīn>>      pinyin inside English → <span lang="zh-Latn-pinyin">, syllables in tone colors
    _[Title]_       an English title in italics
@@ -22,6 +23,7 @@ export function md(s) {
   const keep = [];
   const hold = (html) => { keep.push(html); return `\u0001${keep.length - 1}\u0002`; };
   let t = String(s ?? "")
+    .replace(/\[\[#(.+?)\]\]/g, (_, x) => hold(`<span class="zh trad" lang="zh-Hant">${esc(x)}</span>`))
     .replace(/\[\[=(.+?)\]\]/g, (_, x) => hold(`<span class="zh" lang="zh-Hans">${zhBare(x)}</span>`))
     .replace(/\[\[(.+?)\]\]/g, (_, x) => hold(zhs(x)))
     .replace(/<<(.+?)>>/g, (_, x) => hold(pySpan(x)));
@@ -38,7 +40,7 @@ export function pySpan(text) {
 
 /** Plain text of an English content string (aria-labels, titles): Chinese kept as characters. */
 export function plain(s) {
-  return String(s ?? "").replace(/\[\[=?(.+?)\]\]/g, (_, x) => plainZh(x)).replace(/<<(.+?)>>/g, "$1")
+  return String(s ?? "").replace(/\[\[#(.+?)\]\]/g, "$1").replace(/\[\[=?(.+?)\]\]/g, (_, x) => plainZh(x)).replace(/<<(.+?)>>/g, "$1")
     .replace(/_\[(.+?)\]_/g, "$1").replace(/\*\*(.+?)\*\*/g, "$1").replace(/\^\^(.+?)\^\^/g, "$1");
 }
 export function words(s) { return plain(s).split(/\s+/).filter(Boolean).length; }

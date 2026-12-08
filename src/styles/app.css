@@ -561,7 +561,7 @@ h1, h2, h3, .t { text-wrap: balance; }
    ===================================================================================== */
 
 /* ---------- 22. Chinese text and pinyin (DESIGN §3–4) ---------- */
-[lang="zh-Hans"] { font-family: var(--font-zh); font-synthesis: weight; }
+[lang="zh-Hans"], [lang="zh-Hant"] { font-family: var(--font-zh); font-synthesis: weight; }
 [lang="zh-Latn-pinyin"], .py, rt { font-family: var(--font-py); }
 .zh { font-size: max(18px, 1em); }
 .zl { font-size: var(--fs-zh); line-height: 1.9; display: block; }

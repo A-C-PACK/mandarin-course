@@ -58,7 +58,7 @@ function checkZh(s, w) {
 function checkEn(s, w) {
   const outside = s.replace(/\[\[.*?\]\]/g, " ").replace(/<<.*?>>/g, " ");
   if (HAN.test(outside)) issues.push(`${w}: Chinese inside English without [[…]] «${s.slice(0, 120)}»`);
-  for (const m of s.matchAll(/\[\[=?(.+?)\]\]/g)) checkZh(m[1], w);
+  for (const m of s.matchAll(/\[\[([=#]?)(.+?)\]\]/g)) if (m[1] !== "#") checkZh(m[2], w);   // [[#…]]: traditional forms, labeled as such
   for (const m of s.matchAll(/<<(.+?)>>/g)) checkPy(m[1], w);
 }
 function checkPy(p, w) {
