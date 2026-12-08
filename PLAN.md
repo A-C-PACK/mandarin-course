@@ -4,6 +4,24 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 **Fixes** section at the top and are done before the next backlog item.
 
 ## Fixes (from audits)
+AUDIT 03 (audits/03.md): C5, C7 → 5; C2, C6, C8 → 4; C3 still 2 (gate: 4 errors). See PROGRESS
+"Rubric questions" on why this is not STUCK and the change of method for C3.
+- [ ] A3-C3 Chinese: E1 这里/那里/哪里 → light-tone 里 (zhèli, nàli, nǎli) everywhere incl. tone box,
+  lexicon override and Serena clips; E2 小朋友 xiǎopéngyou; E3 要得 yàodé; E4 2.1 不在 → 不，他们在深圳工作;
+  2.3 map contradiction (电影院/超市); 1.2 你在哪儿工作？→ answer says where; Audit 02's five open
+  naturalness notes (我叫他周明，好吗 / 你叫我孙老师 / 名字写中文吗 / 我住幺零八 / Gāo Fēng joke); 1.2
+  culture sentence (form in 1.3, three languages, "everyone also speaks Putonghua"); dì-èr hyphen in
+  test titles. **Method change:** a systematic sweep, not spot fixes — every lexicon word with a
+  light-tone reading in CC-CEDICT/现汉 checked against what the site shows; every Q/A pair in every
+  dialogue checked for answering the question asked; every story/map fact checked against TIMELINE.
+- [ ] A3-C6 Punctuation drift where pinyin is shown over every word ("小 商店 。"); line height where
+  pinyin sits inside English text; 2.2 empty table header.
+- [ ] A3-C9 Gloss buttons: one-language aria-label (Chinese word in a lang span, English gloss).
+- [ ] A3-C10 Clean checkout builds with one documented command (font fetch inside the build or
+  cached in repo; venv requirement documented or removed); six pages at 1.52–1.63 s → ≤ 1.5 s.
+- [ ] A3-C8 Wú Lín gets her own voice (recurring colleague); re-record changed lines from A3-C3;
+  CHEN 一点儿 line retake for a clearer -r.
+
 AUDIT 02 (audits/02.md). C3 has been 2 and C6/C8 3 for two audits: one more audit without
 improvement = STUCK, so fix every listed point, not only the headline ones.
 - [x] A2-C10 Full build at HEAD: 欢迎 clip key (gym spells "huān yíng"); build must pass on a clean

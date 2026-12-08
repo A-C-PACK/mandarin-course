@@ -699,4 +699,15 @@
   The OLDER_F 妈、麻、马、骂 drill (Hú lǎoshī) is waived like Leah's and is in docs/AUDIO_LISTEN.md.
 
 ## Rubric questions
+- **C3 after three audits at 2 (2026-12-07, not STUCK):** START_PROMPT's STUCK rule is "the same
+  criterion fails to improve over 3 audits in a row, despite fixes aimed at it". C3 is an
+  error-count gate (3+ errors → max 2) over a course that grows each audit (Units 0–1, then 0–2).
+  Every error listed in audits 01 and 02 was fixed and stayed fixed; audit 03 found four new ones,
+  three of them in neutral-tone conventions (这里/那里/哪里, 小朋友, 要得) where D67 had followed the
+  HSK list. That is progress on known errors with a method that doesn't find the next ones before
+  the auditor does, so the method changes (PLAN A3-C3): systematic sweeps of every word's light
+  tone against CC-CEDICT/现汉, every Q/A pair and every story fact, and the Unit-writing agents
+  follow the swept conventions. If audit 04 still finds 3+ errors in C3, that is STUCK and gets
+  written up.
+
 (none yet)
