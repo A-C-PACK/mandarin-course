@@ -293,6 +293,18 @@
   words. Of the 108 CC-CEDICT words shown in Units 0–3, only 喝茶 changed (*hē chá*); six new shared pinyin cases
   were added (ACCURACY_SWEEP §7).
 
+- **2026-12-07** Unit 3 images: u03, l3-1, l3-2, l3-3 accepted; Unit 3 is image-complete.
+  **u03** re-checked against the final content and kept (Mǎ shīfu hands Leah a bowl across
+  his counter: his shop, a different moment from l3-2's table); its caption is byte-identical
+  to style test test-u03-B, so that render was used rather than a new one (D77). Mǎ shīfu was
+  already on the cast sheet (white brimless cap, short grey beard, rust-orange shirt under a
+  white apron); all three of his renders keep that look, with no caricature. **Retouched**
+  (D54): l3-2 (two menu-like notices on the back wall, blank now), l3-3 (two small framed
+  pictures with calligraphy-like strokes). l3-1 (market, the most sign-prone scene) came out
+  clean: hanging boards plain, scale without a dial, note without numerals; its prompt now
+  asks for a brown note (the 20-yuan note Leah pays with is brown, not pink). l3-2 drew three
+  bowls for two diners, so its alt says "big bowls" in scenes.json and 3-2.js. Mīmi in l3-3
+  matches the cast sheet.
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -758,6 +770,11 @@
   凉水, 长大) whole, so a split never contradicts a dictionary. The sweep covered all 108 CC-CEDICT words in Units 0–3,
   and only 喝茶 changed (ACCURACY_SWEEP §7). The tone gym spells it *hē chá*, and one recorded clip is re-keyed,
   not re-recorded.
+- **D77 A scene whose caption is byte-identical to an accepted style test reuses that
+  render**: Ideogram is deterministic for a caption and seed, so u03 = test-u03-B (same
+  file, its earlier verdict and crops apply); any change to the scene, cast text or style
+  makes `images.py check` write a different caption and the scene is rendered anew.
+
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on

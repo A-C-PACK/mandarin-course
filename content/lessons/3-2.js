@@ -3,7 +3,7 @@
 // with Chén Jìng; then Sunday 13 September, evening, a dumpling restaurant on Yùlín Road with Wáng Fāng (docs/TIMELINE.md).
 export default {
   register: "[[你]] between friends and with Mǎ shīfu, who calls his regulars by name; [[请]] and [[可以…吗？]] for polite requests",
-  image: { id: "l3-2", alt: "In Mǎ shīfu's small noodle shop, Chén Jìng in her red cardigan and Leah sit at a table with two big bowls of beef noodles, while Mǎ shīfu, in his white cap and apron, sets down a glass of tea and smiles." },
+  image: { id: "l3-2", alt: "In Mǎ shīfu's small noodle shop, Chén Jìng in her red cardigan and Leah sit at a table with big bowls of beef noodles, while Mǎ shīfu, in his white cap and apron, sets down a glass of tea and smiles." },
   teaches: {
     words: ["吃", "喝", "饭", "米饭", "面条儿", "面包", "包子", "饺子", "牛肉", "肉", "牛肉面", "茶", "水", "牛奶", "想", "可以", "请", "一下", "开", "怎么样", "还", "师傅", "杯", "碗"],
     chars: ["吃", "喝", "米", "面", "条", "包", "饺", "牛", "肉", "茶", "想", "可", "以", "样", "还"],

@@ -268,5 +268,49 @@
     "reason": "Full size + zoomed gate, railing, school facade, tote, left-hand buildings. Retouched (original l2-3_orig.png): a row of dot-and-stroke blobs on the school's frieze behind the railing that read as a school name, painted out with the railing kept (retouch keep-green option); two cross-stitch marks like 'IX' on the canvas tote, painted plain. Left buildings: a plain teal awning over a barred gate, no signs. Liu Hao (green hoodie, fringe) points down the lane; Leah (freckles) holds an empty canvas tote; school with red track behind the green railing; nobody else. Matches the alt."
    }
   ]
+ },
+ "u03": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 20:02",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Re-checked against the final Unit 3 content: still fits (Ma's shop at street level, Leah as his new customer; a different moment from l3-2's table scene, D58). Its caption is byte-identical to style test test-u03-B (same scene, house style, seed 7), so that render is used as is instead of a new one: already inspected at full size (no glyphs on pots, stove knobs, cups, tiles or stools; Ma matches the cast sheet, white brimless cap, short grey beard, white apron over a rust-orange shirt, no caricature; Leah's freckles visible; four hands natural on the bowl). The model drew a few thin contour lines despite style B (D53)."
+   }
+  ]
+ },
+ "l3-1": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 20:06",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed banknote, scale, hanging boards on the posts, distant stalls, crates. No glyph-like marks: the hanging boards are plain brown and green panels, the scale has no dial or numbers, crates and egg tray unlabeled; the banknote shows only a soft portrait-like blob, no numerals or text. Zhang (perm, plum cardigan) holds up an apple, Leah (freckles) takes a brown note from her canvas bag, the stallholder (dark-blue apron, hair tied back) weighs apples on a flat scale; a few tiny shoppers in the far distance suit a busy market. Matches the alt."
+   }
+  ]
+ },
+ "l3-2": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 20:11",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed walls, counter, appliances, table. Retouched (original l3-2_orig.png): two notices on the back wall with pseudo-text lines and boxes (a menu-like sheet), painted blank. Air conditioner, dispensers and pots carry no marks; tiles plain. Ma matches the cast sheet: round face, short grey beard, white cap, white apron over a rust-orange shirt, warm and natural (no caricature); Chen (ponytail, red cardigan), Leah (freckles). Three bowls on the table rather than two, so the alt now says 'big bowls' in both scenes.json and 3-2.js."
+   }
+  ]
+ },
+ "l3-3": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 20:16",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed wall frames, cabinet, bottles, dishes, window. Retouched (original l3-3_orig.png): two small framed pictures at the top-left edge held brush strokes that read like calligraphy, painted blank. Cabinet bottles and plates unlabeled, dishes plain (mapo tofu, pork, cucumbers, rice), window dark blue evening. Leah (freckles, T-shirt, no jacket) fans her mouth, Liu Hao (green hoodie) laughs, Zhang pours tea; Mimi matches the cast sheet (grey tabby, white chest and paws) watching from a chair. Matches the alt."
+   }
+  ]
  }
 }

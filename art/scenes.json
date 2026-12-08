@@ -1736,7 +1736,7 @@
   "alt": "On a quiet, tree-lined lane in Yùlín, Liú Hào in his green hoodie points out the way for Leah, who carries a shopping bag; behind a railing stands the low building of his old primary school."
  },
  "l3-1": {
-  "desc": "Inside a busy covered food market in Chengdu on a Saturday morning: at a fruit stall piled with red apples, a small, lively grandmother holds up one apple and bargains with the stallholder, a woman of about forty in a dark apron who weighs apples on a small flat scale, while a young foreign woman beside the grandmother takes a pink paper banknote from her canvas bag.",
+  "desc": "Inside a busy covered food market in Chengdu on a Saturday morning: at a fruit stall piled with red apples, a small, lively grandmother holds up one apple and bargains with the stallholder, a woman of about forty in a dark apron who weighs apples on a small flat scale, while a young foreign woman beside the grandmother takes a brown paper banknote from her canvas bag.",
   "background": "Rows of market stalls under a high roof of steel beams and skylights, crates of green vegetables, oranges and bananas, a tray of brown eggs on the next stall, soft morning light. No price boards, no signs, no labels, no banners and no writing or numbers anywhere; any boards are blank.",
   "elements": [
    [
@@ -1761,7 +1761,7 @@
      1000,
      330
     ],
-    "{LEAH}, standing beside the grandmother and taking a pink paper banknote out of her canvas shoulder bag.",
+    "{LEAH}, standing beside the grandmother and taking a plain brown paper banknote out of her canvas shoulder bag.",
     [
      "#24477A",
      "#F2EDE4",
@@ -1868,7 +1868,7 @@
    ]
   ],
   "seed": 7,
-  "alt": "In Mǎ shīfu's small noodle shop, Chén Jìng in her red cardigan and Leah sit at a table with two big bowls of beef noodles, while Mǎ shīfu, in his white cap and apron, sets down a glass of tea and smiles."
+  "alt": "In Mǎ shīfu's small noodle shop, Chén Jìng in her red cardigan and Leah sit at a table with big bowls of beef noodles, while Mǎ shīfu, in his white cap and apron, sets down a glass of tea and smiles."
  },
  "l3-3": {
   "desc": "A warm family dinner in a small Chengdu apartment in the evening: a young foreign woman fans her open mouth with her hand after a bite of a fiery red tofu dish, a young Chinese man beside her laughs, and a small grandmother pours her a cup of hot tea; a grey tabby cat sits on an empty chair watching.",

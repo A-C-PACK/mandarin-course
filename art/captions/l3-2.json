@@ -1,0 +1,96 @@
+{
+ "high_level_description": "Inside a small, clean beef-noodle shop in Chengdu at lunchtime: two women sit at a plain table with two big steaming bowls of beef noodles in clear soup, one Chinese woman in a red cardigan and one young foreign woman, while the cook, a round-faced older man in a white cap and apron, sets a glass of tea on the table and smiles.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "White tiled walls, a steel counter with a big steaming pot at the back, plain wooden tables and stools, a wall air conditioner. No menus, no signs, no posters, no calendars and no writing anywhere; the walls are bare tile.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     150,
+     600,
+     900,
+     900
+    ],
+    "desc": "a round-faced Chinese Hui man in his late fifties with a short grey beard, wearing a small round white brimless cap, a white apron over a rust-orange shirt, standing by the table and setting down a glass of green tea, smiling warmly.",
+    "color_palette": [
+     "#FFFFFF",
+     "#A04A10",
+     "#B8B4AE",
+     "#D9A882"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     60,
+     1000,
+     330
+    ],
+    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, sitting at the table holding chopsticks over her bowl and turning to her friend, smiling.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#B8B4AE",
+     "#1C1A17"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     330,
+     1000,
+     600
+    ],
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, sitting at the table and lifting noodles from her bowl with chopsticks, delighted.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0",
+     "#B9825C"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     650,
+     150,
+     900,
+     650
+    ],
+    "desc": "Two big white bowls of beef noodles in clear broth with thin slices of beef, white radish, red chili oil and green herbs, steam rising.",
+    "color_palette": [
+     "#FFFFFF",
+     "#B3261E",
+     "#2B6E4B",
+     "#F1D9A6"
+    ]
+   }
+  ]
+ }
+}
