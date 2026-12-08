@@ -8,6 +8,7 @@
 陈静|Chén Jìng|name|| Chen Jing (Leah's colleague)
 张淑芬|Zhāng Shūfēn|name|| Zhang Shufen (Zhang ayi, Leah's landlady)
 刘浩|Liú Hào|name|| Liu Hao (Zhang ayi's grandson)
+王芳|Wáng Fāng|name|| Wang Fang (Fiona, English student, language-exchange partner)
 周明|Zhōu Míng|name|| Zhou Ming (Leah's manager)
 马文军|Mǎ Wénjūn|name|| Ma Wenjun (Ma shifu, noodle-shop owner)
 黄丽|Huáng Lì|name|| Huang Li (Dr. Huang)
@@ -24,6 +25,7 @@
 乐山大佛|Lèshān Dàfó|name|| the Leshan Giant Buddha
 都江堰|Dūjiāngyàn|name|| Dujiangyan (irrigation system and city)
 玉林|Yùlín|name|| Yulin (a Chengdu neighborhood)
+玉林路|Yùlín Lù|name|| Yulin Road
 天府通|Tiānfǔtōng|name|| Tianfu Tong (Chengdu transit card)
 滴滴|Dīdī|name|| DiDi (ride-hailing app)
 支付宝|Zhīfùbǎo|name|| Alipay
@@ -38,3 +40,4 @@
 新加坡|Xīnjiāpō|name|| Singapore
 长江|Cháng Jiāng|name|| the Yangtze River
 岷江|Mín Jiāng|name|| the Min River
+人民公园|Rénmín Gōngyuán|name|| People's Park (Chengdu)

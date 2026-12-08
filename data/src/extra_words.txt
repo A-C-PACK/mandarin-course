@@ -28,6 +28,8 @@
 联系人|liánxìrén|n|个| contact (person), on a notice or form
 一家人|yī jiā rén|phrase|| one family, the whole family
 朋友圈|péngyouquān|n|| WeChat Moments (friends' feed)
+调休|tiáoxiū|n|| swapped working days (to join holidays into one break)
+咖啡馆|kāfēiguǎn|n|家| café
 一月|yīyuè|time|| January
 二月|èryuè|time|| February
 三月|sānyuè|time|| March
@@ -100,3 +102,6 @@
 花椒|huājiāo|n|| Sichuan pepper
 拉面|lāmiàn|n|碗| hand-pulled noodles
 还没有|hái méiyǒu|phrase|| not yet
+公历|gōnglì|n|| Gregorian calendar
+课表|kèbiǎo|n|张| class schedule
+盖碗茶|gàiwǎnchá|n|杯| tea in a lidded bowl (gaiwan tea)

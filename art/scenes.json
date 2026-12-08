@@ -345,17 +345,32 @@
   "alt": "Mǎ shīfu hands Leah a steaming bowl of beef noodles across the counter of his noodle shop."
  },
  "u04": {
-  "desc": "An open-air teahouse in a park in Chengdu under tall trees: two friends relax in bamboo chairs drinking tea from lidded cups, and older people chat in the background.",
-  "background": "Tall leafy trees, a pond with a stone edge, dappled afternoon light, many empty bamboo chairs.",
+  "desc": "Dusk in the small paved square of a Chengdu housing compound: a grandmother leads a few older women in square dancing, each holding a plain red fan, while a young foreign woman at the edge copies the step and laughs; a big full moon is rising over the trees.",
+  "background": "A small paved square between low apartment blocks with lit windows, leafy trees, a few plain benches, a deep blue evening sky with a large round full moon. A plain black portable speaker on the ground. No signs, no banners, no lanterns with writing and no writing anywhere.",
   "elements": [
    [
     [
-     330,
-     150,
+     300,
+     380,
      1000,
-     450
+     640
     ],
-    "{LEAH}, sitting back in a bamboo armchair, holding a lidded tea cup, relaxed.",
+    "{ZHANG}, dancing at the front with one arm raised and a plain red folding fan open in her hand, smiling.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    [
+     350,
+     0,
+     1000,
+     330
+    ],
+    "{LEAH}, at the edge of the square, trying the same dance step with her arms out, laughing.",
     [
      "#24477A",
      "#F2EDE4",
@@ -365,63 +380,48 @@
    ],
    [
     [
-     320,
-     520,
-     1000,
-     820
+     380,
+     640,
+     950,
+     1000
     ],
-    "{CHEN}, sitting in a bamboo armchair, talking and smiling.",
+    "Three older women in plain blouses dancing in a row behind the leader, each with a plain red fan.",
     [
      "#B3261E",
-     "#FFFFFF",
-     "#1C1A17",
-     "#E8C3A0"
-    ]
-   ],
-   [
-    [
-     700,
-     400,
-     950,
-     620
-    ],
-    "A low square wooden table with one white lidded tea cup on a saucer and a plain metal thermos.",
-    [
-     "#FFFFFF",
-     "#B9825C",
-     "#2B6E4B"
-    ]
-   ],
-   [
-    [
-     250,
-     700,
-     600,
-     1000
-    ],
-    "Three older people in the distance sitting in bamboo chairs, chatting and laughing, one fanning herself with a plain round fan; nothing on their table but tea cups.",
-    [
-     "#47423B",
      "#3D6AA8",
-     "#D9A441"
+     "#B8B4AE",
+     "#47423B"
     ]
    ],
    [
     [
      0,
-     0,
-     300,
-     1000
+     600,
+     280,
+     900
     ],
-    "Leafy branches across the top of the picture.",
+    "A large round full moon, pale gold, low in the deep blue sky above the trees.",
     [
-     "#2B6E4B",
-     "#6FA27F"
+     "#F1D9A6",
+     "#24477A"
+    ]
+   ],
+   [
+    [
+     880,
+     520,
+     1000,
+     640
+    ],
+    "A plain black portable speaker on the ground, with no logo.",
+    [
+     "#1C1A17",
+     "#47423B"
     ]
    ]
   ],
-  "seed": 31,
-  "alt": "Leah and Chén Jìng drink tea from lidded cups in bamboo chairs at a park teahouse in Chengdu, with older people chatting nearby."
+  "seed": 7,
+  "alt": "At dusk in the little square of Leah's compound, Zhāng āyí leads a few neighbors in square dancing with red fans while Leah, at the edge, tries the step and laughs; a full moon rises over the trees."
  },
  "u05": {
   "desc": "A family dinner in a small Chengdu apartment on the Mid-Autumn Festival evening: four people sit around a round table with home-cooked dishes and a plate of mooncakes, and a big full moon shines through the window.",
@@ -1950,5 +1950,185 @@
   ],
   "seed": 7,
   "alt": "At Zhāng āyí's dinner table, Leah fans her mouth after a bite of a fiery red dish while Liú Hào laughs and Zhāng āyí pours her a cup of hot tea; Mīmi the cat watches from a chair."
+ },
+ "l4-1": {
+  "desc": "An open-plan game studio office in Chengdu just before lunch: a Chinese woman in a red cardigan leans over a young foreign woman's desk and points at a plain wall clock; the foreign woman turns from her computer to look and laughs.",
+  "background": "A bright modern office with white desks, a big window with green trees outside, potted plants, and a plain round white wall clock with only short tick marks and two black hands, no numbers. Computer screens show only soft blank color. No posters, no sticky notes, no calendars and no writing anywhere.",
+  "elements": [
+   [
+    [
+     150,
+     420,
+     1000,
+     760
+    ],
+    "{CHEN}, standing and leaning over the desk, pointing up at the wall clock with a grin.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     350,
+     60,
+     1000,
+     440
+    ],
+    "{LEAH}, sitting at her desk and turning from her computer to look up at the clock, laughing.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     40,
+     620,
+     260,
+     800
+    ],
+    "A plain round white wall clock with a thin black rim, short tick marks and no numbers, its hands at ten to twelve.",
+    [
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     600,
+     100,
+     900,
+     600
+    ],
+    "A white desk with a computer whose screen shows a blank soft blue, a mug and a plant.",
+    [
+     "#FFFFFF",
+     "#3D6AA8",
+     "#2B6E4B"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "At the studio just before lunch, Chén Jìng in her red cardigan leans over Leah's desk and points at the wall clock; Leah, at her computer, turns to look and laughs."
+ },
+ "l4-2": {
+  "desc": "An open-air teahouse by a lake in a Chengdu park on a sunny afternoon: two friends, a young foreign woman and a Chinese woman in a red cardigan, sit back in bamboo armchairs with white lidded tea cups, talking; older people chat at other tables behind them.",
+  "background": "Tall leafy trees, a calm lake with a stone edge, dappled afternoon light, rows of bamboo chairs and small square wooden tables. No signs, no menus, no cards, no mahjong tiles, no chess boards and no writing anywhere.",
+  "elements": [
+   [
+    [
+     300,
+     80,
+     1000,
+     430
+    ],
+    "{LEAH}, sitting back in a bamboo armchair holding a white lidded tea cup on its saucer, listening and smiling.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     300,
+     560,
+     1000,
+     920
+    ],
+    "{CHEN}, sitting in a bamboo armchair, talking with one hand open, smiling.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     650,
+     400,
+     900,
+     580
+    ],
+    "A small square wooden table between them with a plain metal thermos and nothing else.",
+    [
+     "#B9825C",
+     "#B8B4AE"
+    ]
+   ],
+   [
+    [
+     250,
+     380,
+     560,
+     760
+    ],
+    "Two older men in the distance in bamboo chairs, chatting and laughing, with only tea cups on their table.",
+    [
+     "#47423B",
+     "#3D6AA8",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "In a park teahouse under tall trees, Leah and Chén Jìng sit back in bamboo armchairs with lidded tea cups, talking; older people chat at the tables behind them."
+ },
+ "l4-3": {
+  "desc": "A rainy afternoon in a small Chengdu apartment: a young foreign woman sits at a table by the window with an open notebook and a pencil, holding her phone to her ear and smiling; rain streams down the window glass.",
+  "background": "A cozy one-bedroom apartment with a wooden table, a lamp switched on, a potted plant and a window streaked with rain, grey sky and wet green trees outside. The notebook pages show only an empty grid of small squares. No calendars, no posters, no screens with writing and no writing anywhere.",
+  "elements": [
+   [
+    [
+     200,
+     250,
+     1000,
+     720
+    ],
+    "{LEAH}, sitting at the table with a pencil in one hand and her phone held to her ear with the other, smiling as she talks.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     700,
+     320
+    ],
+    "A big window with raindrops streaming down the glass and grey rainy sky outside.",
+    [
+     "#B8B4AE",
+     "#3D6AA8",
+     "#6FA27F"
+    ]
+   ],
+   [
+    [
+     700,
+     300,
+     1000,
+     800
+    ],
+    "An open notebook on the table with an empty grid of small squares and no writing, and a pencil.",
+    [
+     "#F2EDE4",
+     "#B9825C"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "On a rainy afternoon, Leah sits at her table by the window with a notebook and a pencil, smiling as she talks on her phone; rain streams down the glass behind her."
  }
 }

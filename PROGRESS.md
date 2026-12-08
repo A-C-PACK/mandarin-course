@@ -316,6 +316,16 @@
   118 Hz) but within the exclamation band. `--verify` on HEAD's manifest: 1,101/1,101 pass, 1
   pass-with-note (Carter), 0 waived; −16.36…−15.70 LUFS, true peak ≤ −1.53 dBTP.
 
+- **2026-12-07** Unit 4 · 我的一天 content (D80–D81, draft: audio and images to do). 4.1 现在几点？ (clock
+  time, dates, weekdays, Mid-Autumn and 调休; tea set for Sat 26 Sep), 4.2 我每天七点起床 (routines at the
+  People's Park teahouse, time before the verb, 每天, 次, two-part verbs, 和/对; square dancing), 4.3 你在做什么？
+  (phone calls, 在…呢, 能 vs 会, verb + 了 / 没, 下雨了; the Sunday movie with Liú Hào), test u04 (6 sections, every
+  can-do; voice-message, 再 and 对…好 items). 115 / 110 / 105 min. Coverage --strict 0 forward uses; lint 0;
+  langcheck 0; test_pinyin 217/217 (6 new cases); key balance 6/26 per lesson, 4/28 in the test. TIMELINE: 2026
+  holidays, 12 date rows (22–29 Sep), "who knows whom". Scenes u04 (new: square dancing at dusk, unlike the
+  rejected teahouse test-u04), l4-1–l4-3 in art/scenes.json (not rendered). Rubric review: C2 4, C3 2, C4 4, C5 4,
+  C11 4 before fixes; every Chinese error it listed and the native editor's 13 errors were fixed or answered in D81.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -792,6 +802,28 @@
   on 40 seeds. It now gets the character before the host too (有点儿, 面条儿, 在哪儿). Re-run on the 108
   calibration takes: it still writes 儿 on 0 of 54 no-儿 controls (39 → 40 of 54 儿 takes heard); all 56
   erhua lines in Units 0–3 were re-checked with it and pass. The F3 threshold is unchanged.
+
+- **D80 Unit 4 scope and spelling.** (1) 次 is pulled forward from 6.3 to 4.2: G1-41 (how often,
+  一个星期上几次课) needs it, and Leah's weekly class is the story reason for 4.1's 我有事. 和 and 对 (G1-22/23)
+  go in 4.2 to lighten 4.3. (2) 每天 is *měi tiān* (GB/T 16159; 每 + measure/noun is written apart, as in
+  build_lexicon's SKIP_FIRST_CHAR_PAIRS). The tone gym entry, *měitiān* since D68, is changed to match; its Serena
+  clip needs re-keying only (same audio). (3) From Unit 4, gap items are typed in characters only (SYLLABUS
+  allows pinyin answers in Units 0–2). (4) Lexicon additions: 调休, 咖啡馆, 公历, 课表, 盖碗茶 in extra_words (现汉
+  entries the generator split or misread); 人民公园, 玉林路, 王芳 in names. (5) 2026 holidays per the State Council
+  notice of 4 Nov 2025: Mid-Autumn Fri 25 – Sun 27 Sep, National Day 1–7 Oct, working Sun 20 Sep and Sat 10 Oct.
+  (6) Wú Lín is written 吴林 (TIMELINE, Units 1–3); VOICES.md has 吴琳: one of them needs correcting (for Austin).
+  (7) A lesson may set `wordsCheck` (six plain word–gloss pairs) when the shuffled match draw would pick glosses
+  with ruby; Unit 4's draw did, and failed the crawl's ruby-layout check in three engines.
+- **D81 Unit 4 review disagreements.** Not changed, with reasons: the native editor's pinyin flags on 上 (*shang*),
+  高峰, 吴林, 两点十分 and 零五 came from my plain-text extract, which dropped the `{字|pinyin}` overrides; the built
+  pages read *shàng*, *Gāo Fēng*, *Wú Lín*, *shí fēn*, *líng wǔ*. Aspect 了 written apart (*mǎi le*) is D12; 在家
+  *zàijiā* is the 现汉 entry, as in Units 1–3. 番茄炒蛋 stays (glossed; common on Chengdu menus); 一起 is not added
+  to the writing model (untaught); 你上班___不___？ stays 忙 only (累 is untaught; the English says busy). The
+  rubric reviewer's 人民公园 at first mention stays a name (names list; the English gives People's Park). Its
+  count of 37 new characters against SYLLABUS's ~55 for Unit 4 is left for the audit: the three lessons already
+  carry 11/15/11, the plan's load. Fixed instead of argued: the 零 rule (optional with 分), the timeline slip in
+  u04 (昨天 → 星期天), Liú Hào's 8:00 class (Mondays only), narrow gap keys (号/日, 会/能, 能/可以/会/要, 没/没有),
+  four order alternatives, 4.2 cut to six exercises, unused words (明年, 去年, 白天, 看见) put into input.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on
