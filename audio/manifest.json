@@ -6109,5 +6109,1489 @@
   "text": "我在公司工作。",
   "pinyin": "Wǒ zài gōngsī gōngzuò.",
   "kind": "line"
+ },
+ {
+  "id": "a565ac66a8b7",
+  "who": "ZHANG",
+  "text": "李雅，这是我们的菜市场。菜、水果、鸡蛋，这儿都有。",
+  "pinyin": "Lǐ Yǎ, zhè shì wǒmen de càishìchǎng. Cài, shuǐguǒ, jīdàn, zhèr dōu yǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "31b0977827bc",
+  "who": "LEAH",
+  "text": "人很多啊！阿姨，您买什么？",
+  "pinyin": "Rén hěn duō a! Āyí, nín mǎi shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "b549699b747d",
+  "who": "ZHANG",
+  "text": "我买一些菜。你呢？",
+  "pinyin": "Wǒ mǎi yìxiē cài. Nǐ ne?",
+  "kind": "line"
+ },
+ {
+  "id": "eb9d5306c0b1",
+  "who": "LEAH",
+  "text": "我要买一些水果。",
+  "pinyin": "Wǒ yào mǎi yìxiē shuǐguǒ.",
+  "kind": "line"
+ },
+ {
+  "id": "21b9a2614691",
+  "who": "LEAH",
+  "text": "你好！苹果多少钱一斤？",
+  "pinyin": "Nǐ hǎo! Píngguǒ duōshao qián yì jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "6cae82ab82b8",
+  "who": "VARIOUS_F",
+  "text": "六块。",
+  "pinyin": "Liù kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "6497970e85ef",
+  "who": "LEAH",
+  "text": "六块？太贵了！",
+  "pinyin": "Liù kuài? Tài guì le!",
+  "kind": "line"
+ },
+ {
+  "id": "8ea4f9ec9826",
+  "who": "ZHANG",
+  "text": "是啊，太贵了。那边的苹果五块一斤。",
+  "pinyin": "Shì a, tài guì le. Nàbiān de píngguǒ wǔ kuài yì jīn.",
+  "kind": "line"
+ },
+ {
+  "id": "13249ef74be2",
+  "who": "VARIOUS_F",
+  "text": "好，好，五块，五块！你要几斤？",
+  "pinyin": "Hǎo, hǎo, wǔ kuài, wǔ kuài! Nǐ yào jǐ jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "44b99fdd1183",
+  "who": "LEAH",
+  "text": "我要五斤。",
+  "pinyin": "Wǒ yào wǔ jīn.",
+  "kind": "line"
+ },
+ {
+  "id": "008c2a1bb488",
+  "who": "ZHANG",
+  "text": "五斤？太多了！你一个人住，少买一些。",
+  "pinyin": "Wǔ jīn? Tài duō le! Nǐ yí ge rén zhù, shǎo mǎi yìxiē.",
+  "kind": "line"
+ },
+ {
+  "id": "b3b273ba5053",
+  "who": "LEAH",
+  "text": "好，我要两斤。",
+  "pinyin": "Hǎo, wǒ yào liǎng jīn.",
+  "kind": "line"
+ },
+ {
+  "id": "c825ea3891bb",
+  "who": "VARIOUS_F",
+  "text": "两斤，十块。",
+  "pinyin": "Liǎng jīn, shí kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "cf7ef01c19c9",
+  "who": "LEAH",
+  "text": "给你二十。",
+  "pinyin": "Gěi nǐ èrshí.",
+  "kind": "line"
+ },
+ {
+  "id": "f0a2e49ab186",
+  "who": "VARIOUS_F",
+  "text": "找你十块。谢谢！",
+  "pinyin": "Zhǎo nǐ shí kuài. Xièxie!",
+  "kind": "line"
+ },
+ {
+  "id": "da557c7c603b",
+  "who": "ZHANG",
+  "text": "鸡蛋怎么卖？",
+  "pinyin": "Jīdàn zěnme mài?",
+  "kind": "line"
+ },
+ {
+  "id": "b5a0bdfe71f1",
+  "who": "VARIOUS_M",
+  "text": "一块一个。",
+  "pinyin": "Yí kuài yí ge.",
+  "kind": "line"
+ },
+ {
+  "id": "f8ab865695e0",
+  "who": "ZHANG",
+  "text": "给我十个。这些菜也要。",
+  "pinyin": "Gěi wǒ shí ge. Zhèxiē cài yě yào.",
+  "kind": "line"
+ },
+ {
+  "id": "b38cfa2f2f88",
+  "who": "VARIOUS_M",
+  "text": "十个鸡蛋十块，菜三块，十三块。",
+  "pinyin": "Shí ge jīdàn shí kuài, cài sān kuài, shísān kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "9d2fccc4a352",
+  "who": "ZHANG",
+  "text": "我扫码。",
+  "pinyin": "Wǒ sǎomǎ.",
+  "kind": "line"
+ },
+ {
+  "id": "e7d328958b49",
+  "who": "LEAH",
+  "text": "阿姨，这儿的人都扫码吗？",
+  "pinyin": "Āyí, zhèr de rén dōu sǎomǎ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "0121c1bf60e1",
+  "who": "ZHANG",
+  "text": "是啊，大家都扫码。",
+  "pinyin": "Shì a, dàjiā dōu sǎomǎ.",
+  "kind": "line"
+ },
+ {
+  "id": "6a5431592764",
+  "who": "CHEN",
+  "text": "马师傅好！这是我朋友李雅，她住在楼上。",
+  "pinyin": "Mǎ shīfu hǎo! Zhè shì wǒ péngyou Lǐ Yǎ, tā zhù zài lóushàng.",
+  "kind": "line"
+ },
+ {
+  "id": "653f5ad659be",
+  "who": "MA",
+  "text": "欢迎欢迎！请坐。你们吃什么？",
+  "pinyin": "Huānyíng huānyíng! Qǐng zuò. Nǐmen chī shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "af7ebaba03f5",
+  "who": "LEAH",
+  "text": "马师傅好！我想吃牛肉面。",
+  "pinyin": "Mǎ shīfu hǎo! Wǒ xiǎng chī niúròumiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "a321cbacabbf",
+  "who": "MA",
+  "text": "大碗的？小碗的？要鸡蛋吗？",
+  "pinyin": "Dà wǎn de? Xiǎo wǎn de? Yào jīdàn ma?",
+  "kind": "line"
+ },
+ {
+  "id": "b496ff184afe",
+  "who": "LEAH",
+  "text": "小碗的，要一个鸡蛋。",
+  "pinyin": "Xiǎo wǎn de, yào yí ge jīdàn.",
+  "kind": "line"
+ },
+ {
+  "id": "ed7f2d6bbced",
+  "who": "MA",
+  "text": "陈静，你呢？",
+  "pinyin": "Chén Jìng, nǐ ne?",
+  "kind": "line"
+ },
+ {
+  "id": "b967cdbea83c",
+  "who": "CHEN",
+  "text": "我要一碗大的，两个鸡蛋。我还想喝一杯茶。",
+  "pinyin": "Wǒ yào yì wǎn dà de, liǎng ge jīdàn. Wǒ hái xiǎng hē yì bēi chá.",
+  "kind": "line"
+ },
+ {
+  "id": "9d28ab3c54bb",
+  "who": "LEAH",
+  "text": "马师傅，可以开一下空调吗？",
+  "pinyin": "Mǎ shīfu, kěyǐ kāi yíxià kōngtiáo ma?",
+  "kind": "line"
+ },
+ {
+  "id": "361d0838333e",
+  "who": "MA",
+  "text": "可以，可以！……来，两碗牛肉面，一杯茶。请慢用！",
+  "pinyin": "Kěyǐ, kěyǐ!... lái, liǎng wǎn niúròumiàn, yì bēi chá. Qǐng mànyòng!",
+  "kind": "line"
+ },
+ {
+  "id": "6f921bc3da09",
+  "who": "CHEN",
+  "text": "李雅，怎么样？",
+  "pinyin": "Lǐ Yǎ, zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "1c27f8371003",
+  "who": "LEAH",
+  "text": "很香！牛肉也很多。",
+  "pinyin": "Hěn xiāng! Niúròu yě hěn duō.",
+  "kind": "line"
+ },
+ {
+  "id": "bb767a975013",
+  "who": "LEAH",
+  "text": "马师傅，多少钱？",
+  "pinyin": "Mǎ shīfu, duōshao qián?",
+  "kind": "line"
+ },
+ {
+  "id": "30b692a60b93",
+  "who": "MA",
+  "text": "小碗十四，大碗十六，三个鸡蛋六块，三十六。茶免费。",
+  "pinyin": "Xiǎo wǎn shísì, dà wǎn shíliù, sān ge jīdàn liù kuài, sānshíliù. Chá miǎnfèi.",
+  "kind": "line"
+ },
+ {
+  "id": "6a44ccf4caf5",
+  "who": "CHEN",
+  "text": "我扫码！李雅，我请你。",
+  "pinyin": "Wǒ sǎomǎ! Lǐ Yǎ, wǒ qǐng nǐ.",
+  "kind": "line"
+ },
+ {
+  "id": "33f693703dda",
+  "who": "LEAH",
+  "text": "谢谢！下次我请你。",
+  "pinyin": "Xièxie! Xiàcì wǒ qǐng nǐ.",
+  "kind": "line"
+ },
+ {
+  "id": "fb7e8e0b55a0",
+  "who": "YOUNG_F",
+  "text": "服务员！",
+  "pinyin": "Fúwùyuán!",
+  "kind": "line"
+ },
+ {
+  "id": "d1eaf31c396b",
+  "who": "VARIOUS_F",
+  "text": "你好！你们吃什么？",
+  "pinyin": "Nǐ hǎo! Nǐmen chī shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "ffec15432d35",
+  "who": "LEAH",
+  "text": "我们想吃饺子。有菜单吗？",
+  "pinyin": "Wǒmen xiǎng chī jiǎozi. Yǒu càidān ma?",
+  "kind": "line"
+ },
+ {
+  "id": "5c574ed61c03",
+  "who": "VARIOUS_F",
+  "text": "有，给你们。",
+  "pinyin": "Yǒu, gěi nǐmen.",
+  "kind": "line"
+ },
+ {
+  "id": "e51544ee7072",
+  "who": "YOUNG_F",
+  "text": "我要二十个牛肉饺子。",
+  "pinyin": "Wǒ yào èrshí ge niúròu jiǎozi.",
+  "kind": "line"
+ },
+ {
+  "id": "f8ab62c7d126",
+  "who": "LEAH",
+  "text": "我要十五个，还要两杯茶。",
+  "pinyin": "Wǒ yào shíwǔ ge, hái yào liǎng bēi chá.",
+  "kind": "line"
+ },
+ {
+  "id": "f3e9c66b07b1",
+  "who": "VARIOUS_F",
+  "text": "好，请等一下。",
+  "pinyin": "Hǎo, qǐng děng yíxià.",
+  "kind": "line"
+ },
+ {
+  "id": "b7fbaff4f618",
+  "who": "LEAH",
+  "text": "服务员，买单！",
+  "pinyin": "Fúwùyuán, mǎidān!",
+  "kind": "line"
+ },
+ {
+  "id": "c3877a93e12b",
+  "who": "VARIOUS_F",
+  "text": "好，五十块。扫这儿。",
+  "pinyin": "Hǎo, wǔshí kuài. Sǎo zhèr.",
+  "kind": "line"
+ },
+ {
+  "id": "c814608cfee3",
+  "who": "ZHANG",
+  "text": "李雅！吃饭了吗？",
+  "pinyin": "Lǐ Yǎ! Chīfàn le ma?",
+  "kind": "line"
+ },
+ {
+  "id": "1b3a91b5e667",
+  "who": "LEAH",
+  "text": "还没有。",
+  "pinyin": "Hái méiyǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "f284341b4cd7",
+  "who": "ZHANG",
+  "text": "来我家吃晚饭吧！刘浩也在。",
+  "pinyin": "Lái wǒ jiā chī wǎnfàn ba! Liú Hào yě zài.",
+  "kind": "line"
+ },
+ {
+  "id": "ad71c7b2719f",
+  "who": "LEAH",
+  "text": "真的吗？太好了！谢谢阿姨！",
+  "pinyin": "Zhēnde ma? Tài hǎo le! Xièxie āyí!",
+  "kind": "line"
+ },
+ {
+  "id": "7d627350b15b",
+  "who": "ZHANG",
+  "text": "来，吃吧！这是麻婆豆腐，这是回锅肉。",
+  "pinyin": "Lái, chī ba! Zhè shì mápó dòufu, zhè shì huíguōròu.",
+  "kind": "line"
+ },
+ {
+  "id": "7d36bcd64577",
+  "who": "LIU",
+  "text": "李雅姐，你喜欢吃辣的吗？",
+  "pinyin": "Lǐ Yǎ jiě, nǐ xǐhuan chī là de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "8861de7c083f",
+  "who": "LEAH",
+  "text": "喜欢！我非常喜欢吃辣的。",
+  "pinyin": "Xǐhuan! Wǒ fēicháng xǐhuan chī là de.",
+  "kind": "line"
+ },
+ {
+  "id": "3db601292417",
+  "who": "LEAH",
+  "text": "真好吃！哎呀，有点儿辣！",
+  "pinyin": "Zhēn hǎochī! Āiyā, yǒudiǎnr là!",
+  "kind": "line"
+ },
+ {
+  "id": "e960dd1189f9",
+  "who": "LIU",
+  "text": "有点儿辣？我觉得不辣！",
+  "pinyin": "Yǒudiǎnr là? Wǒ juéde bú là!",
+  "kind": "line"
+ },
+ {
+  "id": "3edb55054407",
+  "who": "ZHANG",
+  "text": "他爱吃辣的。我们成都人都爱吃辣。",
+  "pinyin": "Tā ài chī là de. Wǒmen Chéngdū rén dōu ài chī là.",
+  "kind": "line"
+ },
+ {
+  "id": "81634e593463",
+  "who": "LEAH",
+  "text": "回锅肉也很好吃。阿姨，您真会做饭！",
+  "pinyin": "Huíguōròu yě hěn hǎochī. Āyí, nín zhēn huì zuòfàn!",
+  "kind": "line"
+ },
+ {
+  "id": "f41a521f1c6f",
+  "who": "ZHANG",
+  "text": "哪里哪里！多吃一点儿！",
+  "pinyin": "Nǎli nǎli! Duō chī yìdiǎnr!",
+  "kind": "line"
+ },
+ {
+  "id": "00d800202f54",
+  "who": "LEAH",
+  "text": "哎呀，这个太辣了！有凉水吗？",
+  "pinyin": "Āiyā, zhège tài là le! Yǒu liángshuǐ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "c4e96baf7566",
+  "who": "ZHANG",
+  "text": "不要喝凉水，喝热茶吧。",
+  "pinyin": "Búyào hē liángshuǐ, hē rè chá ba.",
+  "kind": "line"
+ },
+ {
+  "id": "c49632bfac99",
+  "who": "ZHANG",
+  "text": "你觉得成都菜怎么样？",
+  "pinyin": "Nǐ juéde Chéngdū cài zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "a6eeb101d7a7",
+  "who": "LEAH",
+  "text": "我觉得非常好吃！有点儿辣，也有点儿麻。",
+  "pinyin": "Wǒ juéde fēicháng hǎochī! Yǒudiǎnr là, yě yǒudiǎnr má.",
+  "kind": "line"
+ },
+ {
+  "id": "19d86925f835",
+  "who": "CHEN",
+  "text": "李雅，周末怎么样？",
+  "pinyin": "Lǐ Yǎ, zhōumò zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "334668977807",
+  "who": "LEAH",
+  "text": "很好！张阿姨请我吃晚饭，她真会做饭。",
+  "pinyin": "Hěn hǎo! Zhāng āyí qǐng wǒ chī wǎnfàn, tā zhēn huì zuòfàn.",
+  "kind": "line"
+ },
+ {
+  "id": "335d288063ae",
+  "who": "CHEN",
+  "text": "好吃吗？辣吗？",
+  "pinyin": "Hǎochī ma? Là ma?",
+  "kind": "line"
+ },
+ {
+  "id": "2f2cbaa2cfe4",
+  "who": "LEAH",
+  "text": "非常好吃，有点儿辣。她家也很漂亮！",
+  "pinyin": "Fēicháng hǎochī, yǒudiǎnr là. Tā jiā yě hěn piàoliang!",
+  "kind": "line"
+ },
+ {
+  "id": "517a4e2dbc8b",
+  "who": "CHEN",
+  "text": "你会做饭吗？",
+  "pinyin": "Nǐ huì zuòfàn ma?",
+  "kind": "line"
+ },
+ {
+  "id": "b760ec45a136",
+  "who": "LEAH",
+  "text": "不会！我早饭吃面包，午饭在公司吃，晚饭吃马师傅的牛肉面！",
+  "pinyin": "Bú huì! Wǒ zǎofàn chī miànbāo, wǔfàn zài gōngsī chī, wǎnfàn chī Mǎ shīfu de niúròumiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "476e32642476",
+  "who": "CHEN",
+  "text": "哈哈，马师傅的牛肉面真好吃！",
+  "pinyin": "Hāhā, Mǎ shīfu de niúròumiàn zhēn hǎochī!",
+  "kind": "line"
+ },
+ {
+  "id": "059a90262350",
+  "who": "CHEN",
+  "text": "空调有点儿冷，你冷吗？喝一杯热茶吧！",
+  "pinyin": "Kōngtiáo yǒudiǎnr lěng, nǐ lěng ma? Hē yì bēi rè chá ba!",
+  "kind": "line"
+ },
+ {
+  "id": "035efcec5a18",
+  "who": "LEAH",
+  "text": "有点儿冷。好，谢谢！",
+  "pinyin": "Yǒudiǎnr lěng. Hǎo, xièxie!",
+  "kind": "line"
+ },
+ {
+  "id": "5356fece2be5",
+  "who": "SERENA",
+  "text": "钱",
+  "pinyin": "qián",
+  "kind": "word"
+ },
+ {
+  "id": "d05e8f691488",
+  "who": "SERENA",
+  "text": "块",
+  "pinyin": "kuài",
+  "kind": "word"
+ },
+ {
+  "id": "c23d6c503821",
+  "who": "SERENA",
+  "text": "元",
+  "pinyin": "yuán",
+  "kind": "word"
+ },
+ {
+  "id": "f026091ad75b",
+  "who": "SERENA",
+  "text": "千",
+  "pinyin": "qiān",
+  "kind": "word"
+ },
+ {
+  "id": "fe452710931a",
+  "who": "SERENA",
+  "text": "便宜",
+  "pinyin": "piányi",
+  "kind": "word"
+ },
+ {
+  "id": "82a76db5b3c7",
+  "who": "SERENA",
+  "text": "鸡蛋",
+  "pinyin": "jīdàn",
+  "kind": "word"
+ },
+ {
+  "id": "740f2e4d1f36",
+  "who": "SERENA",
+  "text": "菜",
+  "pinyin": "cài",
+  "kind": "word"
+ },
+ {
+  "id": "8fae2105bfc6",
+  "who": "SERENA",
+  "text": "要",
+  "pinyin": "yào",
+  "kind": "word"
+ },
+ {
+  "id": "2f410a0f513c",
+  "who": "SERENA",
+  "text": "给",
+  "pinyin": "gěi",
+  "kind": "word"
+ },
+ {
+  "id": "1f0d45f922df",
+  "who": "SERENA",
+  "text": "找",
+  "pinyin": "zhǎo",
+  "kind": "word"
+ },
+ {
+  "id": "e29f40b87972",
+  "who": "SERENA",
+  "text": "太",
+  "pinyin": "tài",
+  "kind": "word"
+ },
+ {
+  "id": "e2e91fbe31f7",
+  "who": "SERENA",
+  "text": "了",
+  "pinyin": "le",
+  "kind": "word"
+ },
+ {
+  "id": "4713b5261936",
+  "who": "SERENA",
+  "text": "一些",
+  "pinyin": "yìxiē",
+  "kind": "word"
+ },
+ {
+  "id": "d0522cfc0b65",
+  "who": "SERENA",
+  "text": "一半",
+  "pinyin": "yíbàn",
+  "kind": "word"
+ },
+ {
+  "id": "f293853961b3",
+  "who": "SERENA",
+  "text": "苹",
+  "pinyin": "píng",
+  "kind": "word"
+ },
+ {
+  "id": "3248af09cd5c",
+  "who": "SERENA",
+  "text": "水",
+  "pinyin": "shuǐ",
+  "kind": "word"
+ },
+ {
+  "id": "bbd3e4598517",
+  "who": "SERENA",
+  "text": "蛋",
+  "pinyin": "dàn",
+  "kind": "word"
+ },
+ {
+  "id": "3026f147bc6a",
+  "who": "SERENA",
+  "text": "宜",
+  "pinyin": "yí",
+  "kind": "word"
+ },
+ {
+  "id": "a314ba43e2c0",
+  "who": "SERENA",
+  "text": "半",
+  "pinyin": "bàn",
+  "kind": "word"
+ },
+ {
+  "id": "969a7bd09ccf",
+  "who": "SERENA",
+  "text": "一块",
+  "pinyin": "yí kuài",
+  "kind": "word"
+ },
+ {
+  "id": "3dec22a6ce7b",
+  "who": "SERENA",
+  "text": "一百",
+  "pinyin": "yìbǎi",
+  "kind": "word"
+ },
+ {
+  "id": "5787bda634bd",
+  "who": "SERENA",
+  "text": "一千",
+  "pinyin": "yìqiān",
+  "kind": "word"
+ },
+ {
+  "id": "e4a64dedb3c4",
+  "who": "VARIOUS_F",
+  "text": "苹果五块一斤。",
+  "pinyin": "Píngguǒ wǔ kuài yì jīn.",
+  "kind": "line"
+ },
+ {
+  "id": "7f20794f49a8",
+  "who": "VARIOUS_F",
+  "text": "鸡蛋一块一个，十个九块。",
+  "pinyin": "Jīdàn yí kuài yí ge, shí ge jiǔ kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "441766634cd0",
+  "who": "CHEN",
+  "text": "我的手机三千五百块，不便宜。",
+  "pinyin": "Wǒ de shǒujī sānqiān wǔbǎi kuài, bù piányi.",
+  "kind": "line"
+ },
+ {
+  "id": "58c2480a1199",
+  "who": "ZHANG",
+  "text": "这个菜三块五，太贵了！",
+  "pinyin": "Zhège cài sān kuài wǔ, tài guì le!",
+  "kind": "line"
+ },
+ {
+  "id": "2fc4da99faca",
+  "who": "LEAH",
+  "text": "太贵了！五块，好吗？",
+  "pinyin": "Tài guì le! Wǔ kuài, hǎo ma?",
+  "kind": "line"
+ },
+ {
+  "id": "b1d8348c69eb",
+  "who": "VARIOUS_F",
+  "text": "好，五块。你要几斤？",
+  "pinyin": "Hǎo, wǔ kuài. Nǐ yào jǐ jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "90b020395c71",
+  "who": "LEAH",
+  "text": "我要两斤。鸡蛋怎么卖？",
+  "pinyin": "Wǒ yào liǎng jīn. Jīdàn zěnme mài?",
+  "kind": "line"
+ },
+ {
+  "id": "26096193e7d4",
+  "who": "VARIOUS_F",
+  "text": "一块一个。",
+  "pinyin": "Yí kuài yí ge.",
+  "kind": "line"
+ },
+ {
+  "id": "dff1a16d0111",
+  "who": "LEAH",
+  "text": "我要十个。多少钱？",
+  "pinyin": "Wǒ yào shí ge. Duōshao qián?",
+  "kind": "line"
+ },
+ {
+  "id": "e1d7f4822d50",
+  "who": "VARIOUS_F",
+  "text": "苹果十块，鸡蛋九块，十九块。",
+  "pinyin": "Píngguǒ shí kuài, jīdàn jiǔ kuài, shíjiǔ kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "03536fcb959e",
+  "who": "LEAH",
+  "text": "给你一百。",
+  "pinyin": "Gěi nǐ yìbǎi.",
+  "kind": "line"
+ },
+ {
+  "id": "4cccca63b589",
+  "who": "VARIOUS_F",
+  "text": "找你八十一。谢谢！",
+  "pinyin": "Zhǎo nǐ bāshíyī. Xièxie!",
+  "kind": "line"
+ },
+ {
+  "id": "dbbb73ca783d",
+  "who": "SERENA",
+  "text": "吃",
+  "pinyin": "chī",
+  "kind": "word"
+ },
+ {
+  "id": "d73197012a90",
+  "who": "SERENA",
+  "text": "喝",
+  "pinyin": "hē",
+  "kind": "word"
+ },
+ {
+  "id": "7fb41a78b5fa",
+  "who": "SERENA",
+  "text": "面条儿",
+  "pinyin": "miàntiáor",
+  "kind": "word"
+ },
+ {
+  "id": "46b4b596943a",
+  "who": "SERENA",
+  "text": "牛肉面",
+  "pinyin": "niúròumiàn",
+  "kind": "word"
+ },
+ {
+  "id": "fa856ff68186",
+  "who": "SERENA",
+  "text": "牛肉",
+  "pinyin": "niúròu",
+  "kind": "word"
+ },
+ {
+  "id": "757fb49293f2",
+  "who": "SERENA",
+  "text": "肉",
+  "pinyin": "ròu",
+  "kind": "word"
+ },
+ {
+  "id": "453d74d57545",
+  "who": "SERENA",
+  "text": "包子",
+  "pinyin": "bāozi",
+  "kind": "word"
+ },
+ {
+  "id": "f1bc86fa97ea",
+  "who": "SERENA",
+  "text": "饺子",
+  "pinyin": "jiǎozi",
+  "kind": "word"
+ },
+ {
+  "id": "f051a8bba773",
+  "who": "SERENA",
+  "text": "茶",
+  "pinyin": "chá",
+  "kind": "word"
+ },
+ {
+  "id": "925e88388767",
+  "who": "SERENA",
+  "text": "想",
+  "pinyin": "xiǎng",
+  "kind": "word"
+ },
+ {
+  "id": "cfae453a9e91",
+  "who": "SERENA",
+  "text": "一下",
+  "pinyin": "yíxià",
+  "kind": "word"
+ },
+ {
+  "id": "3dbafd973b6a",
+  "who": "SERENA",
+  "text": "怎么样",
+  "pinyin": "zěnmeyàng",
+  "kind": "word"
+ },
+ {
+  "id": "bfa181a9fcf4",
+  "who": "SERENA",
+  "text": "还",
+  "pinyin": "hái",
+  "kind": "word"
+ },
+ {
+  "id": "d673f95c9358",
+  "who": "SERENA",
+  "text": "师傅",
+  "pinyin": "shīfu",
+  "kind": "word"
+ },
+ {
+  "id": "64723c8c1434",
+  "who": "SERENA",
+  "text": "面",
+  "pinyin": "miàn",
+  "kind": "word"
+ },
+ {
+  "id": "b94923d8c359",
+  "who": "SERENA",
+  "text": "条",
+  "pinyin": "tiáo",
+  "kind": "word"
+ },
+ {
+  "id": "d4c4be6420c4",
+  "who": "SERENA",
+  "text": "包",
+  "pinyin": "bāo",
+  "kind": "word"
+ },
+ {
+  "id": "9e83027b9489",
+  "who": "SERENA",
+  "text": "饺",
+  "pinyin": "jiǎo",
+  "kind": "word"
+ },
+ {
+  "id": "6fa88d5349fe",
+  "who": "SERENA",
+  "text": "牛",
+  "pinyin": "niú",
+  "kind": "word"
+ },
+ {
+  "id": "84ffca350fb8",
+  "who": "SERENA",
+  "text": "可",
+  "pinyin": "kě",
+  "kind": "word"
+ },
+ {
+  "id": "28211532c485",
+  "who": "SERENA",
+  "text": "以",
+  "pinyin": "yǐ",
+  "kind": "word"
+ },
+ {
+  "id": "c3a241b9e8e0",
+  "who": "SERENA",
+  "text": "样",
+  "pinyin": "yàng",
+  "kind": "word"
+ },
+ {
+  "id": "2feb96c7cdb9",
+  "who": "SERENA",
+  "text": "筷子",
+  "pinyin": "kuàizi",
+  "kind": "word"
+ },
+ {
+  "id": "2a7016e93c99",
+  "who": "ZHOU",
+  "text": "我要一碗米饭，我不吃面条儿。",
+  "pinyin": "Wǒ yào yì wǎn mǐfàn, wǒ bù chī miàntiáor.",
+  "kind": "line"
+ },
+ {
+  "id": "5ef01c916da4",
+  "who": "MA",
+  "text": "大碗十六块，小碗十四块。",
+  "pinyin": "Dà wǎn shíliù kuài, xiǎo wǎn shísì kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "1133401ad79a",
+  "who": "CHEN",
+  "text": "可以开一下空调吗？",
+  "pinyin": "Kěyǐ kāi yíxià kōngtiáo ma?",
+  "kind": "line"
+ },
+ {
+  "id": "8538c3fcec89",
+  "who": "LEAH",
+  "text": "我想吃牛肉面。",
+  "pinyin": "Wǒ xiǎng chī niúròumiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "8ca683547867",
+  "who": "LEAH",
+  "text": "我还想喝一杯茶。",
+  "pinyin": "Wǒ hái xiǎng hē yì bēi chá.",
+  "kind": "line"
+ },
+ {
+  "id": "23bb6b3d1e60",
+  "who": "MA",
+  "text": "欢迎！你们吃什么？",
+  "pinyin": "Huānyíng! Nǐmen chī shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "ddb2d3d83f32",
+  "who": "MA",
+  "text": "大碗的？小碗的？",
+  "pinyin": "Dà wǎn de? Xiǎo wǎn de?",
+  "kind": "line"
+ },
+ {
+  "id": "077d303a7fe5",
+  "who": "LEAH",
+  "text": "大碗的，我不吃鸡蛋。我朋友要二十个饺子。",
+  "pinyin": "Dà wǎn de, wǒ bù chī jīdàn. Wǒ péngyou yào èrshí ge jiǎozi.",
+  "kind": "line"
+ },
+ {
+  "id": "6aaef6f46471",
+  "who": "MA",
+  "text": "好！喝什么？",
+  "pinyin": "Hǎo! Hē shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "a0820395f6db",
+  "who": "LEAH",
+  "text": "两杯茶。可以给我们两双筷子吗？",
+  "pinyin": "Liǎng bēi chá. Kěyǐ gěi wǒmen liǎng shuāng kuàizi ma?",
+  "kind": "line"
+ },
+ {
+  "id": "c9941ea1df12",
+  "who": "MA",
+  "text": "可以，给你们。",
+  "pinyin": "Kěyǐ, gěi nǐmen.",
+  "kind": "line"
+ },
+ {
+  "id": "acf13a7dd7d9",
+  "who": "MA",
+  "text": "大碗十六，饺子三十，四十六块。",
+  "pinyin": "Dà wǎn shíliù, jiǎozi sānshí, sìshíliù kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "20c0d13b7881",
+  "who": "LEAH",
+  "text": "好，我扫码。",
+  "pinyin": "Hǎo, wǒ sǎomǎ.",
+  "kind": "line"
+ },
+ {
+  "id": "8c1abb081928",
+  "who": "SERENA",
+  "text": "爱",
+  "pinyin": "ài",
+  "kind": "word"
+ },
+ {
+  "id": "adf27d339bba",
+  "who": "SERENA",
+  "text": "觉得",
+  "pinyin": "juéde",
+  "kind": "word"
+ },
+ {
+  "id": "c0aedcb26b0b",
+  "who": "SERENA",
+  "text": "真",
+  "pinyin": "zhēn",
+  "kind": "word"
+ },
+ {
+  "id": "5a774c0ae1a6",
+  "who": "SERENA",
+  "text": "有点儿",
+  "pinyin": "yǒudiǎnr",
+  "kind": "word"
+ },
+ {
+  "id": "cc6b93df57dd",
+  "who": "SERENA",
+  "text": "吧",
+  "pinyin": "ba",
+  "kind": "word"
+ },
+ {
+  "id": "7c33e57d8a27",
+  "who": "SERENA",
+  "text": "不要",
+  "pinyin": "búyào",
+  "kind": "word"
+ },
+ {
+  "id": "ea18dc4dbe6d",
+  "who": "SERENA",
+  "text": "好听",
+  "pinyin": "hǎotīng",
+  "kind": "word"
+ },
+ {
+  "id": "bdef81796489",
+  "who": "SERENA",
+  "text": "好玩儿",
+  "pinyin": "hǎowánr",
+  "kind": "word"
+ },
+ {
+  "id": "7017201e119d",
+  "who": "SERENA",
+  "text": "新",
+  "pinyin": "xīn",
+  "kind": "word"
+ },
+ {
+  "id": "53011de12360",
+  "who": "SERENA",
+  "text": "辣",
+  "pinyin": "là",
+  "kind": "word"
+ },
+ {
+  "id": "633463f5a3e5",
+  "who": "SERENA",
+  "text": "早饭",
+  "pinyin": "zǎofàn",
+  "kind": "word"
+ },
+ {
+  "id": "2e3fd447025a",
+  "who": "SERENA",
+  "text": "午饭",
+  "pinyin": "wǔfàn",
+  "kind": "word"
+ },
+ {
+  "id": "f02f8da042e1",
+  "who": "SERENA",
+  "text": "晚饭",
+  "pinyin": "wǎnfàn",
+  "kind": "word"
+ },
+ {
+  "id": "cf514998161e",
+  "who": "SERENA",
+  "text": "做饭",
+  "pinyin": "zuòfàn",
+  "kind": "word"
+ },
+ {
+  "id": "503fa1d9d068",
+  "who": "SERENA",
+  "text": "还没有",
+  "pinyin": "hái méiyǒu",
+  "kind": "word"
+ },
+ {
+  "id": "3770aafedf20",
+  "who": "SERENA",
+  "text": "冷",
+  "pinyin": "lěng",
+  "kind": "word"
+ },
+ {
+  "id": "78d8b2cfeaa4",
+  "who": "SERENA",
+  "text": "热",
+  "pinyin": "rè",
+  "kind": "word"
+ },
+ {
+  "id": "382d6b643d27",
+  "who": "SERENA",
+  "text": "喜",
+  "pinyin": "xǐ",
+  "kind": "word"
+ },
+ {
+  "id": "b247855a5dd8",
+  "who": "SERENA",
+  "text": "觉",
+  "pinyin": "jué",
+  "kind": "word"
+ },
+ {
+  "id": "94c49377fe18",
+  "who": "SERENA",
+  "text": "得",
+  "pinyin": "dé",
+  "kind": "word"
+ },
+ {
+  "id": "b0cc6dda093a",
+  "who": "SERENA",
+  "text": "看",
+  "pinyin": "kàn",
+  "kind": "word"
+ },
+ {
+  "id": "fba2a3b2ef61",
+  "who": "SERENA",
+  "text": "听",
+  "pinyin": "tīng",
+  "kind": "word"
+ },
+ {
+  "id": "d62e76f3c7e9",
+  "who": "SERENA",
+  "text": "非",
+  "pinyin": "fēi",
+  "kind": "word"
+ },
+ {
+  "id": "4c265f398be8",
+  "who": "SERENA",
+  "text": "常",
+  "pinyin": "cháng",
+  "kind": "word"
+ },
+ {
+  "id": "24f6b631868e",
+  "who": "SERENA",
+  "text": "早",
+  "pinyin": "zǎo",
+  "kind": "word"
+ },
+ {
+  "id": "e4ee8e9a2585",
+  "who": "SERENA",
+  "text": "午",
+  "pinyin": "wǔ",
+  "kind": "word"
+ },
+ {
+  "id": "a92615c4c5c4",
+  "who": "SERENA",
+  "text": "做",
+  "pinyin": "zuò",
+  "kind": "word"
+ },
+ {
+  "id": "a0f58e35f261",
+  "who": "SERENA",
+  "text": "亮",
+  "pinyin": "liàng",
+  "kind": "word"
+ },
+ {
+  "id": "61a3c59cace9",
+  "who": "SERENA",
+  "text": "很好吃",
+  "pinyin": "hěn hǎochī",
+  "kind": "word"
+ },
+ {
+  "id": "db7258a1c382",
+  "who": "ZHOU",
+  "text": "这个牛肉面有点儿贵，也有点儿辣。",
+  "pinyin": "Zhège niúròumiàn yǒudiǎnr guì, yě yǒudiǎnr là.",
+  "kind": "line"
+ },
+ {
+  "id": "b5a37a63808b",
+  "who": "ZHOU",
+  "text": "成都非常好玩儿，成都菜也很好吃。",
+  "pinyin": "Chéngdū fēicháng hǎowánr, Chéngdū cài yě hěn hǎochī.",
+  "kind": "line"
+ },
+ {
+  "id": "480588fa2c59",
+  "who": "ZHANG",
+  "text": "外边很热，喝一杯茶吧！",
+  "pinyin": "Wàibian hěn rè, hē yì bēi chá ba!",
+  "kind": "line"
+ },
+ {
+  "id": "ddb84c63cb39",
+  "who": "VARIOUS_F",
+  "text": "来，吃吧！你喜欢吃辣的吗？",
+  "pinyin": "Lái, chī ba! Nǐ xǐhuan chī là de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "9a94a1b2a101",
+  "who": "VARIOUS_F",
+  "text": "这个有点儿辣，你吃这个。",
+  "pinyin": "Zhège yǒudiǎnr là, nǐ chī zhège.",
+  "kind": "line"
+ },
+ {
+  "id": "ad5da5cebc9b",
+  "who": "LEAH",
+  "text": "真好吃！这个菜叫什么？",
+  "pinyin": "Zhēn hǎochī! Zhège cài jiào shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "0ca3040d1bd3",
+  "who": "VARIOUS_F",
+  "text": "回锅肉。你觉得怎么样？",
+  "pinyin": "Huíguōròu. Nǐ juéde zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "bb4b972acf5a",
+  "who": "LEAH",
+  "text": "我觉得非常好吃，有点儿辣，也很香。",
+  "pinyin": "Wǒ juéde fēicháng hǎochī, yǒudiǎnr là, yě hěn xiāng.",
+  "kind": "line"
+ },
+ {
+  "id": "c248ba44ef20",
+  "who": "VARIOUS_F",
+  "text": "多吃一点儿！",
+  "pinyin": "Duō chī yìdiǎnr!",
+  "kind": "line"
+ },
+ {
+  "id": "6070ea42f527",
+  "who": "LEAH",
+  "text": "谢谢！我也喜欢吃饺子，下次我请你吃饺子吧！",
+  "pinyin": "Xièxie! Wǒ yě xǐhuan chī jiǎozi, xiàcì wǒ qǐng nǐ chī jiǎozi ba!",
+  "kind": "line"
+ },
+ {
+  "id": "9ab81cd39767",
+  "who": "MA",
+  "text": "你们吃什么？",
+  "pinyin": "Nǐmen chī shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "656be11eb052",
+  "who": "SERENA",
+  "text": "你们吃什么？",
+  "pinyin": "Nǐmen chī shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "39835172a404",
+  "who": "VARIOUS_F",
+  "text": "你要几斤？",
+  "pinyin": "Nǐ yào jǐ jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "5b84104e8884",
+  "who": "SERENA",
+  "text": "你要几斤？",
+  "pinyin": "Nǐ yào jǐ jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "9a19af8ac29b",
+  "who": "ZHANG",
+  "text": "吃饭了吗？",
+  "pinyin": "Chīfàn le ma?",
+  "kind": "line"
+ },
+ {
+  "id": "98a4dbf02e21",
+  "who": "SERENA",
+  "text": "吃饭了吗？",
+  "pinyin": "Chīfàn le ma?",
+  "kind": "line"
+ },
+ {
+  "id": "2b6383101fca",
+  "who": "LIU",
+  "text": "你喜欢吃辣的吗？",
+  "pinyin": "Nǐ xǐhuan chī là de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "6359ee1dc521",
+  "who": "SERENA",
+  "text": "你喜欢吃辣的吗？",
+  "pinyin": "Nǐ xǐhuan chī là de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "5bb8b2eeb512",
+  "who": "VARIOUS_F",
+  "text": "你们喝什么？",
+  "pinyin": "Nǐmen hē shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "86b6aa679453",
+  "who": "SERENA",
+  "text": "你们喝什么？",
+  "pinyin": "Nǐmen hē shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "33208450b892",
+  "who": "MA",
+  "text": "小碗十四，大碗十六，鸡蛋两块一个。",
+  "pinyin": "Xiǎo wǎn shísì, dà wǎn shíliù, jīdàn liǎng kuài yí ge.",
+  "kind": "line"
+ },
+ {
+  "id": "5f6d79f42c17",
+  "who": "SERENA",
+  "text": "小碗十四，大碗十六，鸡蛋两块一个。",
+  "pinyin": "Xiǎo wǎn shísì, dà wǎn shíliù, jīdàn liǎng kuài yí ge.",
+  "kind": "line"
+ },
+ {
+  "id": "185051685a63",
+  "who": "ZHOU",
+  "text": "我不喜欢喝牛奶，我爱喝茶。",
+  "pinyin": "Wǒ bù xǐhuan hē niúnǎi, wǒ ài hēchá.",
+  "kind": "line"
+ },
+ {
+  "id": "18e47e8a6107",
+  "who": "SERENA",
+  "text": "我不喜欢喝牛奶，我爱喝茶。",
+  "pinyin": "Wǒ bù xǐhuan hē niúnǎi, wǒ ài hēchá.",
+  "kind": "line"
+ },
+ {
+  "id": "6382aff2c209",
+  "who": "SERENA",
+  "text": "我要两个包子，还要一杯牛奶。",
+  "pinyin": "Wǒ yào liǎng ge bāozi, hái yào yì bēi niúnǎi.",
+  "kind": "line"
+ },
+ {
+  "id": "7bb55e8e9fe5",
+  "who": "SERENA",
+  "text": "包子三块一个。",
+  "pinyin": "Bāozi sān kuài yí ge.",
+  "kind": "line"
+ },
+ {
+  "id": "8204ebdca2d0",
+  "who": "SERENA",
+  "text": "我请你。",
+  "pinyin": "Wǒ qǐng nǐ.",
+  "kind": "line"
+ },
+ {
+  "id": "6be88f1acf7f",
+  "who": "SERENA",
+  "text": "下次我请你吧！",
+  "pinyin": "Xiàcì wǒ qǐng nǐ ba!",
+  "kind": "line"
+ },
+ {
+  "id": "1242005f4ea6",
+  "who": "SERENA",
+  "text": "我非常喜欢吃辣的。",
+  "pinyin": "Wǒ fēicháng xǐhuan chī là de.",
+  "kind": "line"
+ },
+ {
+  "id": "f999fde23ce1",
+  "who": "SERENA",
+  "text": "苹果多少钱一斤？",
+  "pinyin": "Píngguǒ duōshao qián yì jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "412bfe57488c",
+  "who": "SERENA",
+  "text": "可以开一下空调吗？",
+  "pinyin": "Kěyǐ kāi yíxià kōngtiáo ma?",
+  "kind": "line"
+ },
+ {
+  "id": "54bef858e17d",
+  "who": "SERENA",
+  "text": "我要两斤苹果。",
+  "pinyin": "Wǒ yào liǎng jīn píngguǒ.",
+  "kind": "line"
+ },
+ {
+  "id": "b6aa9f27a117",
+  "who": "SERENA",
+  "text": "你觉得成都菜怎么样？",
+  "pinyin": "Nǐ juéde Chéngdū cài zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "5e0b06ff86f9",
+  "who": "SERENA",
+  "text": "太贵了！",
+  "pinyin": "Tài guì le!",
+  "kind": "line"
+ },
+ {
+  "id": "dbec95e8eda7",
+  "who": "SERENA",
+  "text": "服务员，买单！",
+  "pinyin": "Fúwùyuán, mǎidān!",
+  "kind": "line"
+ },
+ {
+  "id": "d2d7c99918ec",
+  "who": "SERENA",
+  "text": "我不想喝茶。",
+  "pinyin": "Wǒ bù xiǎng hēchá.",
+  "kind": "line"
+ },
+ {
+  "id": "b951611b2c0d",
+  "who": "SERENA",
+  "text": "菜很好吃。",
+  "pinyin": "Cài hěn hǎochī.",
+  "kind": "line"
+ },
+ {
+  "id": "78f2458f7dd5",
+  "who": "SERENA",
+  "text": "一碗牛肉面，还要两个鸡蛋。",
+  "pinyin": "Yì wǎn niúròumiàn, hái yào liǎng ge jīdàn.",
+  "kind": "line"
+ },
+ {
+  "id": "d0936884b932",
+  "who": "LEAH",
+  "text": "马师傅，我们要两碗牛肉面，一碗大的，一碗小的，还要两杯茶。",
+  "pinyin": "Mǎ shīfu, wǒmen yào liǎng wǎn niúròumiàn, yì wǎn dà de, yì wǎn xiǎo de, hái yào liǎng bēi chá.",
+  "kind": "line"
+ },
+ {
+  "id": "002ed645d32c",
+  "who": "LEAH",
+  "text": "可以开一下空调吗？",
+  "pinyin": "Kěyǐ kāi yíxià kōngtiáo ma?",
+  "kind": "line"
+ },
+ {
+  "id": "9c8114f8c0c5",
+  "who": "LEAH",
+  "text": "我喜欢吃辣的，也喜欢吃饺子。我不喜欢喝牛奶。",
+  "pinyin": "Wǒ xǐhuan chī là de, yě xǐhuan chī jiǎozi. Wǒ bù xǐhuan hē niúnǎi.",
+  "kind": "line"
+ },
+ {
+  "id": "f16076a88301",
+  "who": "LEAH",
+  "text": "真好吃！有点儿辣。马师傅，多少钱？",
+  "pinyin": "Zhēn hǎochī! Yǒudiǎnr là. Mǎ shīfu, duōshao qián?",
+  "kind": "line"
  }
 ]

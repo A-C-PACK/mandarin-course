@@ -121,6 +121,7 @@ function isEnglish(s) { return /[A-Za-z]{2,}/.test(s.replace(/\[\[.*?\]\]|<<.*?>
 function walk(o, f, key = "", pathk = "") {
   if (typeof o === "string") {
     if (!o.trim()) return;
+    if ((key === "write" || key === "chars") && [...o].length === 1) return;   // a character to write by hand: a shape, read on its card
     if (HAN.test(o) && !isEnglish(o)) checkZh(o, where(f, pathk));
     else checkEn(o, where(f, pathk));
     return;
@@ -130,6 +131,8 @@ function walk(o, f, key = "", pathk = "") {
     if (o.length === 3 && typeof o[0] === "string" && /^[A-Z_]+(\/|$)/.test(o[0]) && typeof o[1] === "string") { checkZh(o[1], where(f, pathk)); checkEn(o[2], where(f, pathk)); return; }
     return o.forEach((x, i) => walk(x, f, key, `${pathk}[${i}]`));
   }
+  // a character card names its reading (py), so a polyphone alone (还 hái, 得 dé) is checked with that reading
+  if (o && typeof o === "object" && typeof o.ch === "string" && typeof o.py === "string") { checkZh(`{${o.ch}|${o.py}}`, where(f, `${pathk}.ch`)); for (const k in o) if (k !== "ch" && !SKIP_KEYS.has(k)) walk(o[k], f, k, `${pathk}.${k}`); return; }
   if (o && typeof o === "object") for (const k in o) if (!SKIP_KEYS.has(k)) walk(o[k], f, k, pathk ? `${pathk}.${k}` : k);
 }
 

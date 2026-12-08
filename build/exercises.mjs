@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, icon, shuffle, isMissing } from "./lib.mjs";
-import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, tclass, wordEntry } from "./zh.mjs";
+import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, tclass, wordEntry, zhProblems } from "./zh.mjs";
 import { markToNum, fillBlanks as fillBlanksPy } from "./pinyin.mjs";
 // 一/不 before a blank take their spoken tone from the word that fills it (the key): 我有一___哥哥 → yí
 const fillBlanks = (text, fills) => { try { return fillBlanksPy(text, fills); } catch { return text; } };
@@ -180,6 +180,16 @@ function choiceItems(items, { listen = false, cols = false, kind = "choice" }, c
 
 // a character's meaning as its lesson card gives it (the first card that teaches it)
 let MEANINGS = null;
+// A character to write, as the engine reads it alone; a polyphone it can't settle (还 hái/huán, 得) takes the reading
+// on its character card, and is voiced as {字|reading}.
+function writePy(c, ctx) {
+  const P = zhProblems(), n = P.length, s = syllables(c)[0];
+  if (P.length === n) return { py: s, say: c };
+  P.length = n;
+  let py = "";
+  for (const L of Object.values(ctx.lessons || {})) for (const k of L?.chars?.cards || []) if (!py && k.ch === c && k.py) py = k.py;
+  return py ? { py, say: `{${c}|${py}}` } : { py: s, say: c };
+}
 function charMeanings(ctx) {
   if (MEANINGS) return MEANINGS;
   MEANINGS = new Map();
@@ -269,9 +279,9 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
     // offered, only after the learner has written it or pressed "Show me".
     const meanOf = charMeanings(ctx);
     body = `<div class="write-grid">${ex.chars.map((c) => {
-      const hw = hwData(c), sy = syllables(c)[0], mean = meanOf.get(c) || (wordEntry(c)?.en || "").split(/[;,]/)[0];
+      const hw = hwData(c), wp = writePy(c, ctx), sy = wp.py, mean = meanOf.get(c) || (wordEntry(c)?.en || "").split(/[;,]/)[0];
       const label = `${sy}, ${plain(mean)}`;
-      return `<div class="write-card write-memory" id="write-${esc(c)}" data-write="${esc(c)}" data-memory${hw ? "" : " data-nohw"}><div class="write-head"><span class="write-prompt">${play(audio("SERENA", c, "word"), `Listen: ${label}`)}<span class="py" lang="zh-Latn-pinyin"><span class="${tclass(sy)}">${esc(sy)}</span></span> <span class="en" lang="en">${md(mean)}</span></span></div>
+      return `<div class="write-card write-memory" id="write-${esc(c)}" data-write="${esc(c)}" data-memory${hw ? "" : " data-nohw"}><div class="write-head"><span class="write-prompt">${play(audio("SERENA", wp.say, "word"), `Listen: ${label}`)}<span class="py" lang="zh-Latn-pinyin"><span class="${tclass(sy)}">${esc(sy)}</span></span> <span class="en" lang="en">${md(mean)}</span></span></div>
 <div class="write-head write-answer" data-reveal hidden><span class="kai write-model" lang="zh-Hans">${zhBare(c)}</span>${hw ? `<span class="small muted">${hw.strokes.length} stroke${hw.strokes.length === 1 ? "" : "s"}</span>` : ""}</div>
 <div class="write-pad" data-pad role="img" aria-label="Writing area for ${esc(label)}"></div>
 <div class="btn-row write-btns"><button class="btn btn-primary btn-sm" type="button" data-wmode="memory">${icon("pen")} Write it</button><button class="btn btn-ghost btn-sm" type="button" data-wmode="show">Show me</button><button class="btn btn-secondary btn-sm" type="button" data-wmode="anim" data-after hidden>${icon("brush")} Watch</button><button class="btn btn-secondary btn-sm" type="button" data-wmode="trace" data-after hidden>Trace</button></div>
@@ -280,8 +290,8 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
     data.items = ex.chars.map((c) => ({ ch: c }));
   } else if (ex.type === "write") {
     body = `<div class="write-grid">${ex.chars.map((c) => {
-      const hw = hwData(c);
-      return `<div class="write-card" id="write-${esc(c)}" data-write="${esc(c)}"${hw ? "" : " data-nohw"}><div class="write-head"><span class="kai write-model" lang="zh-Hans">${zhBare(c)}</span><span class="py" lang="zh-Latn-pinyin"><span class="${tclass(syllables(c)[0])}">${esc(syllables(c)[0])}</span></span>${hw ? `<span class="small muted">${hw.strokes.length} stroke${hw.strokes.length === 1 ? "" : "s"}</span>` : ""}</div>
+      const hw = hwData(c), wpy = writePy(c, ctx).py;
+      return `<div class="write-card" id="write-${esc(c)}" data-write="${esc(c)}"${hw ? "" : " data-nohw"}><div class="write-head"><span class="kai write-model" lang="zh-Hans">${zhBare(c)}</span><span class="py" lang="zh-Latn-pinyin"><span class="${tclass(wpy)}">${esc(wpy)}</span></span>${hw ? `<span class="small muted">${hw.strokes.length} stroke${hw.strokes.length === 1 ? "" : "s"}</span>` : ""}</div>
 <div class="write-pad" data-pad role="img" aria-label="Writing area for ${esc(c)}"></div>
 <div class="btn-row write-btns"><button class="btn btn-secondary btn-sm" type="button" data-wmode="anim">${icon("brush")} Watch</button><button class="btn btn-secondary btn-sm" type="button" data-wmode="trace">Trace</button><button class="btn btn-primary btn-sm" type="button" data-wmode="memory">From memory</button></div>
 <p class="small write-status" aria-live="polite" data-wstatus></p></div>`;

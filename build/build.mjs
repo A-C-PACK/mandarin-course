@@ -193,7 +193,7 @@ const deck = {};
 // `say`: what the card's sound button plays when it isn't z itself (a character read in a word, 兴 in 高兴).
 export function card(z, en, src, kind = "word", voice = "SERENA", { say, ...extra } = {}) {
   const id = crypto.createHash("sha1").update(kind + "|" + plainZh(z)).digest("hex").slice(0, 10);
-  if (!deck[id]) deck[id] = { z: plainZh(z), py: deckPinyin(z, kind), en: plain(en), a: audio(voice, say || z, kind === "char" || kind === "word" ? "word" : "line"), src, k: kind, ...extra };
+  if (!deck[id]) deck[id] = { z: plainZh(z), py: extra.py ?? deckPinyin(z, kind), en: plain(en), a: audio(voice, say || z, kind === "char" || kind === "word" ? "word" : "line"), src, k: kind, ...extra };
   return id;
 }
 
@@ -622,7 +622,8 @@ writeFile("build.json", JSON.stringify({ draft: DRAFT, version: VERSION, lexicon
   const walk = (o, acc) => {
     if (typeof o === "string") { if (/\p{Script=Han}/u.test(o)) { acc.w.push(...wordsOf(o.replace(/\[\[|\]\]/g, ""))); acc.c.push(...hanChars(o)); } return; }
     if (Array.isArray(o)) return o.forEach((x) => walk(x, acc));
-    if (o && typeof o === "object") for (const k in o) walk(o[k], acc);
+    // teaches and write lists are bare characters (还, 得 can't be read alone); a card reads its character with its py
+    if (o && typeof o === "object") for (const k in o) if (k !== "teaches" && k !== "write" && !(k === "chars" && Array.isArray(o[k]))) walk(k === "ch" && o.py ? `{${o.ch}|${o.py}}` : o[k], acc);
   };
   for (const [id, L] of Object.entries(lessons)) { const acc = { w: [], c: [] }; walk(L, acc); used[id] = { words: [...new Set(acc.w)], chars: [...new Set(acc.c)] }; }
   for (const [id, t] of Object.entries(tests)) { const acc = { w: [], c: [] }; walk(t, acc); used["test-" + id] = { words: [...new Set(acc.w)], chars: [...new Set(acc.c)] }; }

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, duration, icon, writeFile, words, shuffle, isMissing, pySpan } from "./lib.mjs";
-import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, readings, wordEntry, tclass, isHan } from "./zh.mjs";
+import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, readings, wordEntry, tclass, isHan, zhProblems } from "./zh.mjs";
 import { checkChoice, exercise, resetExercises, exerciseData, resetShown, setShown, play, dialogue, player, transcript, tonePic, toneOptions, hwData, speedButtons } from "./exercises.mjs";
 
 export const STEPS = [
@@ -271,7 +271,9 @@ export function renderLesson(L, ctx) {
   // A character taught in a reading the engine doesn't give it alone (兴 xìng, not xīng) plays its word (高兴), as its
   // lesson card does: a clip of the character alone is keyed to the character, whatever reading it was made for
   // (Audit 02 E3).
-  const charCards = (L.chars.cards || []).map((c) => ctx.card(c.ch, c.mean, L.id, "char", "SERENA", { py: c.py || readings(c.ch)[0], write: HANDWRITING.has(c.ch), say: c.py && c.py !== (syllables(c.ch)[0] || "").toLowerCase() ? c.word || problemNoWord(c, L) : undefined }));
+  // A polyphone the engine can't read alone (还 hái/huán, 得 de/dé/děi) is voiced with the card's own reading.
+  const alone = (ch) => { const P = zhProblems(), n = P.length, s = syllables(ch)[0]; if (P.length > n) { P.length = n; return null; } return s; };
+  const charCards = (L.chars.cards || []).map((c) => { const a = c.py ? alone(c.ch) : undefined; return ctx.card(c.ch, c.mean, L.id, "char", "SERENA", { py: c.py || readings(c.ch)[0], write: HANDWRITING.has(c.ch), say: a === null ? `{${c.ch}|${c.py}}` : c.py && c.py !== (a || "").toLowerCase() ? c.word || problemNoWord(c, L) : undefined }); });
 
   const sec = {};
   // 1 听 Listen
