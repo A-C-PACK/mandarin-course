@@ -1,5 +1,5 @@
 {
- "high_level_description": "A family dinner in a small Chengdu apartment on the Mid-Autumn Festival evening: four people sit around a round table with home-cooked dishes and a plate of mooncakes, and a big full moon shines through the window.",
+ "high_level_description": "A family dinner in a small Chengdu apartment on the Mid-Autumn Festival evening: three people sit around a round table with home-cooked dishes and a plate of mooncakes, a grey tabby cat sits by the table, and a big full moon shines through the window.",
  "style_description": {
   "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
   "lighting": "Gentle daylight with soft shadows.",
@@ -25,15 +25,15 @@
   ]
  },
  "compositional_deconstruction": {
-  "background": "A cosy dining room with a window showing a deep-blue night sky and a big golden full moon over rooftops.",
+  "background": "A cosy dining room with a window showing a deep-blue night sky and a big golden full moon over rooftops; plain walls with no writing anywhere.",
   "elements": [
    {
     "type": "obj",
     "bbox": [
      250,
-     60,
+     80,
      950,
-     300
+     360
     ],
     "desc": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers, raising a small teacup in a toast.",
     "color_palette": [
@@ -47,11 +47,11 @@
     "type": "obj",
     "bbox": [
      250,
-     300,
+     380,
      900,
-     500
+     620
     ],
-    "desc": "a slim Chinese young man of about twenty with short black hair and a fringe, wearing a bamboo-green hoodie, jeans and white sneakers, smiling.",
+    "desc": "a slim Chinese young man of about twenty with short black hair and a fringe, wearing a bamboo-green hoodie, jeans and white sneakers, smiling and holding chopsticks.",
     "color_palette": [
      "#2B6E4B",
      "#3D6AA8",
@@ -63,31 +63,15 @@
     "type": "obj",
     "bbox": [
      250,
-     520,
-     900,
-     720
+     640,
+     950,
+     920
     ],
-    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, smiling and raising her cup.",
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, smiling and raising her cup.",
     "color_palette": [
      "#24477A",
      "#F2EDE4",
      "#B9825C",
-     "#E8C3A0"
-    ]
-   },
-   {
-    "type": "obj",
-    "bbox": [
-     250,
-     730,
-     950,
-     960
-    ],
-    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, laughing.",
-    "color_palette": [
-     "#B3261E",
-     "#FFFFFF",
-     "#1C1A17",
      "#E8C3A0"
     ]
    },
@@ -99,12 +83,27 @@
      1000,
      800
     ],
-    "desc": "A round table with several dishes of home-cooked food and a plate of round golden mooncakes with a simple flower pattern and no characters.",
+    "desc": "A round table with several dishes of home-cooked Sichuan food and a plate of round golden mooncakes with a simple flower pattern and no characters.",
     "color_palette": [
      "#D9A441",
      "#B3261E",
      "#2B6E4B",
      "#FFFFFF"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     820,
+     860,
+     1000,
+     1000
+    ],
+    "desc": "a plump grey tabby cat with a white chest and four white paws, sitting on the floor beside the table, looking up hopefully.",
+    "color_palette": [
+     "#8A8A8A",
+     "#FFFFFF",
+     "#47423B"
     ]
    }
   ]

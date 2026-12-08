@@ -1,0 +1,61 @@
+{
+ "high_level_description": "A warm, everyday scene painted as one picture: in a cosy living room, a Chinese man in his sixties sits alone on a sofa, holding a remote control and watching a television that shows a blurry green landscape. He is the only person in the room.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A living room with a television on a low cabinet showing a blurry green landscape; no books, no newspapers and no writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     100,
+     1000,
+     550
+    ],
+    "desc": "a Chinese man in his sixties sitting alone on a sofa, holding a remote control, watching TV. He is the only person in the picture.",
+    "color_palette": [
+     "#6B4E3D",
+     "#8A8A8A",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     200,
+     600,
+     700,
+     950
+    ],
+    "desc": "a flat television on a low cabinet showing a blurred green landscape.",
+    "color_palette": [
+     "#1C1A17",
+     "#3E7D3A"
+    ]
+   }
+  ]
+ }
+}

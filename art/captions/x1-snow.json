@@ -1,0 +1,48 @@
+{
+ "high_level_description": "A warm, everyday scene painted as one picture: a woman in a thick winter coat walks down a street in falling snow, on a quiet snowy street that runs across the whole picture, with bare trees and plain low houses on both sides.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A quiet street with snow on the ground and on bare trees, snowflakes falling; no shop signs or writing.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     150,
+     200,
+     1000,
+     800
+    ],
+    "desc": "a Chinese woman in a thick red winter coat, a scarf and a hat, walking through the snow.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#2A2A2A",
+     "#E8C3A0"
+    ]
+   }
+  ]
+ }
+}

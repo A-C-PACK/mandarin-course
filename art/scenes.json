@@ -2197,8 +2197,8 @@
   "alt": "On Zhāng āyí's balcony on the night of the Mid-Autumn Festival, Zhāng āyí, Liú Hào and Leah share mooncakes under a big full moon."
  },
  "x1-phone": {
-  "desc": "A simple exam-picture style scene: a Chinese man in his thirties sits at an office desk and talks on his cell phone.",
-  "background": "A plain light office wall and a desk with a closed laptop; no writing anywhere.",
+  "desc": "A warm, everyday scene painted as one picture: at home in the evening, a Chinese man in his thirties sits alone on a sofa and talks on his cell phone, smiling, in a quiet living room with a long sofa, a floor lamp and a potted plant that fill the picture from edge to edge.",
+  "background": "A quiet, plain living room with a sofa, a floor lamp and a potted plant; nobody else is there; no screens, no papers and no writing anywhere.",
   "elements": [
    [
     [
@@ -2207,7 +2207,7 @@
      1000,
      750
     ],
-    "a Chinese man in his thirties in a light-blue shirt, sitting at a desk and holding a cell phone to his ear, talking.",
+    "a Chinese man in his thirties in a light-blue shirt, sitting alone on the sofa, holding a cell phone to his ear with one hand and talking, smiling. He is the only person in the picture.",
     [
      "#6F9BD1",
      "#1C1A17",
@@ -2215,19 +2215,19 @@
     ]
    ]
   ],
-  "seed": 3,
-  "alt": "A man sits at a desk and talks on his cell phone."
+  "seed": 5065,
+  "alt": "A man sits on a sofa at home and talks on his cell phone."
  },
  "x1-dog": {
-  "desc": "A small brown dog sits on green grass, wagging its tail.",
+  "desc": "A warm, everyday scene painted as one picture: a small brown dog sits on green grass, wagging its tail, in a wide sunny park lawn that stretches from the left edge of the picture to the right, with a low green hedge and trees along the back.",
   "background": "A sunny lawn with a low hedge behind; no writing.",
   "elements": [
    [
     [
      250,
-     250,
+     150,
      1000,
-     750
+     850
     ],
     "a small brown short-haired dog sitting on the grass, tail wagging, tongue out.",
     [
@@ -2237,7 +2237,7 @@
     ]
    ]
   ],
-  "seed": 3,
+  "seed": 662,
   "alt": "A small brown dog sits on the grass, wagging its tail.",
   "nopeople": true
  },
@@ -2265,15 +2265,15 @@
   "nopeople": true
  },
  "x1-snow": {
-  "desc": "A woman in a thick winter coat walks down a street in falling snow.",
+  "desc": "A warm, everyday scene painted as one picture: a woman in a thick winter coat walks down a street in falling snow, on a quiet snowy street that runs across the whole picture, with bare trees and plain low houses on both sides.",
   "background": "A quiet street with snow on the ground and on bare trees, snowflakes falling; no shop signs or writing.",
   "elements": [
    [
     [
      150,
-     300,
+     200,
      1000,
-     700
+     800
     ],
     "a Chinese woman in a thick red winter coat, a scarf and a hat, walking through the snow.",
     [
@@ -2288,17 +2288,30 @@
   "alt": "A woman in a thick winter coat and scarf walks down a street in falling snow."
  },
  "x1-hot": {
-  "desc": "On a hot, sunny summer day a man wipes his forehead and drinks water from a bottle.",
-  "background": "A bright street under a blazing sun, heat shimmer; no writing.",
+  "desc": "A warm, everyday scene painted as one picture: on a very hot summer afternoon a Chinese man stands on a sunny street, sweating, and drinks from one bottle of water, under a big blazing yellow sun in a hot pale-yellow sky, with plain pale buildings and a few trees on both sides.",
+  "background": "A bright, hot street under a big round blazing sun in a pale-yellow sky, plain pale buildings and a few trees; no shop signs and no writing anywhere.",
   "elements": [
    [
     [
-     150,
+     0,
+     650,
      300,
+     950
+    ],
+    "a big round blazing yellow sun with soft rays.",
+    [
+     "#F2C94C",
+     "#F7E3A1"
+    ]
+   ],
+   [
+    [
+     150,
+     200,
      1000,
      700
     ],
-    "a Chinese man in a white T-shirt and shorts, sweating, wiping his forehead with one hand and drinking from a plastic bottle of water with the other.",
+    "a Chinese man in a white T-shirt and shorts, sweating, drinking from a single clear plastic bottle of water with no label, held to his mouth in his right hand; his empty left hand wipes the sweat from his forehead.",
     [
      "#FFFFFF",
      "#4A7FB5",
@@ -2307,12 +2320,12 @@
     ]
    ]
   ],
-  "seed": 3,
+  "seed": 3424,
   "alt": "On a sunny summer day, a man in a T-shirt wipes his forehead and drinks from a bottle of water."
  },
  "x1-getup": {
-  "desc": "Morning: a woman sits up in bed and stretches as sun comes through the curtains.",
-  "background": "A simple bedroom with light curtains glowing with morning sun and a bedside table with an alarm clock showing no numbers; no writing.",
+  "desc": "A warm, everyday scene painted as one picture: morning: a woman sits up in bed and stretches as sun comes through the curtains, in a simple bedroom that fills the picture, with light curtains glowing with morning sun and a bedside table.",
+  "background": "A simple bedroom with light curtains glowing with morning sun and a bedside table with a plain round alarm clock whose face is completely blank, with no numbers and no tick marks; no writing.",
   "elements": [
    [
     [
@@ -2334,30 +2347,44 @@
   "alt": "Morning sun through the curtains: a woman sits up in bed and stretches."
  },
  "x1-sleep": {
-  "desc": "At night, a man sleeps in bed in a dark room.",
-  "background": "A dark bedroom lit only by moonlight through the window; no writing.",
+  "desc": "A quiet painted picture of a small bedroom at night: one Chinese man lies asleep alone in a single bed under a blue duvet, his head on a white pillow and his eyes closed, while a crescent moon shines through the window. He is the only person in the room.",
+  "background": "A small, dark-blue bedroom at night, an empty plain wall, a bedside table with a small unlit lamp, a window showing a crescent moon and a few stars; no other people, no screens and no writing anywhere.",
   "elements": [
    [
     [
-     350,
-     100,
-     1000,
-     900
+     50,
+     600,
+     450,
+     950
     ],
-    "a Chinese man asleep in bed under a blue duvet, eyes closed.",
+    "a window with a dark-blue night sky, a pale crescent moon and a few small stars.",
+    [
+     "#1E2A4A",
+     "#F2E3A6"
+    ]
+   ],
+   [
+    [
+     450,
+     50,
+     1000,
+     950
+    ],
+    "a single bed seen from the side: one Chinese man asleep on his side under a blue duvet, his head on a white pillow at the left end, eyes closed, peaceful.",
     [
      "#2C3E66",
+     "#FFFFFF",
      "#1C1A17",
      "#E8C3A0"
     ]
    ]
   ],
-  "seed": 3,
+  "seed": 6147,
   "alt": "At night, a man is asleep in bed; the room is dark."
  },
  "x1-tv": {
-  "desc": "An older man sits on a sofa watching television.",
-  "background": "A living room with a television on a low cabinet showing a blurry landscape with no writing.",
+  "desc": "A warm, everyday scene painted as one picture: in a cosy living room, a Chinese man in his sixties sits alone on a sofa, holding a remote control and watching a television that shows a blurry green landscape. He is the only person in the room.",
+  "background": "A living room with a television on a low cabinet showing a blurry green landscape; no books, no newspapers and no writing anywhere.",
   "elements": [
    [
     [
@@ -2366,7 +2393,7 @@
      1000,
      550
     ],
-    "a Chinese man in his sixties sitting on a sofa holding a remote control, watching TV.",
+    "a Chinese man in his sixties sitting alone on a sofa, holding a remote control, watching TV. He is the only person in the picture.",
     [
      "#6B4E3D",
      "#8A8A8A",
@@ -2387,21 +2414,21 @@
     ]
    ]
   ],
-  "seed": 3,
+  "seed": 7531,
   "alt": "An older man sits on the sofa watching television."
  },
  "x1-doctor": {
-  "desc": "A young doctor in a white coat with a stethoscope stands in a clinic.",
-  "background": "A clean clinic room with an examination bed; no writing or signs.",
+  "desc": "A friendly head-and-shoulders portrait of one young Chinese woman doctor in a white coat with a stethoscope around her neck, smiling, in front of a completely bare pale-green clinic wall. She is the only person in the picture.",
+  "background": "A completely bare pale-green clinic wall with soft daylight; nothing on the wall; no other people and no writing anywhere.",
   "elements": [
    [
     [
-     100,
-     300,
+     80,
+     250,
      1000,
-     700
+     750
     ],
-    "a Chinese doctor in her thirties in a white coat with a stethoscope around her neck, smiling.",
+    "one young Chinese woman doctor, seen from the chest up, in a white coat with a stethoscope around her neck, her black hair tied back, smiling warmly. She is the only person in the picture.",
     [
      "#FFFFFF",
      "#2F6F73",
@@ -2410,21 +2437,21 @@
     ]
    ]
   ],
-  "seed": 3,
-  "alt": "A young doctor in a white coat, with a stethoscope, stands in a clinic."
+  "seed": 8250,
+  "alt": "A smiling young doctor in a white coat, with a stethoscope around her neck."
  },
  "x1-teacher": {
-  "desc": "A teacher stands at the front of a classroom beside a blank board.",
+  "desc": "A warm, everyday scene painted as one picture: a teacher stands at the front of a classroom beside a blank board, in a classroom that fills the picture, in front of a wide, completely blank green board. He is the only person in the picture; the pupils are out of view.",
   "background": "A classroom with a blank green board; nothing written on it.",
   "elements": [
    [
     [
      150,
-     250,
+     150,
      1000,
-     650
+     750
     ],
-    "a Chinese man in his forties in a sweater, standing at the front of the class holding a textbook, pointing to the blank board.",
+    "a Chinese man in his forties in a sweater, standing at the front of the class holding a closed textbook with a plain blank cover, pointing to the completely blank green board. He is the only person in the picture; the pupils are out of view.",
     [
      "#4A6B8A",
      "#2E5A3A",
@@ -2436,31 +2463,8 @@
   "alt": "A teacher stands at the front of a classroom beside a blank board."
  },
  "x1-cook": {
-  "desc": "A woman cooks at the stove in a small kitchen, stirring a wok.",
-  "background": "A small home kitchen with a gas stove and white tiles; no writing.",
-  "elements": [
-   [
-    [
-     150,
-     250,
-     1000,
-     750
-    ],
-    "a Chinese woman in an apron stirring vegetables in a wok on the stove, steam rising.",
-    [
-     "#C76B3A",
-     "#FFFFFF",
-     "#2B6E4B",
-     "#E8C3A0"
-    ]
-   ]
-  ],
-  "seed": 3,
-  "alt": "A woman cooks at the stove in a small kitchen, stirring a pan."
- },
- "x1-write": {
-  "desc": "A young woman sits at a desk writing Chinese characters in a squared notebook with a pencil.",
-  "background": "A desk by a window, a lamp; the notebook pages show only blank squares and pencil strokes too small to read.",
+  "desc": "A warm, everyday scene painted as one picture: in a small home kitchen, a Chinese woman in an apron stands at a gas stove and stirs vegetables in a wok, with steam rising. Pale painted walls, a window with a green plant on the sill, and a shelf with a few plain jars. She is the only person in the kitchen.",
+  "background": "A small home kitchen with pale painted walls, a gas stove, a window with a potted green plant and a shelf with plain jars; no labels and no writing anywhere.",
   "elements": [
    [
     [
@@ -2469,27 +2473,64 @@
      1000,
      800
     ],
-    "a young woman with light-brown hair writing carefully in a notebook with squared pages, with a pencil.",
+    "a Chinese woman in her forties in a green apron over a yellow blouse, standing at the gas stove and stirring vegetables in a black wok with a spatula, steam rising. She is the only person in the kitchen.",
     [
-     "#24477A",
-     "#F2EDE4",
+     "#2B6E4B",
+     "#F1D9A6",
+     "#1C1A17",
      "#E8C3A0"
     ]
    ]
   ],
-  "seed": 3,
+  "seed": 2209,
+  "alt": "A woman cooks at the stove in a small kitchen, stirring a pan."
+ },
+ "x1-write": {
+  "desc": "A warm, everyday scene painted as one picture: in a quiet room by a window, a young Chinese woman with a black ponytail sits at a wooden desk and writes with a pencil in a small open exercise book, concentrating. A lamp stands on the desk. She is the only person in the picture.",
+  "background": "A quiet room with a window, a plain cream wall and a wooden desk with a lamp; no posters, no screens and no writing anywhere.",
+  "elements": [
+   [
+    [
+     100,
+     200,
+     1000,
+     800
+    ],
+    "a young Chinese woman with a black ponytail in a red sweater, sitting at a wooden desk, bending over a small open exercise book and writing with a pencil, concentrating. She is the only person in the picture.",
+    [
+     "#B3261E",
+     "#1C1A17",
+     "#E8C3A0",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     650,
+     350,
+     850,
+     650
+    ],
+    "a small open exercise book on the desk whose pages have faint pale squares, all still empty.",
+    [
+     "#FAF7F2",
+     "#D8D2C4"
+    ]
+   ]
+  ],
+  "seed": 3941,
   "alt": "A young woman sits at a desk writing characters in a squared notebook with a pencil."
  },
  "x1-rice": {
-  "desc": "A bowl of white rice with a pair of chopsticks beside it.",
+  "desc": "A warm, everyday scene painted as one picture: a bowl of white rice with a pair of chopsticks beside it, on a wooden table top that fills the whole picture, seen from close up.",
   "background": "A plain wooden table; no writing.",
   "elements": [
    [
     [
      300,
-     250,
+     150,
      900,
-     750
+     850
     ],
     "a blue-and-white porcelain bowl full of steaming white rice, with a pair of wooden chopsticks resting beside it.",
     [
@@ -2504,17 +2545,17 @@
   "nopeople": true
  },
  "x1-read": {
-  "desc": "A young man sits in an armchair reading a book.",
-  "background": "A cosy corner with a floor lamp and a bookshelf whose spines have no writing.",
+  "desc": "A warm, everyday scene painted as one picture: a young man sits in an armchair reading a book, in a cosy living-room corner that fills the picture, with a floor lamp and a bookshelf of plain solid-color book spines. He is the only person in the picture.",
+  "background": "A cosy corner with a floor lamp and a bookshelf whose book spines are plain solid colors; no television and no writing anywhere.",
   "elements": [
    [
     [
      150,
-     250,
+     150,
      1000,
-     750
+     850
     ],
-    "a young Chinese man in a gray sweater sitting in an armchair, reading a book with a blank cover.",
+    "a young Chinese man in a gray sweater sitting in an armchair, reading a book with a blank cover. He is the only person in the picture.",
     [
      "#8A8A8A",
      "#7A4E2E",
@@ -2526,7 +2567,7 @@
   "alt": "A young man sits in an armchair reading a book."
  },
  "x1-plane": {
-  "desc": "A white passenger plane takes off into a blue sky.",
+  "desc": "A warm, everyday scene painted as one picture: a white passenger plane takes off into a blue sky, over a grey runway and green grass, in a wide blue sky with a few clouds that fills the picture.",
   "background": "A blue sky with a few clouds above a runway; no writing or logos.",
   "elements": [
    [
@@ -2549,8 +2590,8 @@
   "nopeople": true
  },
  "x1-class": {
-  "desc": "Young children sit at desks in a primary-school classroom, putting up their hands.",
-  "background": "A bright classroom with a blank board; no writing anywhere.",
+  "desc": "A warm, everyday scene painted as one picture: young children sit at desks in a primary-school classroom, putting up their hands, in a bright primary-school classroom that fills the picture, with a completely blank board on the front wall.",
+  "background": "A bright classroom with a completely blank board at the front; no posters, no books and no writing anywhere.",
   "elements": [
    [
     [
@@ -2559,7 +2600,7 @@
      1000,
      1000
     ],
-    "six Chinese primary-school children in tracksuit uniforms at their desks, eagerly raising their hands.",
+    "six Chinese primary-school children in tracksuit uniforms at their desks, eagerly raising their hands; the desks are bare, with no books or papers.",
     [
      "#2E5C9A",
      "#FFFFFF",

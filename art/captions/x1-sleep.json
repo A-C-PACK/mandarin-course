@@ -1,0 +1,62 @@
+{
+ "high_level_description": "A quiet painted picture of a small bedroom at night: one Chinese man lies asleep alone in a single bed under a blue duvet, his head on a white pillow and his eyes closed, while a crescent moon shines through the window. He is the only person in the room.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A small, dark-blue bedroom at night, an empty plain wall, a bedside table with a small unlit lamp, a window showing a crescent moon and a few stars; no other people, no screens and no writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     50,
+     600,
+     450,
+     950
+    ],
+    "desc": "a window with a dark-blue night sky, a pale crescent moon and a few small stars.",
+    "color_palette": [
+     "#1E2A4A",
+     "#F2E3A6"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     450,
+     50,
+     1000,
+     950
+    ],
+    "desc": "a single bed seen from the side: one Chinese man asleep on his side under a blue duvet, his head on a white pillow at the left end, eyes closed, peaceful.",
+    "color_palette": [
+     "#2C3E66",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   }
+  ]
+ }
+}

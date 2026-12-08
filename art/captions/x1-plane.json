@@ -1,0 +1,47 @@
+{
+ "high_level_description": "A warm, everyday scene painted as one picture: a white passenger plane takes off into a blue sky, over a grey runway and green grass, in a wide blue sky with a few clouds that fills the picture.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, a place with no people, figures or faces except any described, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A blue sky with a few clouds above a runway; no writing or logos.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     150,
+     100,
+     700,
+     900
+    ],
+    "desc": "a white passenger jet climbing after takeoff, with no logos or writing on it.",
+    "color_palette": [
+     "#FFFFFF",
+     "#6FA8DC",
+     "#8A8A8A"
+    ]
+   }
+  ]
+ }
+}

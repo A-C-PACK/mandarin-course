@@ -1,0 +1,62 @@
+{
+ "high_level_description": "A warm, everyday scene painted as one picture: on a very hot summer afternoon a Chinese man stands on a sunny street, sweating, and drinks from one bottle of water, under a big blazing yellow sun in a hot pale-yellow sky, with plain pale buildings and a few trees on both sides.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A bright, hot street under a big round blazing sun in a pale-yellow sky, plain pale buildings and a few trees; no shop signs and no writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     650,
+     300,
+     950
+    ],
+    "desc": "a big round blazing yellow sun with soft rays.",
+    "color_palette": [
+     "#F2C94C",
+     "#F7E3A1"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     150,
+     200,
+     1000,
+     700
+    ],
+    "desc": "a Chinese man in a white T-shirt and shorts, sweating, drinking from a single clear plastic bottle of water with no label, held to his mouth in his right hand; his empty left hand wipes the sweat from his forehead.",
+    "color_palette": [
+     "#FFFFFF",
+     "#4A7FB5",
+     "#E8C3A0",
+     "#F2C94C"
+    ]
+   }
+  ]
+ }
+}

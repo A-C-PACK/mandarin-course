@@ -1,0 +1,94 @@
+{
+ "high_level_description": "Night on a small apartment balcony in Chengdu at the Mid-Autumn Festival: a grandmother, her grandson and a young foreign woman stand at the railing eating mooncakes and looking up at a huge full moon.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A narrow balcony with a plain metal railing and a few potted plants; beyond it, a deep-blue night sky with a big round golden full moon above the dark rooftops and lit windows of other apartment blocks; no writing or signs anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     60,
+     1000,
+     330
+    ],
+    "desc": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers, holding a small plate of mooncakes and pointing up at the moon with a smile.",
+    "color_palette": [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#B9825C"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     280,
+     360,
+     1000,
+     640
+    ],
+    "desc": "a slim Chinese young man of about twenty with short black hair and a fringe, wearing a bamboo-green hoodie, jeans and white sneakers, holding a phone up to take a photo of the moon.",
+    "color_palette": [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     670,
+     1000,
+     950
+    ],
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, holding a round mooncake with a bite taken out of it, looking up at the moon in delight.",
+    "color_palette": [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0",
+     "#D9A441"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     550,
+     280,
+     900
+    ],
+    "desc": "A huge round golden full moon in the night sky.",
+    "color_palette": [
+     "#F2D27A",
+     "#1B2A4A"
+    ]
+   }
+  ]
+ }
+}

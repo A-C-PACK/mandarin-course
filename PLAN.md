@@ -208,7 +208,8 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
 - [~] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam. **Content done 2026-12-08** (draft: audio and images to do;
   coverage --strict 0 forward uses; HSK 1 coverage words 300/300, characters 246/246, grammar 70/70, no gaps;
   independent rubric review and native-editor read fixed, D84–D88; scenes u05 (fixed), l5-1, x1-* in
-  art/scenes.json; exam format and sources in docs/EXAMS.md).
+  art/scenes.json; exam format and sources in docs/EXAMS.md). Images done 2026-12-08 (l5-1, u05, the 16 exam
+  pictures x1-*; D90).
 - [ ] U6 Unit 6 · 怎么走？ + test
 - [ ] U7 Unit 7 · 买东西 + test
 - [ ] U8 Unit 8 · 一起去吧 + test

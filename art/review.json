@@ -363,5 +363,287 @@
     "reason": "Full size + zoomed notebook, background monitor, shelf, folded clothes. The notebook's grid is empty on both pages: pale squares only, no strokes or characters. The monitor behind shows a soft cartoon blob with no text; book spines on the shelf are plain color; a pile of folded clothes has polka dots only. Leah (freckles, cream sweater at home) holds the phone to her ear with a pencil in the other hand; rain streaks the window over wet trees. Matches the alt."
    }
   ]
+ },
+ "l5-1": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:10",
+    "verdict": "accepted",
+    "seed": 11,
+    "reason": "balcony, three cast, moon, mooncake tops abstract, phone screen blank"
+   }
+  ]
+ },
+ "u05": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:10",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "dinner, Zhang/Liu/Leah + Mimi per cast sheet, no Chen Jing, mooncakes abstract"
+   }
+  ]
+ },
+ "x1-cat": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:12",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "clearly a cat asleep on cushion, full frame, no writing"
+   }
+  ]
+ },
+ "x1-phone": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:12",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "centre panel framed by fake UI cards; extra office people",
+    "file": "x1-phone_rej1.png"
+   },
+   {
+    "date": "2026-12-08 09:15",
+    "verdict": "rejected",
+    "seed": 18,
+    "reason": "full frame now but office crowd again; recompose alone at home (D71)",
+    "file": "x1-phone_rej2.png"
+   },
+   {
+    "date": "2026-12-08 09:25",
+    "verdict": "accepted",
+    "seed": 5065,
+    "reason": "one man alone on a sofa, phone at ear; cups and lamp plain; reframed: 16:9 crop (172,0)-(1156,562) scaled to 1344x768 to drop white side margins; original kept as x1-phone_orig.png"
+   }
+  ]
+ },
+ "x1-dog": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:12",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "centre panel framed by fake UI cards; fake glyph bottom right",
+    "file": "x1-dog_rej1.png"
+   },
+   {
+    "date": "2026-12-08 09:19",
+    "verdict": "rejected",
+    "seed": 8784,
+    "reason": "full-frame setting element became a sticker sheet; drop it and the negative panel wording",
+    "file": "x1-dog_rej2.png"
+   },
+   {
+    "date": "2026-12-08 09:23",
+    "verdict": "accepted",
+    "seed": 662,
+    "reason": "clearly a dog alone on grass; reframed: 16:9 crop (450,300)-(1090,666) of the render scaled to 1344x768, removing white side margins and distant park walkers; original kept as x1-dog_orig.png"
+   }
+  ]
+ },
+ "x1-snow": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:28",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "heavy falling snow on a winter street, clearly cold (not 热, not rain); shopfronts plain, no writing; extra walkers harmless for the weather items"
+   }
+  ]
+ },
+ "x1-hot": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:31",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "second bottle growing out of the forehead hand; white sky reads weakly as hot",
+    "file": "x1-hot_rej1.png"
+   },
+   {
+    "date": "2026-12-08 10:07",
+    "verdict": "accepted",
+    "seed": 3424,
+    "reason": "sweating man drinks from one unlabelled bottle under a blazing sun: reads as hot and as wanting water; no rain/snow cue; full frame"
+   }
+  ]
+ },
+ "x1-getup": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:35",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "woman yawning and stretching in bed in morning sun; clock hands painted out (they read as an L and as 3:00, D82) by a r=31 disk fill at (1013,368); reframed 16:9 crop (178,40)-(1130,584) to drop white side margins; original kept as x1-getup_orig.png"
+   }
+  ]
+ },
+ "x1-sleep": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:37",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "crowd of faces around the sleeper; recompose: one man alone, window with moon",
+    "file": "x1-sleep_rej1.png"
+   },
+   {
+    "date": "2026-12-08 10:00",
+    "verdict": "accepted",
+    "seed": 6147,
+    "reason": "one man asleep in bed at night, crescent moon in the window; photo frame and cup blank; full frame"
+   }
+  ]
+ },
+ "x1-tv": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:40",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "three extra people around the viewer; recompose alone (D71)",
+    "file": "x1-tv_rej1.png"
+   },
+   {
+    "date": "2026-12-08 10:04",
+    "verdict": "accepted",
+    "seed": 7531,
+    "reason": "one older man alone with a remote, watching a TV showing a blurry landscape; no books, no animals, no writing; 16 px white left strip trimmed by a 16:9 reframe (16,4)-(1344,763); original kept as x1-tv_orig.png"
+   }
+  ]
+ },
+ "x1-doctor": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:43",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "crowd of a dozen people and charts on the wall; recompose one doctor alone, bare wall (D71)",
+    "file": "x1-doctor_rej1.png"
+   },
+   {
+    "date": "2026-12-08 09:50",
+    "verdict": "rejected",
+    "seed": 2957,
+    "reason": "again a medical crowd in side panels; recompose as a single head-and-shoulders portrait",
+    "file": "x1-doctor_rej2.png"
+   },
+   {
+    "date": "2026-12-08 10:23",
+    "verdict": "accepted",
+    "seed": 8250,
+    "reason": "one woman doctor, white coat and stethoscope, bare pale-green wall; nothing else to read as teacher or cook; full frame"
+   }
+  ]
+ },
+ "x1-teacher": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:47",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "teacher pointing at a blank board, blank-cover book; reframed 16:9 crop (40,0)-(760,411) to make the teacher the subject over the full class; faint chalk-like specks at (640-880,0-110) of the reframe wiped by median+blur; original kept as x1-teacher_orig.png"
+   }
+  ]
+ },
+ "x1-cook": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:53",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "faceless abstract figure-blob beside the cook; white side margins; re-roll",
+    "file": "x1-cook_rej1.png"
+   },
+   {
+    "date": "2026-12-08 10:26",
+    "verdict": "rejected",
+    "seed": 8241,
+    "reason": "the 'white tiles' became a grid sheet with scattered vignettes and a line of fake characters; drop tiles",
+    "file": "x1-cook_rej2.png"
+   },
+   {
+    "date": "2026-12-08 10:33",
+    "verdict": "accepted",
+    "seed": 2209,
+    "reason": "one woman stirring a wok at a gas stove, steam rising; jars plain; reframed 16:9 crop (268,160)-(1060,613) to drop white side margins; original kept as x1-cook_orig.png"
+   }
+  ]
+ },
+ "x1-write": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 09:56",
+    "verdict": "rejected",
+    "seed": 3,
+    "reason": "the squared page swallowed the picture: whole frame is grid paper with two vignettes; re-compose with the notebook small",
+    "file": "x1-write_rej1.png"
+   },
+   {
+    "date": "2026-12-08 10:29",
+    "verdict": "accepted",
+    "seed": 3941,
+    "reason": "one young woman with a black ponytail writing with a pencil in a notebook of empty squares; window buildings plain; nothing written anywhere"
+   }
+  ]
+ },
+ "x1-rice": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 10:10",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "a bowl of white rice with chopsticks fills the frame; background cups plain, no writing"
+   }
+  ]
+ },
+ "x1-read": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 10:14",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "young man alone reading a blank-cover book in an armchair; spines plain, no TV; a three-spike glyph-like stroke on his knee softened by median+blur at (815,620)-(1010,768); original kept as x1-read_orig.png"
+   }
+  ]
+ },
+ "x1-plane": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 10:17",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "white jet taking off over a runway, no logos; terminal blocks plain; full frame"
+   }
+  ]
+ },
+ "x1-class": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-08 10:20",
+    "verdict": "accepted",
+    "seed": 3,
+    "reason": "primary-school children raising hands, blank board; pinned papers on the left noticeboard painted out with the board's blue (hand kept), text-bar poster top right filled plain; desks only show blank-page books"
+   }
+  ]
  }
 }

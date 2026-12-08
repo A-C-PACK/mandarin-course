@@ -1,0 +1,47 @@
+{
+ "high_level_description": "A warm, everyday scene painted as one picture: a young man sits in an armchair reading a book, in a cosy living-room corner that fills the picture, with a floor lamp and a bookshelf of plain solid-color book spines. He is the only person in the picture.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A cosy corner with a floor lamp and a bookshelf whose book spines are plain solid colors; no television and no writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     150,
+     150,
+     1000,
+     850
+    ],
+    "desc": "a young Chinese man in a gray sweater sitting in an armchair, reading a book with a blank cover. He is the only person in the picture.",
+    "color_palette": [
+     "#8A8A8A",
+     "#7A4E2E",
+     "#E8C3A0"
+    ]
+   }
+  ]
+ }
+}

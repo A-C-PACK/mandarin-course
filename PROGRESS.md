@@ -462,6 +462,20 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
   "Name:" as one label. The 桌子 上 gap is the word gap plus *shang*'s overhang; left. **Tests:** 12 pinyin cases,
   lint rules for unsourced sound parts and engine regressions, a crawl check that no tone item has a row for 儿
   (fails on HEAD: 5 items in 2.2). Audio to redo: docs/RERECORD_A4.md (7 new lines, 1 retake, 5 re-keys).
+- **2026-12-08** Unit 5 images: l5-1, u05 and the 16 HSK 1 exam pictures (x1-*) accepted (D90); Unit 5 is
+  image-complete. **l5-1** (balcony, Mid-Autumn night): Zhāng āyí, Liú Hào photographing the moon, Leah with a
+  bitten mooncake; phone screen blank, mooncake tops abstract. **u05** (the dinner, a different moment): the three
+  of them toast over mooncakes with the moon in the window and Mīmi (grey tabby, white chest) at the table's edge;
+  no Chén Jìng. **Exam pictures**, each checked against its item and its distractors in content/tests/hsk1.js:
+  the first two renders came out as a small centre picture framed by fake app cards (x1-dog with a fake glyph),
+  and later ones kept crowding the frame (an office of colleagues for 打电话, a dozen medical staff for 医生, a
+  crowd around the sleeper), a sheet of grid paper for 写汉字 and, once, a line of fake characters for 做饭. Fixed by
+  recomposing per D71 (one person, "the only person in the picture", a home sofa instead of an office for the
+  phone call, the doctor as a portrait, no "squared"/"tiles" surfaces big enough to take over) and by D90
+  reframes. Retouches: x1-getup's clock hands (they read as an "L" and as 3:00, against 七点) painted out to a
+  blank face; x1-teacher's chalk-like specks wiped; x1-class's noticeboard papers and a text-bar poster painted
+  plain; x1-read's glyph-like stroke on the knee softened. Alt text changed where the picture did: x1-phone (on
+  a sofa at home) and x1-doctor (a portrait) in scenes.json and hsk1.js.
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -1018,6 +1032,14 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
   Otherwise the card names the parts and says nothing about sound: leaving a claim out is better than one the
   course can't support. The radical-name list is kept, except 月, whose name depends on what the 月 was. A
   polyphone cited alone takes the reading the course teaches (只 zhī), and 儿化 is never a syllable in tone work.
+
+- **D90 A render with white side margins is reframed, not re-rolled.** With a single small subject the model
+  often paints a portrait-shaped picture in the middle of the 16:9 frame and leaves white strips (or, worse,
+  fills them with app-like cards). When the painted part is clean, a 16:9 box inside it is cropped and scaled
+  back to 1344×768 (at most about 2× up, which gouache texture hides); the same crop may cut away stray people at
+  the edges so the tested thing is the subject. The box goes into the verdict and the untouched render is kept
+  as `art/raw/ID_orig.png`, as with retouches (D54). Exam pictures also follow D71 strictly: anyone who isn't
+  the tested thing is left out, because a crowd in an exam picture is a second answer.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on
