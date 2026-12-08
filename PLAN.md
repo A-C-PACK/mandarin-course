@@ -5,11 +5,13 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 
 ## Fixes (from audits)
 AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
-- [ ] A1-C3 Chinese errors: E1 阿姨王 → *ā yí Wáng* (1-1.js:294, and make the generator capitalize
+- [x] A1-C3 Chinese errors: E1 阿姨王 → *ā yí Wáng* (1-1.js:294, and make the generator capitalize
   surnames after titles); E2 u01.js:148 → 我的微信号就是我的手机号码。; E3 欢 card: 又 is a
   stand-in for 雚, not "a hand"; 0-1.js:128 j is not "flat"; 是 card parts vs memory line;
   all six naturalness notes in the audit (这是李雅, 哎呀, native 陈静 not saying 我会说汉语, …).
-  Re-record any changed lines.
+  Re-record any changed lines. **Done 2026-12-07** (D61): all of it plus the audit's English notes
+  (deck card pinyin, "It's the same number"); 11 changed lines wait for recording in the draft
+  manifest (the minor-voice recast runs first).
 - [ ] A1-C8 Voices: audition (≥ 3 each, VOICES.md) and cast distinct voices for recurring named
   minor roles outside the VARIOUS_F/M ranges: older woman (Hú lǎoshī ~50, Zhào āyí 60), older
   man (Sūn lǎoshī ~60), young woman (Wáng Fāng 20), Gāo Fēng, and an English-accented speaker
@@ -19,19 +21,24 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
 - [ ] A1-C6 UI: course-map lesson titles at 1440 (no lone "？", use the row width); hero image
   re-rendered in house style B; Leah's freckles consistent (cast sheet + retouch/re-render);
   l1-2 alt "tea" vs coffee cups.
-- [ ] A1-C5 Assessment: test reading section shows no pinyin (or only New) regardless of the
-  learner's setting; a test item for the 0.2 greeting-reply can-do.
-- [ ] A1-C4/C2 Lesson length: time estimates honest and within SYLLABUS 60–80 min; split or trim
+- [x] A1-C5 Assessment: test reading section shows no pinyin (or only New) regardless of the
+  learner's setting; a test item for the 0.2 greeting-reply can-do. **Done 2026-12-07** (D60):
+  characters only (glosses and untaught names keep pinyin); 谢谢你/对不起 reply items; E2 model.
+- [x] A1-C4/C2 Lesson length: time estimates honest and within SYLLABUS 60–80 min; split or trim
   1.1 (37 characters, 10 grammar points), moving load to later lessons without breaking
-  forward-use; same check for 1.2, 1.3.
+  forward-use; same check for 1.2, 1.3. **Done 2026-12-07** (D59): 1.1 150 → 135, 1.2 125, 1.3
+  140 → 130; 60–80 shown to be unreachable with the HSK character load, SYLLABUS now 100–135.
+  Left for the build owner: *How it works* text (build.mjs) and the sitting split (lesson.mjs).
 - [ ] A1-C10 Lesson HTML 290–500 KB → cut (lazy step data/JSON, shared assets); throttled timing
   checks every lesson, not only 1.3.
 - [ ] A1-C9 Manual keyboard + screen-reader pass recorded in docs/ (VoiceOver/NVDA-style via
   Playwright accessibility tree + keyboard-only walk-through).
-- [ ] A1-C11 A Chengdu culture note in Unit 1 (or Unit 0), sourced.
+- [x] A1-C11 A Chengdu culture note in Unit 1 (or Unit 0), sourced. **Done 2026-12-07**: 1.2's
+  culture step (Chengdu, Sichuanese) with three sources and a check item.
 - [ ] UI from the Unit 0 review (D52): ruby spacing on multi-syllable glossed words; no ruby where
   the pinyin follows inline ("七 qī"); chat sender-name ruby ≥ 11 px or hidden; gap hint example
-  per unit (Unit 0: sān / san1); 4-column tables stacked as cards under 480 px.
+  per unit (Unit 0: sān / san1); 4-column tables stacked as cards under 480 px. Content side done
+  2026-12-07 (D61): `example` per gap exercise; `[[=七]] <<qī>>` in 60 places.
 
 ## Foundation
 - [x] F0 Curriculum design: SYLLABUS.md, DESIGN.md, PLAN.md, PROGRESS.md; HSK 2026 lists

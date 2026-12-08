@@ -175,6 +175,12 @@
 你姓什么？	Nǐ xìng shénme?
 我叫李老师。	Wǒ jiào Lǐ lǎoshī.
 叫我小李吧。	Jiào wǒ Xiǎo Lǐ ba.
+# AUDIT 01 E1: a surname after a title (wrong-order distractors) is capitalized too
+阿姨王	Āyí Wáng
+经理周，您好！	Jīnglǐ Zhōu, nín hǎo!
+老师孙，你好！	Lǎoshī Sūn, nǐ hǎo!
+老师高不高？	Lǎoshī gāo bu gāo?
+阿姨马上来。	Āyí mǎshàng lái.
 我的手机号码是幺三八二六五七零四幺八。	Wǒ de shǒujī hàomǎ shì yāo sān bā èr liù wǔ qī líng sì yāo bā.
 我住三零二。	Wǒ zhù sān líng èr.
 二〇二六年	Èrlíng'èrliù nián

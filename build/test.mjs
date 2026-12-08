@@ -1,6 +1,6 @@
 // Renders unit tests (test/unit-N.html) and level exams (test/hsk1.html …).
 import { esc, md, plain, person, audio, icon, writeFile, words } from "./lib.mjs";
-import { zh, zhBare, hanChars, plainZh } from "./zh.mjs";
+import { zh, zhBare, hanChars, plainZh, withoutPinyin } from "./zh.mjs";
 import { exercise, resetExercises, resetShown, exerciseData, dialogue, player, transcript } from "./exercises.mjs";
 import { readingDoc, readingPlain } from "./lesson.mjs";
 
@@ -15,6 +15,13 @@ export function testMinutes(t) {
     if (sec.speaking) s += 360;
   }
   return Math.max(10, Math.round(s / 60 / 5) * 5);
+}
+
+// Words taught by the lessons a test covers: its unit and every unit before it (a level exam: its level and below).
+function taughtWords(t, ctx) {
+  const lv = (id) => ctx.course.levels.findIndex((l) => l.id === id);
+  return new Set(Object.values(ctx.lessons).filter((L) => (t.exam ? lv(L.level) <= lv(t.level) : L.unit <= t.unit))
+    .flatMap((L) => [...L.teaches.words, ...L.words.flatMap((g) => g.items.map(([z]) => plainZh(z)))]));
 }
 
 export function renderTest(t, ctx) {
@@ -35,7 +42,9 @@ export function renderTest(t, ctx) {
     if (sec.intro) html += `<p>${md(sec.intro)}</p>`;
     if (sec.cando) html += `<p class="small muted">Checks: ${sec.cando.map((c) => `lesson ${c.replace("-", ".")}`).join(", ")}</p>`;
     if (sec.reading) {
-      html += `<div class="reading"><div class="genre-label">${esc(sec.reading.label || sec.reading.genre)}</div>${readingDoc(sec.reading, ctx)}</div>`;
+      // A test reads in characters: no pinyin over the text whatever the pinyin setting (glossed words keep theirs).
+      html += `<p class="small muted">The text is in characters only, whatever your pinyin setting: this part checks that you can read them. Names keep their pinyin, and so do words with a dotted underline: tap one for its meaning.</p>`;
+      html += `<div class="reading"><div class="genre-label">${esc(sec.reading.label || sec.reading.genre)}</div>${withoutPinyin(() => readingDoc(sec.reading, ctx), taughtWords(t, ctx))}</div>`;
       if (sec.reading.listen) html += `<div class="player" data-player="${audio("NARRATOR", readingPlain(sec.reading))}"><button class="btn btn-secondary btn-sm" type="button" data-play-all>${icon("play")} Listen to the text</button></div>`;
     }
     for (const ex of sec.tasks || []) { html += exercise(ex, ctx); sectionOf.push(plain(sec.en)); }

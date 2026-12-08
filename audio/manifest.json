@@ -119,10 +119,10 @@
   "kind": "line"
  },
  {
-  "id": "4ae5225d4388",
+  "id": "07ffdc201966",
   "who": "LEAH",
-  "text": "啊，对不起！",
-  "pinyin": "A, duìbuqǐ!",
+  "text": "哎呀，对不起！",
+  "pinyin": "Āiyā, duìbuqǐ!",
   "kind": "line"
  },
  {
@@ -693,10 +693,10 @@
   "kind": "line"
  },
  {
-  "id": "674312429821",
+  "id": "71ac97d0214e",
   "who": "LEAH",
-  "text": "对不起，这么晚了！",
-  "pinyin": "Duìbuqǐ, zhème wǎn le!",
+  "text": "对不起，这么晚打扰您了！",
+  "pinyin": "Duìbuqǐ, zhème wǎn dǎrǎo nín le!",
   "kind": "line"
  },
  {
@@ -714,10 +714,10 @@
   "kind": "line"
  },
  {
-  "id": "ca0798373f9e",
+  "id": "872bf7cc536f",
   "who": "VARIOUS_M",
-  "text": "啊，对不起！",
-  "pinyin": "A, duìbuqǐ!",
+  "text": "哎呀，对不起！",
+  "pinyin": "Āiyā, duìbuqǐ!",
   "kind": "line"
  },
  {
@@ -749,10 +749,10 @@
   "kind": "line"
  },
  {
-  "id": "b103d737a32e",
+  "id": "77df3bd018b5",
   "who": "CHEN",
-  "text": "我也很高兴认识你。周经理，您好！她是李雅。",
-  "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ. Zhōu jīnglǐ, nín hǎo! Tā shì Lǐ Yǎ.",
+  "text": "我也很高兴认识你。周经理，您好！这是李雅。",
+  "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ. Zhōu jīnglǐ, nín hǎo! Zhè shì Lǐ Yǎ.",
   "kind": "line"
  },
  {
@@ -952,10 +952,10 @@
   "kind": "line"
  },
  {
-  "id": "fcfb4188f547",
+  "id": "d7172169ace2",
   "who": "LEAH",
-  "text": "不是，我不是老师。我在公司工作。",
-  "pinyin": "Bú shì, wǒ bú shì lǎoshī. Wǒ zài gōngsī gōngzuò.",
+  "text": "不是，我不是老师。我在游戏公司工作。",
+  "pinyin": "Bú shì, wǒ bú shì lǎoshī. Wǒ zài yóuxì gōngsī gōngzuò.",
   "kind": "line"
  },
  {
@@ -994,10 +994,10 @@
   "kind": "line"
  },
  {
-  "id": "1d3b206ee5f1",
+  "id": "ce3355c6112e",
   "who": "LEAH",
-  "text": "不是，我们都在公司工作。你呢？",
-  "pinyin": "Bú shì, wǒmen dōu zài gōngsī gōngzuò. Nǐ ne?",
+  "text": "不是，我们都在游戏公司工作。你呢？",
+  "pinyin": "Bú shì, wǒmen dōu zài yóuxì gōngsī gōngzuò. Nǐ ne?",
   "kind": "line"
  },
  {
@@ -1155,13 +1155,6 @@
   "kind": "word"
  },
  {
-  "id": "abd998e0a337",
-  "who": "SERENA",
-  "text": "欢迎",
-  "pinyin": "huānyíng",
-  "kind": "word"
- },
- {
   "id": "b7fef002538c",
   "who": "SERENA",
   "text": "认识",
@@ -1274,20 +1267,6 @@
   "kind": "word"
  },
  {
-  "id": "91ce628f0b94",
-  "who": "SERENA",
-  "text": "女士",
-  "pinyin": "nǚshì",
-  "kind": "word"
- },
- {
-  "id": "1ee327b66cb9",
-  "who": "SERENA",
-  "text": "同学",
-  "pinyin": "tóngxué",
-  "kind": "word"
- },
- {
   "id": "119e926e1acd",
   "who": "SERENA",
   "text": "阿姨",
@@ -1379,34 +1358,6 @@
   "kind": "word"
  },
  {
-  "id": "89ab32375d0f",
-  "who": "SERENA",
-  "text": "女",
-  "pinyin": "nǚ",
-  "kind": "word"
- },
- {
-  "id": "4ad6dd7cf27d",
-  "who": "SERENA",
-  "text": "士",
-  "pinyin": "shì",
-  "kind": "word"
- },
- {
-  "id": "82a2388ef672",
-  "who": "SERENA",
-  "text": "同",
-  "pinyin": "tóng",
-  "kind": "word"
- },
- {
-  "id": "ce4f5476f882",
-  "who": "SERENA",
-  "text": "学",
-  "pinyin": "xué",
-  "kind": "word"
- },
- {
   "id": "2e80d255e649",
   "who": "SERENA",
   "text": "认",
@@ -1446,20 +1397,6 @@
   "who": "SERENA",
   "text": "问",
   "pinyin": "wèn",
-  "kind": "word"
- },
- {
-  "id": "c8526ca67814",
-  "who": "SERENA",
-  "text": "欢",
-  "pinyin": "huān",
-  "kind": "word"
- },
- {
-  "id": "5e3a37c60b81",
-  "who": "SERENA",
-  "text": "迎",
-  "pinyin": "yíng",
   "kind": "word"
  },
  {
@@ -1813,6 +1750,13 @@
   "kind": "word"
  },
  {
+  "id": "1ee327b66cb9",
+  "who": "SERENA",
+  "text": "同学",
+  "pinyin": "tóngxué",
+  "kind": "word"
+ },
+ {
   "id": "ceb53886e5f0",
   "who": "SERENA",
   "text": "学习",
@@ -1866,13 +1810,6 @@
   "who": "SERENA",
   "text": "一点儿",
   "pinyin": "yìdiǎnr",
-  "kind": "word"
- },
- {
-  "id": "a30ad70e6140",
-  "who": "SERENA",
-  "text": "一点",
-  "pinyin": "yìdiǎn",
   "kind": "word"
  },
  {
@@ -1957,6 +1894,20 @@
   "who": "SERENA",
   "text": "医",
   "pinyin": "yī",
+  "kind": "word"
+ },
+ {
+  "id": "82a2388ef672",
+  "who": "SERENA",
+  "text": "同",
+  "pinyin": "tóng",
+  "kind": "word"
+ },
+ {
+  "id": "ce4f5476f882",
+  "who": "SERENA",
+  "text": "学",
+  "pinyin": "xué",
   "kind": "word"
  },
  {
@@ -2093,10 +2044,10 @@
   "kind": "line"
  },
  {
-  "id": "82d2af42a4aa",
+  "id": "1235487f2d66",
   "who": "LEAH",
-  "text": "我在公司工作。你呢？",
-  "pinyin": "Wǒ zài gōngsī gōngzuò. Nǐ ne?",
+  "text": "我在游戏公司工作。你呢？",
+  "pinyin": "Wǒ zài yóuxì gōngsī gōngzuò. Nǐ ne?",
   "kind": "line"
  },
  {
@@ -2247,20 +2198,6 @@
   "kind": "word"
  },
  {
-  "id": "47d968db354d",
-  "who": "SERENA",
-  "text": "二维码",
-  "pinyin": "èrwéimǎ",
-  "kind": "word"
- },
- {
-  "id": "8be6948ef140",
-  "who": "SERENA",
-  "text": "扫",
-  "pinyin": "sǎo",
-  "kind": "word"
- },
- {
   "id": "b783043fe0f7",
   "who": "SERENA",
   "text": "的",
@@ -2363,13 +2300,6 @@
   "who": "SERENA",
   "text": "题",
   "pinyin": "tí",
-  "kind": "word"
- },
- {
-  "id": "311f5fb7e993",
-  "who": "SERENA",
-  "text": "维",
-  "pinyin": "wéi",
   "kind": "word"
  },
  {
@@ -2496,6 +2426,27 @@
   "who": "SERENA",
   "text": "你好！你叫什么名字？",
   "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+  "kind": "line"
+ },
+ {
+  "id": "4b37efcf4c99",
+  "who": "CHEN",
+  "text": "谢谢你！",
+  "pinyin": "Xièxie nǐ!",
+  "kind": "line"
+ },
+ {
+  "id": "283ce4d75e17",
+  "who": "SERENA",
+  "text": "谢谢你！",
+  "pinyin": "Xièxie nǐ!",
+  "kind": "line"
+ },
+ {
+  "id": "69501db7d4d7",
+  "who": "SERENA",
+  "text": "对不起！",
+  "pinyin": "Duìbuqǐ!",
   "kind": "line"
  },
  {
@@ -2695,10 +2646,10 @@
   "kind": "line"
  },
  {
-  "id": "a72db3eaef6f",
+  "id": "b14d96ca5e79",
   "who": "LEAH",
-  "text": "我是美国人，波特兰人。我在公司工作。",
-  "pinyin": "Wǒ shì Měiguó rén, Bōtèlán rén. Wǒ zài gōngsī gōngzuò.",
+  "text": "我是美国人，波特兰人。我在游戏公司工作。",
+  "pinyin": "Wǒ shì Měiguó rén, Bōtèlán rén. Wǒ zài yóuxì gōngsī gōngzuò.",
   "kind": "line"
  },
  {
@@ -3658,6 +3609,13 @@
   "who": "SERENA",
   "text": "公园",
   "pinyin": "gōng yuán",
+  "kind": "word"
+ },
+ {
+  "id": "abd998e0a337",
+  "who": "SERENA",
+  "text": "欢迎",
+  "pinyin": "huān yíng",
   "kind": "word"
  },
  {

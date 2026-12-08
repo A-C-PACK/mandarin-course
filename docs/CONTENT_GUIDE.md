@@ -49,7 +49,7 @@ In an **English** string:
 | `[[中文]]` | Chinese inside English, with ruby pinyin (all the Chinese markup works inside) |
 | `[[=亻]]` | Chinese inside English **without** pinyin: radicals, components, characters discussed as shapes |
 | `[[#國語]]` | **traditional** characters inside English, as shapes (`lang="zh-Hant"`, no pinyin): only where the text labels them as traditional, Taiwan or Hong Kong usage (the lint allows traditional forms nowhere else) |
-| `<<pīnyīn>>` | pinyin inside English, in tone colors |
+| `<<pīnyīn>>` | pinyin inside English, in tone colors. When the pinyin follows the Chinese inline, write `[[=七]] <<qī>>`, not `[[七]] <<qī>>` (no ruby over what the line spells out) |
 | `_[Title]_`, `**bold**`, `^^form^^` | italic title, bold, highlight |
 
 Any Chinese character in an English string outside `[[…]]` is a lint error (it would be read
@@ -119,7 +119,7 @@ export default {
 |---|---|
 | `choice` | `lang: "zh"` when options are Chinese; items `{q, zhq?, options, answer, why, whyWrong, card?}` |
 | `listen` | items `{who, text (zh), q?, lang?: "en", options, answer, why, whyWrong}` |
-| `gap` | `pinyin: true` to accept pinyin (Units 0–2); items `{text: "我___李。", answers: ["姓"] or [["姓"],["叫"]], en, why}` |
+| `gap` | `pinyin: true` to accept pinyin (Units 0–2), with `example: "sān"`: a syllable already taught and not among the answers, shown in the hint as *sān* or *san1*; items `{text: "我___李。", answers: ["姓"] or [["姓"],["叫"]], en, why}` |
 | `order` | items `{tiles: ["你","叫","什么","名字"], end: "？", en, why, alt?: [[…]]}` |
 | `match` | `pairs: [[zh, en], …]` |
 | `say` | items `{en, zh: [accepted answers…], who?, note?}`: the microphone (zh-CN) fills the box, the learner corrects it and checks |
@@ -133,7 +133,10 @@ one listening, one tone or pinyin item and a final `build`.
 
 ## 6. Tests (`content/tests/uNN.js`, `hsk1.js` …)
 `{ draft?, title (zh), en, intro, sections: [{ skill (zh: 听力, 阅读, 语言, 汉字, 写作, 口语), en,
-cando: ["1-1", …], tasks: [exercises], reading?, writing?, speaking? }] }`. Cover every
+cando: ["1-1", …], tasks: [exercises], reading?, writing?, speaking? }] }`. The `reading` text is
+shown in characters only, whatever the pinyin setting (D60): glossed words and names the course
+hasn't taught as words keep their pinyin, so gloss ({{…}}) every word the covered lessons haven't
+taught. Cover every
 lesson's can-do, include tone and character items, a writing task (model + checklist) and a
 speaking task (`prompts`, `model` lines, `checklist`). Add `card: [zh, en]` to auto-scored
 items (missed items go to 复习; gap items with `en` and listen items get one automatically).

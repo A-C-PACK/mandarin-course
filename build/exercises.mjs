@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, icon, shuffle, isMissing } from "./lib.mjs";
 import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, tclass } from "./zh.mjs";
+import { markToNum } from "./pinyin.mjs";
 
 // ---------- validation: every choice item explains every wrong option (RUBRIC 5; build fails without it) ----------
 export const contentErrors = [];
@@ -197,7 +198,7 @@ export function exercise(ex, ctx, { number = true } = {}) {
       const lis = it.listen ? `<div class="q">${play(audio(person(it.listen.who).voice, it.listen.text), "Listen")}<span>Listen and write.</span></div><details class="model transcript"><summary>Transcript</summary><div><p class="zh zl" lang="zh-Hans" style="margin:0">${zh(it.listen.text)}</p></div></details>` : "";
       const full = it.text.replace(/___/g, (() => { let k = 0; return () => ans[k++][0]; })());
       return `<li class="item" data-i="${i}"${cardAttr(it, ctx, it.en ? [full, it.en] : null)}>${lis}<div class="gapline zh" lang="zh-Hans">${line}</div>${it.en ? `<div class="hint" lang="en">${md(it.en)}</div>` : ""}${fb()}</li>`;
-    }).join("")}</ol>${ex.pinyin ? `<p class="small muted">Type characters, or pinyin with tone marks or numbers (<span lang="zh-Latn-pinyin">xìng</span> or <span lang="zh-Latn-pinyin">xing4</span>).</p>` : `<p class="small muted">Type in characters with your pinyin keyboard.</p>`}`;
+    }).join("")}</ol>${ex.pinyin ? `<p class="small muted">Type characters, or pinyin with tone marks or numbers (<span lang="zh-Latn-pinyin">${esc(ex.example || "xìng")}</span> or <span lang="zh-Latn-pinyin">${esc(markToNum(ex.example || "xìng"))}</span>).</p>` : `<p class="small muted">Type in characters with your pinyin keyboard.</p>`}`;
     data.items = ex.items.map((it) => {
       const nGaps = it.text.split("___").length - 1;
       const answers = nGaps === 1 && !Array.isArray(it.answers[0]) ? [it.answers] : it.answers.map((a) => [].concat(a));

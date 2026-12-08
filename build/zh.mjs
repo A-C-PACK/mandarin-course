@@ -326,9 +326,25 @@ function groups(tk) {
   }
   return sizes.reduce((a, b) => a + b, 0) === n ? sizes : [n];
 }
+// Characters only (test reading sections, as on a reading paper): no ruby whatever the learner's pinyin
+// setting, except over glossed words and over names the course hasn't taught as words (陈静, 杭州: their
+// characters aren't taught); `taught` is the set of words taught so far (英语 and 微信 lose their pinyin).
+let NO_PY = null;
+export function withoutPinyin(fn, taught = new Set()) {
+  const was = NO_PY;
+  NO_PY = taught;
+  try { return fn(); } finally { NO_PY = was; }
+}
+// A person's or place's name: a capitalized override ({王芳|Wáng Fāng}) or a name from the lexicon.
+function isName(tk) {
+  if (!/^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/.test(tk.py[0] || "")) return false;
+  const e = lexicon().words.get(tk.word);
+  return !!tk.fixed || (e && e.src === "names");
+}
 function rubyWord(tk) {
   const cs = [...tk.t];
   cs.forEach((c) => USED.add(c));
+  if (NO_PY && !tk.gloss && !(isName(tk) && !NO_PY.has(tk.word))) return esc(tk.t);
   const isNew = CTX.newWords.has(tk.word) || tk.gloss;
   let i = 0;
   return groups(tk).map((g) => {

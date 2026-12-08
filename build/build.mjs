@@ -9,7 +9,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { ROOT, esc, md, plain, person, audio, audioManifest, missingAudio, isMissing, icon, writeFile, setDry, OUT_DIR, pySpan } from "./lib.mjs";
-import { zh, zhs, zhBare, plainZh, pinyinLine, setZhContext, setDraft, zhProblems, lexicon, LEXICON_SOURCE, wordsOf, hanChars, isHan } from "./zh.mjs";
+import { zh, zhs, zhBare, plainZh, pinyinLine, setZhContext, setDraft, zhProblems, lexicon, LEXICON_SOURCE, wordsOf, hanChars, isHan, wordEntry } from "./zh.mjs";
 import { course, allUnits, allLessons } from "../content/course.js";
 import { renderLesson, lessonMinutes, stepName, STEPS, isHandwriting } from "./lesson.mjs";
 import { renderTest, testMinutes } from "./test.mjs";
@@ -189,8 +189,17 @@ function img(id, alt, depth, { eager = false, sizes = "(min-width: 1100px) 760px
 const deck = {};
 export function card(z, en, src, kind = "word", voice = "SERENA", extra = {}) {
   const id = crypto.createHash("sha1").update(kind + "|" + plainZh(z)).digest("hex").slice(0, 10);
-  if (!deck[id]) deck[id] = { z: plainZh(z), py: pinyinLine(z).replace(/[.]$/, ""), en: plain(en), a: audio(voice, z, kind === "char" || kind === "word" ? "word" : "line"), src, k: kind, ...extra };
+  if (!deck[id]) deck[id] = { z: plainZh(z), py: deckPinyin(z, kind), en: plain(en), a: audio(voice, z, kind === "char" || kind === "word" ? "word" : "line"), src, k: kind, ...extra };
   return id;
+}
+
+// A word card reads as a dictionary entry (míngzi, Zhōngguó: capitals only where the word has them, no
+// final period); a sentence card keeps its capital and its period. The leading comma stops the sentence capital.
+function deckPinyin(z, kind) {
+  const p = plainZh(z);
+  if (/[。！？]$/.test(p) || kind === "pattern") return pinyinLine(z);
+  const src = kind === "tone" && wordEntry(p) ? p : z;
+  return pinyinLine("，" + src).replace(/^,\s*/, "").replace(/[.!?]$/, "");
 }
 
 // "new" words for the New pinyin setting: the unit's words

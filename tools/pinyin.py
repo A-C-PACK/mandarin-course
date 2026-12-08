@@ -552,6 +552,13 @@ def _merge(toks, lex):
             out.append(m)
             k += 1
             continue
+        # title + surname, as in the wrong-order distractor 阿姨王 -> āyí Wáng (a surname closing the phrase)
+        if t.zh and t.text in SURNAMES and prv and prv.text in TITLES and (nxt is None or not nxt.zh):
+            m = Tok(t.text, [mark_to_num(SURNAMES[t.text])], src="rule", pos=["name"])
+            m.proper = True
+            out.append(m)
+            k += 1
+            continue
         # 第 + number -> dì-yī
         if t.zh and t.text == "第" and nxt and nxt.zh and (nxt.src == "number" or
                                                           (len(nxt.text) == 1 and nxt.text in NUMERAL_CHARS)):

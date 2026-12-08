@@ -46,7 +46,7 @@ export default {
     ],
     questions: [
       { q: "Hú lǎoshī says two numbers side by side, twice. Which two?", options: ["[[四]] and [[十]]: <<sì>> and <<shí>>", "[[一]] and [[七]]: <<yī>> and <<qī>>", "[[八]] and [[九]]: <<bā>> and <<jiǔ>>"], answer: 0,
-        why: "[[四、十。四、十。]] <<Sì>> falls and <<shí>> rises, and <<s>> and <<sh>> are different sounds: an easy pair to mix up.",
+        why: "[[=四、十。四、十。]] <<Sì>> falls and <<shí>> rises, and <<s>> and <<sh>> are different sounds: an easy pair to mix up.",
         whyWrong: [null, "[[一]] and [[七]] come up only once each, in the count from one to ten.", "[[八]] and [[九]] come up only once each, in the count from six to ten."] },
       { q: "[[{{妈|mom}}]], [[{{麻|hemp}}]], [[{{马|horse}}]], [[{{骂|to scold}}]]: what changes from one word to the next?", options: ["Only the tone", "The first consonant", "The vowel"], answer: 0,
         why: "All four are the syllable <<ma>>. Only the pitch changes, and each pitch makes a different word: mom, hemp, horse, to scold.",
@@ -61,7 +61,7 @@ export default {
       {
         title: "A syllable: initial + final + tone",
         formula: "Initial + final + tone",
-        body: "Each character is said as one syllable, and pinyin spells that syllable in Latin letters. The **initial** is the consonant at the start, the **final** is the rest, and the **tone mark** shows the pitch: [[八]] <<bā>> = <<b>> + <<a>> + first tone; [[六]] <<liù>> = <<l>> + <<iu>> + fourth tone. Some syllables have no initial: [[二]] <<èr>>.\n\nMandarin has 21 initials. Most are close to English, but not all: the table groups them by where in the mouth they're made, as Pinyin Starter does. The biggest surprise is <<b>> and <<p>>: they aren't a soft and a hard sound but the same sound without and with a puff of air. Hold your hand in front of your mouth for <<bā>> [[八]] and then <<pà>>: you should feel the puff only on the second.",
+        body: "Each character is said as one syllable, and pinyin spells that syllable in Latin letters. The **initial** is the consonant at the start, the **final** is the rest, and the **tone mark** shows the pitch: [[=八]] <<bā>> = <<b>> + <<a>> + first tone; [[=六]] <<liù>> = <<l>> + <<iu>> + fourth tone. Some syllables have no initial: [[=二]] <<èr>>.\n\nMandarin has 21 initials. Most are close to English, but not all: the table groups them by where in the mouth they're made, as Pinyin Starter does. The biggest surprise is <<b>> and <<p>>: they aren't a soft and a hard sound but the same sound without and with a puff of air. Hold your hand in front of your mouth for <<bā>> [[八]] and then <<pà>>: you should feel the puff only on the second.",
         table: {
           head: ["Where in the mouth", "Initials", "Say it like…"],
           rows: [
@@ -87,11 +87,11 @@ export default {
         table: {
           head: ["Tone", "Mark", "Pitch", "Example"],
           rows: [
-            ["1st", "<<ā>>", "high and level, like a held note", "[[一]] <<yī>> one"],
-            ["2nd", "<<á>>", "rising, like a surprised “huh?”", "[[十]] <<shí>> ten"],
-            ["3rd", "<<ǎ>>", "low; dips and rises at the end of a phrase", "[[五]] <<wǔ>> five"],
-            ["4th", "<<à>>", "falling fast, like a firm “No!”", "[[四]] <<sì>> four"],
-            ["light", "no mark", "short and soft, after another tone", "[[妈妈]] <<māma>> mom"],
+            ["1st", "<<ā>>", "high and level, like a held note", "[[=一]] <<yī>> one"],
+            ["2nd", "<<á>>", "rising, like a surprised “huh?”", "[[=十]] <<shí>> ten"],
+            ["3rd", "<<ǎ>>", "low; dips and rises at the end of a phrase", "[[=五]] <<wǔ>> five"],
+            ["4th", "<<à>>", "falling fast, like a firm “No!”", "[[=四]] <<sì>> four"],
+            ["light", "no mark", "short and soft, after another tone", "[[=妈妈]] <<māma>> mom"],
           ],
           zhCols: [],
           caption: "The four tones and the light tone",
@@ -123,16 +123,16 @@ export default {
       items: [
         { who: "VARIOUS_F/Hú lǎoshī/胡", text: "十。", q: "Listen and choose.", options: ["十", "四", "七"], answer: 0,
           why: "<<shí>>: the tongue curls back for <<sh>>, and the tone rises.",
-          whyWrong: [null, "[[四]] <<sì>> starts with a plain <<s>> and falls; you heard a curled <<sh>> and a rising tone.", "[[七]] <<qī>> is high and level and starts like “ch”; you heard <<shí>>, rising."] },
+          whyWrong: [null, "[[=四]] <<sì>> starts with a plain <<s>> and falls; you heard a curled <<sh>> and a rising tone.", "[[=七]] <<qī>> is high and level and starts like “ch”; you heard <<shí>>, rising."] },
         { who: "VARIOUS_F/Hú lǎoshī/胡", text: "九。", q: "Listen and choose.", options: ["九", "六", "五"], answer: 0,
-          why: "<<jiǔ>>: a low third tone, starting with a flat <<j>>.",
-          whyWrong: [null, "[[六]] <<liù>> has the same final but starts with <<l>> and falls; you heard <<j>> and a low tone.", "[[五]] <<wǔ>> is low too, but has no consonant at the start; you heard <<jiǔ>>."] },
+          why: "<<jiǔ>>: a low third tone, starting with <<j>>, the tongue tip down behind the lower teeth.",
+          whyWrong: [null, "[[=六]] <<liù>> has the same final but starts with <<l>> and falls; you heard <<j>> and a low tone.", "[[=五]] <<wǔ>> is low too, but has no consonant at the start; you heard <<jiǔ>>."] },
         { who: "VARIOUS_F/Hú lǎoshī/胡", text: "七。", q: "Listen and choose.", options: ["七", "一", "八"], answer: 0,
           why: "<<qī>>: high and level, with the puff of <<q>> at the start.",
-          whyWrong: [null, "[[一]] <<yī>> is also high and level, but has no consonant: you heard the “ch”-like <<q>>.", "[[八]] <<bā>> is high and level, but its vowel is <<a>> and it starts with the lips."] },
+          whyWrong: [null, "[[=一]] <<yī>> is also high and level, but has no consonant: you heard the “ch”-like <<q>>.", "[[=八]] <<bā>> is high and level, but its vowel is <<a>> and it starts with the lips."] },
         { who: "VARIOUS_F/Hú lǎoshī/胡", text: "二。", q: "Listen and choose.", options: ["二", "三", "八"], answer: 0,
           why: "<<èr>>: a falling tone, with the tongue curling back at the end.",
-          whyWrong: [null, "[[三]] <<sān>> is high and level and starts with <<s>>; you heard a falling <<èr>>.", "[[八]] <<bā>> is high and level and starts with the lips; you heard a falling <<èr>>."] },
+          whyWrong: [null, "[[=三]] <<sān>> is high and level and starts with <<s>>; you heard a falling <<èr>>.", "[[=八]] <<bā>> is high and level and starts with the lips; you heard a falling <<èr>>."] },
       ],
     },
     {
@@ -151,18 +151,18 @@ export default {
           why: "Mandarin has four tones; <<5>> (or no number) stands for the light tone.",
           whyWrong: [null, "There is no fifth tone: <<5>> marks the light tone, which is short and soft.", "A third tone is <<3>>; <<5>> is the light tone."] },
         { q: "Which of these is written with a light tone?", options: ["<<māma>>", "<<mǎmà>>", "<<mámá>>"], answer: 0,
-          why: "No mark on the second <<ma>>: it's a light tone. [[妈妈]] <<māma>> is mom.",
+          why: "No mark on the second <<ma>>: it's a light tone. [[=妈妈]] <<māma>> is mom.",
           whyWrong: [null, "Both syllables of <<mǎmà>> carry a mark, so neither is light.", "Both syllables of <<mámá>> carry a mark, so neither is light."] },
       ],
     },
     {
-      type: "gap", pinyin: true, title: "Count: type the missing number.",
+      type: "gap", pinyin: true, example: "wǔ", title: "Count: type the missing number.",
       items: [
-        { text: "一、二、___、四、五。", answers: ["三"], en: "one, two, ___, four, five", why: "[[三]] <<sān>>, three: three strokes for three." },
-        { text: "六、___、八、九、十。", answers: ["七"], en: "six, ___, eight, nine, ten", why: "[[七]] <<qī>>, seven: first tone, with the puff of <<q>>." },
+        { text: "一、二、___、四、五。", answers: ["三"], en: "one, two, ___, four, five", why: "[[=三]] <<sān>>, three: three strokes for three." },
+        { text: "六、___、八、九、十。", answers: ["七"], en: "six, ___, eight, nine, ten", why: "[[=七]] <<qī>>, seven: first tone, with the puff of <<q>>." },
         { text: "十、九、八、___、六。", answers: ["七"], en: "ten, nine, eight, ___, six", why: "Counting down: [[八]] eight, [[七]] seven, [[六]] six." },
-        { text: "二、四、六、___、十。", answers: ["八"], en: "two, four, six, ___, ten", why: "Counting in twos: [[八]] <<bā>>, eight." },
-        { text: "一、三、五、七、___。", answers: ["九"], en: "one, three, five, seven, ___", why: "The odd numbers: [[九]] <<jiǔ>>, nine." },
+        { text: "二、四、六、___、十。", answers: ["八"], en: "two, four, six, ___, ten", why: "Counting in twos: [[=八]] <<bā>>, eight." },
+        { text: "一、三、五、七、___。", answers: ["九"], en: "one, three, five, seven, ___", why: "The odd numbers: [[=九]] <<jiǔ>>, nine." },
       ],
     },
     {

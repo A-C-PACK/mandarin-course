@@ -422,6 +422,12 @@ function merge(toks, lex) {
       k += 1;
       continue;
     }
+    // title + surname, as in the wrong-order distractor 阿姨王 → āyí Wáng (a surname closing the phrase)
+    if (t.zh && SURNAMES[t.text] && prv && TITLES.has(prv.text) && (!nxt || !nxt.zh)) {
+      out.push(tok(t.text, [markToNum(SURNAMES[t.text])], "rule", ["name"]));
+      k += 1;
+      continue;
+    }
     if (t.zh && t.text === "第" && nxt && nxt.zh && (nxt.src === "number" || ([...nxt.text].length === 1 && NUMERAL_CHARS.has(nxt.text)))) {
       const nn = nxt.nums || numberNums(nxt.text);
       const m = tok("第" + nxt.text, ["di4", ...nn], "number", ["num"]);

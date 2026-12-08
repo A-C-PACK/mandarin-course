@@ -3,10 +3,10 @@
 export default {
   title: "第一单元测试",
   en: "Unit 1 test: names and titles, where you're from, numbers, age and contact details",
-  intro: "This test checks the sounds of Unit 0 (tones, pinyin and your first characters) and the three goals of Unit 1: greeting people and giving names with [[你]] or [[您]] and the right title (1.1); saying where you're from and what you do (1.2); and giving your age, phone number and WeChat ID (1.3). Take it without looking back at the lessons.",
+  intro: "This test checks Unit 0 (tones, pinyin, greetings and your first characters) and the three goals of Unit 1: greeting people and giving names with [[你]] or [[您]] and the right title (1.1); saying where you're from and what you do (1.2); and giving your age, phone number and WeChat ID (1.3). Take it without looking back at the lessons.",
   sections: [
     {
-      skill: "听力", en: "Listening", cando: ["0-1", "1-1", "1-2", "1-3"],
+      skill: "听力", en: "Listening", cando: ["0-1", "0-2", "1-1", "1-2", "1-3"],
       tasks: [
         {
           type: "listen", title: "Listen and choose the best reply.",
@@ -14,6 +14,12 @@ export default {
             { who: "VARIOUS_M/Hé Liàng/何", text: "你好！你叫什么名字？", options: ["我叫李雅。", "我是美国人。", "不客气。"], answer: 0,
               why: "He asks your name: [[我叫…]]",
               whyWrong: [null, "That gives your nationality; he asked your name.", "[[不客气]] answers [[谢谢]]; he asked your name."] },
+            { who: "CHEN", text: "谢谢你！", options: ["不客气。", "没关系。", "对不起。"], answer: 0,
+              why: "[[谢谢]] → [[不客气]], you're welcome.",
+              whyWrong: [null, "[[没关系]] (that's all right) answers [[对不起]], an apology; she thanked you.", "[[对不起]] means sorry; nobody needs to apologize when you're thanked."] },
+            { who: "ZHANG", text: "对不起！", options: ["不客气。", "没关系。", "谢谢。"], answer: 1,
+              why: "[[对不起]] → [[没关系]], that's all right.",
+              whyWrong: ["[[不客气]] (you're welcome) answers [[谢谢]]; she said sorry.", null, "[[谢谢]] thanks someone; an apology gets [[没关系]]."] },
             { who: "VARIOUS_F/Receptionist", text: "请问您贵姓？", options: ["我贵姓李。", "我姓李。", "您好，我是老师。"], answer: 1,
               why: "Answer [[您贵姓？]] with [[我姓…]].",
               whyWrong: ["Never use [[贵]] about yourself: [[我姓李]].", null, "She asked your surname, not your job."] },
@@ -55,7 +61,7 @@ export default {
             ["手机号码", "((136 0828 5571))"],
             ["微信号", "((chenjing_hz))"],
           ],
-          note: "大家好！我是陈静，杭州人，今年二十九岁。我在成都工作，住在玉林。我会说汉语，也会说一点儿英语。很高兴认识大家！",
+          note: "大家好！我是陈静，杭州人，今年二十九岁。我在成都工作，住在玉林。我会说{{普通话|Putonghua}}、{{杭州话|the Hangzhou dialect}}，也会说一点儿英语。很高兴认识大家！",
         },
       },
       tasks: [
@@ -71,9 +77,9 @@ export default {
             { q: "What is her WeChat ID?", options: ["chenjing_hz", "136 0828 5571", "Chen Jing"], answer: 0,
               why: "The [[微信号]] line: chenjing_hz.",
               whyWrong: [null, "That's on the [[手机号码]] line.", "That's her name in English, on the [[英文名字]] line."], card: ["微信号", "WeChat ID"] },
-            { q: "Which languages does she speak?", options: ["Chinese, and a little English", "Only Chinese", "English, and a little Chinese"], answer: 0,
-              why: "[[我会说汉语，也会说一点儿英语]].",
-              whyWrong: [null, "She adds [[也会说一点儿英语]]: a little English too.", "It's the other way around: Chinese, and [[一点儿英语]]."], card: ["我会说一点儿英语。", "I speak a little English."] },
+            { q: "Which languages does she speak?", options: ["Putonghua, Hangzhou dialect and a little English", "Putonghua, Chengdu dialect and a little English", "English, Hangzhou dialect and a little Putonghua"], answer: 0,
+              why: "[[我会说{{普通话|Putonghua}}、{{杭州话|the Hangzhou dialect}}，也会说一点儿英语]].",
+              whyWrong: [null, "She lives in Chengdu, but the dialect she speaks is her hometown's: [[{{杭州话|the Hangzhou dialect}}]].", "It's the other way around: Putonghua, and [[一点儿英语]], a little English."], card: ["我会说一点儿英语。", "I speak a little English."] },
           ],
         },
       ],
@@ -82,7 +88,7 @@ export default {
       skill: "语言", en: "Language", cando: ["1-1", "1-2", "1-3"],
       tasks: [
         {
-          type: "gap", pinyin: true, title: "Complete each sentence in characters.",
+          type: "gap", pinyin: true, example: "shuō", title: "Complete each sentence in characters.",
           items: [
             { text: "A：你叫___名字？ B：我叫李雅。", answers: ["什么"], en: "What's your name? I'm Lǐ Yǎ.", why: "[[什么]] (what) goes where the answer goes." },
             { text: "我___{李|Lǐ}，叫李雅。", answers: ["姓"], en: "My surname is Lǐ; my name is Lǐ Yǎ.", why: "[[姓]] + surname." },
@@ -145,7 +151,7 @@ export default {
         title: "Your staff card",
         task: "Write the introduction for your own staff card, like Chén Jìng's.",
         min: 30, max: 80,
-        model: ["大家好！我叫李雅，我是美国人，波特兰人，今年二十七岁。我在成都工作，住在玉林。我会说英语，也会说一点儿汉语。我的微信也是我的手机号码。很高兴认识大家！"],
+        model: ["大家好！我叫李雅，我是美国人，波特兰人，今年二十七岁。我在成都工作，住在玉林。我会说英语，也会说一点儿汉语。我的手机号码是((138 2657 0418))，微信号也是这个号码。很高兴认识大家！"],
         checklist: ["Greeting, name, where I'm from, age, work and home, languages, WeChat.", "I greeted everyone with [[大家好]].", "Name with [[叫]]; nationality or city with [[是…人]].", "Age with [[…岁]], no [[是]].", "Work and home with [[在…工作]] and [[住在…]].", "Languages with [[会说]]; [[也]] before the verb.", "Chinese punctuation: ，。！"],
       },
     },
@@ -157,7 +163,7 @@ export default {
         prompts: ["Greet everyone.", "Give your surname and your full name.", "Say where you're from and what you do.", "Say where you live and which languages you speak.", "Give your age and your phone number or WeChat ID.", "Say you're glad to meet everyone."],
         model: [
           ["LEAH", "大家好！我姓李，叫李雅。", "Hi, everyone! My surname is Lǐ; my name is Lǐ Yǎ."],
-          ["LEAH", "我是美国人，波特兰人。我在公司工作。", "I'm American, from Portland. I work for a company."],
+          ["LEAH", "我是美国人，波特兰人。我在{{游戏|game}}公司工作。", "I'm American, from Portland. I work for a game company."],
           ["LEAH", "我住在玉林。我会说英语，也会说一点儿汉语。", "I live in Yùlín. I speak English and a little Chinese."],
           ["LEAH", "我今年二十七岁。我的手机号码是幺三八，二六五七，零四幺八，微信也是这个号码。", "I'm twenty-seven. My cell number is 138 2657 0418, and it's my WeChat too."],
           ["LEAH", "很高兴认识大家！", "Nice to meet you all!"],

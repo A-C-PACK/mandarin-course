@@ -143,6 +143,17 @@
   empty background); seed 146 with the lid raised and waiting taxis along the curb accepted
   (roof lights and plates blank). **u00** accepted as rendered (no marks; alt adjusted to
   the glass hall). l0-1's alt in `content/lessons/0-1.js` and scenes.json now say the same.
+
+- **2026-12-07** AUDIT 01 fixes, Chinese, assessment, lesson length and culture (A1-C3, A1-C5,
+  A1-C4/C2, A1-C11, D52 content items): E1–E3 and N1–N6 fixed (这是李雅 glossed, 哎呀，对不起,
+  对不起，这么晚打扰您了, Chén Jìng's 普通话、杭州话, 在游戏公司工作 for Leah, 1.3's grammar quotes 那你的微信呢),
+  0.1's "flat j", the 是 card, the 王阿姨 prompt ("who keeps the office tidy, about 55"), "It's the
+  same number". Unit 1 test: reading in characters only (D60), two greeting-reply items (谢谢你 →
+  不客气, 对不起 → 没关系; listening now checks 0.2), model fixed. Lesson load moved (D59). A Chengdu
+  note in 1.2's culture step (20.94 million people in 2020, Sichuanese: zh ch sh → z c s so 是
+  sounds like 四, 要得, 巴适; sourced) with a check question. 11 changed lines to record (listed in
+  the fix report; `tools/audio.py` records what the draft manifest has without audio).
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -391,6 +402,44 @@
   rendering (what the person holds, where they stand, what time of day), and a unit cover
   shows a different moment from any of its lesson scenes. Taxi roof lights and number
   plates are named blank in every prompt that has a taxi.
+
+- **D59 Lesson length: honest estimates, load moved out of 1.1, and the SYLLABUS target corrected**
+  (Audit 01 §4, §7). The shown times are computed from the content (`lessonMinutes`) and were not
+  changed: the audit and a recount agree they are honest (a character card ~75 s, a handwriting
+  character ~90 s, words 18 s, the role play and writing ~17 min). Moved, keeping coverage --strict
+  at 0 forward uses: 同学 (同 学) 1.1 → 1.2; 女士 (女 士) 1.1 → 2.1, with 男/女; 欢迎 (欢 迎) glossed in
+  1.1 (as in 0.2) and taught in 2.2 (back from the D39 pull; was 15.3 in the plan); the 也 grammar
+  point G1-19 1.1 → 1.2, where the 都 box already teaches 也 (1.1 keeps 也 as a word in
+  我也很高兴认识你); 二维码 and 扫 (维 扫) glossed in 1.3's culture note and left to 12.1 (扫, 打扫);
+  1.3's form writing 40–110 → 30–80 characters (a level-1 form plus three sentences). The
+  一点 variant folded into the 一点儿 word-list entry (1.2 stays at 34 items). Result: 1.1 150 → 135
+  min (37 → 31 characters, 28 → 25 words, 10 → 9 grammar codes), 1.2 120 → 125 (+同 学), 1.3
+  140 → 130; Unit 1 82 → 76 characters; Unit 2 plan 64 → 68 (`data/plan/assignment_src.txt`,
+  rebuilt with `tools/lexicon/assign.py`). **Disagreement with the 60–80 min target:** it can't
+  hold. A lesson with the ~18 new characters a lesson that the HSK lists require (655 characters
+  over 41 lessons) needs 30–40 minutes for the 字 step alone, so an ordinary level-1 lesson is
+  ~105–120 minutes; reaching 80 would mean ~65 lessons or an estimate that leaves out the
+  characters. SYLLABUS §1 now says 100–135 minutes in two or three sittings and about 100 hours
+  in all. Still to do by the build owner (outside this fix's files): the *How it works* text in
+  `build/build.mjs` ("about an hour", "60–70 hours") and the lesson header's "two sittings:
+  steps 1–5, then 6–9" in `build/lesson.mjs` (for 1.1 that is ~110 + 25 min; the split should
+  come from the per-step times).
+- **D60 Test reading in characters only** (Audit 01 §5). `withoutPinyin()` in `build/zh.mjs`,
+  used only for a test's `reading` section (`build/test.mjs`): no ruby, whatever the pinyin
+  setting, except over glossed words and over names the covered lessons haven't taught as words
+  (陈静, 杭州, 成都 keep their pinyin; 英语, 微信 lose it). A line above the text says so. Lessons,
+  questions and feedback are unchanged. Every untaught word in a test reading must be glossed:
+  the staff card now glosses 普通话 and 杭州话.
+- **D61 Smaller Chinese fixes from Audit 01** (C3, C4, C5): the generator capitalizes a surname
+  closing a phrase after a title (阿姨王 → *āyí Wáng*; 老师高不高 stays *gāo*), in `build/pinyin.mjs`
+  and `tools/pinyin.py` with 5 shared cases (177/177 in both); deck word cards read as dictionary
+  entries (*míngzi*, *Zhōngguó*) and sentence cards keep their period; inline pinyin after Chinese
+  is written `[[=七]] <<qī>>` (no ruby twice; 60 places); a gap exercise names its own hint
+  syllable (`example`, never one of its answers; Unit 0 *wǔ*, *sān*). E2 takes the audit's
+  "number first" option (我的手机号码是…，微信号也是这个号码), which needs no untaught 就. N3: Chén Jìng
+  says 我会说普通话、杭州话 (glossed) rather than 普通话和杭州话, since 和 comes in Unit 2. The 欢 card left
+  1.1 with 欢迎; its component note in `data/hanzi.json` now says 又 stands in for 雚 (歡), so 2.2's
+  card starts right (rerunning `build_hanzi.py` would undo it).
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check

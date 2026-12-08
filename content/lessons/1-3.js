@@ -5,8 +5,8 @@ export default {
   image: { id: "l1-3", alt: "In a small office, a young woman at a desk types on a computer while Leah sits opposite, filling out a paper form with a pen; a phone lies on the desk." },
   teaches: {
     words: ["多少", "几", "岁", "多", "号", "电话", "手机", "零", "百", "第", "个", "的", "这", "那", "今年", "年", "两", "写", "号码", "大家", "问", "问题",
-      "多大", "幺", "二维码", "扫"],
-    chars: ["多", "少", "几", "岁", "号", "电", "话", "手", "机", "零", "百", "第", "个", "的", "这", "那", "今", "年", "两", "写", "码", "家", "题", "幺", "维", "扫"],
+      "多大", "幺"],
+    chars: ["多", "少", "几", "岁", "号", "电", "话", "手", "机", "零", "百", "第", "个", "的", "这", "那", "今", "年", "两", "写", "码", "家", "题", "幺"],
     grammar: ["G1-11", "G1-14", "G1-36", "G1-44", "G1-08", "G1-12", "G1-24", "G1-68"],
     patterns: [],
   },
@@ -31,7 +31,7 @@ export default {
       ["VARIOUS_F/Wú Lín/吴", "你的手机号码是多少？", "What's your cell phone number?"],
       ["LEAH", "幺三八，二六五七，零四幺八。", "138 2657 0418."],
       ["VARIOUS_F/Wú Lín/吴", "幺三八，二六五七，零四幺八。那你的微信呢？", "138 2657 0418. And your WeChat?"],
-      ["LEAH", "也是这个号码。", "Same number: search for it."],
+      ["LEAH", "也是这个号码。", "It's the same number."],
       ["VARIOUS_F/Wú Lín/吴", "好。", "OK."],
       ["LEAH", "名字写中文吗？", "Do I write my name in Chinese?"],
       ["VARIOUS_F/Wú Lín/吴", "中文、英文都写。", "Write it in both Chinese and English."],
@@ -43,11 +43,11 @@ export default {
     ],
     questions: [
       { q: "What is Leah's cell phone number?", options: ["138 2657 0718", "128 2657 0418", "138 2657 0418"], answer: 2,
-        why: "[[幺三八，二六五七，零四幺八]]: in phone numbers [[幺]] <<yāo>> means 1.",
+        why: "[[幺三八，二六五七，零四幺八]]: in phone numbers [[=幺]] <<yāo>> means 1.",
         whyWrong: ["The third group is [[零四幺八]] (0418): [[幺]] is 1, not [[七]] 7.", "The first group is [[幺三八]] (138): [[三]] is 3.", null] },
       { q: "How can Wú Lín find Leah on WeChat?", options: ["By her English name", "By her phone number", "She can't: Leah has no WeChat"], answer: 1, fixed: true,
-        why: "[[那你的微信呢？]] → [[也是这个号码]]: search for the same number.",
-        whyWrong: ["She says nothing about her English name: [[也是这个号码]].", null, "She has WeChat: [[也是这个号码]], search for the same number."] },
+        why: "[[那你的微信呢？]] → [[也是这个号码]]: it's the same number, so she can search for it.",
+        whyWrong: ["She says nothing about her English name: [[也是这个号码]].", null, "She has WeChat: [[也是这个号码]], it's the same number."] },
       { q: "How does Leah write her name on the form?", options: ["Only in Chinese", "Only in English", "In both Chinese and English"], answer: 2, fixed: true,
         why: "[[中文、英文都写]]: write both. [[都]] = both.",
         whyWrong: ["Wú Lín says [[中文、英文都写]]: both.", "Wú Lín says [[中文、英文都写]]: both.", null] },
@@ -61,7 +61,7 @@ export default {
       {
         title: "Numbers to 100, and phone numbers",
         formula: "tens + [[十]] + ones",
-        body: "You know [[一]] to [[十]]. Bigger numbers are built like a sum: [[十七]] = 10 + 7 = 17; [[二十]] = 2 × 10 = 20; [[二十七]] = 27; [[九十九]] = 99; [[一百]] = 100. A missing ten in the middle is [[零]] (zero): [[一百零八]] = 108.\n\nPhone numbers are read digit by digit, in groups of 3–4–4, and the digit 1 is usually said [[幺]] <<yāo>>, so it isn't confused with [[七]] <<qī>>. To ask for any number, use [[多少]]: [[你的手机号码是多少？]]",
+        body: "You know [[一]] to [[十]]. Bigger numbers are built like a sum: [[十七]] = 10 + 7 = 17; [[二十]] = 2 × 10 = 20; [[二十七]] = 27; [[九十九]] = 99; [[一百]] = 100. A missing ten in the middle is [[零]] (zero): [[一百零八]] = 108.\n\nPhone numbers are read digit by digit, in groups of 3–4–4, and the digit 1 is usually said [[=幺]] <<yāo>>, so it isn't confused with [[=七]] <<qī>>. To ask for any number, use [[多少]]: [[你的手机号码是多少？]]",
         table: { head: ["Number", "Chinese"], rows: [["17", "十七"], ["27", "二十七"], ["45", "四十五"], ["100", "一百"], ["108", "一百零八"], ["phone 138…", "幺三八……"]], zhCols: [1], caption: "Numbers in characters" },
         examples: [
           ["LEAH", "我今年二十七岁。", "I'm twenty-seven."],
@@ -85,10 +85,10 @@ export default {
       {
         title: "[[的]] (my, your), [[这个]], and [[第一个]]",
         formula: "Person + [[的]] + thing",
-        body: "[[的]] works like English 's: [[我的手机号码]] my cell number, [[你的微信号]] your WeChat ID. With people close to you it's often left out: [[我同事]], my colleague.\n\n[[这]] (this) and [[那]] (that) usually need a measure word before a noun: [[这个号码]] this number. [[个]] is the most common measure word; it is light, <<ge>>. [[第]] + number makes an order: [[第一个]] the first one. At the start of a sentence, [[那]] also means “so, then”: [[那你的微信号呢？]]",
+        body: "[[的]] works like English 's: [[我的手机号码]] my cell number, [[你的微信号]] your WeChat ID. With people close to you it's often left out: [[我同事]], my colleague.\n\n[[这]] (this) and [[那]] (that) usually need a measure word before a noun: [[这个号码]] this number. [[个]] is the most common measure word; it is light, <<ge>>. [[第]] + number makes an order: [[第一个]] the first one. At the start of a sentence, [[那]] also means “so, then”: [[那你的微信呢？]]",
         examples: [
           ["VARIOUS_F/Wú Lín/吴", "幺三八，二六五七，零四幺八。那你的微信呢？", "138 2657 0418. And your WeChat?"],
-          ["LEAH", "也是这个号码。", "Same number: search for it."],
+          ["LEAH", "也是这个号码。", "It's the same number."],
           ["VARIOUS_F/Wú Lín/吴", "李雅，你是我们第一个美国同事！", "Lǐ Yǎ, you're our first American colleague!"],
           ["VARIOUS_F/Wú Lín/吴", "李雅，你好！我问你几个问题。", "Hi, Lǐ Yǎ! I have a few questions for you."],
         ],
@@ -97,7 +97,7 @@ export default {
     tone: {
       title: "[[是]], [[十]] and [[四]]",
       contours: [[4], [2], [4]],
-      body: "Three easy-to-mix syllables: [[是]] <<shì>> (to be, 4th tone), [[十]] <<shí>> (ten, 2nd tone) and [[四]] <<sì>> (four, 4th tone). <<sh>> is said with the tongue curled back; <<s>> with the tongue behind the teeth, like English s.\n\nSo [[四十]] <<sìshí>> is 40 and [[十四]] <<shísì>> is 14. Listen to the order of the sounds, then to the tones.",
+      body: "Three easy-to-mix syllables: [[=是]] <<shì>> (to be, 4th tone), [[=十]] <<shí>> (ten, 2nd tone) and [[=四]] <<sì>> (four, 4th tone). <<sh>> is said with the tongue curled back; <<s>> with the tongue behind the teeth, like English s.\n\nSo [[=四十]] <<sìshí>> is 40 and [[=十四]] <<shísì>> is 14. Listen to the order of the sounds, then to the tones.",
       words: [["是", "to be"], ["十", "ten"], ["四", "four"], ["四十", "forty"], ["十四", "fourteen"]],
       check: ["四十", "十四", "是", "岁", "二十"],
       drill: "s-shi",
@@ -119,7 +119,7 @@ export default {
           whyWrong: ["180 would be [[幺八零]].", null, "118 would be [[幺幺八]]."] },
         { who: "CHEN", text: "这是第十四个问题。", q: "Which question is this?", lang: "en", options: ["The 14th", "The 40th", "The 4th"], answer: 0,
           why: "[[第十四个]]: <<shísì>>, ten-four, 14th.",
-          whyWrong: [null, "40th would be [[第四十个]] <<sìshí>>; she says <<shísì>>.", "4th would be [[第四个]]; she says [[十四]]."] },
+          whyWrong: [null, "40th would be [[=第四十个]] <<sìshí>>; she says <<shísì>>.", "4th would be [[第四个]]; she says [[十四]]."] },
       ],
     },
     {
@@ -140,7 +140,7 @@ export default {
       ],
     },
     {
-      type: "gap", pinyin: true, title: "Write the numbers in characters, then complete the questions.",
+      type: "gap", pinyin: true, example: "shuō", title: "Write the numbers in characters, then complete the questions.",
       items: [
         { text: "我今年___岁。", answers: ["二十七"], en: "I'm 27.", why: "27 = [[二十七]]: [[二]] × [[十]] + [[七]]." },
         { text: "周经理今年___岁。", answers: ["四十五"], en: "Manager Zhōu is 45.", why: "45 = [[四十五]]." },
@@ -177,11 +177,11 @@ export default {
   words: [
     { group: "Numbers", items: [["零", "zero"], ["幺", "one (when reading phone and room numbers)"], ["百", "hundred"], ["两", "two (before a measure word)"], ["第", "(makes ordinals: [[第一]] first)"], ["个", "(the most common measure word)"], ["几", "how many (a small number); a few"], ["多少", "how many, how much; what number"], ["多", "many, much; how (+ adjective)"]] },
     { zh: "年", group: "Age", items: [["岁", "years (of age)"], ["多大", "how old"], ["今年", "this year"], ["年", "year"]] },
-    { zh: "手机", group: "Phone and WeChat", items: [["电话", "telephone; phone call"], ["手机", "cell phone"], ["号码", "number"], ["号", "number (room, ID, date)"], ["微信", "WeChat"], ["二维码", "QR code"], ["扫", "to scan (a QR code)"]] },
+    { zh: "手机", group: "Phone and WeChat", items: [["电话", "telephone; phone call"], ["手机", "cell phone"], ["号码", "number"], ["号", "number (room, ID, date)"], ["微信", "WeChat"]] },
     { group: "Little words", items: [["的", "(possessive, like 's)"], ["这", "this"], ["那", "that; so, then"], ["写", "to write"], ["问", "to ask"], ["问题", "question"], ["大家", "everybody"]] },
   ],
   chars: {
-    intro: "Twenty-six new characters, many of them for numbers and phones.",
+    intro: "Twenty-four new characters, many of them for numbers and phones.",
     cards: [
       { ch: "多", mean: "many, much", memory: "Two evenings ([[=夕]]) stacked up: many." },
       { ch: "少", mean: "few, little", py: "shǎo", word: "多少", memory: "Small ([[=小]]) with one more stroke below: few. [[多少]] = many-few: how many?" },
@@ -195,7 +195,7 @@ export default {
       { ch: "零", mean: "zero", memory: "Rain ([[=雨]]) on top: the last few drops of a shower, almost nothing. [[=令]] <<lìng>> gives the sound." },
       { ch: "百", mean: "hundred", memory: "One ([[=一]]) on top of [[=白]] <<bái>> (white), which gives the sound: one hundred." },
       { ch: "第", mean: "(before a number: -th)", memory: "Bamboo ([[=⺮]]) on top: strips of bamboo set in order, first, second… [[=弟]] <<dì>> gives the sound." },
-      { ch: "个", mean: "(measure word)", py: "gè", word: "这个", memory: "A person ([[=人]]) over one stroke: one single thing. Usually light: [[这个]] <<zhège>>." },
+      { ch: "个", mean: "(measure word)", py: "gè", word: "这个", memory: "A person ([[=人]]) over one stroke: one single thing. Usually light: [[=这个]] <<zhège>>." },
       { ch: "的", mean: "(possessive, like 's)", py: "de", word: "我的", memory: "White ([[=白]]) + ladle ([[=勺]]). The most common character in Chinese: [[我的]] mine." },
       { ch: "这", mean: "this", py: "zhè", sound: false, parts: [["辶", "walking"], ["文", "writing"]], memory: "The walking sign ([[=辶]]) + [[=文]]: the thing right here, near me." },
       { ch: "那", mean: "that; so, then", py: "nà", memory: "Learn it with [[=哪]] (which), which has a mouth ([[=口]]) on the left: [[那]] that, [[哪]] which?" },
@@ -207,8 +207,6 @@ export default {
       { ch: "家", mean: "home, family", word: "大家", memory: "A pig ([[=豕]]) under a roof ([[=宀]]): a home with food. [[大家]] = the big family: everybody." },
       { ch: "题", mean: "topic, question", word: "问题", radical: "[[=页]] head", sound: "[[=是]] <<shì>> → <<tí>>: an old hint that no longer works", memory: "[[=是]] <<shì>> + head ([[=页]]): first the forehead, then the heading of a text, a topic. [[问题]] = question." },
       { ch: "幺", mean: "tiny; one (when reading numbers)", py: "yāo", memory: "A tiny twisted thread: small, the youngest. Reading numbers aloud, it stands for 1: [[幺三八]]." },
-      { ch: "维", mean: "dimension; to tie", word: "二维码", memory: "Silk ([[=纟]]) on the left: a cord that ties things. [[二维]] = two-dimensional, so [[二维码]] is a two-dimensional code, a QR code." },
-      { ch: "扫", mean: "to sweep; to scan", py: "sǎo", memory: "A hand ([[=扌]]) holding a broom ([[=彐]]): to sweep. Your phone sweeps over a QR code: [[扫]], to scan." },
     ],
     spotlight: {
       title: "One part, several characters: [[=马]], [[=几]], [[=白]]",
@@ -259,8 +257,8 @@ export default {
   culture: {
     title: "[[幺三八]] and the QR code: numbers and WeChat",
     body: [
-      "Mainland Chinese cell numbers have eleven digits and all begin with 1, such as 138, 159 or 186. People read them digit by digit, usually in groups of three, four and four, and say [[幺]] <<yāo>> for 1 so that it can't be mistaken for [[七]] <<qī>>. You'll hear [[幺]] in room and flight numbers too, but not in prices or ages: 27 is always [[二十七]].",
-      "Most people would rather give you their WeChat ([[微信]] <<Wēixìn>>) than their number. Tencent launched the app in 2011, and Weixin and its international version WeChat had more than 1.3 billion monthly users at the end of 2024. To add someone, one person opens their own [[二维码]] (QR code) and the other scans it: the usual question is [[我扫你，还是你扫我？]] Shall I scan you, or will you scan me? You can also search for a WeChat ID ([[微信号]]: 6–20 letters, numbers, hyphens or underscores, starting with a letter) or simply for a phone number. That is why many people, like Leah, just say their WeChat is “the same number”.",
+      "Mainland Chinese cell numbers have eleven digits and all begin with 1, such as 138, 159 or 186. People read them digit by digit, usually in groups of three, four and four, and say [[=幺]] <<yāo>> for 1 so that it can't be mistaken for [[=七]] <<qī>>. You'll hear [[幺]] in room and flight numbers too, but not in prices or ages: 27 is always [[二十七]].",
+      "Most people would rather give you their WeChat ([[=微信]] <<Wēixìn>>) than their number. Tencent launched the app in 2011, and Weixin and its international version WeChat had more than 1.3 billion monthly users at the end of 2024. To add someone, one person opens their own [[{{二维码|QR code}}]] and the other scans it: the usual question is [[我{{扫|scan}}你，{{还是|or}}你{{扫|scan}}我？]] Shall I scan you, or will you scan me? You can also search for a WeChat ID ([[微信号]]: 6–20 letters, numbers, hyphens or underscores, starting with a letter) or simply for a phone number. That is why many people, like Leah, just say their WeChat is “the same number”.",
       "Between people of the same age, and with children, asking someone's age is normal in China; with older people, and in formal settings, take more care. With a child, ask [[你几岁？]]; with someone your age, [[你多大？]]; with an older person, the more polite [[您多大年纪？]]",
     ],
     elsewhere: "In Taiwan the most used messaging app is LINE, and in Hong Kong many people use WhatsApp; WeChat dominates in mainland China.",
@@ -287,7 +285,7 @@ export default {
         ["VARIOUS_M/Hé Liàng/何", "你的手机号码是多少？", "What's your cell number?"],
         ["LEAH", "幺三八，二六五七，零四幺八。", "138 2657 0418."],
         ["VARIOUS_M/Hé Liàng/何", "幺三八，二六五七，零四幺八。微信呢？", "138 2657 0418. And WeChat?"],
-        ["LEAH", "也是这个号码。", "Same number: search for it."],
+        ["LEAH", "也是这个号码。", "It's the same number."],
         ["VARIOUS_M/Hé Liàng/何", "好的，谢谢！", "OK, thanks!"],
       ],
       ai: {
@@ -303,9 +301,9 @@ export default {
     writing: {
       title: "The café sign-up form",
       task: "Fill out the sign-up form for yourself, one field per line, like Wáng Fāng's.",
-      min: 40, max: 110,
-      model: ["名字：李雅（((Leah Carter))）", "{{国籍|nationality}}：美国", "{{年龄|age}}：((27))岁", "手机号码：((138 2657 0418))", "微信号：((leah_pdx))", "工作：在公司工作", "会说：英语、汉语（一点儿）", "{{自我介绍|about me}}：大家好！我叫李雅，是美国人，波特兰人。我在公司工作，住在玉林。很高兴认识大家！"],
-      modelEn: "Name: Lǐ Yǎ (Leah Carter) · Nationality: USA · Age: 27 · Cell: 138 2657 0418 · WeChat ID: leah_pdx · Job: works for a company · Speaks: English, Chinese (a little) · About me: Hi, everyone! I'm Lǐ Yǎ, an American from Portland. I work for a company and live in Yùlín. Nice to meet you all!",
+      min: 30, max: 80,
+      model: ["名字：李雅（((Leah Carter))）", "{{国籍|nationality}}：美国", "{{年龄|age}}：((27))岁", "手机号码：((138 2657 0418))", "微信号：((leah_pdx))", "工作：在{{游戏|game}}公司工作", "会说：英语、汉语（一点儿）", "{{自我介绍|about me}}：大家好！我叫李雅，是美国人，波特兰人。我在公司工作，住在玉林。很高兴认识大家！"],
+      modelEn: "Name: Lǐ Yǎ (Leah Carter) · Nationality: USA · Age: 27 · Cell: 138 2657 0418 · WeChat ID: leah_pdx · Job: works for a game company · Speaks: English, Chinese (a little) · About me: Hi, everyone! I'm Lǐ Yǎ, an American from Portland. I work for a company and live in Yùlín. Nice to meet you all!",
       checklist: ["Every field is filled in: name, nationality, age, cell, WeChat ID, job, languages.", "A colon (：) after each label.", "[[、]] between the items of a list: [[英语、汉语]].", "Two or three sentences in [[自我介绍]]: [[大家好]], name, where I'm from, work or home."],
     },
   },

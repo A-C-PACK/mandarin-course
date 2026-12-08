@@ -32,10 +32,15 @@ level 3 gets five units, not three. New words per content lesson: about 23 at le
 17 at level 2 and 34 at level 3, plus the review lessons. New characters per lesson: about
 18, 10 and 19.
 
-**Time.** A content lesson takes 60–80 minutes (computed from its content and shown before
-the learner starts) and splits into two sittings: steps 1–5, then 6–9. With tests,
-that is about 60–70 guided hours, plus ten minutes of 复习 a day: eight to ten months at
-three lessons a week. The *How it works* page says honestly that this is fewer than the
+**Time.** A content lesson takes about 100–135 minutes (computed from its content and shown
+before the learner starts; Decision D59): Unit 0 about 100–110, Unit 1, which carries the most
+frequent function words and characters, 125–135, later level 1 and 2 lessons about 105–120.
+The 字 Characters step is the longest (about 75 seconds a card and 90 a handwriting
+character), so a lesson takes two or three sittings, and the learner can stop at any step.
+With tests, that is about 100 guided hours, plus ten minutes of 复习 a day: about eight
+months at three hour-long sittings a week. (The first plan said 60–80 minutes a lesson and
+60–70 hours; that can't hold with ~18 new characters a lesson, which the HSK lists require,
+unless the estimate leaves out the time the characters take.) The *How it works* page says honestly that this is fewer than the
 classroom hours usually quoted for HSK 3, and that the course gets the learner to the
 level's *functions* and word list; fluency comes from use.
 
@@ -177,11 +182,16 @@ pronunciation · functions · culture · skills · assessment · reuse.
   第 G1-68.
 - **Vocabulary:** greetings, names and titles, countries and nationalities, jobs, numbers,
   phone and WeChat.
-- **Characters:** 82 (37 + 19 + 26; the exact lists are in `data/plan/assignment.json` and the lessons' `teaches.chars`).
+- **Characters:** 76 (31 + 21 + 24; the exact lists are in `data/plan/assignment.json` and the lessons' `teaches.chars`).
+- **Load moved after Audit 01** (D59): 1.1 had 37 characters and 10 grammar codes (150 min). Moved: 同学 (同 学) to 1.2;
+  女士 (女 士) to 2.1, with 男/女; 欢迎 (欢 迎) glossed in 1.1 and taught in 2.2; the 也 grammar point
+  (G1-19) to 1.2, with 都 (1.1 keeps 也 as a word in 我也很高兴认识你); in 1.3, 二维码 and 扫 (维 扫)
+  glossed in the culture note and left to 12.1 (扫, 打扫) as first planned. Now 1.1 = 135, 1.2 = 125,
+  1.3 = 130 minutes.
 - **Pronunciation:** 是/四/十 contrasts; question intonation with 吗.
 - **Functions:** greet, introduce oneself, ask names politely (您贵姓？), ask for and give
   personal information.
-- **Culture:** surname first; 贵姓 and titles; adding someone on WeChat by scanning a QR
+- **Culture:** surname first; 贵姓 and titles; Chengdu and its Sichuanese (1.2); adding someone on WeChat by scanning a QR
   code; name-giving for foreigners (how Leah got 李雅).
 - **Skills:** L dialogues at the studio and the café; R a WeChat profile, a staff card;
   W a sign-up form + three-sentence self-introduction; S/I role play meeting someone at
@@ -201,8 +211,9 @@ pronunciation · functions · culture · skills · assessment · reuse.
   (location) G1-21; location words 上、下、里、外、前、后 G1-03; existence 处所+有/是 G1-54,
   G1-55; 这、那、这儿、那儿、这些 G1-10; location phrases G1-34; serial verbs 去超市买东西,
   坐车去 G1-56, G1-57; 在 + place + verb G1-33, G1-40.
-- **Vocabulary:** family, rooms and furniture, places in the neighborhood.
-- **Characters:** ~55.
+- **Vocabulary:** family, rooms and furniture, places in the neighborhood; 女士 (2.1, from 1.1)
+  and 欢迎 (2.2, glossed in 1.1 and 0.2) (D59).
+- **Characters:** ~68 (22 + 24 + 22, `data/plan/assignment.json`).
 - **Pronunciation:** neutral tone in kin terms (爸爸、妈妈、哥哥); 3+3 sandhi in 有没有、
   可以.
 - **Functions:** describe family, describe a place, locate things, ask what there is.
