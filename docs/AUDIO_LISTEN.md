@@ -10,8 +10,9 @@ please listen: if a name sounds wrong, note the clip id and re-record it with
 Open this file from the checkout (VS Code preview or any Markdown viewer); each link plays
 `audio/<id>.mp3` on this machine.
 
-**1 clip**
+**2 clips**
 
 | Play | Voice | Line | Whisper heard | Prompted pass | Note |
 |---|---|---|---|---|---|
 | [▶ 93a63f1a6fe5](../audio/93a63f1a6fe5.mp3) | CHEN | Carter是姓吗？ | 卡特是姓吗? | Carter是姓吗? | Carter heard as 卡特 |
+| [▶ a9f6f43aa802](../audio/a9f6f43aa802.mp3) | CHEN | 李雅，现在几点？ | 莉雅,现在几点Ｂ。 | 李雅： 现在几点： | 李雅: 莉 (li4) heard for 李 (li3) |

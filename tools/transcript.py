@@ -75,6 +75,8 @@ def cardinal(n, two="二"):
     """A whole number read as a number, up to 9999 9999: 108 → 一百零八, 20000 → 两万 (two="两")."""
     if n == 0:
         return "零"
+    if n == 2:                      # 两点, 两个: Whisper writes 2 (D83)
+        return two
     hi, lo = divmod(n, 10000)
     if not hi:
         return _under_10k(lo, two)
@@ -96,9 +98,37 @@ def candidates(run):
                 c = cardinal(n, two) + tail
                 if c not in out:
                     out.append(c)
+    if frac and len(frac) == 2 and not whole.startswith("0") and int(frac) < 60:
+        # a clock time Whisper writes as a decimal (四点十四 → 4.14, 两点零五 → 2.05): 点 + minutes (D83)
+        mins = int(frac)
+        for two in ("二", "两"):
+            c = cardinal(int(whole), two) + "点" + (("零" + DIGITS[mins]) if mins < 10 else cardinal(mins))
+            if c not in out:
+                out.append(c)
     if tail:
         out = [c for c in out if "点" in c]
     return out
+
+
+TIME = re.compile(r"(\d{1,2}):(\d{2})")
+
+
+def _clock(m):
+    h, mm = int(m.group(1)), int(m.group(2))
+    out = ("两" if h == 2 else cardinal(h)) + "点"
+    if mm:
+        out += ("零" + DIGITS[mm] if mm < 10 else cardinal(mm))
+    return out
+
+
+def spoken_times(script):
+    """Clock times in a script as they are read (D83): 8:00 → 八点, 11:40 → 十一点四十, 2:05 →
+    两点零五, and a dash between two times → 到. Used as the TTS input and as the text the
+    transcript is compared with; scripts without H:MM are returned unchanged."""
+    if not TIME.search(script):
+        return script
+    s = re.sub(r"(\d{1,2}:\d{2})\s*[—–-]+\s*(?=\d{1,2}:\d{2})", r"\1到", script)
+    return TIME.sub(_clock, s)
 
 
 def _ratio(a, b):
@@ -165,6 +195,13 @@ def nasal_only(want, got):
     return False
 
 
+def same_syllable(want, got):
+    """'li3' vs 'li4': the same syllable in another tone. Inside a listed name this is a
+    spelling of the name (Whisper writes the female-name 莉 for 李 in 李雅), not evidence about
+    the tone, so it is excused like a nasal-final variant, pass-with-note for a human ear (D83)."""
+    return want != got and want[:-1] == got[:-1]
+
+
 LATIN = re.compile(r"[A-Za-z][A-Za-z'’-]*(?:\s+[A-Za-z][A-Za-z'’-]*)*")
 
 
@@ -201,7 +238,8 @@ def name_substitute(script, heard, names, latin=None):
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op != "replace" or i2 - i1 != j2 - j1:
             continue
-        if all(i1 + k in spans and nasal_only(pa[i1 + k], pb[j1 + k]) for k in range(i2 - i1)):
+        if all(i1 + k in spans and (nasal_only(pa[i1 + k], pb[j1 + k]) or same_syllable(pa[i1 + k], pb[j1 + k]))
+               for k in range(i2 - i1)):
             for k in range(i2 - i1):
                 out[j1 + k] = a[i1 + k]
             name = next((n for n in names if a[i1] in n and any(m.start() <= i1 < m.end() for m in re.finditer(re.escape(n), a))), a[i1:i2])

@@ -358,6 +358,15 @@
   notebook's character grid is empty on both pages, the monitor behind shows no text. Before
   rendering, the clock prompt asked for a face with no numbers, no tick marks and no dots,
   the notebook for "every square blank", and Leah at home wears a sweater, not her jacket.
+- **2026-12-07** Unit 4 audio (D83). 237 new clips: 14 imported from the Tone Trainer, the rest recorded;
+  星 回 穿 打 知 re-keyed syllable → word and the gym's 每天 re-keyed for *měi tiān* (same audio). Checked
+  against a manifest built from a clean HEAD checkout. Five takes failed after 12 seeds, all from the
+  transcript check: 两点零五分。 and 星期四下午两点见！ (Whisper writes 2点, read 二), the 2.x timetable
+  (8:00—11:40 had no spoken form), the word 四点十四 (Whisper writes 4.14, read as a decimal) and CHEN's
+  李雅，现在几点？ (Whisper writes 莉雅 on all 40 seeds). Fixes in D83; all now pass, the last as
+  pass-with-note in docs/AUDIO_LISTEN.md. `--verify`: 1,338/1,338 pass, 2 pass-with-note, 0 waived;
+  −16.36…−15.70 LUFS, true peak ≤ −1.53 dBTP.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -876,6 +885,14 @@
   appear are removed with a radial mask (dark pixels in the ring between the hands' reach
   and the rim set to the face color), keeping the hands. Recorded in the verdict, original
   kept as `art/raw/ID_orig.png`.
+
+- **D83 Numbers and names Whisper writes its own way** (`tools/transcript.py`, `tools/audio.py`). (1) A lone
+  2 is read 两 where the script says 两 (两点, 两个), as 两千 already was. (2) A two-digit decimal Whisper
+  writes for a time (4.14, 2.05) also gets the clock reading 四点十四 / 两点零五. (3) Clock times in a script
+  (8:00—11:40) are spoken and compared as 八点到十一点四十, so the TTS doesn't guess. (4) The proper-name rule
+  (D45) also excuses the same syllable in another tone inside a listed name (莉 *lì* for 李 *lǐ* in 李雅):
+  Whisper spells names by frequency, so this says nothing about the tone; such a clip is pass-with-note
+  and listed for a human ear, like 陈进 for 陈静. All only add readings, so no clip that passed can fail.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on

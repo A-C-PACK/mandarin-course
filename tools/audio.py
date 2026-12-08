@@ -37,7 +37,8 @@ CHECKS per take (a failing take is re-recorded with a new seed, up to --attempts
   be heard with exactly the wanted syllables (any reading of each written character);
   Before comparing, the heard text is normalized (tools/transcript.py, D45): digit runs
   Whisper writes (138 2657 0418, 108) become the script's reading (幺三八…, 幺零八 /
-  一百零八), and an echo of the Whisper prompt is dropped. Proper-name rule (D45): a line
+  一百零八; a lone 2 as 两 where the script says 两), and an echo of the Whisper prompt is
+  dropped. Clock times in a script (8:00—11:40) are spoken and compared as 八点到十一点四十 (D83). Proper-name rule (D45): a line
   failing only because a listed name (data/src/names.txt, audio/names.json) was heard as a
   nasal-final near-homophone (陈进 for 陈静) or a listed transliteration (卡特 for Carter)
   passes as "pass-with-note" if a second Whisper pass prompted with the name writes the name
@@ -331,7 +332,7 @@ def name_check(text, wav, heard):
 
 
 def check_line(line, wav, ref, median, xref):
-    text = line["text"]
+    text = tr.spoken_times(line["text"])          # 8:00—11:40 is read 八点到十一点四十 (D83)
     r = an.transcribe(wav)
     heard = r["text"].strip()
     norm = tr.normalize_heard(text, heard)       # digits as the script reads them (D45)
@@ -512,7 +513,7 @@ def tts_text(line, fixes):
     text = re.sub(r"^\s*[A-Z][：:]\s*", "", text)     # "A：你叫什么名字？" (speaker labels in examples)
     for a, b in fixes.get("lines", {}).items():
         text = text.replace(a, b)
-    return text
+    return tr.spoken_times(text)
 
 
 def record(line, qa, voices, fixes, attempts):
