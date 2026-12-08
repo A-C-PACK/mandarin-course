@@ -1,5 +1,5 @@
 {
- "high_level_description": "The bright arrivals hall of a modern airport in Chengdu: a young foreign woman with a suitcase stands by a tall window, listening with earbuds and quietly repeating the sounds, with a plane outside.",
+ "high_level_description": "The bright, quiet arrivals hall of a modern airport in Chengdu: a young foreign woman waits beside a baggage belt for her suitcase, listening with earbuds and quietly repeating the sounds she hears, with a plane outside the window.",
  "style_description": {
   "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
   "lighting": "Gentle daylight with soft shadows.",
@@ -25,7 +25,7 @@
   ]
  },
  "compositional_deconstruction": {
-  "background": "A tall glass wall looking out on a runway with one plain white airplane under a hazy blue sky; no signs or screens.",
+  "background": "A tall glass wall looking out on a runway with one plain white airplane under a hazy blue sky; a plain grey baggage belt; no signs, no screens and no writing anywhere.",
   "elements": [
    {
     "type": "obj",
@@ -35,7 +35,7 @@
      1000,
      620
     ],
-    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, standing by her wheeled suitcase, wearing white earbuds, holding her phone turned towards herself so the screen cannot be seen, mouthing sounds with concentration.",
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, standing beside the baggage belt, wearing white earbuds, holding her phone face down against her chest, mouthing sounds with concentration.",
     "color_palette": [
      "#24477A",
      "#F2EDE4",
@@ -47,8 +47,8 @@
     "type": "obj",
     "bbox": [
      100,
-     600,
-     550,
+     640,
+     520,
      1000
     ],
     "desc": "A plain white airplane on the runway outside, with no writing or logos.",
@@ -61,15 +61,17 @@
    {
     "type": "obj",
     "bbox": [
-     750,
+     640,
      0,
      1000,
      1000
     ],
-    "desc": "The polished light floor of the hall.",
+    "desc": "A plain grey metal baggage belt curving across the hall, carrying a few plain suitcases with no tags or labels.",
     "color_palette": [
-     "#F2EDE4",
-     "#B8B4AE"
+     "#B8B4AE",
+     "#47423B",
+     "#D9A441",
+     "#B3261E"
     ]
    }
   ]

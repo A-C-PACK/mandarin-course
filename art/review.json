@@ -144,5 +144,45 @@
     "reason": "STYLE TEST A (candidate u03), not published. First render (16:16) came out byte-identical to B: once B was chosen, STYLE's art_style became B and the A entries carried no style override, so A was silently B. Fixed: every *-A entry in style_tests.json now states the contour-line art_style explicitly; re-rendered. Clean at full size (no glyphs; plain bowls, pots, stools; two people, four hands on the bowl). Compared with B on the same seed: sketchier ink contours, emptier counter and paler fills; B stays the house style (D53)."
    }
   ]
+ },
+ "u00": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:41",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed facade, distant terminal and skyline, bags, travelers. No glyph-like marks anywhere (windows, terminal roof, backpacks and bags plain). Leah matches the sheet (freckles, denim jacket, canvas bag); she pulls her suitcase behind her. A glass walkway rather than the curb, so the alt now says 'the airport's bright glass hall'. Four background travelers, all seen from behind and small; a cream cloth bunched behind her bag is the one odd object, minor. Hands acceptable."
+   }
+  ]
+ },
+ "l0-1": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:45",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed carousel posts, plane, suitcases, phone. Retouched (original l0-1_orig.png, fill pct 0 so the screen's own blue is used): a baggage-belt info screen on a post showing four text bars, painted plain blue; the smaller green panel was already blank. Plane has only windows, no logo; suitcases have no tags; phone shows only a dark back/edge. One person, matches the sheet (freckles), earbuds in, mouth mid-sound; hands natural on the phone. Matches the alt (waiting by the baggage belt, repeating the sound lesson)."
+   }
+  ]
+ },
+ "l0-2": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:49",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "No glyphs (plate blank), but the trunk is shut although the lesson has the driver loading her suitcase, the suitcase is a small yellow case rather than her big wheeled one, and the canopy background is nearly empty. Re-prompted: trunk lid raised, big wheeled suitcase, waiting taxis along the curb.",
+    "file": "l0-2_rej1.png"
+   },
+   {
+    "date": "2026-12-07 16:52",
+    "verdict": "accepted",
+    "seed": 146,
+    "reason": "Second render (seed 146). Full size + zoomed waiting taxis, terminal glass, car rear. Roof lights and number plates on the two background taxis are blank, terminal facade plain, no signs; the open trunk lid and lights carry no marks. Driver matches the sheet (light-blue short-sleeved shirt) loading her big red suitcase into the raised trunk; Leah matches (freckles), smiling at him. Car proportions stylized but readable. Matches the alt."
+   }
+  ]
  }
 }

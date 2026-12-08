@@ -116,6 +116,16 @@
   card syllables 谢 客 再 见 对 没 关 系 中) plus 13 Serena clips that exist and passed but now
   register as kind `word` / joined pinyin first (五 七 八 妈 马 大 气 起 文 妈妈 再见 谢谢 中国):
   `tools/audio.py` trainer import re-keys them without TTS.
+- **2026-12-07** Unit 0 images: u00, l0-1, l0-2 accepted (Units 0 and 1 image-complete).
+  Scenes rewritten to the TIMELINE first (D58): l0-1 now shows Leah by the baggage belt
+  waiting for her suitcase (the lesson's moment; the old prompt had her suitcase already),
+  and the u00 cover shows her walking through the airport's glass hall, so it no longer
+  repeats l0-2's taxi rank; "boot" → "trunk" in the l0-2 prompt (US English). **l0-1**
+  retouched (D54): a baggage-belt info screen with four text bars, painted plain blue.
+  **l0-2** first render rejected (trunk shut, a small case instead of her big suitcase,
+  empty background); seed 146 with the lid raised and waiting taxis along the curb accepted
+  (roof lights and plates blank). **u00** accepted as rendered (no marks; alt adjusted to
+  the glass hall). l0-1's alt in `content/lessons/0-1.js` and scenes.json now say the same.
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -313,6 +323,11 @@
   checks read their answers from the page's own lesson data (gap answer converted to tone
   numbers, say-it answer without punctuation), look for a visible ruby, and finish the first
   lesson that teaches a pattern before opening 句型 practice.
+- **D58 Scene prompts follow the lesson's moment in docs/TIMELINE.md**, checked before
+  rendering (what the person holds, where they stand, what time of day), and a unit cover
+  shows a different moment from any of its lesson scenes. Taxi roof lights and number
+  plates are named blank in every prompt that has a taxi.
+
 ## For Austin to review
 - **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;
   "Copy my choices" gives text to paste back). Cast: Leah = preset vivian, Chén Jìng =

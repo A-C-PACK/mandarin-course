@@ -1,5 +1,5 @@
 {
- "high_level_description": "Outside the arrivals hall of a modern airport in Chengdu in late summer: a young foreign woman with a suitcase waits at the front of a short taxi queue as a taxi pulls up to the curb.",
+ "high_level_description": "Late summer afternoon outside a huge modern airport in Chengdu: a young foreign woman who has just arrived walks out through the glass doors pulling a large wheeled suitcase, looking up at the city with excitement.",
  "style_description": {
   "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
   "lighting": "Gentle daylight with soft shadows.",
@@ -25,17 +25,17 @@
   ]
  },
  "compositional_deconstruction": {
-  "background": "The airport's huge curved white roof canopy on slim columns, with glass walls behind, and no signs anywhere.",
+  "background": "The airport's enormous curved white roof canopy on slim columns, a long glass facade behind, a hazy pale-blue sky and green trees in the distance; no signs, no screens, no shops and no writing anywhere.",
   "elements": [
    {
     "type": "obj",
     "bbox": [
-     300,
-     560,
+     250,
+     380,
      1000,
-     780
+     640
     ],
-    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, standing beside a large wheeled suitcase, looking at the taxi with a hopeful smile.",
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, walking forward out of the glass doors pulling a large wheeled suitcase, looking up and around with an excited smile.",
     "color_palette": [
      "#24477A",
      "#F2EDE4",
@@ -46,46 +46,46 @@
    {
     "type": "obj",
     "bbox": [
-     480,
-     20,
-     950,
-     520
-    ],
-    "desc": "A plain light-green and white taxi car pulling up to the curb, with no writing, numbers or logos on it.",
-    "color_palette": [
-     "#6FA27F",
-     "#FFFFFF",
-     "#47423B"
-    ]
-   },
-   {
-    "type": "obj",
-    "bbox": [
-     380,
-     800,
-     980,
-     1000
-    ],
-    "desc": "Two travelers seen from behind waiting in line with their bags.",
-    "color_palette": [
-     "#47423B",
-     "#D9A441",
-     "#B9825C"
-    ]
-   },
-   {
-    "type": "obj",
-    "bbox": [
      0,
      0,
-     300,
+     320,
      1000
     ],
-    "desc": "The wide curved white canopy roof with skylights, completely blank.",
+    "desc": "The wide curved white canopy roof with round skylights, completely blank.",
     "color_palette": [
      "#FFFFFF",
      "#F2EDE4",
      "#A9C4E0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     0,
+     1000,
+     330
+    ],
+    "desc": "A tall glass facade with sliding glass doors and plain frames, with no signs or lettering.",
+    "color_palette": [
+     "#A9C4E0",
+     "#FFFFFF",
+     "#B8B4AE"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     600,
+     700,
+     1000,
+     1000
+    ],
+    "desc": "Two travelers far away, seen from behind, walking with their bags.",
+    "color_palette": [
+     "#47423B",
+     "#D9A441",
+     "#B9825C"
     ]
    }
   ]

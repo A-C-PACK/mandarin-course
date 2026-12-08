@@ -4,7 +4,7 @@
 // Trainer (four-tone sets such as mā má mǎ mà; pitch pictures; the tone gym's syllable drills).
 export default {
   register: "a teacher's recorded voice lesson: Hú lǎoshī speaks, Leah repeats after her",
-  image: { id: "l0-1", alt: "In the arrivals hall at Chengdu airport, Leah listens with earbuds and practices the sounds of Mandarin." },
+  image: { id: "l0-1", alt: "In the arrivals hall at Chengdu airport, Leah waits by the baggage belt for her suitcase and repeats her teacher's recorded sound lesson through her earbuds." },
   teaches: {
     words: ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "妈妈", "马"],
     chars: ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "妈", "马"],

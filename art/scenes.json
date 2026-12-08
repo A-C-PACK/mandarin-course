@@ -80,17 +80,17 @@
   "alt": "Leah chats with her neighbor Zhāng āyí, who is carrying vegetables home, and her grandson Liú Hào under the ginkgo trees of a Chengdu street."
  },
  "u00": {
-  "desc": "Outside the arrivals hall of a modern airport in Chengdu in late summer: a young foreign woman with a suitcase waits at the front of a short taxi queue as a taxi pulls up to the curb.",
-  "background": "The airport's huge curved white roof canopy on slim columns, with glass walls behind, and no signs anywhere.",
+  "desc": "Late summer afternoon outside a huge modern airport in Chengdu: a young foreign woman who has just arrived walks out through the glass doors pulling a large wheeled suitcase, looking up at the city with excitement.",
+  "background": "The airport's enormous curved white roof canopy on slim columns, a long glass facade behind, a hazy pale-blue sky and green trees in the distance; no signs, no screens, no shops and no writing anywhere.",
   "elements": [
    [
     [
-     300,
-     560,
+     250,
+     380,
      1000,
-     780
+     640
     ],
-    "{LEAH}, standing beside a large wheeled suitcase, looking at the taxi with a hopeful smile.",
+    "{LEAH}, walking forward out of the glass doors pulling a large wheeled suitcase, looking up and around with an excited smile.",
     [
      "#24477A",
      "#F2EDE4",
@@ -100,49 +100,49 @@
    ],
    [
     [
-     480,
-     20,
-     950,
-     520
-    ],
-    "A plain light-green and white taxi car pulling up to the curb, with no writing, numbers or logos on it.",
-    [
-     "#6FA27F",
-     "#FFFFFF",
-     "#47423B"
-    ]
-   ],
-   [
-    [
-     380,
-     800,
-     980,
-     1000
-    ],
-    "Two travelers seen from behind waiting in line with their bags.",
-    [
-     "#47423B",
-     "#D9A441",
-     "#B9825C"
-    ]
-   ],
-   [
-    [
      0,
      0,
-     300,
+     320,
      1000
     ],
-    "The wide curved white canopy roof with skylights, completely blank.",
+    "The wide curved white canopy roof with round skylights, completely blank.",
     [
      "#FFFFFF",
      "#F2EDE4",
      "#A9C4E0"
     ]
+   ],
+   [
+    [
+     300,
+     0,
+     1000,
+     330
+    ],
+    "A tall glass facade with sliding glass doors and plain frames, with no signs or lettering.",
+    [
+     "#A9C4E0",
+     "#FFFFFF",
+     "#B8B4AE"
+    ]
+   ],
+   [
+    [
+     600,
+     700,
+     1000,
+     1000
+    ],
+    "Two travelers far away, seen from behind, walking with their bags.",
+    [
+     "#47423B",
+     "#D9A441",
+     "#B9825C"
+    ]
    ]
   ],
   "seed": 7,
-  "alt": "Leah waits with her suitcase at the front of the taxi queue outside Chengdu's airport as a taxi pulls up."
+  "alt": "Just landed in Chengdu, Leah walks through the airport's bright glass hall with her big suitcase, looking around with a smile."
  },
  "u01": {
   "desc": "A bright open-plan office of a small video-game studio in Chengdu: two young women colleagues talk by a desk near big windows, with plants and a pinboard of drawings of cute game creatures.",
@@ -1225,8 +1225,8 @@
   "alt": "Leah, with her suitcase, says goodbye to Zhāng āyí, Liú Hào and Chén Jìng outside her building in Chengdu."
  },
  "l0-1": {
-  "desc": "The bright arrivals hall of a modern airport in Chengdu: a young foreign woman with a suitcase stands by a tall window, listening with earbuds and quietly repeating the sounds, with a plane outside.",
-  "background": "A tall glass wall looking out on a runway with one plain white airplane under a hazy blue sky; no signs or screens.",
+  "desc": "The bright, quiet arrivals hall of a modern airport in Chengdu: a young foreign woman waits beside a baggage belt for her suitcase, listening with earbuds and quietly repeating the sounds she hears, with a plane outside the window.",
+  "background": "A tall glass wall looking out on a runway with one plain white airplane under a hazy blue sky; a plain grey baggage belt; no signs, no screens and no writing anywhere.",
   "elements": [
    [
     [
@@ -1235,7 +1235,7 @@
      1000,
      620
     ],
-    "{LEAH}, standing by her wheeled suitcase, wearing white earbuds, holding her phone turned towards herself so the screen cannot be seen, mouthing sounds with concentration.",
+    "{LEAH}, standing beside the baggage belt, wearing white earbuds, holding her phone face down against her chest, mouthing sounds with concentration.",
     [
      "#24477A",
      "#F2EDE4",
@@ -1246,8 +1246,8 @@
    [
     [
      100,
-     600,
-     550,
+     640,
+     520,
      1000
     ],
     "A plain white airplane on the runway outside, with no writing or logos.",
@@ -1259,24 +1259,26 @@
    ],
    [
     [
-     750,
+     640,
      0,
      1000,
      1000
     ],
-    "The polished light floor of the hall.",
+    "A plain grey metal baggage belt curving across the hall, carrying a few plain suitcases with no tags or labels.",
     [
-     "#F2EDE4",
-     "#B8B4AE"
+     "#B8B4AE",
+     "#47423B",
+     "#D9A441",
+     "#B3261E"
     ]
    ]
   ],
   "seed": 7,
-  "alt": "In the arrivals hall at Chengdu airport, Leah listens with earbuds and practices the sounds of Mandarin."
+  "alt": "In the arrivals hall at Chengdu airport, Leah waits by the baggage belt for her suitcase and repeats her teacher's recorded sound lesson through her earbuds."
  },
  "l0-2": {
-  "desc": "At the airport taxi rank in Chengdu: a friendly taxi driver lifts a young foreign woman's suitcase into the boot of his taxi while she thanks him.",
-  "background": "The airport's covered curb with a wide plain canopy and columns; no signs anywhere.",
+  "desc": "At the airport taxi rank in Chengdu: a friendly taxi driver lifts a young foreign woman's suitcase into the trunk of his taxi while she thanks him.",
+  "background": "The airport's covered curb under a wide plain white canopy with columns and a glass wall, and a few more plain taxis waiting further along; no signs anywhere.",
   "elements": [
    [
     [
@@ -1285,7 +1287,7 @@
      1000,
      420
     ],
-    "{DRIVER}, smiling and lifting a suitcase into the open boot of the car.",
+    "{DRIVER}, smiling and lifting a big wheeled suitcase up into the open trunk of the car with both hands.",
     [
      "#A9C4E0",
      "#1C1A17",
@@ -1299,7 +1301,7 @@
      1000,
      560
     ],
-    "The back of a plain light-green and white taxi with its boot open, with no writing, numbers or number plate.",
+    "The back of a plain light-green and white taxi with its trunk lid raised high and open, with no writing, numbers or number plate.",
     [
      "#6FA27F",
      "#FFFFFF",
@@ -1322,8 +1324,8 @@
     ]
    ]
   ],
-  "seed": 7,
-  "alt": "At the taxi rank, a driver puts Leah's suitcase in the boot of his taxi as she thanks him."
+  "seed": 146,
+  "alt": "At the taxi rank, a driver puts Leah's suitcase in the trunk of his taxi as she thanks him."
  },
  "l1-1": {
   "desc": "The entrance of a video-game studio's bright open-plan office in Chengdu: a young Chinese woman welcomes a new foreign colleague at the door while their manager walks over smiling.",
