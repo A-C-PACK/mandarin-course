@@ -230,7 +230,7 @@ export default {
       { q: "In the counting rhyme, how far does the child count?", options: ["From one to five", "From one to ten", "From five to ten"], answer: 0,
         why: "[[一二三四五]]: one, two, three, four, five, then up the mountain to hunt the tiger.",
         whyWrong: [null, "The rhyme stops at [[五]], five: [[一二三四五]].", "It starts at [[一]], one: [[一二三四五]]."] },
-      { q: "In the second tongue twister, what is [[{{十四|fourteen}}]]?", options: ["14", "40", "4"], answer: 0,
+      { q: "In the first tongue twister, what is [[{{十四|fourteen}}]]?", options: ["14", "40", "4"], answer: 0,
         why: "[[十]] ten + [[四]] four = 14. Chinese builds numbers the way it says them: ten-four.",
         whyWrong: [null, "Forty is the other way around: [[{{四十|forty}}]], four tens.", "Four alone is just [[四]]; [[{{十四|fourteen}}]] is ten + four."] },
       { q: "[[{{妈妈|Mom}}{{骂|scolds}}{{马|the horse}}]]: which syllable has the light tone?", options: ["The second <<ma>> of <<māma>>", "<<mà>>, to scold", "<<mǎ>>, the horse"], answer: 0,

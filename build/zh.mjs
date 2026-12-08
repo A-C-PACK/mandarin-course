@@ -316,6 +316,18 @@ export function tclass(syl) { return "t" + (toneOf(syl) || 5); }
 // written word, so its pinyin keeps the space instead of running together ("WángFāng").
 // A personal or place name (every pinyin word capitalized: "Chén Jìng") stays ONE <ruby> with the space inside its
 // pinyin, like a glossed phrase: two rubies opened a gap inside the name ("陈 静", Audit 02 §6).
+// A word written with a GB/T hyphen (第二 dì-èr, 两三 liǎng-sān) is shown as one ruby group per part; the part before
+// the hyphen keeps it in its pinyin ("dì-" | "èr"), so the ruby spells the word as the transcript does (Audit 03).
+function hyphenated(tk) {
+  if (!tk.wpy || !tk.wpy.includes("-") || tk.gloss || oneName(tk)) return tk;
+  const parts = tk.wpy.trim().split(/([\s-]+)/), sizes = wordSizes(tk);
+  const chunks = parts.filter((_, k) => k % 2 === 0), seps = parts.filter((_, k) => k % 2 === 1);
+  if (sizes.length !== chunks.length) return tk;
+  const py = [...tk.py];
+  let at = 0;
+  sizes.forEach((n, k) => { at += n; if (seps[k] && seps[k].includes("-") && py[at - 1]) py[at - 1] += "-"; });
+  return { ...tk, py };
+}
 function groups(tk) { return tk.gloss || oneName(tk) ? [[...tk.t].length] : wordSizes(tk); }
 function oneName(tk) { return !!tk.wpy && /\s/.test(tk.wpy.trim()) && tk.wpy.trim().split(/\s+/).every((w) => /^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/.test(w)); }
 // syllables per written pinyin word ("hěn hǎochī" → [1, 2]); one group when it can't be split
@@ -349,6 +361,7 @@ function isName(tk) {
 function rubyWord(tk) {
   const cs = [...tk.t];
   cs.forEach((c) => USED.add(c));
+  tk = hyphenated(tk);   // 第二 dì-èr: the hyphen stays visible in the ruby (GB/T 16159, Audit 03)
   if (NO_PY && !tk.gloss && !(isName(tk) && !NO_PY.has(tk.word))) return esc(tk.t);
   const isNew = CTX.newWords.has(tk.word) || tk.gloss;
   // a glossed phrase stays one <ruby> (one tooltip target); its pinyin keeps the spaces between words

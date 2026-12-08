@@ -168,3 +168,39 @@ The build registers every clip and (draft builds) writes `audio/manifest.json`:
 `{id, who, text, pinyin, kind: "line" | "word" | "syllable"}`, the contract of
 `tools/audio.py`. A clip is published only with `audio/<id>.mp3` and a passing record in
 `audio/qa.json` whose `key` matches (text unchanged since recording).
+
+## 9. Accuracy conventions (D72, `docs/ACCURACY_SWEEP.md`)
+Audits count every Chinese error, and three caps C3 at 2. Check these before calling a lesson done.
+
+**Light tone.** The lexicon decides, and `python3 tools/test_pinyin.py` guards it (`tools/tests/light_tone.tsv`):
+- A syllable that 现代汉语词典 marks always light (·, no tone) is written light: *péngyou, dōngxi, rènshi, yīfu,
+  shíhou, xiānsheng, xǐhuan, piàoliang, dìfang, yìsi, kèqi, shūfu, míngbai*.
+- Place suffixes are light: 里 (*fángjiān li, jiāli, zhèli, nàli, nǎli*), 边/面 after 上下里外前后左右
+  (*shàngbian, qiánmian*), 上 after a noun (*zhuōzi shang*), and directional complements (*jìnlai, huíqu*).
+- A compound keeps its part's light tone (*xiǎopéngyou, nánpéngyou, bú kèqi, méi guānxi*), except
+  大学生/中学生/小学生/留学生 (*-xuéshēng*, as 现汉).
+- Words 现汉 marks only "usually light" keep their tone: *zhīdào, shēngrì, pángbiān, zhèbiān, nàbiān*.
+- Don't write a reading by hand to get around the lexicon. If a word reads wrong, fix `data/src/*.txt`, rebuild
+  the lexicon, and add a row to `light_tone.tsv`. A multi-character dialect or course word goes into
+  `extra_words.txt` (要得 *yàodé*), or the engine splits it (要 + 得 *yào de*).
+- Words are written whole (GB/T 16159): *liánxìrén, péngyouquān*. A number + measure + noun phrase is spaced
+  (*yì jiā rén*). Watch for number strings that form a word by accident: 三元五一斤 reads 五一 "May Day". Write
+  三块五一斤 or `{一|yì}`.
+
+**Questions and answers.**
+- The answer answers the question asked. 你在哪儿工作？ needs a place, not a job.
+- A short answer reuses the question's verb: 你住在成都吗？ → 不，… / 住 / 不住, never 不在. Only a 在 question takes 在 / 不在.
+- Confirming something you've heard takes 对 (外婆说你有一只狗？ → 对，…).
+- A wrong option must be wrong Chinese, or clearly wrong for the prompt. If natives say it (你好 to an older woman,
+  这书, emphatic 菜是有点儿辣), it isn't a distractor. Or make the prompt require the key ("politely, with 您").
+
+**Story facts.** Check every place, time, duration, floor, price, family member, job and map relation in
+TIMELINE before writing, and add new facts to it. The Yùlín map is one line from the street: restaurant, school,
+movie theater, big supermarket (with the bookstore), hospital; the small supermarket is outside the gate. Note
+that X后边是Y fills the spot: never put two places behind the same thing.
+
+**Naturalness.**
+- Say it the way a Mainland speaker would, using only what's been taught. When the natural form needs one new
+  word, gloss it ({{可以|may}}, {{就行|is fine}}, {{打字|to type}}) rather than keep a stiff line.
+- Written numbers (forms, cards, messages) use digits (138 2657 0418). 幺 is for speech only.
+- Avoid calques from English: 周末怎么样？, not 你的周末怎么样？ Drinking water is 凉水, not 冷水. Use a comma in 是，也不是.

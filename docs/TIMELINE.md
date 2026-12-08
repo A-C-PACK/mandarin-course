@@ -26,7 +26,7 @@ Saturday 6 February 2027).
 | 王阿姨 Wáng āyí | (no lines) | studio, 1.1 | an older woman who works at the studio; Chén Jìng greets her with 您好 |
 | 孙老师 Sūn lǎoshī | OLDER_M | Leah's building, 1.1, 1.3 | about 60, a teacher; neighbor in Leah's building; apartment 108 (幺零八) |
 | 赵阿姨 Zhào āyí | OLDER_F | Leah's building, 1.1 role play, u01, 2.3 role play, u02 | about 60, retired neighbor; tells Leah what is near the compound gate (2.3) |
-| 高峰 Gāo Fēng | GAO | language-exchange café, 1.2; 2.1 practice | mid-30s doctor from Chongqing, works in Chengdu, lives in Yùlín, learning English; has one daughter, 5, and no son (2.1) |
+| 高峰 Gāo Fēng | GAO | language-exchange café, 1.2; 2.1 practice | mid-30s doctor from Chongqing, works at a hospital in Chengdu (我在医院工作, 1.2), lives in Yùlín, learning English; has one daughter, 5, and no son (2.1) |
 | 王芳 Wáng Fāng (Fiona) | YOUNG_F | café, 1.2, 1.3; 2.1 practice; 2.2 role play; u02 | 20, from Chengdu, English student at Sichuan University, lives in Yùlín; speaks Sichuanese; WeChat wangfang_cd, cell 139 8012 6615. Family of four: parents, an older brother who works in Beijing, and her (2.1). Visits Leah's apartment (2.2 role play). |
 | 林月 Lín Yuè | VARIOUS_F | café, 1.2 role play, u01; 2.3 practice | 28, from Chengdu, teacher at Sichuan University; two bookstores but no movie theater near her home (not in Yùlín); in mid-Sep plans to visit Leah's home (u02 writing model) |
 | 吴林 Wú Lín | VARIOUS_F | studio office, 1.3 | 25, admin colleague who makes staff cards |
@@ -60,8 +60,8 @@ Saturday 6 February 2027).
 | Sat 29 Aug, 4 p.m. | Zhāng āyí's apartment, across the landing | family photo; Leah's family; Liú Hào arrives: first meeting | 2.1 |
 | Sat 29 Aug, 19:40 | Zhāng āyí's family WeChat group | “她没有男朋友” | 2.1 read |
 | Sat 5 Sep, 3 p.m. | Leah's apartment | Chén Jìng's first visit; her phone under the chair; then Zhāng āyí brings laundry the wind blew onto her balcony (two pieces are Leah's, one is hers) and finds Mīmi under Leah's bed | 2.2 |
-| Sun 6 Sep, 10 a.m. | the lanes of Yùlín | Liú Hào shows Leah around (on foot): small supermarket on this side; movie theater in front of the primary school (his old school); big supermarket behind the theater, with a bookstore inside; hospital behind the big supermarket; a restaurant in front of the theater; an older man asks Leah the way. Leah shops at the supermarket, Liú Hào goes to the bookstore inside it | 2.3 |
-| early Sep | the compound's notice board | residents' committee page for new residents (a primary and a middle school nearby, drive slowly; taxi or subway to the train station) | 2.3 read |
+| Sun 6 Sep, 10 a.m. | the lanes of Yùlín | Liú Hào shows Leah around (on foot): small supermarket on this side, outside the compound gate. **Map, one line from the street:** a restaurant, then the primary school (his old school), the movie theater behind the school, the big supermarket (with a bookstore inside) behind the theater, the hospital behind the big supermarket (A3-C3: 电影院在学校后边, 电影院后边是超市, 超市后边是医院, 饭店在学校前边); an older man asks Leah the way. Leah shops at the supermarket, Liú Hào goes to the bookstore inside it | 2.3 |
+| early Sep | the compound's notice board | residents' committee page for new residents (a small supermarket outside the compound and the big one behind the theater, with the bookstore; a primary and a middle school nearby, drive slowly; the hospital behind the big supermarket; taxi or subway to the train station) | 2.3 read |
 | mid-Sep (Mon 14 Sep, 20:12) | WeChat | Liú Hào sends Leah a photo of his dorm at Sichuan University | u02 read |
 
 ## Who knows whom (end of Unit 2)

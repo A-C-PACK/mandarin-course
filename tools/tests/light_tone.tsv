@@ -1,0 +1,50 @@
+# Light-tone policy readings (D72, docs/ACCURACY_SWEEP.md). word <TAB> lexicon py <TAB> why
+# test_pinyin.py fails if data/lexicon.json disagrees. Add a row whenever a sweep settles a word.
+这里	zhèli	现汉 zhè·li; 里 light like 哪里, 家里 (Audit 03 E1)
+那里	nàli	现汉 nà·li (Audit 03 E1)
+哪里	nǎli	现汉 nǎ·li; said náli (sandhi from the underlying third tone)
+家里	jiāli	现汉 jiā·li; CC-CEDICT jiālǐ overruled
+小朋友	xiǎopéngyou	follows 朋友 péngyou (Audit 03 E2)
+男朋友	nánpéngyou	follows 朋友
+女朋友	nǚpéngyou	follows 朋友
+朋友圈	péngyouquān	follows 朋友; one word (GB/T 16159)
+要得	yàodé	现汉 〈方〉yàodé, one adjective (Audit 03 E3)
+进来	jìnlai	directional complement light (现汉 jìn//·lái); CC-CEDICT jìnlái overruled
+上边	shàngbian	place suffix 边 light (现汉 ·bian)
+下边	xiàbian	place suffix 边 light
+里边	lǐbian	place suffix 边 light
+外边	wàibian	place suffix 边 light
+前边	qiánbian	place suffix 边 light
+后边	hòubian	place suffix 边 light
+左边	zuǒbian	place suffix 边 light
+右边	yòubian	place suffix 边 light
+上面	shàngmian	place suffix 面 light, as 边 (was shàngmiàn; 后面 was already hòumian)
+下面	xiàmian	place suffix 面 light
+里面	lǐmian	place suffix 面 light
+外面	wàimian	place suffix 面 light
+前面	qiánmian	place suffix 面 light
+后面	hòumian	place suffix 面 light
+这边	zhèbiān	pronoun, not a place suffix: full tone (HSK 2026, CC-CEDICT); 那边/哪边 the same
+那边	nàbiān	as 这边; CC-CEDICT nàbian overruled for consistency
+哪边	nǎbiān	as 这边
+旁边	pángbiān	full tone (HSK 2026, CC-CEDICT; 现汉 marks it usually light, not always)
+大学生	dàxuéshēng	现汉 dàxuéshēng: the compound restores the tone of 学生 xuésheng
+中学生	zhōngxuéshēng	as 大学生
+小学生	xiǎoxuéshēng	as 大学生
+留学生	liúxuéshēng	as 大学生
+外孙	wàisūn	full tone (HSK-style, CC-CEDICT)
+东西	dōngxi	"thing" (dōngxī is "east and west")
+认识	rènshi	现汉 rèn·shi
+喜欢	xǐhuan	现汉 xǐ·huan
+漂亮	piàoliang	现汉 piào·liang
+客气	kèqi	现汉 kè·qi
+先生	xiānsheng	现汉 xiān·sheng
+衣服	yīfu	现汉 yī·fu
+时候	shíhou	现汉 shí·hou
+太太	tàitai	现汉 tài·tai
+地方	dìfang	现汉 dì·fang ("place")
+意思	yìsi	现汉 yì·si
+舒服	shūfu	现汉 shū·fu
+明白	míngbai	现汉 míng·bai
+知道	zhīdào	usually light in 现汉 (zhī·dào); kept toned, as HSK 2026 and most textbooks
+生日	shēngrì	usually light in 现汉; kept toned, as HSK 2026

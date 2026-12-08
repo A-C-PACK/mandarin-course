@@ -261,6 +261,23 @@
   233 recorded, all passing first time through `tools/audio.py --attempts 10` (Unit 2 erhua lines: 21,
   F3 measured 19, clear 18, unprompted 8). `--verify`: 869/869 clips pass, 1 pass-with-note
   (Carter是姓吗？), 0 waived; −16.36…−15.70 LUFS, true peak ≤ −1.53 dBTP.
+- **2026-12-07** AUDIT 03 fix A3-C3 (D72): a sweep of whole error classes, not spot fixes
+  (`docs/ACCURACY_SWEEP.md`). E1–E4 fixed as the audit words them (这里 *zhèli*, 那里 *nàli*, 哪里 *nǎli* said
+  *náli*; 小朋友 *xiǎopéngyou*; 要得 *yàodé*; 不，他们在深圳工作). The 2.3 map is one line from the street
+  (restaurant, school, theater, big supermarket, hospital) everywhere, and the 是 sentence holds. Gāo Fēng
+  answers "where" (我在医院工作). Audit 02's N1–N5 are fixed, along with the 1.2 culture sentence, the *dì-èr*
+  hyphen (now shown in ruby too) and *liánxìrén* / *yì jiā rén*. Two independent "strict native editor" reads
+  found about 20 more points in Units 0–2. All are fixed: wrong-verb and hearsay answers, defensible distractors,
+  the taxi time, the tongue-twister number, the laundry line, phone numbers in digits, 几 *jī*, and others.
+  Light tone checked on every word shown (325 ruby pairs) against CC-CEDICT and 现汉; the policy is pinned in
+  `tools/tests/light_tone.tsv` and guarded by `tools/test_pinyin.py` (compound rule included). 22 clips to
+  record or re-check are listed in ACCURACY_SWEEP §5. Unit 3 draft findings are passed to its writer (§6).
+- **2026-12-07** Unit 3 · 吃饭了吗？ content (D73–D74, draft: audio and images to do). 3.1 多少钱？ (market,
+  prices, 太…了, 给/找, 斤), 3.2 我要一碗牛肉面 (Mǎ shīfu's shop, 想/要/可以, 还, 杯/碗, 买单), 3.3 我喜欢吃辣的
+  (dinner at Zhāng āyí's, 喜欢/爱/觉得, degree words, 吧, 不要, 还没有), test u03 (6 sections, every can-do).
+  110 / 110 / 115 min. Coverage --strict 0 forward uses; lint 0 in content; langcheck 0; key balance ≤ ⅓ on all
+  four pages. Scenes l3-1, l3-2, l3-3 in art/scenes.json (not rendered). Followed CONTENT_GUIDE §9 / D72 (凉水,
+  周末怎么样, 三元五一斤 fixed, 也 rule, emphatic 是 distractor removed, Lǐ Yǎ in direct address).
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -672,6 +689,40 @@
   儿), trying up to --attempts seeds. Unit 0–1 一点儿 lines (11): prompted pass 11/11 before and after;
   F3 measured and passing 9/11 → 11/11; clear drop ≤ 0.90 7/11 → 10/11 (CHEN 我也会说一点儿！ 0.951
   after 20 seeds); unprompted pass 1/11 both times. 哪儿 lines 5/5 on all three.
+
+- **D72 Light tone, answers and facts by policy, not by line** (Audit 03 A3-C3; overrides D67's 这里/那里/小朋友
+  readings). (1) **Light tone follows 现代汉语词典, by class:** always-light syllables (·, no tone) are light;
+  place suffixes are light (里 after a noun or 这/那/哪, 边/面 after 上下里外前后左右, 上 after a noun) and so are
+  directional complements; a compound keeps its part's light tone (小朋友 like 朋友) unless 现汉 restores it
+  (大学生 *dàxuéshēng*); "usually light" words outside those classes keep their tone (知道, 生日, 旁边, 这边/那边),
+  as in HSK 2026. Where CC-CEDICT and 现汉 disagree, 现汉 wins. D67 had kept 这里 *zhèlǐ* from the HSK list; the
+  audit counted the mismatch with 哪里 *nǎli* in the same sentence, and the class rule removes that kind of split.
+  The 面 words (前面 … 外面) go light with the 边 words, since the list had 后面 *hòumian* beside 前面 *qiánmiàn*.
+  (2) **Readings live in the lexicon sources, pinned by a test:** `tools/tests/light_tone.tsv` and the compound
+  rule in `tools/test_pinyin.py` fail on drift, so a later unit can't reintroduce a split. Neither generator
+  needed a new rule. (3) **GB/T hyphens show in ruby** (第二 → "dì-" over 第, "èr" over 二; `hyphenated()` in
+  `build/zh.mjs`), so the title and its transcript spell the word the same way. (4) **A distractor that natives
+  say is not a distractor:** change the option, or make the prompt require the key ("with the respectful
+  'you'"). (5) **Natural over taught-only:** when the natural line needs one new word, it is glossed
+  ({{可以}}, {{就行}}, {{用}}, {{打字}}, {{想}}) rather than keeping a stiff line; coverage `--strict` stays 0.
+  (6) **Written numbers are digits**; 幺 is speech. (7) 咪咪 stays *Mīmi* (a pet name spoken like 妈妈, not CC-CEDICT's
+  onomatopoeia *mīmī*). Conventions for writers: CONTENT_GUIDE §9.
+- **D73 Unit 3 scope: words pulled forward or added** (2026-12-07). 3.1 teaches 了 only inside 太…了
+  (G1-67 needs it; 了 as a past/change marker waits for its plan lesson) and 斤 (the plan glossed it, but the can-do
+  needs learners to say 两斤). 3.2 pulls 还 "also, in addition" forward from 4-3 with G1-61 (ordering "and also…"
+  is the can-do), 肉 from 8-3 with 牛肉 and 牛肉面, and adds 师傅, 杯 and 碗 (said in every order). 3.3 adds 辣
+  (a card and a word: the unit's theme) and 还没有 "not yet" as a set phrase (the answer to 吃饭了吗？). Course words
+  扫码, 买单, 慢用, 回锅肉, 麻婆豆腐, 花椒, 拉面, 还没有 in `extra_words.txt`. A character card for a polyphone the
+  engine can't read alone (还 hái, 得 dé) is voiced and spelled with the card's `py`; hand-writing lists of bare
+  characters take the card's reading (build/lesson.mjs, build/exercises.mjs, build/build.mjs words_used,
+  qa/zh_lint.mjs). Story dates: market and Mǎ shīfu's on Sat 12 Sep, dumplings Sun 13 Sep, dinner Sat 19 Sep,
+  studio Mon 21 Sep, test chat Tue 22 Sep (docs/TIMELINE.md).
+- **D74 Unit 3 review: points not taken** (independent review, 2026-12-07). Erhua (有点儿, 一点儿) stays: the
+  course teaches standard Putonghua with 儿 (Chengdu speakers drop it, but the course's register is Mainland
+  standard). 喝茶 as *hēchá* is the generator's word list (CC-CEDICT has 喝茶 as one entry), left for the pinyin
+  owner rather than patched in content. In 3.2 Leah pays after eating although the culture note says noodle shops
+  usually take payment at the counter first: Mǎ shīfu is a neighbor and Chén Jìng a regular, and the note says
+  "usually". The Xinhua Hualong figure (21,000+ shops) stays as cited.
 
 ## For Austin to review
 - **Audio to hear (D45, D70)**: `docs/AUDIO_LISTEN.md` plays the one clip no machine check

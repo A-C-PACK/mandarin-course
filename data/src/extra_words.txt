@@ -24,6 +24,10 @@
 英文|Yīngwén|n|| English (language)
 杭州话|Hángzhōuhuà|n|| the Hangzhou dialect
 巴适|bāshì|adj|| (Sichuanese) great, just right, comfortable
+要得|yàodé|adj|| (Sichuanese) OK!, fine, will do
+联系人|liánxìrén|n|个| contact (person), on a notice or form
+一家人|yī jiā rén|phrase|| one family, the whole family
+朋友圈|péngyouquān|n|| WeChat Moments (friends' feed)
 一月|yīyuè|time|| January
 二月|èryuè|time|| February
 三月|sānyuè|time|| March

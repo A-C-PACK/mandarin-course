@@ -6,7 +6,7 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 ## Fixes (from audits)
 AUDIT 03 (audits/03.md): C5, C7 → 5; C2, C6, C8 → 4; C3 still 2 (gate: 4 errors). See PROGRESS
 "Rubric questions" on why this is not STUCK and the change of method for C3.
-- [ ] A3-C3 Chinese: E1 这里/那里/哪里 → light-tone 里 (zhèli, nàli, nǎli) everywhere incl. tone box,
+- [x] A3-C3 Chinese: E1 这里/那里/哪里 → light-tone 里 (zhèli, nàli, nǎli) everywhere incl. tone box,
   lexicon override and Serena clips; E2 小朋友 xiǎopéngyou; E3 要得 yàodé; E4 2.1 不在 → 不，他们在深圳工作;
   2.3 map contradiction (电影院/超市); 1.2 你在哪儿工作？→ answer says where; Audit 02's five open
   naturalness notes (我叫他周明，好吗 / 你叫我孙老师 / 名字写中文吗 / 我住幺零八 / Gāo Fēng joke); 1.2
@@ -14,6 +14,10 @@ AUDIT 03 (audits/03.md): C5, C7 → 5; C2, C6, C8 → 4; C3 still 2 (gate: 4 err
   test titles. **Method change:** a systematic sweep, not spot fixes — every lexicon word with a
   light-tone reading in CC-CEDICT/现汉 checked against what the site shows; every Q/A pair in every
   dialogue checked for answering the question asked; every story/map fact checked against TIMELINE.
+  **Done 2026-12-07** (D72, `docs/ACCURACY_SWEEP.md`): every point fixed as worded, plus ~20 more from two
+  independent native-editor reads. Light tone by class (现汉), pinned in `tools/tests/light_tone.tsv` and
+  `tools/test_pinyin.py`. Writer conventions in CONTENT_GUIDE §9. Clips to record or re-check: ACCURACY_SWEEP
+  §5 (goes to A3-C8). Unit 3 draft findings: ACCURACY_SWEEP §6.
 - [ ] A3-C6 Punctuation drift where pinyin is shown over every word ("小 商店 。"); line height where
   pinyin sits inside English text; 2.2 empty table header.
 - [ ] A3-C9 Gloss buttons: one-language aria-label (Chinese word in a lang span, English gloss).
@@ -180,7 +184,8 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
 - [~] U2 Unit 2 · 我的家 + test. **Content done 2026-12-07** (draft: audio and images to do;
   coverage --strict 0 forward uses; independent review fixed, D66–D67). Images done
   2026-12-07 (u02, l2-1, l2-2, l2-3; D71).
-- [ ] U3 Unit 3 · 吃饭了吗？ + test
+- [~] U3 Unit 3 · 吃饭了吗？ + test. **Content done 2026-12-07** (draft: audio and images to do;
+  coverage --strict 0 forward uses; independent review fixed, D73–D74; scenes l3-1–l3-3 in art/scenes.json).
 - [ ] U4 Unit 4 · 我的一天 + test
 - [ ] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam
 - [ ] U6 Unit 6 · 怎么走？ + test

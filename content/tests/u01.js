@@ -110,7 +110,7 @@ export default {
         {
           type: "choice", lang: "zh", title: "Choose the right words.",
           items: [
-            { q: "To your 60-year-old neighbor, Ms. Zhào:", options: ["赵阿姨，您好！", "赵阿姨，你好！", "阿姨{赵|Zhào}，您好！"], answer: 0,
+            { q: "To your 60-year-old neighbor, Ms. Zhào, politely, with the respectful “you”:", options: ["赵阿姨，您好！", "赵阿姨，你好！", "阿姨{赵|Zhào}，您好！"], answer: 0,
               why: "An older person: surname + [[阿姨]], and [[您]].",
               whyWrong: [null, "[[你]] is too casual for an older neighbor: [[您好]].", "The title comes after the surname: [[赵阿姨]]."], card: ["赵阿姨，您好！", "Hello, Zhào āyí!"] },
             { q: "To a seven-year-old child: “How old are you?”", options: ["你几岁？", "您多大？", "你是几岁？"], answer: 0,

@@ -139,7 +139,7 @@
 1:那边|nàbiān|pron|| over there
 1:那个|nàge|pron|| that (one)
 1:哪个|nǎge|pron|| which (one)
-1:那里|nàlǐ|pron|| there
+1:那里|nàli|pron|| there
 1:哪里|nǎli|pron|| where
 1:男|nán|adj|| male
 1:男朋友|nánpéngyou|n|个| boyfriend
@@ -236,7 +236,7 @@
 1:先生|xiānsheng|n|位| Mr.; sir; husband
 1:现在|xiànzài|time|| now
 1:小|xiǎo|adj|| small, little; young
-1:小朋友|xiǎopéngyǒu|n|个| child, kid
+1:小朋友|xiǎopéngyou|n|个| child, kid
 1:小时|xiǎoshí|n|个| hour
 1:小学|xiǎoxué|n|所| elementary school
 1:小学生|xiǎoxuéshēng|n|个| elementary school student
@@ -285,7 +285,7 @@
 1:这|zhè|pron|| this
 1:这边|zhèbiān|pron|| this side, over here
 1:这个|zhège|pron|| this (one)
-1:这里|zhèlǐ|pron|| here
+1:这里|zhèli|pron|| here
 1:真|zhēn|adv,adj|| really; real, true
 1:正在|zhèngzài|adv|| (before a verb) be in the middle of …-ing
 1:这儿|zhèr|pron|| here
@@ -397,7 +397,7 @@
 2:篮球|lánqiú|n|个| basketball
 2:累|lèi|adj|| tired
 2:离|lí|prep|| (distance) from: 离这儿很远 "far from here"
-2:里面|lǐmiàn|place|| inside
+2:里面|lǐmian|place|| inside
 2:楼|lóu|n|座| building; floor (三楼 "third floor")
 2:路|lù|n|条| road; (bus) route: 18路 "No. 18 bus"
 2:绿茶|lǜchá|n|杯| green tea
@@ -424,7 +424,7 @@
 2:跑|pǎo|v|| run
 2:跑步|pǎobù|v|| run, jog
 2:票|piào|n|张| ticket
-2:前面|qiánmiàn|place|| in front; ahead
+2:前面|qiánmian|place|| in front; ahead
 2:起来|qǐlai|v|| get up, rise
 2:晴|qíng|adj|| sunny, clear
 2:球|qiú|n|个| ball
@@ -433,7 +433,7 @@
 2:肉|ròu|n|块| meat
 2:商场|shāngchǎng|n|家| shopping mall
 2:上来|shànglai|v|| come up
-2:上面|shàngmiàn|place|| on top, above
+2:上面|shàngmian|place|| on top, above
 2:上去|shàngqu|v|| go up
 2:上网|shàngwǎng|v|| go online
 2:生日|shēngrì|n|个| birthday
@@ -454,7 +454,7 @@
 2:跳舞|tiàowǔ|v|| dance
 2:头|tóu|n|| head
 2:外国|wàiguó|n|| foreign country; foreign
-2:外面|wàimiàn|place|| outside
+2:外面|wàimian|place|| outside
 2:完|wán|v|| finish; (after a verb) done: 吃完 "finish eating"
 2:万|wàn|num|| ten thousand
 2:忘|wàng|v|| forget
@@ -464,7 +464,7 @@
 2:为什么|wèi shénme|pron|| why
 2:洗|xǐ|v|| wash
 2:下来|xiàlai|v|| come down
-2:下面|xiàmiàn|place|| below, under; next
+2:下面|xiàmian|place|| below, under; next
 2:笑|xiào|v|| laugh, smile
 2:小孩儿|xiǎoháir|n|个| child, kid
 2:小时候|xiǎoshíhou|time|| in childhood, as a child

@@ -1087,7 +1087,7 @@
    "id": "1:那里",
    "word": "那里",
    "level": 1,
-   "py": "nàlǐ",
+   "py": "nàli",
    "en": "there",
    "alts": []
   },
@@ -1863,7 +1863,7 @@
    "id": "1:小朋友",
    "word": "小朋友",
    "level": 1,
-   "py": "xiǎopéngyǒu",
+   "py": "xiǎopéngyou",
    "en": "child, kid",
    "alts": []
   },
@@ -2257,7 +2257,7 @@
    "id": "1:这里",
    "word": "这里",
    "level": 1,
-   "py": "zhèlǐ",
+   "py": "zhèli",
    "en": "here",
    "alts": []
   },
@@ -3153,7 +3153,7 @@
    "id": "2:里面",
    "word": "里面",
    "level": 2,
-   "py": "lǐmiàn",
+   "py": "lǐmian",
    "en": "inside",
    "alts": []
   },
@@ -3369,7 +3369,7 @@
    "id": "2:前面",
    "word": "前面",
    "level": 2,
-   "py": "qiánmiàn",
+   "py": "qiánmian",
    "en": "in front; ahead",
    "alts": []
   },
@@ -3441,7 +3441,7 @@
    "id": "2:上面",
    "word": "上面",
    "level": 2,
-   "py": "shàngmiàn",
+   "py": "shàngmian",
    "en": "on top, above",
    "alts": []
   },
@@ -3609,7 +3609,7 @@
    "id": "2:外面",
    "word": "外面",
    "level": 2,
-   "py": "wàimiàn",
+   "py": "wàimian",
    "en": "outside",
    "alts": []
   },
@@ -3689,7 +3689,7 @@
    "id": "2:下面",
    "word": "下面",
    "level": 2,
-   "py": "xiàmiàn",
+   "py": "xiàmian",
    "en": "below, under; next",
    "alts": []
   },

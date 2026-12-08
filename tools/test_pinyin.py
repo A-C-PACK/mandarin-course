@@ -29,8 +29,41 @@ def run_py(src, fills):
         return "ERROR:" + "".join(c for c, _, _ in e.items)
 
 
+# A compound keeps the light syllables of a word inside it (朋友 péngyou → 小朋友 xiǎopéngyou, Audit 03 E2),
+# except where 现代汉语词典 restores the tone (D72): these compounds are listed in light_tone.tsv with a reason.
+COMPOUND_EXCEPTIONS = {"大学生", "中学生", "小学生", "留学生"}
+
+
+def light_tone_checks():
+    """Pinned policy readings (tools/tests/light_tone.tsv) and the compound rule, on data/lexicon.json."""
+    words = json.loads((ROOT / "data/lexicon.json").read_text())["words"]
+    fails = []
+    for line in (ROOT / "tools/tests/light_tone.tsv").read_text().splitlines():
+        if line.strip() and not line.startswith("#"):
+            w, py, *_ = line.split("\t")
+            got = words.get(w, {}).get("py")
+            if got != py:
+                fails.append(f"light_tone.tsv: {w} should be {py}, lexicon has {got}")
+    curated = {w: e for w, e in words.items() if len(w) >= 2 and e["src"] in ("hsk", "extra")}
+    light = lambda e: [s.endswith("5") and s != "r5" for s in e["num"].split()]
+    for w, e in curated.items():
+        if w in COMPOUND_EXCEPTIONS:
+            continue
+        for h, he in curated.items():
+            if h != w and h in w:
+                k = w.index(h)
+                a, b = light(e)[k:k + len(h)], light(he)
+                if a != b:
+                    fails.append(f"compound: {w} {e['py']} doesn't keep the light tones of {h} {he['py']}")
+    return fails
+
+
 def main():
     verbose = "-v" in sys.argv
+    lt = light_tone_checks()
+    for f in lt:
+        print("LIGHT FAIL", f)
+    print(f"light tone: {'ok' if not lt else str(len(lt)) + ' failures'}")
     cs = cases()
     fails = 0
     for src, exp, fills in cs:
@@ -63,7 +96,7 @@ def main():
         print(f"js:     {len(cs) - jfails}/{len(cs)} passed")
     else:
         print("js:     skipped (build/pinyin.mjs or node missing)")
-    return 1 if fails or jfails else 0
+    return 1 if fails or jfails or lt else 0
 
 
 if __name__ == "__main__":
