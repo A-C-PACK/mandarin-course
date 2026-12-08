@@ -14,14 +14,15 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.rmSync(path.join(OUT, "keyboard-ops.txt"), { force: true });
 const PAGES = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const pages = PAGES.length ? PAGES : ["lesson/1-1.html", "test/unit-1.html", "tones.html", "review.html"];
-const server = await serve(8815);
+const PORT = +process.env.QA_PORT || 8815;   // QA_PORT: run beside another walk
+const server = await serve(PORT);
 const browser = await chromium.launch();
 const problems = [];
 for (const [vpName, vp] of [["phone", { width: 390, height: 844 }], ["desktop", { width: 1440, height: 900 }]]) {
   const ctx = await browser.newContext({ viewport: vp });
   const page = await ctx.newPage();
   for (const p of pages) {
-    await page.goto("http://127.0.0.1:8815/" + p, { waitUntil: "load" });
+    await page.goto(`http://127.0.0.1:${PORT}/` + "" + p, { waitUntil: "load" });
     await page.waitForTimeout(300);
     const steps = p.startsWith("lesson/") ? 9 : 1;
     let log = "";
@@ -73,7 +74,7 @@ for (const [vpName, vp] of [["phone", { width: 390, height: 844 }], ["desktop", 
   const page = await ctx.newPage();
   const key = async (loc, k = "Enter") => { await loc.focus(); await page.keyboard.press(k); await page.waitForTimeout(60); };
   for (const p of pages.filter((q) => /^(lesson|test)\//.test(q))) {
-    await page.goto("http://127.0.0.1:8815/" + p, { waitUntil: "load" });
+    await page.goto(`http://127.0.0.1:${PORT}/` + "" + p, { waitUntil: "load" });
     await page.evaluate(() => document.querySelectorAll(".step").forEach((s) => s.classList.add("active")));
     let log = `\n## keyboard operation: ${p}\n`;
     const secs = page.locator("section.exercise");
@@ -125,9 +126,10 @@ for (const [vpName, vp] of [["phone", { width: 390, height: 844 }], ["desktop", 
   let log = "\n## keyboard flows\n";
   const focused = () => page.evaluate(() => { const e = document.activeElement; return e ? `${e.tagName.toLowerCase()} «${(e.getAttribute("aria-label") || e.textContent || "").replace(/\s+/g, " ").trim().slice(0, 50)}»` : "none"; });
   const tabTo = async (re, max = 60) => { for (let k = 0; k < max; k++) { await page.keyboard.press("Tab"); if (re.test(await focused())) return true; } return false; };
-  // the deck fills when a lesson's word step is opened
-  await page.goto("http://127.0.0.1:8815/lesson/1-1.html#step-4", { waitUntil: "load" }); await page.waitForTimeout(300);
-  await page.goto("http://127.0.0.1:8815/review.html", { waitUntil: "load" }); await page.waitForTimeout(300);
+  // the deck fills when a lesson's word step is completed (Next at its bottom)
+  await page.goto(`http://127.0.0.1:${PORT}/` + "lesson/1-1.html#step-4", { waitUntil: "load" }); await page.waitForTimeout(300);
+  await page.locator("#step-4 .step-nav .btn-primary").click(); await page.waitForTimeout(300);
+  await page.goto(`http://127.0.0.1:${PORT}/` + "review.html", { waitUntil: "load" }); await page.waitForTimeout(300);
   const steps = [];
   steps.push(["Tab to «Review due cards»", await tabTo(/Review due cards/)]);
   await page.keyboard.press("Enter"); await page.waitForTimeout(200);
@@ -141,7 +143,7 @@ for (const [vpName, vp] of [["phone", { width: 390, height: 844 }], ["desktop", 
   log += "\n### review.html\n" + steps.map(([t, ok]) => `${ok ? "ok  " : "FAIL"} ${t}`).join("\n") + "\n\n" + (await page.locator("main").ariaSnapshot()).split("\n").slice(0, 40).join("\n") + "\n";
   steps.filter(([, ok]) => !ok).forEach(([t]) => problems.push(`review.html keyboard flow: ${t}`));
   // tone gym: the first game, played from the keyboard
-  await page.goto("http://127.0.0.1:8815/tones.html", { waitUntil: "load" }); await page.waitForTimeout(300);
+  await page.goto(`http://127.0.0.1:${PORT}/` + "tones.html", { waitUntil: "load" }); await page.waitForTimeout(300);
   const g = [];
   g.push(["Tab to «Pick the tone»", await tabTo(/Pick the tone/)]);
   await page.keyboard.press("Enter"); await page.waitForTimeout(400);

@@ -25,12 +25,13 @@ export function md(s) {
   let t = String(s ?? "")
     .replace(/\[\[#(.+?)\]\]/g, (_, x) => hold(`<span class="zh trad" lang="zh-Hant">${esc(x)}</span>`))
     .replace(/\[\[=(.+?)\]\]/g, (_, x) => hold(`<span class="zh" lang="zh-Hans">${zhBare(x)}</span>`))
-    .replace(/\[\[(.+?)\]\]/g, (_, x) => hold(zhs(x)))
+    .replace(/\[\[(.+?)\]\]/g, (_, x) => hold(zhs(x, "zi")))   // zi: inline in English (line height, app.css)
     .replace(/<<(.+?)>>/g, (_, x) => hold(pySpan(x)));
   t = esc(t)
     .replace(/_\[(.+?)\]_/g, "<i>$1</i>")
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
-    .replace(/\^\^(.+?)\^\^/g, '<b class="hl">$1</b>');
+    .replace(/\^\^(.+?)\^\^/g, '<b class="hl">$1</b>')
+    .replace(/(\d+)–(\d+)/g, '<span class="nobr">$1–$2</span>');   // ranges (steps 6–9, 25–60 characters) never wrap after the dash
   return t.replace(/\u0001(\d+)\u0002/g, (_, i) => keep[+i]);
 }
 import { tclass } from "./zh.mjs";

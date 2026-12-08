@@ -80,7 +80,7 @@ export function lessonSittings(L) {
 function sittingsText(L) {
   const p = lessonSittings(L);
   if (p.length === 1) return "one sitting";
-  const parts = p.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`));
+  const parts = p.map(([a, b]) => (a === b ? `${a}` : `<span class="nobr">${a}–${b}</span>`));   // a range never wraps after its dash (Audit 02 §6)
   return `${["", "one", "two", "three", "four"][p.length]} sittings: steps ${parts.slice(0, -1).join(", ")}, then ${parts.at(-1)}`;
 }
 
@@ -100,11 +100,14 @@ ${g.watch ? `<div class="watch">${icon("tip")}<p><b>Watch out.</b> ${md(g.watch)
 </section>`;
 }
 // A pattern formula: "Subject + [[叫]] + name" → colored slots; English slots and Chinese parts.
+// " · " separates two formulas on one line ("Subject + [[姓]] + surname · Subject + [[叫]] + full name"): each
+// becomes its own row of slots (Audit 02 §4: the "·" used to land inside one slot, "surname · Subject").
 export function formula(f) {
-  return f.split(/\s*\+\s*/).map((part, i) => {
-    const isZh = /^\[\[.*\]\]$/.test(part.trim());
+  const rows = String(f).split(/\s+·\s+/).map((one) => one.split(/\s*\+\s*/).map((part, i) => {
+    const isZh = /\[\[/.test(part);
     return `<span class="slot${isZh ? " slot-zh" : ""} s${i % 4}">${md(part.trim())}</span>`;
-  }).join('<span class="plus" aria-hidden="true">+</span><span class="visually-hidden"> plus </span>');
+  }).join('<span class="plus" aria-hidden="true">+</span><span class="visually-hidden"> plus </span>'));
+  return rows.length === 1 ? rows[0] : rows.map((r) => `<span class="f-row">${r}</span>`).join('<span class="visually-hidden">; or: </span>');
 }
 
 // ---------- tone focus box (DESIGN §6) ----------
@@ -299,7 +302,7 @@ ${more}`;
   resetShown();
   sec.words = `${player([], L.level, { label: "Play all words", vocab: true }).replace('data-player=""', 'data-player="__VOCAB__"')}
 <div class="hide-en-off" data-vocab>${L.words.map((g) => `<section class="vocab-group"><h3>${g.zh ? `${zhs(g.zh)} ` : ""}<span class="en-label">${esc(g.group)}</span></h3><ul class="vocab">${g.items.map(([z, en, note]) => { const id = audio(VOCAB_VOICE, z, "word"); vIds.push(id); const e = wordEntry(plainZh(z)); const mw = note?.mw || e?.mw; return `<li>${play(id, "Listen: " + plain(en))}<span><span class="zh" lang="zh-Hans">${zh(z)}</span>${note?.pos || e?.pos ? ` <span class="pos">${esc(note?.pos || e?.pos)}</span>` : ""}<span class="en" lang="en">${md(en)}${mw ? ` · measure word ${zhs(mw)}` : ""}</span></span></li>`; }).join("")}</ul></section>`).join("")}</div>
-<p class="callout info">${icon("cards")}<span>These words are now in your <a href="../review.html"><span lang="zh-Hans">复习</span> Review</a> deck.</span></p>
+<p class="callout info">${icon("cards")}<span>These words join your <a href="../review.html"><span lang="zh-Hans">复习</span> Review</a> deck when you finish this step: do the quick check below, or press <i>Next</i> at the bottom.</span></p>
 ${exercise({ type: "match", title: "Quick check: match the words.", pairs: (L.wordsCheck || shuffle(allVocab, L.id).slice(0, 6)).map(([z, en]) => [z, en]) }, ctx)}`;
   sec.words = sec.words.replace("__VOCAB__", vIds.join(","));
 

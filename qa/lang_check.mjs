@@ -9,11 +9,12 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 const DIST = path.join(ROOT, process.env.SERVE_DIR || "dist");
 const pages = [];
 (function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) { if (!/^(audio|img|fonts|hw)$/.test(f)) walk(p); } else if (f.endsWith(".html")) pages.push(path.relative(DIST, p)); } })(DIST);
-const server = await serve(8814);
+const PORT = +process.env.QA_PORT || 8814;
+const server = await serve(PORT);
 const browser = await chromium.launch(); const page = await browser.newPage();
 let total = 0; const out = [];
 for (const p of pages) {
-  await page.goto("http://127.0.0.1:8814/" + p, { waitUntil: "load" });
+  await page.goto(`http://127.0.0.1:${PORT}/` + p, { waitUntil: "load" });
   await page.waitForTimeout(150);
   const bad = await page.evaluate(() => {
     document.querySelectorAll(".step").forEach((s) => s.classList.add("active"));

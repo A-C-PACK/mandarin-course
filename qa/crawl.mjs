@@ -6,6 +6,7 @@
 // 2. Every page in Chromium, Firefox and WebKit at 390×844 and 1440×900: console errors,
 //    page errors, failed requests, horizontal overflow; lesson pages are walked step by step.
 // 3. axe-core (WCAG 2.2 A/AA rules) on every page and lesson step, both sizes (Chromium).
+//    Every visible run of Chinese is measured: under 18 px (DESIGN §3) is a failure.
 // 4. Load time on a throttled connection (Chromium): every lesson and test, plus one page of every other type.
 // 5. A smoke test of the interactive parts (audio, exercises, progress export/import).
 // Writes qa/out/report.json (+ screenshots with --shots) and exits 1 on any failure.
@@ -69,6 +70,36 @@ for (const p of pages) {
 report.links.forEach((l) => fail(`link: ${l}`));
 console.log(`links: ${linkCount} checked, ${report.links.length} broken${DRAFT ? `, ${MISSING.size} clips not recorded yet (draft)` : ""}`);
 
+// ---------- 2b. Chinese is never smaller than 18 px (DESIGN §3; Audit 02 §6) ----------
+// Every visible text run with Han characters (outside <rt>), its computed font size, with closed <details> opened
+// for the measurement (and their fonts loaded) and closed again. Run on every page and lesson step, in each browser at both sizes.
+const ZH_MIN_PX = 18;
+function smallChinese(page) {
+  return page.evaluate(async (min) => {
+    const opened = [...document.querySelectorAll("details:not([open])")].filter((d) => d.offsetParent !== null);
+    opened.forEach((d) => { d.open = true; });
+    // let the fonts the opened text needs finish loading: closing first aborts the download (a Firefox console error)
+    if (opened.length) { await new Promise((ok) => requestAnimationFrame(() => ok())); await document.fonts.ready; }
+    const out = [], seen = new Set();
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const n = w.currentNode;
+      if (!/\p{Script=Han}/u.test(n.nodeValue)) continue;
+      const el = n.parentElement;
+      if (el.closest("rt, script, style, template, noscript, [hidden]") || !el.getClientRects().length) continue;
+      const cs = getComputedStyle(el);
+      if (cs.visibility === "hidden" || cs.display === "none") continue;
+      const px = parseFloat(cs.fontSize);
+      if (px >= min - 0.05) continue;
+      const where = `${el.tagName.toLowerCase()}${el.classList.length ? "." + [...el.classList].join(".") : ""} in ${el.parentElement.tagName.toLowerCase()}${el.parentElement.classList.length ? "." + el.parentElement.classList[0] : ""}`;
+      const key = `${px.toFixed(1)} px ${where} (lang ${el.closest("[lang]")?.lang})`;
+      if (!seen.has(key)) { seen.add(key); out.push(`${key} «${n.nodeValue.trim().slice(0, 10)}»`); }
+    }
+    opened.forEach((d) => { d.open = false; });
+    return out.slice(0, 6);
+  }, ZH_MIN_PX);
+}
+
 // ---------- 2–3. browsers ----------
 const server = await serve(PORT);
 const engines = { chromium, firefox, webkit };
@@ -84,7 +115,9 @@ async function visit(browser, bname, size, p, page) {
   await page.goto(BASE + p, { waitUntil: "load" });
   await page.waitForTimeout(150);
   const steps = p.startsWith("lesson/") ? 9 : 1;
-  const res = { errors: errs, overflow: [] };
+  const res = { errors: errs, overflow: [], smallZh: [] };
+  // the review list draws only the learner's cards: give it every card for this visit, so its Chinese is measured too
+  if (p === "review.html") { await page.evaluate(() => { const k = "kks-progress-v1", st = JSON.parse(localStorage.getItem(k) || "{}"); st.v = 1; st.deck = {}; for (const id of Object.keys(window.DECK || {})) st.deck[id] = { b: 1, due: Date.now(), src: window.DECK[id].src, n: 0 }; localStorage.setItem(k, JSON.stringify(st)); }); await page.reload({ waitUntil: "load" }); await page.waitForTimeout(150); }
   for (let s = 1; s <= steps; s++) {
     if (steps > 1) { await page.evaluate((n) => { location.hash = "step-" + n; }, s); await page.waitForTimeout(120); }
     const ov = await page.evaluate(() => {
@@ -107,6 +140,8 @@ async function visit(browser, bname, size, p, page) {
       serious.forEach((v) => fail(`axe ${v.impact} ${v.id} (${v.nodes.length}) on ${tag}: ${v.help}`));
       minor.forEach((v) => report.axe[tag] && 0);
     }
+    const small = await smallChinese(page);
+    if (small.length) res.smallZh.push({ step: s, small });
   }
   return res;
 }
@@ -123,6 +158,7 @@ for (const bname of PERF_ONLY ? [] : BROWSERS) {
       report.pages[`${bname} ${size} ${p}`] = res;
       res.errors.forEach((e) => fail(`${bname} ${size} ${p}: ${e}`));
       res.overflow.forEach((o) => fail(`${bname} ${size} ${p} step ${o.step}: overflow ${o.ov.join("; ")}`));
+      res.smallZh.forEach((o) => fail(`${bname} ${size} ${p} step ${o.step}: Chinese under ${ZH_MIN_PX} px: ${o.small.join("; ")}`));
     }
     await ctx.close();
   }

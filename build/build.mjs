@@ -11,7 +11,7 @@ import { pathToFileURL } from "node:url";
 import { ROOT, esc, md, plain, person, audio, audioManifest, missingAudio, isMissing, icon, writeFile, setDry, OUT_DIR, pySpan } from "./lib.mjs";
 import { zh, zhs, zhBare, plainZh, pinyinLine, setZhContext, setDraft, zhProblems, lexicon, LEXICON_SOURCE, wordsOf, hanChars, isHan, wordEntry } from "./zh.mjs";
 import { course, allUnits, allLessons } from "../content/course.js";
-import { renderLesson, lessonMinutes, stepName, STEPS, isHandwriting } from "./lesson.mjs";
+import { renderLesson, lessonMinutes, stepName, STEPS, isHandwriting, formula } from "./lesson.mjs";
 import { renderTest, testMinutes } from "./test.mjs";
 import { contentErrors, balance, hwUsed, play, tonePic } from "./exercises.mjs";
 import { ensureStrokeData } from "./hanzi.mjs";
@@ -64,7 +64,10 @@ const firstLesson = allLessons().find((l) => lessons[l.id]);
 }
 
 // ---------- shell ----------
-export function rel(depth) { return depth ? "../".repeat(depth) : ""; }
+export function rel(depth) { return typeof depth === "string" ? depth : depth ? "../".repeat(depth) : ""; }
+// 404.html is served at whatever URL was missed (/lesson/x/y.html), so its links are root-relative (Audit 02 §7).
+// SITE_BASE is the path the site is published under: "/" by default; a project site sets e.g. SITE_BASE=/kaikou-shuo/.
+const SITE_BASE = (process.env.SITE_BASE || "/").replace(/\/?$/, "/");
 const NAV = [
   ["index.html", "map", "Course", null, "home"],
   ["review.html", "cards", "Review", "复习", "review"],
@@ -427,7 +430,7 @@ ${Object.entries(tests).map(([id, t]) => `<tr><td><a href="test/${t.exam ? id : 
 function reviewPage() {
   simple("review.html", `<span lang="zh-Hans">复习</span> Review`, "review", `
 <p class="sub lead">Spaced review: words, characters and patterns come back just before you forget them.</p>
-<div data-review-empty class="callout info" hidden>${icon("info")}<p>Your deck is empty for now. Words join it when you open a lesson's <span lang="zh-Hans">词</span> Words step, characters at the <span lang="zh-Hans">字</span> Characters step, and patterns when you finish a lesson. ${firstLesson ? `<a href="lesson/${firstLesson.id}.html">Start with lesson ${firstLesson.id.replace("-", ".")}</a>.` : ""}</p></div>
+<div data-review-empty class="callout info" hidden>${icon("info")}<p>Your deck is empty for now. Words join it when you finish a lesson's <span lang="zh-Hans">词</span> Words step (its exercises, or <i>Next</i> at the bottom), characters when you finish its <span lang="zh-Hans">字</span> Characters step, and patterns when you finish the lesson. ${firstLesson ? `<a href="lesson/${firstLesson.id}.html">Start with lesson ${firstLesson.id.replace("-", ".")}</a>.` : ""}</p></div>
 <div data-review>
   <div class="boxes" role="list" aria-label="Cards per box">${[1, 2, 3, 4, 5].map((b) => `<div role="listitem"><b data-box="${b}">0</b><span>Box ${b} · ${["", "today", "after 1 day", "after 3 days", "after 1 week", "after 16 days"][b]}</span></div>`).join("")}</div>
   <p style="margin-top:var(--s4)"><b data-due-count>0</b> cards due now. <span class="muted">A card you know moves up one box and comes back later (after 1, 3, 7, then 16 days); a card you miss goes back to box 1, due today.</span></p>
@@ -457,11 +460,15 @@ function patternsPage() {
 <h3><span class="pat-formula">${formulaHtml(p.formula)}</span></h3><p>${md(p.en)} · taught in <a href="lesson/${p.lesson}.html">lesson ${p.lesson.replace("-", ".")}</a> <span class="status" data-lock="${p.lesson}"></span></p>
 <ul class="examples">${p.examples.slice(0, 3).map((e) => { const id = audio("LEAH", e.zh[0]); return `<li class="ex">${play(id, "Listen: " + plain(e.en))}<span><span class="zh zl" lang="zh-Hans">${zh(e.zh[0])}</span><span class="en">${md(e.en)}</span></span></li>`; }).join("")}</ul>
 </div></article>`).join("")}</div>
-${later.length ? `<section class="soon"><h2 class="h-sec">Coming with later lessons</h2><p>${later.length} more patterns arrive as their lessons are published: ${later.map((p) => `lesson ${p.lesson.replace("-", ".")}`).join(", ")}.</p></section>` : ""}`;
+${later.length ? `<section class="soon"><h2 class="h-sec">Coming with later lessons</h2><p>${later.length} more patterns arrive as their lessons are published: ${comingLessons(later)}.</p></section>` : ""}`;
   simple("patterns.html", `<span lang="zh-Hans">句型</span> Patterns`, "patterns", inner, "patterns", { extraScripts: ["assets/deck.js"] });
 }
-function formulaHtml(f) {
-  return f.split(/\s*\+\s*/).map((part, i) => `<span class="slot${/\[\[/.test(part) ? " slot-zh" : ""} s${i % 4}">${md(part.trim())}</span>`).join('<span class="plus" aria-hidden="true">+</span><span class="visually-hidden"> plus </span>');
+const formulaHtml = formula;   // one formula renderer for lessons and the Patterns page
+// "lessons 2.3, 3.1 and 4.2": each lesson once, in course order (Audit 02 §6: duplicates, unsorted)
+function comingLessons(list) {
+  const ids = [...new Set(list.map((p) => p.lesson))].sort((a, b) => { const [x, y] = [a, b].map((s) => s.split("-").map(Number)); return x[0] - y[0] || x[1] - y[1]; });
+  const names = ids.map((id) => id.replace("-", "."));
+  return (names.length === 1 ? "lesson " : "lessons ") + (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0]);
 }
 
 // ---------- 声调 tone gym ----------
@@ -535,8 +542,8 @@ function tonesPage() {
 function notFound() {
   setZhContext({});
   const body = `<div class="wrap col"><div class="page-head"><h1>Page not found</h1><p class="sub"><span lang="zh-Hans">${zhBare("找不到")}</span> <span lang="zh-Latn-pinyin">zhǎo bu dào</span>: we can't find that page. It may not exist yet.</p>
-<p><a class="btn btn-primary" href="index.html">${icon("map")} Go to the course map</a></p></div></div>`;
-  writeFile("404.html", layout({ title: "Page not found", page: "404", body }));
+<p><a class="btn btn-primary" href="${SITE_BASE}index.html">${icon("map")} Go to the course map</a></p></div></div>`;
+  writeFile("404.html", layout({ title: "Page not found", depth: SITE_BASE, page: "404", body }));
 }
 
 // ---------- run ----------
@@ -587,7 +594,7 @@ const pages = [];
 // each page preloads the Sans 400 chunks its own characters need (D46)
 for (const p of pages) {
   const f = path.join(DIST, p);
-  const r = "../".repeat(p.split("/").length - 1);
+  const r = p === "404.html" ? SITE_BASE : "../".repeat(p.split("/").length - 1);
   const links = fonts.sans400For(p).map((n) => `<link rel="preload" href="${r}fonts/${n}" as="font" type="font/woff2" crossorigin>`).join("\n");
   fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace(/__SANS400__\n?/g, links ? links + "\n" : ""));
 }

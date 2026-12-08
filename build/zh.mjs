@@ -314,7 +314,10 @@ export function setZhContext(ctx) { CTX = { newWords: new Set(), ...ctx }; }
 export function tclass(syl) { return "t" + (toneOf(syl) || 5); }
 // A word written as several pinyin words (names "Wáng Fāng", "nǐ hǎo", "dì-yī") gets one <ruby> per
 // written word, so its pinyin keeps the space instead of running together ("WángFāng").
-function groups(tk) { return tk.gloss ? [[...tk.t].length] : wordSizes(tk); }
+// A personal or place name (every pinyin word capitalized: "Chén Jìng") stays ONE <ruby> with the space inside its
+// pinyin, like a glossed phrase: two rubies opened a gap inside the name ("陈 静", Audit 02 §6).
+function groups(tk) { return tk.gloss || oneName(tk) ? [[...tk.t].length] : wordSizes(tk); }
+function oneName(tk) { return !!tk.wpy && /\s/.test(tk.wpy.trim()) && tk.wpy.trim().split(/\s+/).every((w) => /^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/.test(w)); }
 // syllables per written pinyin word ("hěn hǎochī" → [1, 2]); one group when it can't be split
 function wordSizes(tk) {
   const n = [...tk.t].length;
@@ -350,12 +353,16 @@ function rubyWord(tk) {
   const isNew = CTX.newWords.has(tk.word) || tk.gloss;
   // a glossed phrase stays one <ruby> (one tooltip target); its pinyin keeps the spaces between words
   const starts = new Set();
-  if (tk.gloss) wordSizes(tk).reduce((a, b) => (starts.add(a), a + b), 0);
+  if (tk.gloss || oneName(tk)) wordSizes(tk).reduce((a, b) => (starts.add(a), a + b), 0);
   let i = 0;
   return groups(tk).map((g) => {
     const chars = cs.slice(i, i + g), py = tk.py.slice(i, i + g).map((x) => x || "");
     i += g;
     const cls = `w${isNew ? " nw" : ""}`;
+    // Characters-only text (test readings): the few words that keep pinyin (untaught names, glosses) carry it in
+    // an overhanging span instead of <ruby>, so pinyin wider than its characters doesn't open a gap around the word
+    // ("是 陈静 ，  杭州 人", Audit 02 §6). \u0003 marks the end, so closing punctuation can join the word (render).
+    if (NO_PY) return `<span class="pyo-w"><span class="pyo">${chars.map(esc).join("")}<span class="pyo-t py" lang="zh-Latn-pinyin" aria-hidden="true">${py.map((x, k) => `${k && starts.has(i - g + k) ? " " : ""}<span class="${tclass(x)}">${esc(x)}</span>`).join("")}</span>\u0003`;
     if (g === 1) return `<ruby class="${cls}">${esc(chars[0])}<rt lang="zh-Latn-pinyin" aria-hidden="true" class="${tclass(py[0])}">${esc(py[0])}</rt></ruby>`;
     // A word of several characters gets ONE <rt> with its syllables joined (word pinyin, "shénme"), each
     // syllable a tone-colored span. Per-character <rt>s pushed the characters apart wherever a syllable is
@@ -364,18 +371,41 @@ function rubyWord(tk) {
     return `<ruby class="${cls}">${chars.map(esc).join("")}<rt lang="zh-Latn-pinyin" aria-hidden="true">${syl}</rt></ruby>`;
   }).join("");
 }
+// How far (in em of the characters) a word's pinyin sticks out on each side in characters-only text; 0 when it shows
+// none. Source Sans letters average ~0.5em, at the pinyin's .62em size.
+function pyoOverhang(tk) {
+  if (!(tk.gloss || (isName(tk) && !NO_PY.has(tk.word)))) return 0;
+  const letters = tk.py.join(" ").length;
+  return Math.max(0.05, (letters * 0.62 * 0.52 - [...tk.t].length) / 2);
+}
 function pySpan(text) {
   return `<span class="py" lang="zh-Latn-pinyin">${text.split(/(\s+)/).map((s) => (/\S/.test(s) ? `<span class="${tclass(s)}">${esc(s)}</span>` : s)).join("")}</span>`;
 }
 
 function render(tokens) {
   let html = "";
+  let prevHan = false;
+  let lastOh = null, since = 0;   // characters-only text: overhang of the last pinyin-bearing word, em of plain text since
   for (const tk of tokens) {
+    // a <wbr> between two words: Firefox doesn't break between adjacent nowrap rubies (no text between them), so a
+    // line of new words ran past the edge of a phone (2.3, the u02 test); a ruby stays one unbreakable word
+    if (tk.han && prevHan) html += "<wbr>";
+    if (!tk.open && !tk.close) prevHan = !!tk.han;
     if (tk.open) { html += tk.open === "b" ? "<b>" : '<b class="hl">'; continue; }
     if (tk.close) { html += "</b>"; continue; }
     if (tk.en) { html += `<span lang="en">${esc(tk.t)}</span>`; continue; }
     if (tk.pyOnly) { html += pySpan(tk.t); continue; }
-    if (!tk.han) { html += esc(tk.t); continue; }
+    if (!tk.han) { html += esc(tk.t); since += [...tk.t].length / 2; continue; }   // punctuation: some engines set it half width
+    if (NO_PY) {
+      // two overhanging pinyin words close together ("陈静，杭州"): push the second one just far enough apart
+      const oh = pyoOverhang(tk);
+      if (!oh) { since += [...tk.t].length; }
+      else {
+        const need = lastOh != null ? lastOh + oh + 0.2 - since : 0;
+        if (need > 0.01) html += `<span class="pyo-gap" style="margin-left:${need.toFixed(2)}em"></span>`;
+        lastOh = oh; since = 0;
+      }
+    }
     if (tk.gloss) {
       html += `<span class="gloss" tabindex="0" role="button" aria-label="${esc(tk.t)}: ${esc(tk.gloss)}">${rubyWord(tk)}<span class="tip" lang="en" role="tooltip">${esc(tk.wpy || tk.py.join(" "))} · ${esc(tk.gloss)}</span></span>`;
       continue;
@@ -388,7 +418,8 @@ function render(tokens) {
   // across it; a word joiner didn't help either, and a nowrap wrapper span stopped Firefox breaking after it.
   // A zero-width space after the ruby keeps the break opportunity the punctuation gave (Firefox breaks a line
   // of nowrap rubies only at text between them).
-  return html.replace(/<\/rt><\/ruby>([，。？！、：；”’）》…]+)/g, "</rt>$1<rt></rt></ruby>\u200b");
+  return html.replace(/<\/rt><\/ruby>([，。？！、：；”’）》…]+)/g, "</rt>$1<rt></rt></ruby>\u200b")
+    .replace(/\u0003([，。？！、：；”’）》…]+)/g, "</span>$1</span>\u200b").replace(/\u0003/g, "</span></span>");
 }
 
 function tokensOf(text, where = text) {

@@ -20,12 +20,16 @@ npm run serve        # http://localhost:8800/
 ```
 
 `dist/` is the whole site. It works offline after the first visit (service worker).
+Its pages link to each other relatively, except `404.html`, which a host serves at any missed URL and so
+uses root-relative links: publish the site at a domain root, or build with `SITE_BASE=/path/` for a project
+path (for example `SITE_BASE=/kaikou-shuo/ npm run build`).
 
 ## Checks
 
 ```
 npm test             # qa/crawl.mjs: every page in Chromium, Firefox and WebKit at 390×844 and 1440×900,
-                     #   axe, throttled-3G load of every lesson and test (2 s budget, 1.5 s target), smoke walk-through
+                     #   axe, Chinese under 18 px (every visible run, every step), throttled-3G load of every lesson
+                     #   and test (2 s budget, 1.5 s target), smoke walk-through
                      #   (QA_PORT=… to run beside another crawl; node qa/crawl.mjs --perf-only for load times alone)
 npm run lint         # qa/zh_lint.mjs: full-width punctuation, traditional characters, pinyin for every word, [[…]] marking, 一/不, US English
 npm run contrast     # qa/contrast.mjs: every color pair in DESIGN.md §2

@@ -25,8 +25,6 @@ function initLesson(root) {
     if (lab) lab.textContent = "Step " + n + " of " + total;
     if (nm) nm.innerHTML = '<span lang="zh-Hans" class="zh-label">' + esc(names[n - 1][0]) + '</span> <span class="en-label">' + esc(names[n - 1][1]) + "</span>";
     initTableHints();
-    if (n === 4) { var added = Store.addCards(data.vocab, id); if (added) toast(added + " words added to your review deck."); updateDue(); }
-    if (n === 5) { var c = Store.addCards(data.chars, id); if (c) toast(c + " characters added to your review deck."); updateDue(); }
     if (panel) { panel.classList.remove("open"); if (toggle) toggle.setAttribute("aria-expanded", "false"); }
     if (location.hash !== "#step-" + n) history.replaceState(null, "", "#step-" + n);
     if (focus) {
@@ -37,9 +35,23 @@ function initLesson(root) {
     }
   }
 
+  // 复习 cards join the deck when the learner COMPLETES the Words (4) or Characters (5) step, not when they open it
+  // (Audit 02 §7: browsing steps 4–5 of three lessons left 111 cards due). A step is complete when every exercise
+  // in it is answered, or when the learner presses Next at its bottom; jumping there by the step rail doesn't count.
+  // Finishing the lesson still adds everything. Progress files are unchanged (the deck format is the same).
+  function completeStep(n) {
+    var added = 0;
+    if (n === 4) { added = Store.addCards(data.vocab, id); if (added) toast(added + " words added to your review deck."); }
+    if (n === 5) { added = Store.addCards(data.chars, id); if (added) toast(added + " characters added to your review deck."); }
+    if (added) updateDue();
+  }
   document.addEventListener("click", function (e) {
     var g = e.target.closest("[data-go]");
-    if (g) { e.preventDefault(); show(+g.dataset.go, true); }
+    if (!g) return;
+    e.preventDefault();
+    var from = g.closest(".step-nav") && g.closest(".step");
+    if (from && +g.dataset.go > +from.dataset.step) completeStep(+from.dataset.step);
+    show(+g.dataset.go, true);
   });
   if (toggle) toggle.addEventListener("click", function () {
     var open = panel.classList.toggle("open");
@@ -61,8 +73,10 @@ function initLesson(root) {
     else box.classList.toggle(box.hasAttribute("data-vocab") ? "hide-en-v" : "hide-en", !on);
   });
 
-  Exercises.init(document, data.exercises, function (idx, score, max) {
+  Exercises.init(document, data.exercises, function (idx, score, max, sec) {
     var l = Store.lesson(id); l.ex[idx] = { s: score, m: max }; Store.save();
+    var st = sec && sec.closest && sec.closest(".step");
+    if (st && Array.prototype.every.call(st.querySelectorAll(".exercise[data-ex]"), function (x) { return l.ex[+x.dataset.ex]; })) completeStep(+st.dataset.step);
   }, root);
 
   // self-check

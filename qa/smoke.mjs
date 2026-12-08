@@ -91,10 +91,21 @@ export async function smoke(BASE, pages, draft) {
     ok(await it.locator(".feedback.ok").isVisible(), "a typed say-it answer in characters is checked (punctuation ignored)");
   }
 
+  // 复习 cards join when a step is completed, not when it is opened (Audit 02 §7, review flood)
+  const deckSize = () => page.evaluate((k) => Object.keys(JSON.parse(localStorage.getItem(k)).deck || {}).length, KEY);
+  const before = await deckSize();
   await page.goto(BASE + lesson + "#step-4");
   await page.waitForTimeout(300);
-  const deck = await page.evaluate((k) => Object.keys(JSON.parse(localStorage.getItem(k)).deck).length, KEY);
-  ok(deck > 0, `visiting the Words step adds words to Review (${deck})`);
+  await page.goto(BASE + lesson + "#step-5");
+  await page.waitForTimeout(300);
+  const browsed = await deckSize();
+  ok(browsed === before, `opening the Words and Characters steps adds no cards to Review (${before} → ${browsed})`);
+  await page.goto(BASE + lesson + "#step-4");
+  await page.waitForTimeout(300);
+  await page.locator("#step-4 .step-nav .btn-primary").click();
+  await page.waitForTimeout(300);
+  const deck = await deckSize();
+  ok(deck > browsed, `finishing the Words step (Next at its bottom) adds its words to Review (${browsed} → ${deck})`);
 
   // characters: strokes and write it
   await page.goto(BASE + lesson + "#step-5");

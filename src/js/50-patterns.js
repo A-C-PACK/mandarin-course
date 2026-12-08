@@ -22,7 +22,7 @@ function initPatterns() {
     function render() {
       if (i >= pool.length) { box.innerHTML = '<div class="card-flash"><p class="front-en">' + right + " of " + pool.length + ' right.</p><p class="muted">A few minutes a day and the patterns become automatic.</p></div>'; return; }
       var p = pool[i];
-      box.innerHTML = '<div class="exercise"><header><h3><span class="kind">' + (i + 1) + " of " + pool.length + " · " + esc(p.s.f) + "</span>" + esc(p.e.en) + "</h3></header>" +
+      box.innerHTML = '<div class="exercise"><header><h3><span class="kind">' + (i + 1) + " of " + pool.length + " · " + escMixed(p.s.f) + "</span>" + escMixed(p.e.en) + "</h3></header>" +
         '<div class="item say"><div class="btn-row">' + (SR ? '<button class="btn btn-secondary btn-sm mic" type="button" data-amic>Say it</button>' : "") +
         '<input type="text" lang="zh-Hans" autocomplete="off" spellcheck="false" aria-label="Type it in Chinese" placeholder="Type it in Chinese" style="flex:1;min-width:10ch"><button class="btn btn-ghost btn-sm" type="button" data-acheck>Check</button></div>' +
         '<div class="heard" aria-live="polite"></div><div class="answer" hidden><div class="ex">' + playBtn(p.e.a) + '<span><span class="zh" lang="zh-Hans">' + esc(p.e.zh[0]) + '</span> <span class="py" lang="zh-Latn-pinyin">' + esc(p.e.py[0]) + '</span></span></div></div><div class="fb" aria-live="polite"></div></div>' +

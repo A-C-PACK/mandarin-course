@@ -22,13 +22,16 @@ improvement = STUCK, so fix every listed point, not only the headline ones.
   re-keyed (欢迎 passes), 兴 card plays 高兴, colon and blank fixes in both pinyin engines; 英文,
   普通话, 四川话 glossed, names source cleaned (coverage 0); tests write from memory. The full
   build still stops on Unit 2's unrecorded clips and images (not these items).
-- [ ] A2-C6 Chinese text ≥ 18 px everywhere (tab bar, chat sender names, breadcrumbs, prompt box,
+- [x] A2-C6 Chinese text ≥ 18 px everywhere (tab bar, chat sender names, breadcrumbs, prompt box,
   self-check chips, card part labels) or no Chinese there; names never split by a gap (陈静, 杭州);
   even ruby line spacing in English prose; no wrap inside "6–9"; 1.1 formula chips correct
   (Subject + 姓 + surname / Subject + 叫 + full name); Patterns "coming" list deduped and in order;
   404.html with root-relative paths.
-- [ ] A2-C7 复习: cards enter review when a step is completed, not when opened (no 111 due cards
+  **Done 2026-12-07** (D69): all of it, plus a crawl check that fails on Chinese under 18 px and a
+  `<wbr>` between words for the Firefox phone overflows in 2.3/u02.
+- [x] A2-C7 复习: cards enter review when a step is completed, not when opened (no 111 due cards
   after browsing).
+  **Done 2026-12-07** (D69): on completing step 4/5 (all its exercises, or Next at its bottom).
 - [ ] A2-C8 Audio: 什么 word card that passes without a waiver (other voice/carrier/word clip from a
   passing sentence); 一点儿 lines with an -r Whisper hears (target ≥ 8/10 by the prompted pass, not
   only F3); list remaining waivers for Austin's ear.

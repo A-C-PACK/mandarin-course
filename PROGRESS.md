@@ -239,6 +239,19 @@
   its option parsing, found the same hour, was fixed and the two affected patches redone.
   u02's 1200 px WebP re-encoded at quality 64 (115 KB; budget 120). Alt text in scenes.json and
   2-1/2-2/2-3.js is identical.
+- **2026-12-07** AUDIT 02 fixes A2-C6 and A2-C7 (D69). Chinese is at least 18 px everywhere (tab bar
+  12.8 → 18, chat sender names 13 → 18, crumbs/top nav/prompt box/self-check chips 15 → 18, card part
+  labels 16.5–17 → 18, avatars and gym tiles 17.6 → 18, form fields 17 → 18; 0 runs under 18 px in
+  Chromium, Firefox and WebKit at both sizes), and `npm test` now measures every visible run of Chinese
+  on every page and step. Names are one ruby (陈静 *Chén Jìng*); characters-only test readings carry
+  pinyin in an overhanging span, so "陈 静，  杭州 人" is "陈静，杭州人". A `<wbr>` between words
+  fixes the 4 Firefox phone overflows in 2.3 and u02. English prose with ruby has even line spacing
+  (uneven blocks in 1.1/1.2/0.2/2.3: Chromium 10 → 0, Firefox 21 → 0, WebKit 49 → 0). Ranges never wrap
+  ("then 6–9"). The 1.1 formula is two rows (Subject + 姓 + surname / Subject + 叫 + full name); the
+  Patterns "coming" list is deduped and in course order; 404.html is root-relative (SITE_BASE). 复习:
+  cards join when the Words or Characters step is completed (all its exercises, or Next at its bottom),
+  not when it's opened.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -609,6 +622,24 @@
   point is a position is drawn from the position itself (from beside the fifth-floor balcony
   looking down; a low view with the object as its own element and the place it is *not*
   named empty), and the person who must be unique is the only person in the frame.
+
+- **D69 Chinese size, ruby spacing, review entry** (Audit 02 A2-C6, C7). (1) **No UI-label exception**
+  to the 18 px minimum: the audit offered one, but a beginner reads 复习/句型/声调 and 我会了 as Chinese
+  too; the tab bar fits 18 px characters by trimming its icons to 20 px. (2) **Characters-only text
+  uses an overhanging pinyin span**, not ruby: ruby widens a word to its pinyin, which is what opened
+  the gaps around 陈静 and 杭州 when their neighbors had no pinyin; ruby stays everywhere pinyin is on
+  for all words, where the gap is the word boundary. (3) **Even line spacing by line box, not by
+  tuning:** measured in all three engines, a factor line-height (2.15) leaves lines with Chinese 1–3 px
+  taller (WebKit up to 13 px with `line-height: 1` on the Chinese); a length of max(2.3em, 40px) on the
+  block and `1lh` on the inline Chinese gives identical lines. (4) **`<wbr>` rather than
+  `display: inline-block`** for the Firefox overflow: both fix it, but an inline-block ruby is a box
+  whose height includes its pinyin, which would undo (3); `<wbr>` changes only where lines may break.
+  (5) **A step is complete** when all its exercises are answered or the learner presses Next at its
+  bottom; the step rail and the URL don't count, so previewing adds nothing. Progress files keep the
+  same format (export/import unchanged); decks already flooded by the old rule are left alone, since
+  a card the learner has met is not wrong to keep. (6) **404.html** links are root-relative with a
+  `SITE_BASE` build variable ("/" by default), because a project-path host (GitHub Pages) would break
+  plain "/" links.
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check

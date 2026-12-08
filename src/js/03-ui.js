@@ -19,6 +19,8 @@ function toast(msg) {
 }
 function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 function zhSpan(s) { return '<span lang="zh-Hans">' + esc(s) + "</span>"; }
+// English text that quotes Chinese ("first part of 什么"): the characters get lang and the 18 px minimum (Audit 02 §6)
+function escMixed(s) { return esc(s).replace(/[\u3400-\u9fff\uf900-\ufaff]+/g, function (m) { return '<span lang="zh-Hans">' + m + "</span>"; }); }
 function pySpan(s) { return '<span lang="zh-Latn-pinyin">' + esc(s) + "</span>"; }
 
 // ---------- answers in characters ----------

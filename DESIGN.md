@@ -113,7 +113,12 @@ explanation.
 | `--fs-3xl` | clamp(2, 6vw, 3) | 1.1 | h1 | — |
 | `--fs-card` | clamp(5, 18vw, 7.5) | 1 | the big character on a character card | — |
 
-Chinese is never smaller than 18 px anywhere, because complex characters blur below that.
+Chinese is never smaller than 18 px anywhere, because complex characters blur below that. This
+includes UI labels (tab bar, top nav, breadcrumbs, buttons, chips, the AI prompt box, chat sender
+names, character-card part labels): there are no exceptions. CSS gives every `lang="zh-Hans"`
+element `max(18px, 1em)` at zero specificity, and every rule that sizes Chinese itself states its own
+`max(18px, …)`; `npm test` measures every visible run of Chinese on every page and step, in all three
+browsers at both sizes, and fails under 18 px (D69).
 Measure: English body max 68ch; Chinese body max 34 characters per line.
 
 ## 4. Pinyin layout (ruby)
@@ -125,6 +130,18 @@ Measure: English body max 68ch; Chinese body max 34 characters per line.
   the word's characters apart, "什 么"; the word now stays together and its pinyin is written
   as one word, "shénme", with an apostrophe before a vowel-initial syllable. A glossed phrase
   keeps the spaces between its words: "hěn hǎochī".)
+- A **name** (every pinyin word capitalized, "Chén Jìng") is one `<ruby>` whose pinyin keeps its space,
+  so no gap opens inside it (D69). Between two words the build puts a `<wbr>`: Firefox doesn't break
+  between adjacent rubies otherwise, and a line of new words ran off a phone screen.
+- **Characters-only text** (test readings): the few words that keep pinyin (untaught names, glosses)
+  carry it in an overhanging span (`.pyo`), not `<ruby>`, so pinyin wider than its characters doesn't
+  push the neighbors away ("是 陈静 ，  杭州 人"); when two such words are close, the second moves just
+  far enough for the pinyin not to touch.
+- **English prose with inline Chinese** (`[[…]]` → `.zi`): every line of the block has the same height,
+  `max(2.3em, 40px)`, and the inline Chinese takes exactly the parent's line height (`1lh`), so a line
+  with ruby is no taller than one without in Chromium, Firefox and WebKit (WebKit grows any line under
+  ~39 px).
+- Number ranges ("steps 6–9", "25–60 characters") never break after the dash (`.nobr`).
 - Closing punctuation never starts a line: a word and the punctuation after it sit in one
   `<span class="nb">` (no wrap), so a title can't end with a lone "？" on its own line.
 - `rt` has `lang="zh-Latn-pinyin"` on the ruby container's pinyin line and

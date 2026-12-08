@@ -21,7 +21,7 @@ function initReview() {
   function label(src) { return titles[src] ? "Lesson " + src.replace("-", ".") + " · " + zhSpan(titles[src]) : /^u\d/.test(src) ? "Unit " + src.slice(1) + " test" : src === "tones" ? "Tone gym" : esc(src); }
   document.querySelector("[data-card-list]").innerHTML = Object.keys(byLesson).sort().map(function (src) {
     return '<details class="model"><summary>' + label(src) + " (" + byLesson[src].length + ')</summary><div><ul class="vocab">' +
-      byLesson[src].map(function (k) { var c = deck[k]; return "<li>" + playBtn(c.a) + '<span><span class="zh" lang="zh-Hans">' + esc(c.z) + '</span> <span class="py" lang="zh-Latn-pinyin">' + esc(c.py) + '</span><span class="en">' + esc(c.en) + " · " + KIND_LABEL[c.k] + " · box " + s.deck[k].b + "</span></span></li>"; }).join("") +
+      byLesson[src].map(function (k) { var c = deck[k]; return "<li>" + playBtn(c.a) + '<span><span class="zh" lang="zh-Hans">' + esc(c.z) + '</span> <span class="py" lang="zh-Latn-pinyin">' + esc(c.py) + '</span><span class="en">' + escMixed(c.en) + " · " + KIND_LABEL[c.k] + " · box " + s.deck[k].b + "</span></span></li>"; }).join("") +
       "</ul></div></details>";
   }).join("");
 
@@ -47,9 +47,9 @@ function initReview() {
     var c = deck[cur], read = mode() === "read" || c.k === "char";
     var front = read
       ? '<p class="front kai" lang="zh-Hans">' + esc(c.z) + "</p><p class=\"muted\">" + (c.k === "char" ? "Its sound and meaning?" : "What does it mean? Say it aloud.") + "</p>"
-      : '<p class="front-en">' + esc(c.en) + '</p><p class="muted">Say it in Chinese, then check.</p>';
+      : '<p class="front-en">' + escMixed(c.en) + '</p><p class="muted">Say it in Chinese, then check.</p>';
     session.innerHTML = '<div class="card-flash"><p class="small muted">' + KIND_LABEL[c.k] + " · card " + (seen + 1) + " · " + queue.length + " left after this</p>" + front +
-      '<div class="back" hidden><p class="zh back-zh" lang="zh-Hans">' + esc(c.z) + '</p><p class="py back-py" lang="zh-Latn-pinyin">' + esc(c.py) + '</p><p class="en" style="margin:4px 0 0">' + esc(c.en) + "</p>" + (c.f ? '<p class="small muted">Pattern: ' + esc(c.f) + "</p>" : "") + '<p style="margin-top:var(--s3)">' + playBtn(c.a) + "</p></div>" +
+      '<div class="back" hidden><p class="zh back-zh" lang="zh-Hans">' + esc(c.z) + '</p><p class="py back-py" lang="zh-Latn-pinyin">' + esc(c.py) + '</p><p class="en" style="margin:4px 0 0">' + escMixed(c.en) + "</p>" + (c.f ? '<p class="small muted">Pattern: ' + escMixed(c.f) + "</p>" : "") + '<p style="margin-top:var(--s3)">' + playBtn(c.a) + "</p></div>" +
       '<div class="btn-row" style="justify-content:center" data-flip-row><button class="btn btn-primary" type="button" data-flip>Show answer</button></div>' +
       '<div class="btn-row" style="justify-content:center" data-grade-row hidden><button class="btn btn-secondary" type="button" data-knew="0">✕ I didn\'t know it</button><button class="btn btn-primary" type="button" data-knew="1">✓ I knew it</button></div></div>';
     session.querySelector("[data-flip]").focus();
