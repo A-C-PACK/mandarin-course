@@ -10,7 +10,7 @@ Run with the Spanish course's venv (Decision D9; it has Pillow):
     $PY tools/images.py reject ID "reason" [--seed N]  # raw -> art/raw/ID_rejN.png, new seed, re-queue
     $PY tools/images.py retouch ID x0,y0,x1,y1 ...  # paint boxes plain (keeps ID_orig.png)
     $PY tools/images.py freckle ID x,y,r ...         # paint a cast detail (freckles) on a face (keeps ID_orig.png)
-    $PY tools/images.py web ID [ID ...]         # raw PNG -> src/img/ID-{1200,640}.webp
+    $PY tools/images.py web ID [ID ...]         # raw PNG -> src/img/ID-{1200,640,400}.webp
     $PY tools/images.py status                  # accepted / waiting / to render / rejected
 
 Scenes live in art/scenes.json:
@@ -219,13 +219,14 @@ def web(ids):
     WEB.mkdir(parents=True, exist_ok=True)
     for sid in ids:
         src = RAW / f"{sid}.png"
-        for width, q in ((1200, 74), (640, 72)):
+        # 400: a phone at 1x picks it (srcset), half the bytes of the 640 (A3-C10 load time)
+        for width, q in ((1200, 74), (640, 72), (400, 56)):
             dst = WEB / f"{sid}-{width}.webp"
             subprocess.run([str(FFMPEG), "-loglevel", "error", "-y", "-i", str(src),
                             "-vf", f"scale={width}:-2:flags=lanczos", "-c:v", "libwebp",
                             "-quality", str(q), str(dst)], check=True)
         print(sid, "->", ", ".join(f"{(WEB / f'{sid}-{x}.webp').stat().st_size // 1024} KB"
-                                   for x in (1200, 640)))
+                                   for x in (1200, 640, 400)))
 
 
 def retouch(sid, boxes):
@@ -320,7 +321,7 @@ def reject(sid, reason, seed=None):
     scenes[sid]["seed"] = int(seed) if seed else random.Random(f"{sid}{n}").randrange(1, 9999)
     save(SCENES, scenes)
     verdict(sid, "rejected", reason, file=dst.name, seed=old)
-    for p in (WEB / f"{sid}-1200.webp", WEB / f"{sid}-640.webp"):
+    for p in (WEB / f"{sid}-1200.webp", WEB / f"{sid}-640.webp", WEB / f"{sid}-400.webp"):
         p.unlink(missing_ok=True)
     print(sid, "->", dst.name, "new seed", scenes[sid]["seed"])
 

@@ -62,7 +62,10 @@ You heard high and level…") is announced.
   not "你 nǐ 好 hǎo". Pinyin is one button away ("Pīnyīn line", which shows the whole line in pinyin
   under `lang="zh-Latn-pinyin"`), and every dialogue has a transcript with characters, pinyin and
   English. Words are separate `<ruby>` elements, which some readers pause between; meaning is unaffected.
-- **Glossed words** are buttons named "欢迎: welcome", so the gloss is reachable without hovering.
+- **Glossed words** are buttons, so the gloss is reachable without hovering. Each is named by
+  `aria-labelledby` from two elements, the word (`lang="zh-Hans"`) and its English gloss (`lang="en"`, in the
+  tooltip), so its name ("欢迎 welcome" in the accessibility tree of Chromium, Firefox and WebKit) never mixes
+  languages in one attribute (A3-C9; it was `aria-label="欢迎: welcome"` inside `lang="zh-Hans"`).
 - **Tone ID** reads "Listen to item 1 · Listen. Which tone does each syllable have? · Syllable 1 ·
   group Tone of syllable 1: Tone 1: high, Tone 2: rising, Tone 3: low, Tone 4: falling". The chosen
   tone is `aria-pressed`, and the result names the tones in words ("3 + 3 (said 2 + 3), rising, then

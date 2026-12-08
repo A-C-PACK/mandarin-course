@@ -19,6 +19,11 @@ npm run draft        # the same, but builds without audio and images (for writin
 npm run serve        # http://localhost:8800/
 ```
 
+From a clean checkout it is `npm install && npm run build` (Node 24 and Python 3 with `venv` on the PATH).
+The first build downloads the source fonts into `.cache/fonts/` (checked against their SHA-256) and, when no
+`pyftsubset` is found, creates `.cache/venv` with fonttools and brotli for the CJK subsetting; later builds
+reuse both. `PYFTSUBSET=/path/to/pyftsubset` picks another subsetter.
+
 `dist/` is the whole site. It works offline after the first visit (service worker).
 Its pages link to each other relatively, except `404.html`, which a host serves at any missed URL and so
 uses root-relative links: publish the site at a domain root, or build with `SITE_BASE=/path/` for a project
@@ -43,7 +48,9 @@ in a draft build), console and page errors, horizontal overflow on every lesson 
 axe-core (WCAG 2.2 AA; any serious or critical finding fails), load time on throttled 3G,
 leftover content markup, and a scripted learner walk-through (pinyin setting, exercises,
 tone ID, typed pinyin, strokes and writing, finishing a lesson, review, patterns, tone gym,
-export/import, a test). `--shots` saves full-page screenshots in `qa/out/shots/`.
+export/import, a test), and ruby layout (§2c, every engine and size with all steps and answers shown:
+closing punctuation within 1.5 px of its character; English blocks with inline Chinese keep one line height).
+`--shots` saves full-page screenshots in `qa/out/shots/`.
 
 ## How the engine works
 
@@ -97,8 +104,8 @@ kill <its PID>                                 # stops both servers (don't pkill
 | Node 24 | `~/tools/node` (`PATH=~/tools/node/bin:$PATH`) | build, QA |
 | Playwright 1.64 + @axe-core/playwright | `node_modules` (`npm install`); browsers shared in `~/.cache/ms-playwright` | QA |
 | WebKit system libraries | extracted into `~/.cache/ms-playwright/webkit-*/minibrowser-wpe/lib` (see the Spanish README); set `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS=1` (`npm test` does) | WebKit runs |
-| fonttools + brotli (`pyftsubset`) | the Spanish course's `.venv`, read-only (Decision D9); override with `PYFTSUBSET=` | CJK subsetting |
-| Source fonts | `.cache/fonts/` (not committed): `node tools/fetch_fonts.mjs` downloads them | subsetting |
+| fonttools + brotli (`pyftsubset`) | `.cache/venv` (not committed), made by the first build (fonttools 4.66.1, brotli 1.2.0); an existing `pyftsubset` on the PATH or `PYFTSUBSET=` is used first | CJK subsetting |
+| Source fonts | `.cache/fonts/` (not committed): the build downloads what is missing (`node tools/fetch_fonts.mjs` does it alone) | subsetting |
 
 ## Licences
 

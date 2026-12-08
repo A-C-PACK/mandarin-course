@@ -9,18 +9,42 @@
 // lesson no longer pulls the whole course's character set (Unit 1 test: 340 KB → see PROGRESS D46).
 // Every @font-face declares exactly its characters, so a character missing from the 700 subset falls
 // back to the 400 face of the same family (synthetic bold) instead of another font.
-// Each page preloads the Sans 400 chunks its own HTML needs (build.mjs replaces __SANS400__).
-// Source fonts live in .cache/fonts (tools/fetch_fonts.mjs downloads them); pyftsubset comes from the
-// Spanish course's venv (Decision D9) or $PYFTSUBSET. Subsets are cached by character set.
+// Each page preloads the Sans 400 chunks its own HTML needs, and the other faces' chunks of what it shows on opening
+// (preloadFor; build.mjs replaces __SANS400__).
+// Source fonts live in .cache/fonts: the build downloads any that are missing (tools/fetch_fonts.mjs). The subsetter
+// is fontTools' pyftsubset: $PYFTSUBSET, else .cache/venv, else one on PATH, else a python3 that has fontTools and
+// brotli; failing all of those the build makes .cache/venv itself (python3 -m venv + pip, pinned versions), so a
+// clean checkout needs only Node and Python 3 (A3-C10). Subsets are cached by character set.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
+import { fetchFonts } from "../tools/fetch_fonts.mjs";
 import { ROOT } from "./lib.mjs";
 
 const SRC = path.join(ROOT, ".cache", "fonts");
 const CACHE = path.join(ROOT, ".cache", "subsets");
-const PYFT = process.env.PYFTSUBSET || path.join(ROOT, "..", "curso-espanol", ".venv", "bin", "pyftsubset");
+const VENV = path.join(ROOT, ".cache", "venv");
+const FONTTOOLS = ["fonttools==4.66.1", "brotli==1.2.0"];   // the versions the course's subsets were made with
+const runs = (cmd, args) => spawnSync(cmd, args, { stdio: "ignore" }).status === 0;
+let PYFT = null;
+// [command, ...leading args] that subsets a font
+function subsetter() {
+  if (PYFT) return PYFT;
+  const venvPy = path.join(VENV, "bin", "python");
+  if (process.env.PYFTSUBSET) PYFT = [process.env.PYFTSUBSET];
+  else if (fs.existsSync(path.join(VENV, "bin", "pyftsubset"))) PYFT = [path.join(VENV, "bin", "pyftsubset")];
+  else if (runs("pyftsubset", ["--help"]) && runs("python3", ["-c", "import brotli"])) PYFT = ["pyftsubset"];
+  else if (runs("python3", ["-c", "import fontTools.subset, brotli"])) PYFT = ["python3", "-m", "fontTools.subset"];
+  else {
+    if (!runs("python3", ["--version"])) throw new Error("fonts: the build needs Python 3 (with venv and pip) to subset the Chinese fonts, or PYFTSUBSET=/path/to/pyftsubset");
+    console.log(`fonts: setting up ${path.relative(ROOT, VENV)} (${FONTTOOLS.join(", ")}) …`);
+    execFileSync("python3", ["-m", "venv", VENV], { stdio: "inherit" });
+    execFileSync(venvPy, ["-m", "pip", "install", "--quiet", "--disable-pip-version-check", ...FONTTOOLS], { stdio: "inherit" });
+    PYFT = [path.join(VENV, "bin", "pyftsubset")];
+  }
+  return PYFT;
+}
 const FACES = {
   sans400: { file: "NotoSansSC-Regular.otf", family: "Noto Sans SC", weight: 400 },
   sans700: { file: "NotoSansSC-Bold.otf", family: "Noto Sans SC", weight: 700 },
@@ -34,8 +58,9 @@ function cjkOf(text) { const s = new Set(); for (const c of text) if (CJK.test(c
 function strip(html) { return html.replace(/<rt[^>]*>.*?<\/rt>/g, "").replace(/<[^>]+>/g, " "); }
 
 const BYTES_PER_CHAR = 160;   // woff2, measured: Noto Sans SC ~140, LXGW WenKai ~210
-const PER_FILE = 4000;        // ~1 KB woff2 header + a request (latency, 6 connections) in bytes
-const MAX_CHUNKS = 24;        // per face, whatever the cost model says
+const PER_FILE = 6000;        // ~1 KB woff2 header + a request in bytes; 6000 on the throttled crawl (4000 split a lesson's
+                              // characters over 9 Sans 400 files once Unit 4 was in, 2.3 at 1.6 s; 2500 was worse; A3-C10)
+const MAX_CHUNKS = 40;        // per face, whatever the cost model says (was 24: with Unit 4 the cap, not the cost, forced merges)
 const RENDER_ON_LOAD = ["assets/gym.js"];
 
 export async function buildFonts(dist) {
@@ -69,7 +94,7 @@ export async function buildFonts(dist) {
   for (const [k, face] of Object.entries(FACES)) {
     if (!sets[k].size) continue;
     const src = path.join(SRC, face.file);
-    if (!fs.existsSync(src)) throw new Error(`font source missing: ${src} (run: node tools/fetch_fonts.mjs)`);
+    if (!fs.existsSync(src)) await fetchFonts([face.file]);
     const users = consumers.filter((w) => use[w][k].size);
     const parts = chunk([...sets[k]].sort(), users.map((w) => use[w][k]));
     files[k] = [];
@@ -83,7 +108,8 @@ export async function buildFonts(dist) {
       if (!fs.existsSync(cached)) {
         const txt = path.join(CACHE, `${k}.txt`);
         fs.writeFileSync(txt, chars.join(""));
-        execFileSync(PYFT, [src, `--text-file=${txt}`, "--layout-features=*", "--flavor=woff2", "--no-hinting", "--desubroutinize", `--output-file=${cached}`], { stdio: "pipe" });
+        const [cmd, ...pre] = subsetter();
+        execFileSync(cmd, [...pre, src, `--text-file=${txt}`, "--layout-features=*", "--flavor=woff2", "--no-hinting", "--desubroutinize", `--output-file=${cached}`], { stdio: "pipe" });
       }
       fs.copyFileSync(cached, path.join(dist, "fonts", name));
       const size = fs.statSync(cached).size;
@@ -107,6 +133,26 @@ export async function buildFonts(dist) {
     return RENDER_ON_LOAD.filter((c) => html.includes(`${path.basename(c)}?`));
   };
   const sans400For = (page) => { const who = [page, ...scriptsOf(page)]; return (chunks.sans400 || []).filter((ch) => ch.pages.some((p) => who.includes(p))).map((ch) => ch.name); };
+  // The bold, serif and WenKai chunks of what a page shows when it opens: without a preload the browser finds them
+  // only after layout, ~900 ms into a throttled load, and they ended the load (A3-C10: tests and lessons at
+  // 1.55–1.7 s). Not the lesson steps after the first, closed <details> or scripts: those would only add bytes.
+  const shown = (page) => {
+    const t = fs.readFileSync(path.join(dist, page), "utf8")
+      .replace(/<section class="step" id="step-[2-9]"[\s\S]*?(?=<\/main>)/, "")
+      .replace(/(<details\b[^>]*>\s*<summary\b[\s\S]*?<\/summary>)[\s\S]*?<\/details>/g, "$1</details>")
+      .replace(/<(script|template)\b[\s\S]*?<\/\1>/g, "");
+    const u = { sans700: new Set(), serif600: new Set(), kai400: new Set() };
+    for (const m of t.matchAll(/<(b|strong|h[1-4])\b[^>]*>([\s\S]*?)<\/\1>/g)) cjkOf(strip(m[2])).forEach((c) => u.sans700.add(c));
+    // bold by class: the tab bar's Chinese, dialogue avatars, buttons, speaker names, the lesson goal
+    for (const m of t.matchAll(/<(\w+)[^>]*class="[^"]*\b(nav-zh|avatar|btn|who|zh-label|cando)\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)) cjkOf(strip(m[3])).forEach((c) => u.sans700.add(c));
+    for (const m of t.matchAll(/<(\w+)[^>]*class="[^"]*\b(zh-title|serif)\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)) cjkOf(strip(m[3])).forEach((c) => u.serif600.add(c));
+    for (const m of t.matchAll(/<(\w+)[^>]*class="[^"]*\bkai\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)) cjkOf(strip(m[2])).forEach((c) => u.kai400.add(c));
+    return u;
+  };
+  const preloadFor = (page) => {
+    const u = shown(page);
+    return [...sans400For(page), ...["sans700", "serif600", "kai400"].flatMap((k) => (chunks[k] || []).filter((ch) => [...ch.chars].some((c) => u[k].has(c))).map((ch) => ch.name))];
+  };
   const cjk = Object.values(sizes).reduce((a, b) => a + b, 0);
   const kb = Math.round(cjk / 1024);
   const report = Object.entries(sizes).map(([k, s]) => `${k} ${sets[k].size} chars in ${files[k].length} chunks ${Math.round(s / 1024)} KB`).join(", ") + ` · CJK total ${kb} KB of 600`;
@@ -115,7 +161,7 @@ export async function buildFonts(dist) {
     sizes, chars: Object.fromEntries(Object.entries(sets).map(([k, v]) => [k, v.size])), totalKB: kb, perPage,
     chunks: Object.fromEntries(Object.entries(chunks).map(([k, v]) => [k, v.map(({ name, size, chars, pages }) => ({ name, size, n: [...chars].length, pages }))])),
   }, null, 1));
-  return { css, files, sans400For, report, cjkKB: kb, overBudget: kb > 600 };
+  return { css, files, sans400For, preloadFor, report, cjkKB: kb, overBudget: kb > 600 };
 }
 
 // Split a face's characters into chunks. Start with one group per "set of consumers using the

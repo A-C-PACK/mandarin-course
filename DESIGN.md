@@ -71,8 +71,8 @@ Feedback is never color alone: correct = ✓ icon + "Correct", wrong = ✕ icon 
 explanation.
 
 ## 3. Typography
-- **Latin display / headings:** *Fraunces* (variable, SIL OFL), 600–700 (shared with the
-  Spanish course, already subset and tested).
+- **Latin display / headings:** *Fraunces* (SIL OFL), one static instance at 650, the headings'
+  weight; the brand (680) and scores (700) use it too (A3-C10: 12 KB with its subset, instead of the 31 KB variable file).
 - **Latin body / UI and pinyin:** *Source Sans 3* (variable, SIL OFL), 400 / 600 / 700. It
   has every tone-marked vowel (ā á ǎ à … ǖ ǘ ǚ ǜ) in one design, so pinyin never falls back
   to another font mid-word.
@@ -87,7 +87,7 @@ explanation.
   font to that set (WOFF2, `font-display: swap`); fallback `system-ui`, "PingFang SC",
   "Microsoft YaHei". Budget: ≤ 600 KB of CJK fonts for the whole site. As built
   (`build/fonts.mjs`): Sans 400 covers every character in the HTML and JS data; Sans 700
-  only characters in bold contexts (b, strong, h1–h4); Serif 600 only `.zh-title`/`.serif`;
+  only characters in bold contexts (b, strong, h1–h4, and the bold classes: tab bar, avatars, buttons); Serif 600 only `.zh-title`/`.serif`;
   WenKai only `.kai` (character cards, review cards, tone gym). Each face declares a
   `unicode-range` of exactly its characters, so a character missing from the 700 subset
   falls back to the 400 face (synthetic bold), not to another font. The build fails over
@@ -98,8 +98,16 @@ explanation.
 - **Latin subsets (D62):** the three Latin files in `src/fonts/` are cut to Basic Latin, Latin-1,
   the pinyin vowels (ā á ǎ à … ǖ ǘ ǚ ǜ and capitals), combining tone marks, general punctuation,
   € ™ − and arrows, keeping the weight axis and kern/liga/figure features (pyftsubset; Fraunces
-  37 → 31 KB, Source Sans 3 34 → 25 KB, italic 33 → 25 KB). The italic face is only fetched when
+  37 → 31 KB, Source Sans 3 34 → 25 KB, italic 33 → 25 KB). A3-C10 cut them further for
+  the throttled load: Fraunces pinned to 650 (`fonttools varLib.instancer … wght=650`) and cut to Basic Latin,
+  the accented vowels headings use (à á è é ì í ò ó ù ú ā ē ī ō ū ǎ ǐ ǒ ǔ ü ñ ç), – — ‘ ’ “ ” … · • (31 → 12 KB);
+  Source Sans 3 cut to Basic Latin, every pinyin vowel and capital, the combining tone marks, × ÷ – — ‘ ’ “ ” … ‹ ›
+  arrows § • € ° © ® ™ − and a few Western accents (25 → 20 KB). A character outside them falls back
+  (Georgia, system-ui); the site's text was crawled for what each face renders before cutting. The italic face is only fetched when
   a page shows italic text, so UI labels are quoted, not set in `<i>`.
+- **Preloads (A3-C10):** each page preloads Source Sans 3, Fraunces, its Sans 400 chunks and the Sans 700,
+  Serif 600 and WenKai chunks of what it shows on opening (step 1, open `<details>` only: `fonts.preloadFor`),
+  so text doesn't wait for the stylesheet to discover them on throttled 3G.
 
 | Token | Size (rem) | Line height | Use |
 |---|---|---|---|
@@ -137,13 +145,21 @@ Measure: English body max 68ch; Chinese body max 34 characters per line.
   carry it in an overhanging span (`.pyo`), not `<ruby>`, so pinyin wider than its characters doesn't
   push the neighbors away ("是 陈静 ，  杭州 人"); when two such words are close, the second moves just
   far enough for the pinyin not to touch.
-- **English prose with inline Chinese** (`[[…]]` → `.zi`): every line of the block has the same height,
-  `max(2.3em, 40px)`, and the inline Chinese takes exactly the parent's line height (`1lh`), so a line
-  with ruby is no taller than one without in Chromium, Firefox and WebKit (WebKit grows any line under
-  ~39 px).
+- **English prose with inline Chinese** (`[[…]]`, `[[#…]]`, `[[=…]]` and the vocabulary headings → `.zi`):
+  every line of the block has the same height, `max(2.3em, 40px)`, in lists, feedback ("why"), grammar
+  boxes, culture notes and test items alike. Each `<ruby>` sits in an inline-block `.rb` (line-height 1,
+  `margin-top: -1em`) and `.zi` has line-height 0, so a line with ruby is no taller than one without in
+  Chromium, Firefox and WebKit (WebKit otherwise adds ~8 px to the first line of any block holding ruby).
+  `npm test` measures it (crawl §2c: box height = lines × line height, constant pitch).
 - Number ranges ("steps 6–9", "25–60 characters") never break after the dash (`.nobr`).
-- Closing punctuation never starts a line: a word and the punctuation after it sit in one
-  `<span class="nb">` (no wrap), so a title can't end with a lone "？" on its own line.
+- **Closing punctuation** (，。？！、：；”）…) belongs to the word before it: it is the end of that word's
+  ruby base, so it never starts a line and never drifts from its character (A3-C6: Firefox and WebKit
+  centred the base under wider pinyin, leaving "店 。" 8–12 px apart). A hidden copy (`.ps`, same font and size
+  via `--zf`) ends the `<rt>`, so the pinyin centres over the characters, not over characters + punctuation;
+  the empty space the pinyin leaves after the punctuation is taken back with a negative end margin
+  (`--pt`, estimated from Source Sans 3 widths in `build/fixtures/pinyin-widths.json`, `tools/pinyin_widths.mjs`),
+  and the first word of a line (`.zl`) lets its pinyin hang into the margin (`--pl`). Both are off when pinyin
+  is off or shown for new words only, and in headings. A zero-width space follows, so a line can break there.
 - `rt` has `lang="zh-Latn-pinyin"` on the ruby container's pinyin line and
   `aria-hidden="true"`: screen readers read the characters once (`lang="zh-Hans"`); each
   Chinese line also has its full pinyin in the transcript panel for screen-reader users,

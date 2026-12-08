@@ -142,6 +142,8 @@ function slowScript(body) {
   }
   return `<script>window.SLOW=${JSON.stringify({ d: SLOW_DEFAULT, r })}</script>`;
 }
+// the script bundle a page type loads (see "Script bundles" below)
+const bundleOf = (page) => (["lesson", "test", "review", "patterns", "tones"].includes(page) ? `app-${page}.js` : "app.js");
 function layout({ title, depth = 0, page, current, body, desc = "", data = {}, level = "", hw = false, extraScripts = [] }) {
   const r = rel(depth);
   const dataAttrs = Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join("");
@@ -157,6 +159,7 @@ function layout({ title, depth = 0, page, current, body, desc = "", data = {}, l
 <link rel="preload" href="${r}fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 __SANS400__
 <link rel="stylesheet" href="${r}assets/app.css?v=${VERSION}">
+${extraScripts.map((s) => `<script src="${r}${s}?v=${VERSION}" defer></script>\n`).join("")}<script src="${r}assets/${bundleOf(page)}?v=${VERSION}" defer></script>
 <link rel="icon" href="${r}assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="${r}manifest.webmanifest">
 <script>(function(){var d=document.documentElement,s={};d.classList.add("js");try{s=(JSON.parse(localStorage.getItem("kks-progress-v1"))||{}).settings||{}}catch(e){}var p=s.py||${JSON.stringify(PY_DEFAULT)}[d.getAttribute("data-level")]||"all";d.classList.add("py-"+p);if(s.tc===false)d.classList.add("tc-off")})()</script>
@@ -169,7 +172,6 @@ ${body}
 ${footer(depth)}
 <div class="toast" role="status" aria-live="polite" hidden></div>
 ${slowScript(body)}
-${extraScripts.map((s) => `<script src="${r}${s}?v=${VERSION}" defer></script>\n`).join("")}<script src="${r}assets/app.js?v=${VERSION}" defer></script>
 </body>
 </html>
 `;
@@ -185,7 +187,9 @@ function img(id, alt, depth, { eager = false, sizes = "(min-width: 1100px) 760px
     missingImages.add(id);
     return alt ? `<div class="img-missing" role="img" aria-label="${esc(alt)}"><span aria-hidden="true">${icon("people")}<span>Illustration to come</span></span></div>` : `<div class="img-missing" aria-hidden="true"></div>`;
   }
-  return `<img src="${r}img/${id}-1200.webp" srcset="${r}img/${id}-640.webp 640w, ${r}img/${id}-1200.webp 1200w" sizes="${sizes}" width="1344" height="768" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+  // a 400 px version for phones at 1x (A3-C10: half the bytes of the 640 on the throttled load)
+  const w400 = fs.existsSync(path.join(ROOT, "src", "img", `${id}-400.webp`)) ? `${r}img/${id}-400.webp 400w, ` : "";
+  return `<img src="${r}img/${id}-1200.webp" srcset="${w400}${r}img/${id}-640.webp 640w, ${r}img/${id}-1200.webp 1200w" sizes="${sizes}" width="1344" height="768" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
 // ---------- 复习 deck ----------
@@ -573,9 +577,22 @@ writeFile("assets/gym.js", `window.GYM=${JSON.stringify(gym)};`);
 const courseJs = `window.COURSE=${JSON.stringify({ lessons: lessonIndex, tests: Object.keys(tests), draft: DRAFT })};window.MISSING_AUDIO=${JSON.stringify(missingList)};`;
 
 // assets
-const js = fs.readdirSync(path.join(ROOT, "src", "js")).filter((f) => f.endsWith(".js")).sort()
-  .map((f) => `// ${f}\n` + fs.readFileSync(path.join(ROOT, "src", "js", f), "utf8")).join("\n");
-writeFile("assets/app.js", `(function(){"use strict";\n${courseJs}\n${js}\n})();`);
+// shipped without comment lines and indentation (A3-C10: −3 KB gzipped on every page); the source keeps them
+const lean = (src) => src.split("\n").filter((l) => !/^\s*\/\//.test(l)).map((l) => l.trimStart()).join("\n");
+// Script bundles by page type (A3-C10: a lesson no longer downloads the tone gym's, review's and patterns' code, 15 KB
+// gzipped). Every bundle has the shared files; a page type's own files are added, and the init functions of the files
+// left out are null (90-init.js skips them).
+const JS_CORE = ["01", "02", "03", "20", "90"];
+const JS_OWN = { lesson: ["10", "11"], test: ["10", "60"], review: ["40"], patterns: ["40", "50"], tones: ["40", "55"] };
+const JS_INIT = { "11": "initLesson", "40": "initReview", "50": "initPatterns", "55": "initGym", "60": "initTest" };
+const jsFiles = fs.readdirSync(path.join(ROOT, "src", "js")).filter((f) => f.endsWith(".js")).sort();
+for (const f of jsFiles) if (![...JS_CORE, ...Object.values(JS_OWN).flat()].includes(f.slice(0, 2))) throw new Error(`src/js/${f}: add it to JS_CORE or JS_OWN in build/build.mjs`);
+for (const [type, own] of [["", []], ...Object.entries(JS_OWN)]) {
+  const take = jsFiles.filter((f) => [...JS_CORE, ...own].includes(f.slice(0, 2)));
+  const stubs = Object.entries(JS_INIT).filter(([k]) => !own.includes(k)).map(([, fn]) => fn);
+  const src = take.map((f) => fs.readFileSync(path.join(ROOT, "src", "js", f), "utf8")).join("\n");
+  writeFile(`assets/${type ? "app-" + type : "app"}.js`, `(function(){"use strict";\nvar ${stubs.join(" = null, ")} = null;\n${courseJs}\n${lean(src)}\n})();`);
+}
 fs.mkdirSync(path.join(DIST, "fonts"), { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, "src", "fonts"))) if (f.endsWith(".woff2")) fs.copyFileSync(path.join(ROOT, "src", "fonts", f), path.join(DIST, "fonts", f));
 if (fs.existsSync(path.join(ROOT, "src", "img"))) fs.cpSync(path.join(ROOT, "src", "img"), path.join(DIST, "img"), { recursive: true });
@@ -587,15 +604,16 @@ writeFile("manifest.webmanifest", JSON.stringify({ name: "开口说 Kāikǒu shu
 
 // CJK fonts: subset to the characters the built site uses, then write the stylesheet
 const fonts = await buildFonts(DIST);
-const css = fonts.css + "\n" + fs.readFileSync(path.join(ROOT, "src", "styles", "app.css"), "utf8");
+const css = fonts.css + "\n" + fs.readFileSync(path.join(ROOT, "src", "styles", "app.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/^\s+/gm, "");
 writeFile("assets/app.css", css);
 const pages = [];
 (function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (f.endsWith(".html")) pages.push(path.relative(DIST, p)); } })(DIST);
-// each page preloads the Sans 400 chunks its own characters need (D46)
+// each page preloads the Sans 400 chunks its own characters need (D46), and the bold, serif and WenKai chunks of what
+// it shows on opening (A3-C10)
 for (const p of pages) {
   const f = path.join(DIST, p);
   const r = p === "404.html" ? SITE_BASE : "../".repeat(p.split("/").length - 1);
-  const links = fonts.sans400For(p).map((n) => `<link rel="preload" href="${r}fonts/${n}" as="font" type="font/woff2" crossorigin>`).join("\n");
+  const links = fonts.preloadFor(p).map((n) => `<link rel="preload" href="${r}fonts/${n}" as="font" type="font/woff2" crossorigin>`).join("\n");
   fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace(/__SANS400__\n?/g, links ? links + "\n" : ""));
 }
 
@@ -611,7 +629,7 @@ if (DRAFT && !process.env.OUT) {
 }
 
 // service worker: precache the shell and every page
-const shell = [...pages, `assets/app.css?v=${VERSION}`, `assets/app.js?v=${VERSION}`, `assets/deck.js?v=${VERSION}`, `assets/gym.js?v=${VERSION}`, "assets/hanzi-writer.min.js", "assets/icon.svg",
+const shell = [...pages, `assets/app.css?v=${VERSION}`, ...["", ...Object.keys(JS_OWN)].map((t) => `assets/${t ? "app-" + t : "app"}.js?v=${VERSION}`), `assets/deck.js?v=${VERSION}`, `assets/gym.js?v=${VERSION}`, "assets/hanzi-writer.min.js", "assets/icon.svg",
   "fonts/fraunces.woff2", "fonts/source-sans-3.woff2", "fonts/source-sans-3-italic.woff2", ...Object.values(fonts.files).flat().map((f) => "fonts/" + f)];
 writeFile("sw.js", fs.readFileSync(path.join(ROOT, "src", "sw.js"), "utf8").replace("__VERSION__", VERSION).replace("__SHELL__", JSON.stringify(shell)));
 writeFile("build.json", JSON.stringify({ draft: DRAFT, version: VERSION, lexicon: LEXICON_SOURCE }));

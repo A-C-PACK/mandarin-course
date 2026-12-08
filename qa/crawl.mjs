@@ -7,6 +7,10 @@
 //    page errors, failed requests, horizontal overflow; lesson pages are walked step by step.
 // 3. axe-core (WCAG 2.2 A/AA rules) on every page and lesson step, both sizes (Chromium).
 //    Every visible run of Chinese is measured: under 18 px (DESIGN §3) is a failure.
+// 2c. Ruby layout, all three engines at both sizes, with every step, answer, feedback and <details> revealed:
+//    English text with pinyin in it keeps one line height (no line taller than the block's line-height, a
+//    constant line pitch, list items and table cells sharing it), and closing punctuation sits against its
+//    word (no gap between the last character and the "。" in its ruby). Audit 03 §6, A3-C6.
 // 4. Load time on a throttled connection (Chromium): every lesson and test, plus one page of every other type.
 // 5. A smoke test of the interactive parts (audio, exercises, progress export/import).
 // Writes qa/out/report.json (+ screenshots with --shots) and exits 1 on any failure.
@@ -154,7 +158,7 @@ for (const bname of PERF_ONLY ? [] : BROWSERS) {
     for (const p of target) {
       let res;
       try { res = await visit(browser, bname, size, p, page); }
-      catch (e) { res = { errors: [`crawl error: ${e.message.split("\n")[0]}`], overflow: [] }; }
+      catch (e) { res = { errors: [`crawl error: ${e.message.split("\n")[0]}`], overflow: [], smallZh: [] }; }
       report.pages[`${bname} ${size} ${p}`] = res;
       res.errors.forEach((e) => fail(`${bname} ${size} ${p}: ${e}`));
       res.overflow.forEach((o) => fail(`${bname} ${size} ${p} step ${o.step}: overflow ${o.ov.join("; ")}`));
@@ -164,6 +168,104 @@ for (const bname of PERF_ONLY ? [] : BROWSERS) {
   }
   await browser.close();
   console.log(`${bname}: ${target.length} pages × 2 sizes done`);
+}
+
+// ---------- 2c. ruby layout: line height of English with pinyin, punctuation against its word (A3-C6) ----------
+function rubyLayout(page) {
+  return page.evaluate(async () => {
+    document.querySelectorAll(".step").forEach((s) => s.classList.add("active"));
+    document.querySelectorAll(".item").forEach((it, i) => { const o = it.querySelectorAll(".opt"); if (o.length) o[i % o.length].click(); });
+    document.querySelectorAll("[data-check]").forEach((b) => b.click());
+    document.querySelectorAll("[data-reveal]").forEach((b) => b.click());
+    document.querySelectorAll("details").forEach((d) => { d.open = true; });
+    await new Promise((ok) => requestAnimationFrame(() => ok())); await document.fonts.ready;
+    const disp = (el) => getComputedStyle(el).display;
+    // .rb (a word's ruby in English) is an inline-block that belongs to its line
+    const inline = (el) => el.classList.contains("rb") || (/^(inline|ruby|contents)/.test(disp(el)) && !/inline-(block|flex|grid|table)/.test(disp(el)));
+    const boxOf = (el) => { while (el && inline(el)) el = el.parentElement; return el; };
+    const name = (c) => `${c.tagName.toLowerCase()}${c.classList.length ? "." + [...c.classList].join(".") : ""} in ${c.parentElement.tagName.toLowerCase()}${c.parentElement.classList.length ? "." + c.parentElement.classList[0] : ""} «${c.textContent.trim().replace(/\s+/g, " ").slice(0, 30)}»`;
+    const bad = [], conts = new Set();
+    let mixed = 0, puncts = 0;
+    for (const rt of document.querySelectorAll("ruby rt")) {
+      const cs = getComputedStyle(rt);
+      if (cs.display === "none" || cs.visibility === "hidden" || !rt.getClientRects().length) continue;
+      const rb = rt.closest("ruby"), c = boxOf(rb);
+      if (c && !c.closest("[hidden]")) conts.add(c);
+      // punctuation in the word's ruby: no gap between the last character and it (whatever the markup)
+      const chars = [];
+      const tw = document.createTreeWalker(rb, NodeFilter.SHOW_TEXT);
+      for (let n; (n = tw.nextNode());) if (!n.parentElement.closest("rt")) for (let k = 0; k < n.data.length; k++) chars.push([n, k, n.data[k]]);
+      for (let k = 1; k < chars.length; k++) {
+        if (!/[，。？！、：；”’）》…]/.test(chars[k][2]) || !/\p{Script=Han}/u.test(chars[k - 1][2])) continue;
+        const r = ([n, j]) => { const g = document.createRange(); g.setStart(n, j); g.setEnd(n, j + 1); return g.getBoundingClientRect(); };
+        const a = r(chars[k - 1]), b = r(chars[k]);
+        puncts++;
+        if (Math.abs(b.top - a.top) < 4 && b.left - a.right > 1.5) bad.push(`"${chars[k][2]}" ${(b.left - a.right).toFixed(1)} px from its word «${rb.textContent.slice(0, 8)}»`);
+      }
+    }
+    for (const c of conts) {
+      if (!c.getClientRects().length) continue;
+      const items = [];
+      const tw = document.createTreeWalker(c, NodeFilter.SHOW_TEXT);
+      const cfs = getComputedStyle(c).fontSize;
+      for (let n; (n = tw.nextNode());) {
+        const el = n.parentElement;
+        if (!n.data.trim() || el.closest("rt, .tip, .ps, [hidden]") || boxOf(el) !== c) continue;
+        const lat = !el.closest('[lang="zh-Latn-pinyin"], [lang="zh-Hans"]') && /[A-Za-z]{2}/.test(n.data) && getComputedStyle(el).fontSize === cfs;
+        const g = document.createRange(); g.selectNodeContents(n);
+        for (const x of g.getClientRects()) if (x.width > 0.5) items.push({ r: x, lat, rub: !!el.closest("ruby") });
+      }
+      if (!items.length) continue;
+      const cs = getComputedStyle(c), L = parseFloat(cs.lineHeight);
+      items.sort((x, y) => (x.r.top + x.r.bottom) - (y.r.top + y.r.bottom));
+      const lines = [];
+      for (const it of items) { const m = (it.r.top + it.r.bottom) / 2, last = lines.at(-1); if (last && m - last.m < (L || 24) * 0.5) last.its.push(it); else lines.push({ m, its: [it] }); }
+      if (!lines.some((l) => l.its.some((i) => i.lat) && l.its.some((i) => i.rub))) continue;   // no line mixes English and pinyin
+      mixed++;
+      if (isNaN(L)) { bad.push(`${name(c)}: line-height normal`); continue; }
+      const blocks = [...c.querySelectorAll("*")].filter((e) => !inline(e) && boxOf(e.parentElement) === c && getComputedStyle(e).position !== "absolute").map((e) => e.getBoundingClientRect());
+      // no block inside: the box is exactly its lines, so a taller one shows (a cell is as tall as its row, a grid or
+      // flex item as its track, and a box with a min-height may be taller than its lines)
+      const sized = /flex|grid/.test(getComputedStyle(c.parentElement).display) || parseFloat(cs.minHeight) > 0;
+      if (!blocks.length && !/^(TD|TH)$/.test(c.tagName) && !/flex|grid/.test(cs.display) && !sized) {
+        const h = c.getBoundingClientRect().height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - parseFloat(cs.borderTopWidth) - parseFloat(cs.borderBottomWidth);
+        if (h > lines.length * L + 1.5) { bad.push(`${name(c)}: ${lines.length} line(s) of ${L.toFixed(1)} px in ${h.toFixed(1)} px`); continue; }
+      }
+      // items of one list or table share a line height
+      if (/^(LI|TD|TH|DD|DT)$/.test(c.tagName)) {
+        const sib = [...c.parentElement.children].find((e) => e !== c && e.tagName === c.tagName && Math.abs(parseFloat(getComputedStyle(e).lineHeight) - L) > 1);
+        if (sib) { bad.push(`${name(c)}: line-height ${L.toFixed(1)} px, a sibling's ${parseFloat(getComputedStyle(sib).lineHeight).toFixed(1)} px`); continue; }
+      }
+      // a constant pitch between lines of English (where no block sits between them)
+      for (let i = 1; i < lines.length; i++) {
+        const A = lines[i - 1].its.filter((x) => x.lat), B = lines[i].its.filter((x) => x.lat);
+        if (!A.length || !B.length) continue;
+        const a = Math.max(...A.map((x) => x.r.bottom)), b = Math.max(...B.map((x) => x.r.bottom));
+        if (blocks.some((r) => r.height && r.top >= a - 2 && r.bottom <= b + 2)) continue;
+        if (Math.abs(b - a - L) > 1.5) { bad.push(`${name(c)}: line ${i + 1} is ${(b - a).toFixed(1)} px below line ${i} (line-height ${L.toFixed(1)} px)`); break; }
+      }
+    }
+    return { mixed, puncts, bad };
+  });
+}
+if (!PERF_ONLY) {
+  let blocks = 0, puncts = 0;
+  for (const bname of BROWSERS) {
+    const browser = await engines[bname].launch();
+    for (const [size, vp] of Object.entries(SIZES)) {
+      const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1 });
+      const page = await ctx.newPage();
+      for (const p of target) {
+        await page.goto(BASE + p, { waitUntil: "load" });
+        const r = await rubyLayout(page);
+        blocks += r.mixed; puncts += r.puncts;
+        r.bad.slice(0, 5).forEach((b) => fail(`ruby layout ${bname} ${size} ${p}: ${b}`));
+      }
+      await ctx.close();
+    }
+    await browser.close();
+  }
+  console.log(`ruby layout: ${blocks} English blocks with pinyin and ${puncts} word + punctuation rubies measured (${BROWSERS.length} engines × 2 sizes)`);
 }
 
 // ---------- 3b. markup sweep: reveal every feedback, then look for raw content markup ----------

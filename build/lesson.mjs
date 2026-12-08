@@ -86,7 +86,7 @@ function sittingsText(L) {
 
 // ---------- grammar box ----------
 function grammarBox(g, ctx) {
-  const tbl = g.table ? `<div class="gtable-wrap" tabindex="0" role="region" aria-label="${esc(plain(g.title))}: table"><table class="gtable${g.table.head.length >= 3 ? " stack" : ""}">${g.table.caption ? `<caption class="visually-hidden">${md(g.table.caption)}</caption>` : ""}<thead><tr>${g.table.head.map((h) => `<th scope="col">${md(h)}</th>`).join("")}</tr></thead><tbody>${g.table.rows.map((r) => `<tr>${r.map((c, k) => { const th = g.table.head.length >= 3 ? ` data-th="${esc(plain(g.table.head[k] || ""))}"` : ""; return (g.table.zhCols || [0]).includes(k) ? `<td${th}>${zhs(c)}</td>` : `<td${th}>${md(c)}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : "";
+  const tbl = g.table ? `<div class="gtable-wrap" tabindex="0" role="region" aria-label="${esc(plain(g.title))}: table"><table class="gtable${g.table.head.length >= 3 ? " stack" : ""}">${g.table.caption ? `<caption class="visually-hidden">${md(g.table.caption)}</caption>` : ""}<thead><tr>${g.table.head.map((h) => (h ? `<th scope="col">${md(h)}</th>` : "<td></td>")).join("")}</tr></thead><tbody>${g.table.rows.map((r) => `<tr>${r.map((c, k) => { const th = g.table.head.length >= 3 ? ` data-th="${esc(plain(g.table.head[k] || ""))}"` : ""; const cell = (g.table.zhCols || [0]).includes(k) ? zhs(c) : md(c); return !k && !g.table.head[0] ? `<th scope="row"${th}>${cell}</th>` : `<td${th}>${cell}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : "";
   const ex = (g.examples || []).map(([who, z, en]) => {
     const id = audio(person(who).voice, z);
     return `<li class="ex">${play(id, "Listen: " + plain(en))}<span><span class="zh zl" lang="zh-Hans">${zh(z)}</span><span class="en" lang="en">${md(en)}</span></span></li>`;
@@ -214,7 +214,7 @@ function charCard(c, L, ctx) {
   ${F.parts.length ? `<ul class="cc-parts">${F.parts.map(([p, note]) => `<li><span class="kai cc-part" lang="zh-Hans">${esc(p)}</span><span>${md(note)}</span></li>`).join("")}</ul>` : ""}
   ${facts.length ? `<dl class="cc-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join("")}</dl>` : ""}
   ${F.memory ? `<p class="cc-memory">${icon("tip")}<span>${md(F.memory)}</span></p>` : ""}
-  <p class="cc-meta">${strokes ? `${strokes} stroke${strokes === 1 ? "" : "s"}` : ""}${inWords.length ? ` · In this course: ${inWords.map((w) => zhs(w)).join("、")}` : ""}</p>
+  <p class="cc-meta">${strokes ? `${strokes} stroke${strokes === 1 ? "" : "s"}` : ""}${inWords.length ? ` · In this course: ${inWords.map((w) => zhs(w, "zi")).join("、")}` : ""}</p>
   <div class="btn-row cc-actions">${hw ? `<button class="btn btn-secondary btn-sm" type="button" data-strokes="${esc(ch)}">${icon("brush")} Show strokes</button>` : ""}${HANDWRITING.has(ch) && (L.chars.write || []).includes(ch) ? `<a class="btn btn-ghost btn-sm" href="#write-${esc(ch)}">${icon("pen")} Write it</a>` : ""}</div>
 </div></article>`;
 }
@@ -303,7 +303,7 @@ ${more}`;
   const vIds = [];
   resetShown();
   sec.words = `${player([], L.level, { label: "Play all words", vocab: true }).replace('data-player=""', 'data-player="__VOCAB__"')}
-<div class="hide-en-off" data-vocab>${L.words.map((g) => `<section class="vocab-group"><h3>${g.zh ? `${zhs(g.zh)} ` : ""}<span class="en-label">${esc(g.group)}</span></h3><ul class="vocab">${g.items.map(([z, en, note]) => { const id = audio(VOCAB_VOICE, z, "word"); vIds.push(id); const e = wordEntry(plainZh(z)); const mw = note?.mw || e?.mw; return `<li>${play(id, "Listen: " + plain(en))}<span><span class="zh" lang="zh-Hans">${zh(z)}</span>${note?.pos || e?.pos ? ` <span class="pos">${esc(note?.pos || e?.pos)}</span>` : ""}<span class="en" lang="en">${md(en)}${mw ? ` · measure word ${zhs(mw)}` : ""}</span></span></li>`; }).join("")}</ul></section>`).join("")}</div>
+<div class="hide-en-off" data-vocab>${L.words.map((g) => `<section class="vocab-group"><h3>${g.zh ? `${zhs(g.zh, "zi")} ` : ""}<span class="en-label">${esc(g.group)}</span></h3><ul class="vocab">${g.items.map(([z, en, note]) => { const id = audio(VOCAB_VOICE, z, "word"); vIds.push(id); const e = wordEntry(plainZh(z)); const mw = note?.mw || e?.mw; return `<li>${play(id, "Listen: " + plain(en))}<span><span class="zh" lang="zh-Hans">${zh(z)}</span>${note?.pos || e?.pos ? ` <span class="pos">${esc(note?.pos || e?.pos)}</span>` : ""}<span class="en" lang="en">${md(en)}${mw ? ` · measure word ${zhs(mw, "zi")}` : ""}</span></span></li>`; }).join("")}</ul></section>`).join("")}</div>
 <p class="callout info">${icon("cards")}<span>These words join your <a href="../review.html"><span lang="zh-Hans">复习</span> Review</a> deck when you finish this step: do the quick check below, or press <i>Next</i> at the bottom.</span></p>
 ${exercise({ type: "match", title: "Quick check: match the words.", pairs: (L.wordsCheck || shuffle(allVocab, L.id).slice(0, 6)).map(([z, en]) => [z, en]) }, ctx)}`;
   sec.words = sec.words.replace("__VOCAB__", vIds.join(","));

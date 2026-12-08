@@ -358,7 +358,17 @@ function isName(tk) {
   const e = lexicon().words.get(tk.word);
   return !!tk.fixed || (e && e.src === "names");
 }
-function rubyWord(tk) {
+// How wide a pinyin string is, in em of the characters under it (rt is .62em, DESIGN §4), from the pinyin font's
+// advance widths (tools/pinyin_widths.mjs); 2 % over, for kerning and rounding, so a trim never cuts into the pinyin.
+let PW = null;
+function pyEm(s) {
+  PW ??= JSON.parse(fs.readFileSync(path.join(ROOT, "build", "fixtures", "pinyin-widths.json"), "utf8")).widths;
+  return [...s].reduce((a, c) => a + (PW[c] ?? 0.6), 0) * 0.62 * 1.02;
+}
+const em2 = (x) => `${Math.floor(x * 100) / 100}em`;
+// trail: closing punctuation after the word (render), set in the word's base; gid: the gloss's id (render);
+// lead: the word starts its run of text
+function rubyWord(tk, trail = "", gid = "", lead = false) {
   const cs = [...tk.t];
   cs.forEach((c) => USED.add(c));
   tk = hyphenated(tk);   // 第二 dì-èr: the hyphen stays visible in the ruby (GB/T 16159, Audit 03)
@@ -375,13 +385,30 @@ function rubyWord(tk) {
     // Characters-only text (test readings): the few words that keep pinyin (untaught names, glosses) carry it in
     // an overhanging span instead of <ruby>, so pinyin wider than its characters doesn't open a gap around the word
     // ("是 陈静 ，  杭州 人", Audit 02 §6). \u0003 marks the end, so closing punctuation can join the word (render).
-    if (NO_PY) return `<span class="pyo-w"><span class="pyo">${chars.map(esc).join("")}<span class="pyo-t py" lang="zh-Latn-pinyin" aria-hidden="true">${py.map((x, k) => `${k && starts.has(i - g + k) ? " " : ""}<span class="${tclass(x)}">${esc(x)}</span>`).join("")}</span>\u0003`;
-    if (g === 1) return `<ruby class="${cls}">${esc(chars[0])}<rt lang="zh-Latn-pinyin" aria-hidden="true" class="${tclass(py[0])}">${esc(py[0])}</rt></ruby>`;
+    // a glossed word's characters are one span (its id names the gloss button, with the English, A3-C9)
+    const base = gid ? `<span class="gw" id="${gid}w" lang="zh-Hans">${chars.map(esc).join("")}</span>` : chars.map(esc).join("");
+    if (NO_PY) return `<span class="pyo-w"><span class="pyo">${base}<span class="pyo-t py" lang="zh-Latn-pinyin" aria-hidden="true">${py.map((x, k) => `${k && starts.has(i - g + k) ? " " : ""}<span class="${tclass(x)}">${esc(x)}</span>`).join("")}</span>\u0003`;
+    // Closing punctuation after the word joins the last group's base ("商店。"), not a second base: Firefox and
+    // WebKit centered the word under pinyin wider than it and left the "。" an overhang away ("商店 ␣。", Audit 03
+    // §6). A hidden copy at the end of the <rt> (.ps, exactly as wide) keeps the pinyin centered over the word, so
+    // the pinyin overhangs the punctuation, as CSS ruby-overhang intends (A3-C6).
+    const last = i === cs.length && trail;
+    const pu = last ? esc(trail) : "", ps = last ? `<span class="ps" lang="zh-Hans">${esc(trail)}</span>` : "";
+    // Ruby centers a word under pinyin wider than it, leaving the overhang (o) empty on both sides of the characters.
+    // After punctuation that space is empty in both rows (the pinyin ends over the punctuation), so the word gives it
+    // back (--pt, up to the punctuation's width); a word that starts a Chinese line lets its pinyin hang into the
+    // margin instead of indenting the characters (--pl, used by .zl > ruby:first-child). Both are em of the
+    // characters at the default pinyin size; CSS turns them off where the pinyin is hidden or sized otherwise.
+    const ptxt = g === 1 ? py[0] : py.map((x, k) => `${k && starts.has(i - g + k) ? " " : ""}${k && !starts.has(i - g + k) && /^[aoeāáǎàōóǒòēéěè]/i.test(x) ? "'" : ""}${x}`).join("");
+    const o = Math.max(0, (pyEm(ptxt) - g) / 2);
+    const vars = [last && o > 0.02 ? `--pt:${em2(Math.min(o, [...trail].length))}` : "", lead && i === g && o > 0.02 ? `--pl:${em2(o)}` : ""].filter(Boolean).join(";");
+    const st = vars ? ` style="${vars}"` : "";
+    if (g === 1) return `<ruby class="${cls}"${st}>${base}${pu}<rt lang="zh-Latn-pinyin" aria-hidden="true" class="${tclass(py[0])}">${esc(py[0])}${ps}</rt></ruby>`;
     // A word of several characters gets ONE <rt> with its syllables joined (word pinyin, "shénme"), each
     // syllable a tone-colored span. Per-character <rt>s pushed the characters apart wherever a syllable is
     // wider than its character (D52, Audit 01 §6); an apostrophe marks a vowel-initial syllable (Xī'ān).
     const syl = py.map((x, k) => `${k && starts.has(i - g + k) ? " " : ""}<span class="${tclass(x)}">${k && !starts.has(i - g + k) && /^[aoeāáǎàōóǒòēéěè]/i.test(x) ? "'" : ""}${esc(x)}</span>`).join("");
-    return `<ruby class="${cls}">${chars.map(esc).join("")}<rt lang="zh-Latn-pinyin" aria-hidden="true">${syl}</rt></ruby>`;
+    return `<ruby class="${cls}"${st}>${base}${pu}<rt lang="zh-Latn-pinyin" aria-hidden="true">${syl}${ps}</rt></ruby>`;
   }).join("");
 }
 // How far (in em of the characters) a word's pinyin sticks out on each side in characters-only text; 0 when it shows
@@ -395,11 +422,17 @@ function pySpan(text) {
   return `<span class="py" lang="zh-Latn-pinyin">${text.split(/(\s+)/).map((s) => (/\S/.test(s) ? `<span class="${tclass(s)}">${esc(s)}</span>` : s)).join("")}</span>`;
 }
 
+// closing punctuation that a word takes into its ruby base (render, rubyWord)
+const CLOSING = /^[，。？！、：；”’）》…]+/;
+let GLOSS_N = 0;   // gloss ids, unique across the build (so across any page)
 function render(tokens) {
   let html = "";
   let prevHan = false;
   let lastOh = null, since = 0;   // characters-only text: overhang of the last pinyin-bearing word, em of plain text since
-  for (const tk of tokens) {
+  tokens = tokens.map((t) => ({ ...t }));
+  const first = tokens.findIndex((t) => !t.open && !t.close);
+  for (let k = 0; k < tokens.length; k++) {
+    const tk = tokens[k];
     // a <wbr> between two words: Firefox doesn't break between adjacent nowrap rubies (no text between them), so a
     // line of new words ran past the edge of a phone (2.3, the u02 test); a ruby stays one unbreakable word
     if (tk.han && prevHan) html += "<wbr>";
@@ -408,7 +441,7 @@ function render(tokens) {
     if (tk.close) { html += "</b>"; continue; }
     if (tk.en) { html += `<span lang="en">${esc(tk.t)}</span>`; continue; }
     if (tk.pyOnly) { html += pySpan(tk.t); continue; }
-    if (!tk.han) { html += esc(tk.t); since += [...tk.t].length / 2; continue; }   // punctuation: some engines set it half width
+    if (!tk.han) { if (tk.t) html += esc(tk.t); since += [...tk.t].length / 2; continue; }   // punctuation: some engines set it half width
     if (NO_PY) {
       // two overhanging pinyin words close together ("陈静，杭州"): push the second one just far enough apart
       const oh = pyoOverhang(tk);
@@ -419,20 +452,27 @@ function render(tokens) {
         lastOh = oh; since = 0;
       }
     }
-    if (tk.gloss) {
-      html += `<span class="gloss" tabindex="0" role="button" aria-label="${esc(tk.t)}: ${esc(tk.gloss)}">${rubyWord(tk)}<span class="tip" lang="en" role="tooltip">${esc(tk.wpy || tk.py.join(" "))} · ${esc(tk.gloss)}</span></span>`;
-      continue;
+    // Closing punctuation never starts a line (Audit 01 §6, the lone "？"): it goes inside the word's <ruby> (which
+    // doesn't wrap), in the word's own base (rubyWord). Browsers treat a ruby box like an inline object, so the usual
+    // no-break-before-"？" rule doesn't reach across it; a word joiner didn't help either, and a nowrap wrapper span
+    // stopped Firefox breaking after it. A zero-width space after the ruby keeps the break opportunity the
+    // punctuation gave (Firefox breaks a line of nowrap rubies only at text between them).
+    const nx = tokens[k + 1];
+    let trail = "";
+    if (!NO_PY && nx && !nx.han && !nx.en && !nx.pyOnly && !nx.open && !nx.close) {
+      trail = (CLOSING.exec(nx.t) || [""])[0];
+      nx.t = nx.t.slice(trail.length);
     }
-    html += rubyWord(tk);
+    if (tk.gloss) {
+      // The button's name is the word (zh-Hans) and its English gloss (en), each in its own element, so a screen
+      // reader reads each in its own language (A3-C9); the tooltip shows the pinyin too, which the ruby already gives.
+      const id = `gl${++GLOSS_N}`;
+      html += `<span class="gloss" tabindex="0" role="button" aria-labelledby="${id}w ${id}e">${rubyWord(tk, trail, id, k === first)}<span class="tip" lang="en" role="tooltip"><span class="py" lang="zh-Latn-pinyin">${esc(tk.wpy || tk.py.join(" "))}</span> · <span id="${id}e">${esc(tk.gloss)}</span></span></span>`;
+    } else html += rubyWord(tk, trail, "", k === first);
+    if (trail) html += "\u200b";
   }
-  // closing punctuation never starts a line (Audit 01 §6, the lone "？"): it goes inside the word's <ruby>
-  // (which doesn't wrap) as a second base with an empty annotation, so the pinyin stays over the word.
-  // Browsers treat a ruby box like an inline object, so the usual no-break-before-"？" rule doesn't reach
-  // across it; a word joiner didn't help either, and a nowrap wrapper span stopped Firefox breaking after it.
-  // A zero-width space after the ruby keeps the break opportunity the punctuation gave (Firefox breaks a line
-  // of nowrap rubies only at text between them).
-  return html.replace(/<\/rt><\/ruby>([，。？！、：；”’）》…]+)/g, "</rt>$1<rt></rt></ruby>\u200b")
-    .replace(/\u0003([，。？！、：；”’）》…]+)/g, "</span>$1</span>\u200b").replace(/\u0003/g, "</span></span>");
+  // characters-only text: closing punctuation joins the overhanging-pinyin word's no-wrap span
+  return html.replace(/\u0003([，。？！、：；”’）》…]+)/g, "</span>$1</span>\u200b").replace(/\u0003/g, "</span></span>");
 }
 
 function tokensOf(text, where = text) {
@@ -444,7 +484,14 @@ function tokensOf(text, where = text) {
 /** Chinese markup → inner HTML with ruby (no lang wrapper). */
 export function zh(text) { return render(tokensOf(text)); }
 /** Chinese markup → <span lang="zh-Hans" class="zh">…</span>. */
-export function zhs(text, cls = "") { return `<span class="zh${cls ? " " + cls : ""}" lang="zh-Hans">${zh(text)}</span>`; }
+// Chinese inside English (cls "zi"): each word's <ruby> sits in an inline-block (.rb) whose margin box is shorter than
+// the line, so pinyin never makes its line taller than the others in any engine (WebKit grew a first line by 8 px,
+// A3-C6); the English block reserves the pinyin's room with its line height (app.css).
+export function zhs(text, cls = "") {
+  let h = zh(text);
+  if (/\bzi\b/.test(cls)) h = h.replace(/<ruby\b[\s\S]*?<\/ruby>/g, '<span class="rb">$&</span>');
+  return `<span class="zh${cls ? " " + cls : ""}" lang="zh-Hans">${h}</span>`;
+}
 /** Characters without ruby (tone ID prompts, headings in the tab title). */
 export function zhBare(text) {
   const p = plainZh(text);

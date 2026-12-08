@@ -44,7 +44,8 @@ for (const [vpName, vp] of [["phone", { width: 390, height: 844 }], ["desktop", 
           const x = Math.min(Math.max(r.left + r.width / 2, 1), innerWidth - 1), y = Math.min(Math.max(r.top + Math.min(r.height / 2, 10), 1), innerHeight - 1);
           const hit = document.elementFromPoint(x, y);
           const covered = onScreen && hit && !el.contains(hit) && !hit.contains(el) && !(el.labels && [...el.labels].some((l) => l.contains(hit)));
-          const name = (el.getAttribute("aria-label") || (el.labels && el.labels[0]?.textContent) || el.textContent || el.value || el.getAttribute("title") || "").replace(/\s+/g, " ").trim().slice(0, 60);
+          const byIds = (el.getAttribute("aria-labelledby") || "").split(/\s+/).filter(Boolean).map((i) => document.getElementById(i)?.textContent || "").join(" ");
+          const name = (el.getAttribute("aria-label") || byIds || (el.labels && el.labels[0]?.textContent) || el.textContent || el.value || el.getAttribute("title") || "").replace(/\s+/g, " ").trim().slice(0, 60);
           const tag = el.tagName.toLowerCase() + (el.id ? "#" + el.id : "") + (el.className && typeof el.className === "string" ? "." + el.className.trim().split(/\s+/).slice(0, 2).join(".") : "");
           return { tag, role: el.getAttribute("role") || "", name, ring, onScreen, covered: covered ? (hit.closest("[class]")?.className || hit.tagName).toString().slice(0, 30) : "", under: hb && r.top < hb && r.bottom > 0 && !header.contains(el) && !el.matches(".skip-link"), key: tag + "|" + name + "|" + Math.round(r.top + scrollY) + "|" + Math.round(r.left) };
         });

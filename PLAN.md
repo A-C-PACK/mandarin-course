@@ -18,11 +18,16 @@ AUDIT 03 (audits/03.md): C5, C7 → 5; C2, C6, C8 → 4; C3 still 2 (gate: 4 err
   independent native-editor reads. Light tone by class (现汉), pinned in `tools/tests/light_tone.tsv` and
   `tools/test_pinyin.py`. Writer conventions in CONTENT_GUIDE §9. Clips to record or re-check: ACCURACY_SWEEP
   §5 (goes to A3-C8). Unit 3 draft findings: ACCURACY_SWEEP §6.
-- [ ] A3-C6 Punctuation drift where pinyin is shown over every word ("小 商店 。"); line height where
-  pinyin sits inside English text; 2.2 empty table header.
-- [ ] A3-C9 Gloss buttons: one-language aria-label (Chinese word in a lang span, English gloss).
-- [ ] A3-C10 Clean checkout builds with one documented command (font fetch inside the build or
+- [x] A3-C6 Punctuation drift where pinyin is shown over every word ("小 商店 。"); line height where
+  pinyin sits inside English text; 2.2 empty table header. **Done 2026-12-07** (D78): punctuation in the ruby
+  base, 0 drift in 3 engines; one line height in every English block with ruby (0 of ~1200 too tall per
+  engine × size); crawl §2c checks both; 2.2 corner cell is a td, rows have th scope=row.
+- [x] A3-C9 Gloss buttons: one-language aria-label (Chinese word in a lang span, English gloss).
+  **Done 2026-12-07** (D78): aria-labelledby word (zh-Hans) + gloss (en); "医院 hospital" in all three engines' trees.
+- [x] A3-C10 Clean checkout builds with one documented command (font fetch inside the build or
   cached in repo; venv requirement documented or removed); six pages at 1.52–1.63 s → ≤ 1.5 s.
+  **Done 2026-12-07** (D78): `npm install && npm run build` on a fresh worktree fetches fonts and makes
+  .cache/venv; every page ≤ 1.5 s throttled (per-page script bundles, lean CSS/JS, Fraunces 650, smaller Latin subsets, 400w images).
 - [x] A3-C8 Wú Lín gets her own voice (recurring colleague); re-record changed lines from A3-C3;
   CHEN 一点儿 line retake for a clearer -r. **Done 2026-12-07** (D75): WULIN cast and her 9 lines
   re-recorded; 22 changed lines recorded; 这里 re-keyed, 那里/小朋友 re-recorded (new light-final check also

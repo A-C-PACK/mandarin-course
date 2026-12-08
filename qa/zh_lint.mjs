@@ -155,7 +155,7 @@ if (fs.existsSync(path.join(DIST, "assets", "gym.js"))) {
   walkDir(DIST);
   const un = (t) => t.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
   let nTips = 0;
-  for (const p of pages) for (const m of fs.readFileSync(p, "utf8").matchAll(/aria-label="([^":]+): [^"]*">(?:(?!<span class="tip").)*<span class="tip"[^>]*>([^<·]+) · /gs)) { nTips++; checkWordPy(un(m[1]), un(m[2]).trim(), `${path.relative(ROOT, p)} tooltip`); }
+  for (const p of pages) for (const m of fs.readFileSync(p, "utf8").matchAll(/<span class="gw" id="[^"]+" lang="zh-Hans">([^<]+)<\/span>(?:(?!<span class="tip").)*<span class="tip"[^>]*><span class="py"[^>]*>([^<]+)<\/span> · /gs)) { nTips++; checkWordPy(un(m[1]), un(m[2]).trim(), `${path.relative(ROOT, p)} tooltip`); }
   const js = (f, v) => { const window = {}; vm.runInNewContext(fs.readFileSync(path.join(DIST, "assets", f), "utf8"), { window }); return window[v]; };
   const G = js("gym.js", "GYM");
   for (const it of [...Object.values(G.pairs).flat(), ...G.sandhi]) checkWordPy(it.w, it.py.map((x, i) => (i ? (it.j ? it.j[i - 1] : " ") : "") + x).join(""), `${path.relative(ROOT, DIST)}/assets/gym.js`);

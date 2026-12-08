@@ -23,9 +23,9 @@ export function md(s) {
   const keep = [];
   const hold = (html) => { keep.push(html); return `\u0001${keep.length - 1}\u0002`; };
   let t = String(s ?? "")
-    .replace(/\[\[#(.+?)\]\]/g, (_, x) => hold(`<span class="zh trad" lang="zh-Hant">${esc(x)}</span>`))
-    .replace(/\[\[=(.+?)\]\]/g, (_, x) => hold(`<span class="zh" lang="zh-Hans">${zhBare(x)}</span>`))
-    .replace(/\[\[(.+?)\]\]/g, (_, x) => hold(zhs(x, "zi")))   // zi: inline in English (line height, app.css)
+    .replace(/\[\[#(.+?)\]\]/g, (_, x) => hold(`<span class="zh zi trad" lang="zh-Hant">${esc(x)}</span>`))
+    .replace(/\[\[=(.+?)\]\]/g, (_, x) => hold(`<span class="zh zi" lang="zh-Hans">${zhBare(x)}</span>`))
+    .replace(/\[\[(.+?)\]\]/g, (_, x) => hold(zhs(x, "zi")))   // zi: inline in English, never taller than its line (app.css)
     .replace(/<<(.+?)>>/g, (_, x) => hold(pySpan(x)));
   t = esc(t)
     .replace(/_\[(.+?)\]_/g, "<i>$1</i>")

@@ -2,8 +2,10 @@
    The CJK @font-face rules are prepended by the build (build/fonts.mjs), subset to the characters used. */
 
 /* ---------- 1. Fonts ---------- */
+/* Fraunces is one static instance at 650, the headings' weight (A3-C10: 12 KB instead of the 31 KB variable 560–700);
+   the few 680/700 uses (brand, scores) take it too */
 @font-face { font-family: "Fraunces"; src: url("../fonts/fraunces.woff2") format("woff2");
-  font-weight: 560 700; font-style: normal; font-display: swap; }
+  font-weight: 650; font-style: normal; font-display: swap; }
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3.woff2") format("woff2");
   font-weight: 400 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-italic.woff2") format("woff2");
@@ -254,7 +256,7 @@ main { display: block; padding-bottom: var(--s8); }
   border-left: 5px solid var(--bamboo); border-radius: var(--r-sm); padding: var(--s3) var(--s4); margin-bottom: var(--s4); }
 .cando svg { width: 24px; height: 24px; color: var(--bamboo); flex: none; margin-top: 2px; }
 .cando p { margin: 0; font-weight: 600; }
-.cando .src { display: block; font-weight: 400; color: var(--ink-3); font-size: var(--fs-xs); margin-top: 2px; }
+.cando .src { display: block; font-weight: 400; color: var(--ink-3); font-size: var(--fs-xs); margin-top: 2px; line-height: 1.45; }
 .lesson-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s5); align-items: start; }
 @media (min-width: 1000px) { .lesson-layout { grid-template-columns: 240px minmax(0, 1fr); gap: var(--s7); } }
 .stepper { position: relative; }
@@ -354,15 +356,17 @@ main { display: block; padding-bottom: var(--s8); }
 @media (max-width: 479px) {
   .gtable.stack { width: 100%; }
   .gtable.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .gtable.stack tbody, .gtable.stack tr, .gtable.stack td { display: block; }
+  .gtable.stack tbody, .gtable.stack tr, .gtable.stack td, .gtable.stack tbody th { display: block; }
   .gtable.stack tr, .gtable.stack tbody tr:nth-child(even) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 6px 12px; margin-bottom: var(--s2); }
-  .gtable.stack td { border: 0; padding: 4px 0; }
+  .gtable.stack td, .gtable.stack tbody th { border: 0; padding: 4px 0; }
   .gtable.stack td + td { border-top: 1px dashed var(--line); }
   .gtable.stack td[data-th]::before { content: attr(data-th); display: block; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }
   .gtable.stack td[data-th=""]::before { display: none; }
 }
 .gtable th, .gtable td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .gtable th { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); }
+/* a row header (a table whose corner cell is empty, A3-C6) reads like the body text, not like a column head */
+.gtable tbody th { font-size: inherit; text-transform: none; letter-spacing: 0; color: var(--ink); font-weight: 600; }
 .gtable tbody tr:nth-child(even) { background: var(--surface-2); }
 .gtable b, .hl { color: var(--cinnabar-dark); font-weight: 700; }
 .examples { list-style: none; padding: 0; margin: var(--s3) 0; display: grid; gap: var(--s2); }
@@ -485,7 +489,8 @@ details.model > div { padding: 0 var(--s4) var(--s4); }
 .doc.menu dl { display: grid; grid-template-columns: 1fr auto; gap: var(--s2) var(--s4); }
 .doc.menu dt { font-weight: 600; } .doc.menu dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 .doc.postcard { background: #FFFDF8; border: 1px solid var(--line); background-image: linear-gradient(90deg, transparent calc(62% - 1px), var(--line) calc(62% - 1px), var(--line) 62%, transparent 62%); }
-.gloss { border-bottom: 1.5px dotted var(--indigo); cursor: help; position: relative; }
+.gloss { cursor: help; position: relative; }
+.gloss .gw { border-bottom: 1.5px dotted var(--indigo); }   /* under the word, not its punctuation (A3-C6) */
 .gloss:focus { outline: 3px solid var(--indigo); outline-offset: 1px; }
 .gloss .tip { position: absolute; left: 0; bottom: calc(100% + 6px); background: var(--ink); color: #fff; font-size: var(--fs-sm); line-height: 1.3; padding: 4px 8px; border-radius: 6px; white-space: nowrap; z-index: 5; display: none; font-style: normal; }
 .gloss:hover .tip, .gloss:focus .tip, .gloss.open .tip { display: block; }
@@ -591,7 +596,11 @@ h1 .zh-title, h1.zh-title { letter-spacing: .02em; }
 .zh-label { font-family: var(--font-zh); font-weight: 700; }
 .en-label { font-family: var(--font-body); }
 /* one <ruby> per word with one <rt>: a word's syllables sit together over its characters (D62); words separated by a thin gap */
-ruby.w { ruby-position: over; ruby-align: center; margin-inline: .08em; }
+ruby.w { ruby-position: over; ruby-align: center; margin-inline: calc(.08em - var(--pl-on, 0em)) calc(.08em - var(--pt, 0em)); }
+/* pinyin overhang (build/zh.mjs rubyWord, A3-C6): --pt gives back the empty space after punctuation, --pl lets a line's
+   first word hang its pinyin into the margin; only at the default pinyin size and where the pinyin shows */
+.zl > ruby.w:first-child, .zl > .gloss:first-child > ruby.w { --pl-on: var(--pl, 0em); }
+.py-off ruby.w, .py-new ruby.w:not(.nw), h1 ruby.w, .hero-zh ruby.w, .bubble .from ruby.w { --pt: 0em !important; --pl: 0em !important; }
 rt { font-size: var(--fs-py); font-weight: 500; line-height: 1; letter-spacing: 0; color: var(--ink-2); text-align: center; font-style: normal; }
 rt.t1, rt .t1 { color: var(--t1); } rt.t2, rt .t2 { color: var(--t2); } rt.t3, rt .t3 { color: var(--t3); } rt.t4, rt .t4 { color: var(--t4); } rt.t5, rt .t5 { color: var(--t5); }
 .tc-off rt, .tc-off rt span { color: var(--ink-2) !important; }
@@ -613,7 +622,6 @@ rt.t1, rt .t1 { color: var(--t1); } rt.t2, rt .t2 { color: var(--t2); } rt.t3, r
 @media (prefers-reduced-transparency: reduce) { .hide-zh .line .zl { filter: none; color: transparent; text-shadow: 0 0 9px var(--ink); } }
 .hide-zh .line .zl rt { visibility: hidden; }
 .hide-en-v .vocab .en { display: none; }
-.gloss { border-bottom: 1.5px dotted var(--indigo); }
 .gloss .tip { font-family: var(--font-body); }
 .pos { font-size: var(--fs-xs); color: var(--ink-3); font-weight: 600; }
 
@@ -947,6 +955,12 @@ details.transcript { margin-bottom: var(--s4); }
 .gym-round, .gym-lesson { max-width: 760px; }
 
 ruby.w { white-space: nowrap; }
+/* Punctuation after a word sits in the word's base ("商店。"); a hidden copy at the end of the <rt> (.ps) is exactly as
+   wide as it, so the pinyin stays centered over the word and overhangs the punctuation (ruby-overhang, A3-C6).
+   --zf carries the base's font size into the <rt>; height 0, so it never adds to the pinyin line. */
+@property --zf { syntax: "<length>"; inherits: true; initial-value: 0px; }
+ruby.w { --zf: 1em; }
+rt .ps { display: inline-block; height: 0; overflow: hidden; vertical-align: top; visibility: hidden; font-family: var(--font-zh); font-size: var(--zf); line-height: 0; user-select: none; }
 .nobr { white-space: nowrap; }
 /* characters-only text: pinyin over an untaught name or a gloss overhangs its neighbors instead of widening the word */
 .pyo-w { white-space: nowrap; }
@@ -963,12 +977,23 @@ ruby.w { white-space: nowrap; }
 .doc { overflow-wrap: anywhere; }
 p:has(ruby), li:has(> ruby), .stmt:has(ruby), h3:has(ruby) { line-height: 2.15; }
 .exercise > header h3:has(ruby) { line-height: 2.1; }
-/* English text with inline Chinese ([[…]] → .zi): every line the same height in all three engines (Audit 02 §6).
-   The line box must hold an 18 px character plus its pinyin (WebKit grows any line under ~39 px), and the inline
-   Chinese takes exactly its parent's line height (1lh), so a line with ruby is no taller than one without. A length
-   (not a factor) so inline wrappers (b, a, .register) inherit the same pixels. */
-:is(p, li, dd, dt, td, th, summary, label, figcaption, h3, h4, .stmt, span:not(.slot), b, a, i, em, strong):has(> .zi ruby, > :is(span, b, a, i, em, strong, label) > .zi ruby) { line-height: max(2.3em, 40px); }
-.cc-meta:has(.zh ruby) { line-height: max(2.3em, 40px); }
-.zi, .cc-meta .zh { line-height: 1lh; }
+/* English text with inline Chinese ([[…]] → .zi): every line the same height in all three engines (Audit 02 §6, A3-C6).
+   The block reserves room for an 18 px character plus its pinyin on EVERY line, so a line with ruby is spaced like one
+   without: max(2.3em, 40px), a length (not a factor) so inline wrappers inherit the same pixels. Each word's ruby sits
+   in an inline-block (.rb) with a negative top margin, so its margin box always fits inside that line and no engine
+   makes the line taller (WebKit added 8 px to a first line with ruby, whatever the line height); the pinyin is drawn
+   where it always was, in the room the line height leaves. Lists and tables with inline Chinese in any item give
+   every item the same line height, so a row with pinyin isn't spaced differently from its siblings.
+   qa/crawl.mjs (§2c) measures it on every page, step and revealed feedback in all three engines. */
+:is(p, li, dd, dt, td, th, summary, label, figcaption, h2, h3, h4, .stmt, span:not(.slot), b, a, i, em, strong, button):has(.zi .rb) { line-height: max(2.3em, 40px); }
+:is(ul, ol, dl):not(.vocab):has(.zi .rb) > :is(li, dd, dt), table:has(.zi .rb) :is(td, th) { line-height: max(2.3em, 40px); }
+/* Inline pieces in another font or size (Chinese, the register pill, a group's English label) take no height of their
+   own (pinyin in Source Sans next to a Fraunces heading too), so the block's line height alone sets every line (a 40 px box around 13 px or CJK text sat off the baseline
+   and added 1–3 px) */
+.zi, :is(p, li, dd, dt, td, th, summary, label, figcaption, h2, h3, h4, .stmt, span, b, a, button):has(.zi .rb) :is(.register, .en-label, .py:not(rt *)) { line-height: 0 !important; }
+/* a matching-game button with English and Chinese sets the Chinese like the English around it, not at the
+   Chinese-only buttons' 20 px, which the 40 px line can't hold */
+.match .mbtn .zh.zi { font-size: max(18px, 1em); }
+.zi .rb { display: inline-block; line-height: 1; margin-top: -1em; text-indent: 0; }
 .gapline input.gap { display: inline-block; vertical-align: baseline; margin: 0 4px; line-height: 1.3; height: 44px; min-height: 44px; padding: 4px 6px; max-width: 100%; }
 .lesson-head h1, .page-head h1.zh-title { margin-top: var(--s4); }

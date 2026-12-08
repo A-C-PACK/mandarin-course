@@ -305,6 +305,26 @@
   asks for a brown note (the 20-yuan note Leah pays with is brown, not pink). l3-2 drew three
   bowls for two diners, so its alt says "big bowls" in scenes.json and 3-2.js. Mīmi in l3-3
   matches the cast sheet.
+- **2026-12-07** AUDIT 03 fixes A3-C6, A3-C9, A3-C10 (D78). **Punctuation drift**: closing punctuation is now
+  the end of its word's ruby base, with a hidden copy ending the pinyin (DESIGN §4). Pairs drifting over 1.5 px
+  (2.3 step 6, Firefox/WebKit): 8 of 17, max 12.4 px → 0, max 0 in all three engines on 2.3, 1.1, 2.1 and the tests.
+  **Line height** in English with inline pinyin (lists, why/whyWrong, grammar boxes, culture notes, test items,
+  vocabulary headings): containers taller than their lines × line height, 21 pages, phone/desktop, on the audit
+  build: Chromium 341/394, Firefox 242/215, WebKit 614/567 → 0 in all six. Both are measured by the new crawl
+  §2c (fails on the audit build, passes now). **2.2 table**: the empty corner cell is a `<td>`, each row's first
+  cell a `<th scope="row">`. **Gloss names** (A3-C9): `aria-labelledby` the word (`zh-Hans`) and the English gloss
+  (`en`); the accessibility tree reads "医院 hospital" in Chromium, Firefox and WebKit (was "游戏: game", one
+  attribute under `zh-Hans`); zh_lint reads the new markup (391 glosses; a seeded "huān yíng" is caught).
+  **Clean build** (A3-C10): the build fetches missing source fonts (SHA-256 checked) and makes `.cache/venv`
+  (fonttools, brotli) when no `pyftsubset` is found; README documents `npm install && npm run build`.
+  **Load time** (throttled 3G, `--perf-only`, two runs): 13–15 pages over 1.5 s (worst 1.64–1.76 s with Unit 3)
+  → 0 over. Bytes cut: script bundles by page type (a lesson's script 33 → 18 KB
+  gzipped), comment-free CSS and JS (−3 KB each), Fraunces pinned to 650 and cut to the characters headings use (31 → 12 KB),
+  Source Sans 3 cut to ASCII + pinyin (25 → 20 KB), a 400w image for phones,
+  preloads for the bold/serif/kai chunks a page shows on opening, and the D46 chunk cost retuned (PER_FILE
+  4000 → 6000, MAX_CHUNKS 24 → 40): once Unit 4 was in, the 24-chunk cap forced merges and 2.3 fetched 9 Sans 400
+  files (86 KB) and loaded in 1.6 s. With Units 0–4 (25 pages timed): slowest 1.47–1.48 s, three runs.
+
 - **2026-12-07** Unit 3 audio (D79). 231 new clips: 19 imported from the Tone Trainer, the rest
   recorded; 果 鸡 米 玩 晚 re-keyed syllable → word (Unit 3 registers them first as words; same audio) and
   the five 喝茶 clips re-keyed for *hē chá* (D76; same audio). Six takes failed after 12 seeds: CHEN 李雅，
@@ -808,6 +828,20 @@
   file, its earlier verdict and crops apply); any change to the scene, cast text or style
   makes `images.py check` write a different caption and the scene is rendered anew.
 
+- **D78 Punctuation in the ruby base; one line height for English with ruby; lean assets** (A3-C6, A3-C10).
+  (1) Firefox and WebKit centre a ruby base under wider pinyin, so a separate "。" drifted up to 12 px from its
+  character. Closing punctuation now ends the word's base; a hidden same-size copy (`.ps`) ends the `<rt>` so the
+  pinyin stays over the characters, and `--pt`/`--pl` (estimated from `build/fixtures/pinyin-widths.json`) take
+  back the space the pinyin would leave, emulating `ruby-overhang`. (2) WebKit adds ~8 px to a block's first
+  line whenever it holds ruby, whatever its line height; each ruby inside English is an inline-block `.rb`
+  (line-height 1, margin-top −1em) with `.zi` at line-height 0, and every block holding one gets
+  `max(2.3em, 40px)`. The crawl measures both (§2c). (3) Scripts are bundled per page type (core + the page's
+  own files; missing init functions are null), app.css and app.js ship without comments, and Fraunces is one
+  static 650 instance (headings never used another weight; the brand's 680 is indistinguishable at 18 px), cut
+  with Source Sans 3 to the characters the site renders in them (DESIGN §3). D46's chunk cost now uses
+  PER_FILE 6000 and MAX_CHUNKS 40 (measured on the throttled crawl with Units 0–4).
+  (4) The build needs no outside venv: `.cache/venv` is made on demand (pinned versions), replacing D9's
+  read-only use of the Spanish course's venv.
 
 - **D79 The erhua prompt names the whole 儿 word** (`tools/erhua.py`). The prompted Whisper pass was given
   the host and 儿 only (点儿, 条儿) except after 一, and missed clear -r takes of 有点儿 and 面条儿 (F3 0.59–0.89)
