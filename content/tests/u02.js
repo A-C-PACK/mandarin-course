@@ -1,0 +1,183 @@
+// Unit 2 test · 我的家  Covers L1-04 (2.1), L1-05 (2.2), L1-06 (2.3), recycling Units 0–1.
+// Story: mid-September 2026, Leah's third week in Yùlín; Liú Hào has moved into his dorm (docs/TIMELINE.md).
+export default {
+  title: "第二单元测试",
+  en: "Unit 2 test: family, home and neighborhood",
+  intro: "This test checks the three goals of Unit 2: talking about your family and asking about someone else's (2.1); describing your home and saying where things are (2.2); and asking and saying what there is in a neighborhood and where it is (2.3). It also uses the names, numbers and questions of Unit 1. Take it without looking back at the lessons.",
+  sections: [
+    {
+      skill: "听力", en: "Listening", cando: ["2-1", "2-2", "2-3"],
+      tasks: [
+        {
+          type: "listen", title: "Listen and choose the best reply.",
+          items: [
+            { who: "LIU", text: "你家有几口人？", options: ["我家有四口人。", "我家有四个房间。", "我有四个朋友。"], answer: 0,
+              why: "[[几口人]] asks how many people are in your family: [[…口人]].",
+              whyWrong: [null, "That counts rooms ([[房间]]); he asked about people.", "Friends aren't family: [[我家有…口人]]."] },
+            { who: "ZHANG", text: "你有没有哥哥？", options: ["没有，我有一个姐姐。", "不有，我有一个姐姐。", "是，我是哥哥。"], answer: 0,
+              why: "Answer [[有没有]] with [[有]] or [[没有]].",
+              whyWrong: [null, "[[有]] never takes [[不]]: [[没有]].", "She asked if you have an older brother, not who you are: [[有]] / [[没有]]."] },
+            { who: "YOUNG_F/Wáng Fāng/王", text: "你的电脑在哪儿？", options: ["在桌子上。", "有桌子上。", "是我的电脑。"], answer: 0,
+              why: "[[在哪儿？]] → [[在]] + place.",
+              whyWrong: [null, "Where a known thing is takes [[在]], not [[有]].", "She asked where it is, not whose it is."] },
+            { who: "OLDER_F/Zhào āyí/赵", text: "附近有超市吗？", options: ["有，在电影院后边。", "有，我去超市。", "在，超市很大。"], answer: 0,
+              why: "[[有]] (yes, there is one) + where it is.",
+              whyWrong: [null, "That says you're going there; she asked if there is one and where.", "To [[有…吗？]] the yes is [[有]], not [[在]]."] },
+            { who: "OLDER_M/Older man/人", text: "你的汉语很好啊！", options: ["哪里哪里！", "在那里！", "没有汉语。"], answer: 0,
+              why: "[[哪里哪里]] modestly brushes off a compliment.",
+              whyWrong: [null, "[[在那里]] means “it's over there”: it answers a “where” question.", "That makes no sense here: answer a compliment with [[哪里哪里]]."] },
+          ],
+        },
+        {
+          type: "listen", title: "Listen to each person and answer.",
+          items: [
+            { who: "ZHANG", text: "我有一个女儿，一个儿子。我女儿在{深圳|Shēnzhèn}工作，我儿子在北京工作。", q: "Where does Zhāng āyí's son work?", lang: "en", options: ["Beijing", "Shenzhen", "Chengdu"], answer: 0,
+              why: "[[我儿子在北京工作]].",
+              whyWrong: [null, "Shenzhen is where her daughter works.", "Zhāng āyí lives in Chengdu; her son works [[在北京]]."] },
+            { who: "CHEN", text: "我的书在电脑前边，杯子在电脑后边。", q: "Where is Chén Jìng's cup?", lang: "en", options: ["Behind the computer", "In front of the computer", "On the books"], answer: 0,
+              why: "[[杯子在电脑后边]]: behind.",
+              whyWrong: [null, "The books are in front ([[前边]]); the cup is [[后边]].", "She doesn't put it on the books: [[杯子在电脑后边]]."] },
+            { who: "VARIOUS_F/Qián Lì/钱", text: "我家附近有一个大超市，没有书店。我去超市买东西。", q: "What isn't there near Qián Lì's home?", lang: "en", options: ["A bookstore", "A big supermarket", "Any shops at all"], answer: 0,
+              why: "[[没有书店]]: no bookstore.",
+              whyWrong: [null, "There is one: [[有一个大超市]].", "There are shops: she has [[一个大超市]] nearby."] },
+            { who: "ZHOU", text: "我女儿十二岁，她是小学生。学校在附近，她不坐车，她{{走路|walks}}去学校。", q: "How does Manager Zhōu's daughter get to school?", lang: "en", options: ["On foot", "By car or bus", "By taxi"], answer: 0,
+              why: "[[她不坐车，她{{走路|walks}}去学校]]: the school is nearby, so she walks.",
+              whyWrong: [null, "[[她不坐车]]: she doesn't go by car or bus.", "A taxi is [[出租车]]; she doesn't take any vehicle: [[不坐车]]."] },
+          ],
+        },
+        { type: "tone", title: "Tones: listen and choose the tone of each syllable.", items: [{ zh: "姐姐", en: "older sister" }, { zh: "哪儿", en: "where" }, { zh: "卖", en: "to sell" }, { zh: "椅子", en: "chair" }, { zh: "附近", en: "nearby" }] },
+      ],
+    },
+    {
+      skill: "阅读", en: "Reading", cando: ["2-2", "2-3"],
+      reading: {
+        genre: "chat", label: "WeChat chat",
+        doc: {
+          title: "刘浩",
+          messages: [
+            { from: "刘浩", who: "LIU", text: "{李雅姐|Lǐ Yǎ jiě}，这是我的{{宿舍|dorm}}！", time: "20:12" },
+            { from: "李雅", who: "LEAH", me: true, text: "很好！你的{{宿舍|dorm}}在哪儿？", time: "20:13" },
+            { from: "刘浩", who: "LIU", text: "在四川大学里。{{宿舍|dorm}}里有四个人。桌子都在{{床|bed}}下边。", time: "20:14" },
+            { from: "李雅", who: "LEAH", me: true, text: "你们有电视吗？", time: "20:15" },
+            { from: "刘浩", who: "LIU", text: "没有电视，有电脑！{{宿舍|dorm}}附近有一个超市、一个书店和很多饭店。", time: "20:15" },
+            { from: "李雅", who: "LEAH", me: true, text: "你{{周末|on weekends}}去外婆家吗？", time: "20:16" },
+            { from: "刘浩", who: "LIU", text: "去！我坐车去。外婆家有{咪咪|Mīmi}！", time: "20:17" },
+          ],
+        },
+      },
+      tasks: [
+        {
+          type: "choice", title: "Read the chat and answer.",
+          items: [
+            { q: "Where is Liú Hào's dorm?", options: ["At Sichuan University", "In Yùlín, near his grandmother", "Behind a supermarket"], answer: 0,
+              why: "[[在四川大学里]]: on the university campus.",
+              whyWrong: [null, "His grandmother lives in Yùlín; the dorm is [[在四川大学里]].", "The supermarket is [[附近]], nearby; the dorm is in the university."], card: ["宿舍在四川大学里。", "The dorm is at Sichuan University."] },
+            { q: "Where are the desks in his dorm?", options: ["Under the beds", "In front of the beds", "Outside the room"], answer: 0,
+              why: "[[桌子都在{{床|bed}}下边]]: loft beds, with a desk underneath each one.",
+              whyWrong: [null, "In front would be [[前边]]; he writes [[下边]], under.", "Outside would be [[外边]]; they're [[在{{床|bed}}下边]]."], card: ["桌子在床下边。", "The desk is under the bed."] },
+            { q: "What do they have in the dorm?", options: ["Computers, but no TV", "A TV, but no computers", "A TV and computers"], answer: 0,
+              why: "[[没有电视，有电脑！]]",
+              whyWrong: [null, "It's the other way around: [[没有电视]].", "[[没有电视]]: no TV."], card: ["没有电视，有电脑。", "There's no TV, but there are computers."] },
+            { q: "What is near the dorm?", options: ["A supermarket, a bookstore and many restaurants", "A hospital and a movie theater", "Only a supermarket"], answer: 0,
+              why: "[[附近有一个超市、一个书店和很多饭店]].",
+              whyWrong: [null, "Those aren't in the chat: [[一个超市、一个书店和很多饭店]].", "There's more: [[一个书店和很多饭店]] too."], card: ["附近有一个超市。", "There's a supermarket nearby."] },
+            { q: "Why does Liú Hào mention [[{咪咪|Mīmi}]]?", options: ["She's a reason to visit his grandmother", "She lives in his dorm", "She's Leah's cat"], answer: 0,
+              why: "Leah asks if he goes to his grandma's on weekends: yes, and Mīmi, the cat, is there.",
+              whyWrong: [null, "Mīmi is at his grandmother's: [[外婆家有{咪咪|Mīmi}]].", "Mīmi is Zhāng āyí's cat: [[外婆家有{咪咪|Mīmi}]]."], card: ["外婆家有一只猫。", "There's a cat at Grandma's."] },
+          ],
+        },
+      ],
+    },
+    {
+      skill: "语言", en: "Language", cando: ["2-1", "2-2", "2-3"],
+      tasks: [
+        {
+          type: "gap", pinyin: true, example: "jiào", title: "Complete each sentence in characters.",
+          items: [
+            { text: "我___姐姐，我有一个妹妹。", answers: ["没有", "没"], en: "I don't have an older sister; I have a younger sister.", why: "The negative of [[有]] is [[没有]]." },
+            { text: "你家有几___人？", answers: ["口"], en: "How many people are in your family?", why: "Family size: [[几口人]]." },
+            { text: "我有一___狗。", answers: ["只"], en: "I have a dog.", why: "Animals take [[{只|zhī}]]." },
+            { text: "我的手机___椅子下边。", answers: ["在"], en: "My phone is under the chair.", why: "Thing + [[在]] + place." },
+            { text: "这___书是张阿姨的。", answers: ["本"], en: "This book is Zhāng āyí's.", why: "Books take [[本]]." },
+            { text: "附近___医院吗？", answers: ["有"], en: "Is there a hospital nearby?", why: "Place + [[有]] + thing." },
+            { text: "我们___去？坐出租车去吗？", answers: ["怎么"], en: "How do we get there? By taxi?", why: "[[怎么]] + verb = how." },
+          ],
+        },
+        {
+          type: "order", title: "Put the words in order.",
+          items: [
+            { tiles: ["你", "有没有", "弟弟", "妹妹"], end: "？", en: "Do you have any younger brothers or sisters?", why: "[[有没有]] after the subject, and no [[吗]]." },
+            { tiles: ["猫", "在", "床", "下边"], end: "。", en: "The cat is under the bed.", why: "The location word comes after the place: [[床下边]]." },
+            { tiles: ["我", "去", "超市", "买东西"], end: "。", en: "I'm going to the supermarket to shop.", why: "[[去]] + place + what you do there." },
+            { tiles: ["外婆", "在", "那个超市", "买东西"], end: "。", en: "Grandma shops at that supermarket.", why: "[[在]] + place before the verb." },
+          ],
+        },
+        {
+          type: "choice", lang: "zh", title: "Choose the right words.",
+          items: [
+            { q: "Liú Hào talks about his mother's mother:", options: ["我外婆", "我奶奶", "我阿姨"], answer: 0,
+              why: "The mother's mother is [[外婆]].",
+              whyWrong: [null, "[[奶奶]] is the father's mother.", "[[阿姨]] is a woman of your parents' age, not a grandmother."], card: ["外婆", "grandma (mother's mother)"] },
+            { q: "A child greets a neighbor, a man of about forty:", options: ["叔叔好！", "爷爷好！", "哥哥好！"], answer: 0,
+              why: "A man of your parents' age is [[叔叔]].",
+              whyWrong: [null, "[[爷爷]] is for men of your grandparents' age.", "[[哥哥]] is for a boy or young man a little older than you."], card: ["叔叔好！", "Hello! (to a man your parents' age)"] },
+            { q: "“There's a bookstore in the supermarket.”", options: ["超市里有一个书店。", "一个书店在超市里有。", "书店是超市有。"], answer: 0,
+              why: "Place + [[有]] + thing: [[超市里有一个书店]].",
+              whyWrong: [null, "Start with the place, then [[有]]: [[超市里有…]].", "There is = place + [[有]] + thing: [[超市里有一个书店]]."], card: ["超市里有一个书店。", "There's a bookstore in the supermarket."] },
+            { q: "“I go to the office by taxi.”", options: ["我坐出租车去公司。", "我去公司坐出租车。", "我坐公司去出租车。"], answer: 0,
+              why: "How you go comes first: [[坐出租车]] + [[去公司]].",
+              whyWrong: [null, "That means “I go to the office to get a taxi”.", "The vehicle follows [[坐]], and the place follows [[去]]."], card: ["我坐出租车去公司。", "I go to the office by taxi."] },
+            { q: "“These clothes are all mine.”", options: ["这些衣服都是我的。", "这个衣服都是我的。", "这些衣服是都我的。"], answer: 0,
+              why: "[[这些]] for more than one, and [[都]] before the verb.",
+              whyWrong: [null, "For more than one, [[这些]]; one piece is [[这件]].", "[[都]] goes before [[是]]."], card: ["这些衣服都是我的。", "These clothes are all mine."] },
+          ],
+        },
+      ],
+    },
+    {
+      skill: "汉字", en: "Characters", cando: ["2-1", "2-2", "2-3"],
+      tasks: [
+        {
+          type: "pychar", title: "Which pinyin? Which characters?",
+          items: [
+            { zh: "爸爸", show: "py", options: ["爸爸", "哥哥", "爷爷"], answer: 0, why: "<<bàba>> = [[爸爸]], dad.", whyWrong: [null, "[[哥哥]] is <<gēge>>, older brother.", "[[爷爷]] is <<yéye>>, grandpa."], card: ["爸爸", "dad"] },
+            { zh: "有", show: "zh", options: ["yǒu", "yòu", "nǚ"], answer: 0, why: "[[有]] = <<yǒu>>, to have.", whyWrong: [null, "Right syllable, wrong tone: [[有]] is third tone.", "<<nǚ>> is [[女]]."], card: ["有", "to have"] },
+            { zh: "房间", show: "py", options: ["房间", "电脑", "东西"], answer: 0, why: "<<fángjiān>> = [[房间]], room.", whyWrong: [null, "[[电脑]] is <<diànnǎo>>, computer.", "[[东西]] is <<dōngxi>>, thing."], card: ["房间", "room"] },
+            { zh: "桌子", show: "py", options: ["桌子", "椅子", "孩子"], answer: 0, why: "<<zhuōzi>> = [[桌子]], table, desk.", whyWrong: [null, "[[椅子]] is <<yǐzi>>, chair.", "[[孩子]] is <<háizi>>, child."], card: ["桌子", "table, desk"] },
+            { zh: "买", show: "zh", options: ["mǎi", "mài", "lái"], answer: 0, why: "[[买]] = <<mǎi>>, to buy: third tone.", whyWrong: [null, "<<mài>>, fourth tone, is [[卖]], to sell.", "<<lái>> is [[来]], to come."], card: ["买", "to buy"] },
+            { zh: "医院", show: "py", options: ["医院", "学校", "商店"], answer: 0, why: "<<yīyuàn>> = [[医院]], hospital.", whyWrong: [null, "[[学校]] is <<xuéxiào>>, school.", "[[商店]] is <<shāngdiàn>>, store."], card: ["医院", "hospital"] },
+            { zh: "后边", show: "zh", options: ["hòubian", "qiánbian", "wàibian"], answer: 0, why: "[[后边]] = <<hòubian>>, behind.", whyWrong: [null, "<<qiánbian>> is [[前边]], in front.", "<<wàibian>> is [[外边]], outside."], card: ["后边", "behind"] },
+            { zh: "附近", show: "py", options: ["附近", "朋友", "飞机"], answer: 0, why: "<<fùjìn>> = [[附近]], nearby.", whyWrong: [null, "[[朋友]] is <<péngyou>>, friend.", "[[飞机]] is <<fēijī>>, airplane."], card: ["附近", "nearby"] },
+          ],
+        },
+        { type: "write", title: "Write the characters from memory.", chars: ["爸", "有", "男", "书", "边", "去"] },
+      ],
+    },
+    {
+      skill: "写作", en: "Writing", cando: ["2-1", "2-2", "2-3"],
+      writing: {
+        title: "A message about your home",
+        task: "A friend is coming to visit your home next week. Write a WeChat message about your home: who lives there, what's in it and where, and what's nearby. Characters or pinyin with tone marks.",
+        min: 40, max: 90,
+        model: ["{林月|Lín Yuè}，欢迎你来我家！我家在玉林，我{{一个人住|live alone}}，没有猫，没有狗。我家有一个房间和一个{{客厅|living room}}。我的电脑在桌子上，书在桌子下边。张阿姨住在{{对门|across the hall}}，她的猫{{常常|often}}在我这儿！我家附近有一个超市和很多饭店，超市在电影院后边。"],
+        checklist: ["Who lives there, and a pet or no pet ([[有]] / [[没有]]).", "What rooms or things there are.", "Where two things are: thing + [[在]] + place + location word.", "What's nearby: place + [[有]] + thing.", "Measure words where you count: [[一个]], [[一{只|zhī}]].", "Chinese punctuation: ，。！"],
+      },
+    },
+    {
+      skill: "口语", en: "Speaking", cando: ["2-1", "2-2", "2-3"],
+      speaking: {
+        title: "A video call home",
+        task: "A friend from far away video-calls you. Talk for about a minute, without reading, about your own life: a family you know (yours or a neighbor's), your home and your neighborhood. The model is Leah's version, from Chengdu.",
+        prompts: ["Say who a neighbor or your landlord is, and who is in their family.", "Say how many people are in your own family.", "Say what your home has and where two things are.", "Say what there is near your home and where one place is.", "Say how you get to work."],
+        model: [
+          ["LEAH", "我的{{房东|landlady}}是张阿姨，她住在{{对门|across the hall}}。她有一个女儿和一个儿子。刘浩是她的{{外孙|grandson}}。", "My landlady is Zhāng āyí; she lives across the hall. She has a daughter and a son. Liú Hào is her grandson."],
+          ["LEAH", "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。他们都在美国。", "There are five of us: Dad, Mom, my brother, my sister and me. They're all in the US."],
+          ["LEAH", "我家有一个房间和一个{{客厅|living room}}。我的电脑在桌子上，书在电脑后边。", "My home has a bedroom and a living room. My computer is on the desk, and my books are behind the computer."],
+          ["LEAH", "我家附近有一个超市、一个书店和很多饭店。医院在超市后边。", "Near my home there's a supermarket, a bookstore and lots of restaurants. The hospital is behind the supermarket."],
+          ["LEAH", "我坐出租车去公司。", "I take a taxi to work."],
+        ],
+        checklist: ["I said who is in two families, with [[有]], [[没有]] and [[…口人]].", "I used the right family words: [[哥哥]], [[妹妹]], [[外婆]]…", "I said where two things are, with the location word after the place.", "I said what is nearby with place + [[有]] + thing.", "I said how I go somewhere with [[坐…去]] (or [[{{走路|walk}}去]]).", "My tones were clear on [[哪儿]] / [[那儿]] and [[买]] / [[卖]].", "I spoke without reading."],
+      },
+    },
+  ],
+};

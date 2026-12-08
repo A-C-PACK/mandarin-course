@@ -195,6 +195,16 @@
   `npm test`: only failures were fonts 404 from a concurrent rebuild and the Unit 2 draft's axe
   finding (owned by the Unit 2 agent).
 
+- **2026-12-07** Unit 2 content (draft): lessons 2.1 这是我家人, 2.2 我的房间, 2.3 附近有什么？
+  and the Unit 2 test (u02), with TIMELINE (29 Aug–mid-Sep 2026: Liú Hào on stage, the family
+  WeChat group, Chén Jìng's visit, the Yùlín walk, Liú Hào's dorm), 3 new scenes (l2-1, l2-2,
+  l2-3, not rendered) and the u02 scene's floor fixed. coverage --strict 0 forward uses; lint,
+  langcheck clean. Independent review (Chinese 2, UI 3, progression 3 at first): fixed seven
+  pinyin/word errors (lexicon entries, gloss-tip pinyin, 房子 not 房间 in the ad), formula chips
+  without parentheses, place + 有 previewed in 2.2, the neighborhood map made consistent across
+  2.3 and u02, two wrong character origins (前 is 止 + 舟; 爷 is 父 + 耶), story slips, an
+  ambiguous test item, unused listed words put into sentences (D66, D67).
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -520,6 +530,27 @@
 - **D65 Sittings from step times**: the Characters step alone is 35–60 min, so "steps 1–5, then
   6–9" gave a 110-min first sitting; the header now splits by computed step times into the fewest
   sittings whose longest is ≤ 65 min (usually 1–4 | 5 | 6–9).
+
+- **D66 Unit 2 content choices** (2.1–2.3, u02). 外 moves from 2.2 to 2.1, where 外婆 needs it
+  (the plan had it in 2.2). 和 is taught as a word in 2.1 ("and" between nouns)
+  without claiming G1-23, which stays in Unit 4. 妈妈 isn't re-listed in 2.1 (taught in 0.1).
+  The six 边 words (上边 … 后边) are taught in 2.2 with the location words, ahead of the plan,
+  because 2.2's can-do needs them. Place + 有 ("there is") is previewed in 2.2's location-word
+  box (its models need 房间里有…) and taught as G1-55 in 2.3. 2.2's role play has the learner
+  show a visitor (Wáng Fāng) their home rather than ask about a flat to rent. Lengths: 2.1 125,
+  2.2 120, 2.3 125 min (honest estimates, D59; the hand-writing list in 2.3 went from 2 to 5
+  characters after review). Course-only words 外孙, 对门, 哪边 and 家里 (jiāli) added to
+  `data/src/extra_words.txt` (pinyin.mjs reads only data/lexicon.json, so lexicon.extra.json
+  entries don't reach the ruby). Gloss tooltips now show word pinyin (kètīng), not syllables
+  (build/zh.mjs, one line).
+- **D67 Unit 2 review: points not taken** (independent review, 2026-12-07). 小朋友 stays
+  xiǎopéngyǒu and 这里/那里 stay zhèlǐ/nàlǐ: those are the HSK 2026 list's readings (and
+  现代汉语词典's); 2.2's tone note now matches the display instead. 哪里哪里 stays as the answer
+  to a compliment (still heard, and the polite formula learners need to recognize); younger
+  speakers' 没有没有 can come when 没有 alone is no longer new. "Bàba" capitalized after a
+  colon in pinyin lines, and 一 before a blank shown as yī, are generator behaviors
+  (pinyin.mjs toLine / gap rendering), left for a build pass, not patched in content. 2.1's
+  几口人 item was replaced (几个人 is heard in speech, so it had two defensible answers).
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check

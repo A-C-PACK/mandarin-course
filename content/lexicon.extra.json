@@ -9,7 +9,16 @@
     "马师傅": { "py": "Mǎ shīfu", "en": "Master Mǎ" },
     "黄医生": { "py": "Huáng yīshēng", "en": "Dr. Huáng" },
     "王芳": { "py": "Wáng Fāng", "en": "Wáng Fāng" },
-    "成都": { "py": "Chéngdū", "en": "Chengdu" }
+    "成都": { "py": "Chéngdū", "en": "Chengdu" },
+    "外孙": { "py": "wàisūn", "en": "grandson (a daughter's son)" },
+    "深圳": { "py": "Shēnzhèn", "en": "Shenzhen" },
+    "杨洁": { "py": "Yáng Jié", "en": "Yáng Jié (Zhāng āyí's daughter)" },
+    "杨磊": { "py": "Yáng Lěi", "en": "Yáng Lěi (Zhāng āyí's son)" },
+    "张淑芬": { "py": "Zhāng Shūfēn", "en": "Zhāng Shūfēn (Zhāng āyí's full name)" },
+    "咪咪": { "py": "Mīmi", "en": "Mīmi (Zhāng āyí's cat)" },
+    "对门": { "py": "duìmén", "en": "across the hall, the apartment opposite" },
+    "一室一厅": { "py": "yí shì yì tīng", "en": "one bedroom and one living room" },
+    "两室一厅": { "py": "liǎng shì yì tīng", "en": "two bedrooms and one living room" }
   },
   "chars": {}
 }

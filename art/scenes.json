@@ -211,7 +211,7 @@
   "alt": "Leah and her colleague Chén Jìng chat by a desk in the game studio's bright open-plan office."
  },
  "u02": {
-  "desc": "A quiet lane in the Yulin neighborhood of Chengdu: older six-storey apartment blocks with balconies of potted plants and drying laundry under plane trees, and an elderly woman watering flowers on her balcony.",
+  "desc": "A quiet lane in the Yulin neighborhood of Chengdu: older six-story apartment blocks with balconies of potted plants and drying laundry under plane trees, and an elderly woman watering flowers on her balcony.",
   "background": "Pale cream apartment blocks with many small balconies, tall plane trees with broad green leaves, a soft blue sky. The ground floors are plain walls and doorways, with no shops and no shop signs.",
   "elements": [
    [
@@ -221,7 +221,7 @@
      520,
      640
     ],
-    "{ZHANG}, on a second-floor balcony, watering potted flowers with a small watering can.",
+    "{ZHANG}, on a fifth-floor balcony, watering potted flowers with a small watering can.",
     [
      "#7A4E9C",
      "#B8B4AE",
@@ -1523,5 +1523,199 @@
   ],
   "seed": 7,
   "alt": "In a small office, a young woman at a desk types on a computer while Leah sits opposite, filling out a paper form with a pen; a phone lies on the desk."
+ },
+ "l2-1": {
+  "desc": "A cozy living room in an older Chengdu apartment on a late-August afternoon: a small grandmother holds out a framed family photograph to a young foreign woman, while a young man in a green hoodie comes in through the open door behind them, and a grey tabby cat sleeps on a wooden chair.",
+  "background": "Plain cream walls with no posters, calendars or pictures on them, a window with a potted green plant, a low wooden cabinet with a teapot and cups; no writing anywhere.",
+  "elements": [
+   [
+    [
+     220,
+     0,
+     1000,
+     330
+    ],
+    "{ZHANG}, standing and smiling, holding out a small framed photograph with both hands; the photo shows five tiny smiling figures and nothing else.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     200,
+     330,
+     1000,
+     620
+    ],
+    "{LEAH}, standing and leaning in to look at the photograph with interest.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     150,
+     780,
+     1000,
+     1000
+    ],
+    "{LIU}, stepping in through an open wooden door at the back of the room and waving hello.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    [
+     650,
+     620,
+     1000,
+     780
+    ],
+    "A plain wooden chair with a grey tabby cat asleep on its seat.",
+    [
+     "#B9825C",
+     "#8A8A8A",
+     "#47423B"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "In Zhāng āyí's living room, Zhāng āyí holds out a framed family photo to Leah while her grandson Liú Hào, in a green hoodie, comes in through the door behind them; a cat sleeps on a chair."
+ },
+ "l2-2": {
+  "desc": "A small, bright living room in a Chengdu apartment on a Saturday afternoon: a young Chinese woman in a red cardigan bends down to pick up a phone from under a wooden chair, while a foreign woman points at it, laughing; a closed laptop and a few books lie on a desk by the window.",
+  "background": "A pale wall with no pictures or writing, a window with light curtains and a view of green plane-tree leaves, a small sofa; no signs, labels or writing anywhere.",
+  "elements": [
+   [
+    [
+     250,
+     380,
+     1000,
+     760
+    ],
+    "{CHEN}, bending down beside a wooden chair and reaching for a phone that lies face down on the floor under the chair.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#B8B4AE",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     180,
+     40,
+     1000,
+     380
+    ],
+    "{LEAH}, standing and pointing down at the chair, laughing.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     300,
+     760,
+     760,
+     1000
+    ],
+    "A wooden desk by the window with a closed grey laptop and three books whose covers and spines are plain solid colors with no writing.",
+    [
+     "#B9825C",
+     "#B8B4AE",
+     "#B3261E",
+     "#2B6E4B"
+    ]
+   ],
+   [
+    [
+     820,
+     400,
+     1000,
+     700
+    ],
+    "A phone lying face down on the wooden floor under the chair.",
+    [
+     "#47423B",
+     "#B9825C"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "In Leah's small, bright living room, Chén Jìng in a red cardigan bends to pick up her phone from under a chair while Leah points to it; books and a laptop sit on the desk by the window."
+ },
+ "l2-3": {
+  "desc": "A quiet tree-lined lane in the Yulin neighborhood of Chengdu on a Sunday morning: a young Chinese man in a green hoodie points down the lane for a foreign woman holding an empty canvas shopping bag; behind a green railing fence there is the low building of a primary school with a small sports field, empty for the weekend.",
+  "background": "Tall plane trees with broad green leaves over the lane, pale six-story apartment blocks with balconies, soft morning light. No shops, no shop signs, no banners, no writing on any wall, gate or building.",
+  "elements": [
+   [
+    [
+     200,
+     420,
+     1000,
+     700
+    ],
+    "{LIU}, standing on the pavement and pointing down the lane with one arm, smiling.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    [
+     200,
+     100,
+     1000,
+     420
+    ],
+    "{LEAH}, holding a plain empty canvas shopping bag and looking where he points.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0",
+     "#D9A441"
+    ]
+   ],
+   [
+    [
+     250,
+     700,
+     700,
+     1000
+    ],
+    "A green metal railing fence and, behind it, a low cream-colored school building with plain walls and windows and no writing, beside a small red running track.",
+    [
+     "#2B6E4B",
+     "#F2EDE4",
+     "#B3261E"
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     300,
+     1000
+    ],
+    "The green leafy canopy of plane trees across the top of the picture.",
+    [
+     "#2B6E4B",
+     "#6FA27F"
+    ]
+   ]
+  ],
+  "seed": 7,
+  "alt": "On a quiet, tree-lined lane in Yùlín, Liú Hào in his green hoodie points out the way for Leah, who carries a shopping bag; behind a railing stands the low building of his old primary school."
  }
 }

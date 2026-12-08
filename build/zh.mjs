@@ -377,7 +377,7 @@ function render(tokens) {
     if (tk.pyOnly) { html += pySpan(tk.t); continue; }
     if (!tk.han) { html += esc(tk.t); continue; }
     if (tk.gloss) {
-      html += `<span class="gloss" tabindex="0" role="button" aria-label="${esc(tk.t)}: ${esc(tk.gloss)}">${rubyWord(tk)}<span class="tip" lang="en" role="tooltip">${esc(tk.py.join(" "))} · ${esc(tk.gloss)}</span></span>`;
+      html += `<span class="gloss" tabindex="0" role="button" aria-label="${esc(tk.t)}: ${esc(tk.gloss)}">${rubyWord(tk)}<span class="tip" lang="en" role="tooltip">${esc(tk.wpy || tk.py.join(" "))} · ${esc(tk.gloss)}</span></span>`;
       continue;
     }
     html += rubyWord(tk);

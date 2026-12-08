@@ -4289,5 +4289,1825 @@
   "text": "第一",
   "pinyin": "dì yī",
   "kind": "word"
+ },
+ {
+  "id": "ce66502fce6a",
+  "who": "OLDER_F",
+  "text": "十。",
+  "pinyin": "Shí.",
+  "kind": "line"
+ },
+ {
+  "id": "a34e37262f2b",
+  "who": "OLDER_F",
+  "text": "七。",
+  "pinyin": "Qī.",
+  "kind": "line"
+ },
+ {
+  "id": "2a50ea8c5120",
+  "who": "OLDER_F",
+  "text": "二。",
+  "pinyin": "Èr.",
+  "kind": "line"
+ },
+ {
+  "id": "8375b12514ae",
+  "who": "OLDER_F",
+  "text": "很好！",
+  "pinyin": "Hěn hǎo!",
+  "kind": "line"
+ },
+ {
+  "id": "b49111854102",
+  "who": "ZHANG",
+  "text": "李雅，你看，这是我们家的照片。",
+  "pinyin": "Lǐ Yǎ, nǐ kàn, zhè shì wǒmen jiā de zhàopiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "b149fa834bd8",
+  "who": "LEAH",
+  "text": "阿姨，这是您女儿吗？",
+  "pinyin": "Āyí, zhè shì nín nǚ'ér ma?",
+  "kind": "line"
+ },
+ {
+  "id": "a6ce7a95c8de",
+  "who": "ZHANG",
+  "text": "是啊，这是我女儿，这是我儿子。",
+  "pinyin": "Shì a, zhè shì wǒ nǚ'ér, zhè shì wǒ érzi.",
+  "kind": "line"
+ },
+ {
+  "id": "5597138de637",
+  "who": "LEAH",
+  "text": "您有几个孩子？",
+  "pinyin": "Nín yǒu jǐ ge háizi?",
+  "kind": "line"
+ },
+ {
+  "id": "0b4e995ba716",
+  "who": "ZHANG",
+  "text": "两个，一个女儿，一个儿子。你呢？你有没有哥哥姐姐？",
+  "pinyin": "Liǎng ge, yí ge nǚ'ér, yí ge érzi. Nǐ ne? Nǐ yǒu méiyǒu gēge jiějie?",
+  "kind": "line"
+ },
+ {
+  "id": "7f6812ed3aeb",
+  "who": "LEAH",
+  "text": "我有一个哥哥和一个妹妹。",
+  "pinyin": "Wǒ yǒu yí ge gēge hé yí ge mèimei.",
+  "kind": "line"
+ },
+ {
+  "id": "167ddfd5aa0c",
+  "who": "ZHANG",
+  "text": "他们也在中国吗？",
+  "pinyin": "Tāmen yě zài Zhōngguó ma?",
+  "kind": "line"
+ },
+ {
+  "id": "d1719d111eb9",
+  "who": "LEAH",
+  "text": "不在，他们都在美国。我哥哥是医生，我妹妹是大学生。",
+  "pinyin": "Bú zài, tāmen dōu zài Měiguó. Wǒ gēge shì yīshēng, wǒ mèimei shì dàxuéshēng.",
+  "kind": "line"
+ },
+ {
+  "id": "b9aba3ec3b26",
+  "who": "ZHANG",
+  "text": "你有男朋友吗？",
+  "pinyin": "Nǐ yǒu nánpéngyou ma?",
+  "kind": "line"
+ },
+ {
+  "id": "5bc014ebdb90",
+  "who": "LEAH",
+  "text": "没有。我有一只狗！",
+  "pinyin": "Méiyǒu. Wǒ yǒu yì zhī gǒu!",
+  "kind": "line"
+ },
+ {
+  "id": "d41b24e5fa96",
+  "who": "ZHANG",
+  "text": "我家有一只猫！",
+  "pinyin": "Wǒ jiā yǒu yì zhī māo!",
+  "kind": "line"
+ },
+ {
+  "id": "80ce077b28ae",
+  "who": "ZHANG",
+  "text": "刘浩！李雅，这是我外孙刘浩。",
+  "pinyin": "Liú Hào! Lǐ Yǎ, zhè shì wǒ wàisūn Liú Hào.",
+  "kind": "line"
+ },
+ {
+  "id": "7b0f5dd12d2a",
+  "who": "LIU",
+  "text": "你好！你是李雅姐？",
+  "pinyin": "Nǐ hǎo! Nǐ shì Lǐ Yǎ jiě?",
+  "kind": "line"
+ },
+ {
+  "id": "f5a87bbd0bff",
+  "who": "LEAH",
+  "text": "对，我是李雅。你好！",
+  "pinyin": "Duì, wǒ shì Lǐ Yǎ. Nǐ hǎo!",
+  "kind": "line"
+ },
+ {
+  "id": "e9a1c9d545dd",
+  "who": "LIU",
+  "text": "我外婆说你会说汉语！",
+  "pinyin": "Wǒ wàipó shuō nǐ huì shuō Hànyǔ!",
+  "kind": "line"
+ },
+ {
+  "id": "d1984f1b7109",
+  "who": "LEAH",
+  "text": "我会说一点儿。",
+  "pinyin": "Wǒ huì shuō yìdiǎnr.",
+  "kind": "line"
+ },
+ {
+  "id": "5d5a047984c0",
+  "who": "LEAH",
+  "text": "刘浩，你有哥哥姐姐吗？",
+  "pinyin": "Liú Hào, nǐ yǒu gēge jiějie ma?",
+  "kind": "line"
+ },
+ {
+  "id": "f9befbcfc680",
+  "who": "LIU",
+  "text": "没有。我没有哥哥姐姐，也没有弟弟妹妹。",
+  "pinyin": "Méiyǒu. Wǒ méiyǒu gēge jiějie, yě méiyǒu dìdi mèimei.",
+  "kind": "line"
+ },
+ {
+  "id": "b5e27d98d7b9",
+  "who": "LEAH",
+  "text": "你爸爸妈妈也住在成都吗？",
+  "pinyin": "Nǐ bàba māma yě zhù zài Chéngdū ma?",
+  "kind": "line"
+ },
+ {
+  "id": "ac8509308140",
+  "who": "LIU",
+  "text": "不在，他们在深圳工作。我爸爸是重庆人，我妈妈是成都人。",
+  "pinyin": "Bú zài, tāmen zài Shēnzhèn gōngzuò. Wǒ bàba shì Chóngqìng rén, wǒ māma shì Chéngdū rén.",
+  "kind": "line"
+ },
+ {
+  "id": "e1553799be52",
+  "who": "LEAH",
+  "text": "你奶奶也是成都人吗？",
+  "pinyin": "Nǐ nǎinai yě shì Chéngdū rén ma?",
+  "kind": "line"
+ },
+ {
+  "id": "7df3f712c0c9",
+  "who": "LIU",
+  "text": "你说我外婆？外婆不是奶奶。我爸爸的妈妈是奶奶，我妈妈的妈妈是外婆。",
+  "pinyin": "Nǐ shuō wǒ wàipó? Wàipó bú shì nǎinai. Wǒ bàba de māma shì nǎinai, wǒ māma de māma shì wàipó.",
+  "kind": "line"
+ },
+ {
+  "id": "3704fa940cb0",
+  "who": "LEAH",
+  "text": "啊，外婆是你妈妈的妈妈！",
+  "pinyin": "A, wàipó shì nǐ māma de māma!",
+  "kind": "line"
+ },
+ {
+  "id": "5c1e59bb1131",
+  "who": "LIU",
+  "text": "是啊。我爷爷奶奶住在重庆。",
+  "pinyin": "Shì a. Wǒ yéye nǎinai zhù zài Chóngqìng.",
+  "kind": "line"
+ },
+ {
+  "id": "2792535351dc",
+  "who": "LEAH",
+  "text": "陈静，欢迎欢迎！",
+  "pinyin": "Chén Jìng, huānyíng huānyíng!",
+  "kind": "line"
+ },
+ {
+  "id": "443ac49558cf",
+  "who": "CHEN",
+  "text": "谢谢！你家很大啊！",
+  "pinyin": "Xièxie! Nǐ jiā hěn dà a!",
+  "kind": "line"
+ },
+ {
+  "id": "4a00d3a0f5bf",
+  "who": "LEAH",
+  "text": "不大。这是客厅，那是我的房间。",
+  "pinyin": "Bú dà. Zhè shì kètīng, nà shì wǒ de fángjiān.",
+  "kind": "line"
+ },
+ {
+  "id": "04dd8475d4e8",
+  "who": "CHEN",
+  "text": "厨房在哪儿？",
+  "pinyin": "Chúfáng zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "cc7301b439c5",
+  "who": "LEAH",
+  "text": "在那儿，在客厅后边。",
+  "pinyin": "Zài nàr, zài kètīng hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "80dcba4addf3",
+  "who": "CHEN",
+  "text": "这些书都是你的吗？",
+  "pinyin": "Zhèxiē shū dōu shì nǐ de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "dc12dfe76e18",
+  "who": "LEAH",
+  "text": "不都是。这本是张阿姨的，那些是我的。",
+  "pinyin": "Bù dōu shì. Zhè běn shì Zhāng āyí de, nàxiē shì wǒ de.",
+  "kind": "line"
+ },
+ {
+  "id": "fb360487130e",
+  "who": "CHEN",
+  "text": "张阿姨？她住在哪儿？",
+  "pinyin": "Zhāng āyí? Tā zhù zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "2bc7ec08ca88",
+  "who": "LEAH",
+  "text": "她住在对门。她是我的房东。",
+  "pinyin": "Tā zhù zài duìmén. Tā shì wǒ de fángdōng.",
+  "kind": "line"
+ },
+ {
+  "id": "2660a08d3f59",
+  "who": "CHEN",
+  "text": "我的手机呢？",
+  "pinyin": "Wǒ de shǒujī ne?",
+  "kind": "line"
+ },
+ {
+  "id": "2dbe1acfd088",
+  "who": "LEAH",
+  "text": "在桌子上？",
+  "pinyin": "Zài zhuōzi shang?",
+  "kind": "line"
+ },
+ {
+  "id": "8403c47749ef",
+  "who": "CHEN",
+  "text": "桌子上没有。",
+  "pinyin": "Zhuōzi shang méiyǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "c313b4e5b5dc",
+  "who": "LEAH",
+  "text": "椅子下边呢？",
+  "pinyin": "Yǐzi xiàbian ne?",
+  "kind": "line"
+ },
+ {
+  "id": "84bd7c9be85a",
+  "who": "CHEN",
+  "text": "啊，在这儿！在椅子下边。",
+  "pinyin": "A, zài zhèr! Zài yǐzi xiàbian.",
+  "kind": "line"
+ },
+ {
+  "id": "1d779623657f",
+  "who": "ZHANG",
+  "text": "李雅，这些衣服是你的吗？",
+  "pinyin": "Lǐ Yǎ, zhèxiē yīfu shì nǐ de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "0d3cfe296bdd",
+  "who": "LEAH",
+  "text": "这件是我的，那件也是我的。这件不是。",
+  "pinyin": "Zhè jiàn shì wǒ de, nà jiàn yě shì wǒ de. Zhè jiàn bú shì.",
+  "kind": "line"
+ },
+ {
+  "id": "f93dcbb83e54",
+  "who": "ZHANG",
+  "text": "啊，这件是我的！",
+  "pinyin": "A, zhè jiàn shì wǒ de!",
+  "kind": "line"
+ },
+ {
+  "id": "e34bc50802d6",
+  "who": "LEAH",
+  "text": "谢谢阿姨！",
+  "pinyin": "Xièxie āyí!",
+  "kind": "line"
+ },
+ {
+  "id": "63589668d599",
+  "who": "ZHANG",
+  "text": "我的猫在你这儿吗？",
+  "pinyin": "Wǒ de māo zài nǐ zhèr ma?",
+  "kind": "line"
+ },
+ {
+  "id": "37122f774082",
+  "who": "LEAH",
+  "text": "在！它在我的房间里，在床下边。",
+  "pinyin": "Zài! Tā zài wǒ de fángjiān li, zài chuáng xiàbian.",
+  "kind": "line"
+ },
+ {
+  "id": "7cd8493a219f",
+  "who": "ZHANG",
+  "text": "咪咪！你在那儿啊！",
+  "pinyin": "Mīmi! Nǐ zài nàr a!",
+  "kind": "line"
+ },
+ {
+  "id": "a479613300a8",
+  "who": "LEAH",
+  "text": "它叫咪咪？",
+  "pinyin": "Tā jiào Mīmi?",
+  "kind": "line"
+ },
+ {
+  "id": "ff1a0a01e8e4",
+  "who": "ZHANG",
+  "text": "是啊，它是我的“小女儿”！",
+  "pinyin": "Shì a, tā shì wǒ de \"xiǎo nǚ'ér\"!",
+  "kind": "line"
+ },
+ {
+  "id": "e9d086677192",
+  "who": "LEAH",
+  "text": "刘浩，附近有超市吗？",
+  "pinyin": "Liú Hào, fùjìn yǒu chāoshì ma?",
+  "kind": "line"
+ },
+ {
+  "id": "14c3a08dee56",
+  "who": "LIU",
+  "text": "有两个。这边有一个小超市，电影院后边有一个大超市。外婆在大超市买东西。",
+  "pinyin": "Yǒu liǎng ge. Zhèbiān yǒu yí ge xiǎo chāoshì, diànyǐngyuàn hòubian yǒu yí ge dà chāoshì. Wàipó zài dà chāoshì mǎi dōngxi.",
+  "kind": "line"
+ },
+ {
+  "id": "b402a4a1ac52",
+  "who": "LEAH",
+  "text": "电影院在哪儿？",
+  "pinyin": "Diànyǐngyuàn zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "9ce5b7feac2d",
+  "who": "LIU",
+  "text": "在那边，学校前边。",
+  "pinyin": "Zài nàbiān, xuéxiào qiánbian.",
+  "kind": "line"
+ },
+ {
+  "id": "9576efc8226a",
+  "who": "LEAH",
+  "text": "那是什么学校？",
+  "pinyin": "Nà shì shénme xuéxiào?",
+  "kind": "line"
+ },
+ {
+  "id": "ece73b7cd08b",
+  "who": "LIU",
+  "text": "小学。以前我在那儿上学。",
+  "pinyin": "Xiǎoxué. Yǐqián wǒ zài nàr shàngxué.",
+  "kind": "line"
+ },
+ {
+  "id": "5472eba188b4",
+  "who": "LEAH",
+  "text": "你以前住在玉林？",
+  "pinyin": "Nǐ yǐqián zhù zài Yùlín?",
+  "kind": "line"
+ },
+ {
+  "id": "699da08abef7",
+  "who": "LIU",
+  "text": "是啊，以前我和外婆住在这儿。我爸爸妈妈在深圳工作。",
+  "pinyin": "Shì a, yǐqián wǒ hé wàipó zhù zài zhèr. Wǒ bàba māma zài Shēnzhèn gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "ea8ff5e64e0c",
+  "who": "LEAH",
+  "text": "附近有没有医院？",
+  "pinyin": "Fùjìn yǒu méiyǒu yīyuàn?",
+  "kind": "line"
+ },
+ {
+  "id": "c9f3b035f010",
+  "who": "LIU",
+  "text": "有。电影院后边是超市，超市后边是医院。",
+  "pinyin": "Yǒu. Diànyǐngyuàn hòubian shì chāoshì, chāoshì hòubian shì yīyuàn.",
+  "kind": "line"
+ },
+ {
+  "id": "17dd927b5798",
+  "who": "LEAH",
+  "text": "我去超市买东西。我们怎么去？坐出租车去吗？",
+  "pinyin": "Wǒ qù chāoshì mǎi dōngxi. Wǒmen zěnme qù? Zuò chūzūchē qù ma?",
+  "kind": "line"
+ },
+ {
+  "id": "e85d413524f6",
+  "who": "LIU",
+  "text": "不坐车，我们走路去。我去书店买书。",
+  "pinyin": "Bú zuò chē, wǒmen zǒulù qù. Wǒ qù shūdiàn mǎi shū.",
+  "kind": "line"
+ },
+ {
+  "id": "698216fdbca7",
+  "who": "LEAH",
+  "text": "书店在哪儿？",
+  "pinyin": "Shūdiàn zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "7a5aa0c1f0d3",
+  "who": "LIU",
+  "text": "在超市里。你去超市买东西，我去书店。",
+  "pinyin": "Zài chāoshì li. Nǐ qù chāoshì mǎi dōngxi, wǒ qù shūdiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "5495559aed44",
+  "who": "OLDER_M",
+  "text": "请问，这儿附近有饭店吗？",
+  "pinyin": "Qǐngwèn, zhèr fùjìn yǒu fàndiàn ma?",
+  "kind": "line"
+ },
+ {
+  "id": "264911f84b4a",
+  "who": "LEAH",
+  "text": "有，那边有一个饭店。",
+  "pinyin": "Yǒu, nàbiān yǒu yí ge fàndiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "8cfabd8abc3e",
+  "who": "OLDER_M",
+  "text": "哪边？",
+  "pinyin": "Nǎbiān?",
+  "kind": "line"
+ },
+ {
+  "id": "94b6987007a9",
+  "who": "LEAH",
+  "text": "那边，电影院前边。",
+  "pinyin": "Nàbiān, diànyǐngyuàn qiánbian.",
+  "kind": "line"
+ },
+ {
+  "id": "0e0bdbe537e4",
+  "who": "OLDER_M",
+  "text": "好，谢谢你！你的汉语很好啊！",
+  "pinyin": "Hǎo, xièxie nǐ! Nǐ de Hànyǔ hěn hǎo a!",
+  "kind": "line"
+ },
+ {
+  "id": "27177d0f3c8b",
+  "who": "LEAH",
+  "text": "哪里哪里！不客气。",
+  "pinyin": "Nǎli nǎli! Bú kèqi.",
+  "kind": "line"
+ },
+ {
+  "id": "92f89c7203e1",
+  "who": "SERENA",
+  "text": "家人",
+  "pinyin": "jiārén",
+  "kind": "word"
+ },
+ {
+  "id": "66ed2168065c",
+  "who": "SERENA",
+  "text": "儿子",
+  "pinyin": "érzi",
+  "kind": "word"
+ },
+ {
+  "id": "30166282cd8c",
+  "who": "SERENA",
+  "text": "女儿",
+  "pinyin": "nǚ'ér",
+  "kind": "word"
+ },
+ {
+  "id": "057432953cba",
+  "who": "SERENA",
+  "text": "外婆",
+  "pinyin": "wàipó",
+  "kind": "word"
+ },
+ {
+  "id": "989df41a99a2",
+  "who": "SERENA",
+  "text": "男朋友",
+  "pinyin": "nánpéngyou",
+  "kind": "word"
+ },
+ {
+  "id": "474b81a201e0",
+  "who": "SERENA",
+  "text": "女朋友",
+  "pinyin": "nǚpéngyou",
+  "kind": "word"
+ },
+ {
+  "id": "9871e8bc290c",
+  "who": "SERENA",
+  "text": "男",
+  "pinyin": "nán",
+  "kind": "word"
+ },
+ {
+  "id": "89ab32375d0f",
+  "who": "SERENA",
+  "text": "女",
+  "pinyin": "nǚ",
+  "kind": "word"
+ },
+ {
+  "id": "91ce628f0b94",
+  "who": "SERENA",
+  "text": "女士",
+  "pinyin": "nǚshì",
+  "kind": "word"
+ },
+ {
+  "id": "d57d6eeb4a6d",
+  "who": "SERENA",
+  "text": "叔叔",
+  "pinyin": "shūshu",
+  "kind": "word"
+ },
+ {
+  "id": "c4a7526e6e07",
+  "who": "SERENA",
+  "text": "和",
+  "pinyin": "hé",
+  "kind": "word"
+ },
+ {
+  "id": "202a793d0b99",
+  "who": "SERENA",
+  "text": "几口人",
+  "pinyin": "jǐ kǒu rén",
+  "kind": "word"
+ },
+ {
+  "id": "d83fee90ecc3",
+  "who": "SERENA",
+  "text": "只",
+  "pinyin": "zhǐ",
+  "kind": "word"
+ },
+ {
+  "id": "25fbe93d36aa",
+  "who": "SERENA",
+  "text": "狗",
+  "pinyin": "gǒu",
+  "kind": "word"
+ },
+ {
+  "id": "2a9d6265eacd",
+  "who": "SERENA",
+  "text": "猫",
+  "pinyin": "māo",
+  "kind": "word"
+ },
+ {
+  "id": "1aea6437dd5e",
+  "who": "SERENA",
+  "text": "小",
+  "pinyin": "xiǎo",
+  "kind": "word"
+ },
+ {
+  "id": "2d7cdf429ab8",
+  "who": "SERENA",
+  "text": "哥",
+  "pinyin": "gē",
+  "kind": "word"
+ },
+ {
+  "id": "bd364d4d10f9",
+  "who": "SERENA",
+  "text": "妹",
+  "pinyin": "mèi",
+  "kind": "word"
+ },
+ {
+  "id": "08ceb923b241",
+  "who": "SERENA",
+  "text": "孩",
+  "pinyin": "hái",
+  "kind": "word"
+ },
+ {
+  "id": "4ad6dd7cf27d",
+  "who": "SERENA",
+  "text": "士",
+  "pinyin": "shì",
+  "kind": "word"
+ },
+ {
+  "id": "8cf5f69991aa",
+  "who": "SERENA",
+  "text": "朋",
+  "pinyin": "péng",
+  "kind": "word"
+ },
+ {
+  "id": "e565bfaf1391",
+  "who": "SERENA",
+  "text": "友",
+  "pinyin": "yǒu",
+  "kind": "word"
+ },
+ {
+  "id": "f14a3570a5bb",
+  "who": "SERENA",
+  "text": "一只",
+  "pinyin": "yì zhī",
+  "kind": "word"
+ },
+ {
+  "id": "d4c530097a94",
+  "who": "SERENA",
+  "text": "奶",
+  "pinyin": "nǎi",
+  "kind": "word"
+ },
+ {
+  "id": "fcff853138de",
+  "who": "SERENA",
+  "text": "爷",
+  "pinyin": "yé",
+  "kind": "word"
+ },
+ {
+  "id": "dd44520d2d61",
+  "who": "SERENA",
+  "text": "叔",
+  "pinyin": "shū",
+  "kind": "word"
+ },
+ {
+  "id": "dcddb5a70250",
+  "who": "SERENA",
+  "text": "外",
+  "pinyin": "wài",
+  "kind": "word"
+ },
+ {
+  "id": "fc5285ad5be1",
+  "who": "SERENA",
+  "text": "婆",
+  "pinyin": "pó",
+  "kind": "word"
+ },
+ {
+  "id": "41d30925215d",
+  "who": "YOUNG_F",
+  "text": "我家有四口人：爸爸、妈妈、哥哥和我。我哥哥在北京工作。",
+  "pinyin": "Wǒ jiā yǒu sì kǒu rén: Bàba, māma, gēge hé wǒ. Wǒ gēge zài Běijīng gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "5d31ba8ebb0e",
+  "who": "GAO",
+  "text": "我有一个女儿，今年五岁。我没有儿子。",
+  "pinyin": "Wǒ yǒu yí ge nǚ'ér, jīnnián wǔ suì. Wǒ méiyǒu érzi.",
+  "kind": "line"
+ },
+ {
+  "id": "5b15998e848f",
+  "who": "ZHOU",
+  "text": "我有两个孩子。我儿子十五岁，我女儿十二岁。",
+  "pinyin": "Wǒ yǒu liǎng ge háizi. Wǒ érzi shíwǔ suì, wǒ nǚ'ér shí'èr suì.",
+  "kind": "line"
+ },
+ {
+  "id": "87813ef8bfde",
+  "who": "CHEN",
+  "text": "我没有哥哥姐姐，也没有弟弟妹妹。我爸爸妈妈在杭州。",
+  "pinyin": "Wǒ méiyǒu gēge jiějie, yě méiyǒu dìdi mèimei. Wǒ bàba māma zài Hángzhōu.",
+  "kind": "line"
+ },
+ {
+  "id": "b81d080c7c7e",
+  "who": "VARIOUS_F",
+  "text": "妈，刘浩在你家吗？",
+  "pinyin": "Mā, Liú Hào zài nǐ jiā ma?",
+  "kind": "line"
+ },
+ {
+  "id": "fdb9beb9c54a",
+  "who": "ZHANG",
+  "text": "在！我的邻居李雅也在。",
+  "pinyin": "Zài! Wǒ de línjū Lǐ Yǎ yě zài.",
+  "kind": "line"
+ },
+ {
+  "id": "531492c9d10b",
+  "who": "LIU",
+  "text": "李雅姐是美国人，她会说汉语！",
+  "pinyin": "Lǐ Yǎ jiě shì Měiguó rén, tā huì shuō Hànyǔ!",
+  "kind": "line"
+ },
+ {
+  "id": "0f25180f56a8",
+  "who": "VARIOUS_M",
+  "text": "美国人？她多大？",
+  "pinyin": "Měiguó rén? Tā duō dà?",
+  "kind": "line"
+ },
+ {
+  "id": "451f26e772ec",
+  "who": "ZHANG",
+  "text": "二十七岁。她没有男朋友。",
+  "pinyin": "Èrshíqī suì. Tā méiyǒu nánpéngyou.",
+  "kind": "line"
+ },
+ {
+  "id": "ffa47c54db79",
+  "who": "VARIOUS_F",
+  "text": "妈！",
+  "pinyin": "Mā!",
+  "kind": "line"
+ },
+ {
+  "id": "7b1fe3e64b99",
+  "who": "LIU",
+  "text": "外婆！",
+  "pinyin": "Wàipó!",
+  "kind": "line"
+ },
+ {
+  "id": "f8164e808761",
+  "who": "VARIOUS_M",
+  "text": "妈，你是她的房东，不是她妈妈！",
+  "pinyin": "Mā, nǐ shì tā de fángdōng, bú shì tā māma!",
+  "kind": "line"
+ },
+ {
+  "id": "606b65c3eddb",
+  "who": "LIU",
+  "text": "李雅姐，你家有几口人？",
+  "pinyin": "Lǐ Yǎ jiě, nǐ jiā yǒu jǐ kǒu rén?",
+  "kind": "line"
+ },
+ {
+  "id": "f729851d13df",
+  "who": "LEAH",
+  "text": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+  "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: Bàba, māma, gēge, mèimei hé wǒ.",
+  "kind": "line"
+ },
+ {
+  "id": "60fe62815399",
+  "who": "LIU",
+  "text": "你哥哥是医生吗？",
+  "pinyin": "Nǐ gēge shì yīshēng ma?",
+  "kind": "line"
+ },
+ {
+  "id": "03736e172f5d",
+  "who": "LEAH",
+  "text": "是，他是医生，在波特兰工作。你有没有哥哥姐姐？",
+  "pinyin": "Shì, tā shì yīshēng, zài Bōtèlán gōngzuò. Nǐ yǒu méiyǒu gēge jiějie?",
+  "kind": "line"
+ },
+ {
+  "id": "b5acadbf9360",
+  "who": "LIU",
+  "text": "没有，我没有哥哥姐姐，也没有弟弟妹妹。",
+  "pinyin": "Méiyǒu, wǒ méiyǒu gēge jiějie, yě méiyǒu dìdi mèimei.",
+  "kind": "line"
+ },
+ {
+  "id": "bf1c2e8e49cd",
+  "who": "LIU",
+  "text": "外婆说你有一只狗？",
+  "pinyin": "Wàipó shuō nǐ yǒu yì zhī gǒu?",
+  "kind": "line"
+ },
+ {
+  "id": "6205e7d1f981",
+  "who": "LEAH",
+  "text": "是，我有一只小狗，在我爸爸妈妈家。",
+  "pinyin": "Shì, wǒ yǒu yì zhī xiǎo gǒu, zài wǒ bàba māma jiā.",
+  "kind": "line"
+ },
+ {
+  "id": "9183dd51e3e2",
+  "who": "SERENA",
+  "text": "客厅",
+  "pinyin": "kètīng",
+  "kind": "word"
+ },
+ {
+  "id": "974bbad141c2",
+  "who": "SERENA",
+  "text": "厨房",
+  "pinyin": "chúfáng",
+  "kind": "word"
+ },
+ {
+  "id": "732a4953966f",
+  "who": "SERENA",
+  "text": "床",
+  "pinyin": "chuáng",
+  "kind": "word"
+ },
+ {
+  "id": "23dc99885a8d",
+  "who": "SERENA",
+  "text": "本",
+  "pinyin": "běn",
+  "kind": "word"
+ },
+ {
+  "id": "34496aade2a2",
+  "who": "SERENA",
+  "text": "杯子",
+  "pinyin": "bēizi",
+  "kind": "word"
+ },
+ {
+  "id": "299c06f91d57",
+  "who": "SERENA",
+  "text": "件",
+  "pinyin": "jiàn",
+  "kind": "word"
+ },
+ {
+  "id": "c7a52df956df",
+  "who": "SERENA",
+  "text": "上",
+  "pinyin": "shàng",
+  "kind": "word"
+ },
+ {
+  "id": "b215ec2982c2",
+  "who": "SERENA",
+  "text": "下",
+  "pinyin": "xià",
+  "kind": "word"
+ },
+ {
+  "id": "926a2670b886",
+  "who": "SERENA",
+  "text": "前",
+  "pinyin": "qián",
+  "kind": "word"
+ },
+ {
+  "id": "6a3cdb5c2caa",
+  "who": "SERENA",
+  "text": "后",
+  "pinyin": "hòu",
+  "kind": "word"
+ },
+ {
+  "id": "5a49054d70fc",
+  "who": "SERENA",
+  "text": "边",
+  "pinyin": "biān",
+  "kind": "word"
+ },
+ {
+  "id": "e147936f942b",
+  "who": "SERENA",
+  "text": "这儿",
+  "pinyin": "zhèr",
+  "kind": "word"
+ },
+ {
+  "id": "5288a16ddcbe",
+  "who": "SERENA",
+  "text": "那儿",
+  "pinyin": "nàr",
+  "kind": "word"
+ },
+ {
+  "id": "135f928d2dc4",
+  "who": "SERENA",
+  "text": "这里",
+  "pinyin": "zhèlǐ",
+  "kind": "word"
+ },
+ {
+  "id": "bbc91eb0c867",
+  "who": "SERENA",
+  "text": "那里",
+  "pinyin": "nàlǐ",
+  "kind": "word"
+ },
+ {
+  "id": "d088767c4be8",
+  "who": "SERENA",
+  "text": "那个",
+  "pinyin": "nàge",
+  "kind": "word"
+ },
+ {
+  "id": "88ccb3116875",
+  "who": "SERENA",
+  "text": "哪个",
+  "pinyin": "nǎge",
+  "kind": "word"
+ },
+ {
+  "id": "e5d3886e5c2b",
+  "who": "SERENA",
+  "text": "这些",
+  "pinyin": "zhèxiē",
+  "kind": "word"
+ },
+ {
+  "id": "2555b8ea9744",
+  "who": "SERENA",
+  "text": "那些",
+  "pinyin": "nàxiē",
+  "kind": "word"
+ },
+ {
+  "id": "8a04312d5215",
+  "who": "SERENA",
+  "text": "它",
+  "pinyin": "tā",
+  "kind": "word"
+ },
+ {
+  "id": "bb00192655db",
+  "who": "SERENA",
+  "text": "它们",
+  "pinyin": "tāmen",
+  "kind": "word"
+ },
+ {
+  "id": "dfe4704168f3",
+  "who": "SERENA",
+  "text": "间",
+  "pinyin": "jiān",
+  "kind": "word"
+ },
+ {
+  "id": "b302cd857802",
+  "who": "SERENA",
+  "text": "桌",
+  "pinyin": "zhuō",
+  "kind": "word"
+ },
+ {
+  "id": "05a6ec2f51c9",
+  "who": "SERENA",
+  "text": "脑",
+  "pinyin": "nǎo",
+  "kind": "word"
+ },
+ {
+  "id": "14044dc5adf4",
+  "who": "SERENA",
+  "text": "视",
+  "pinyin": "shì",
+  "kind": "word"
+ },
+ {
+  "id": "7cd88fdac86f",
+  "who": "SERENA",
+  "text": "些",
+  "pinyin": "xiē",
+  "kind": "word"
+ },
+ {
+  "id": "dc267b9289fc",
+  "who": "SERENA",
+  "text": "东",
+  "pinyin": "dōng",
+  "kind": "word"
+ },
+ {
+  "id": "6dc57e075878",
+  "who": "SERENA",
+  "text": "杯",
+  "pinyin": "bēi",
+  "kind": "word"
+ },
+ {
+  "id": "c0f3e4ea3f95",
+  "who": "SERENA",
+  "text": "服",
+  "pinyin": "fú",
+  "kind": "word"
+ },
+ {
+  "id": "c8526ca67814",
+  "who": "SERENA",
+  "text": "欢",
+  "pinyin": "huān",
+  "kind": "word"
+ },
+ {
+  "id": "5e3a37c60b81",
+  "who": "SERENA",
+  "text": "迎",
+  "pinyin": "yíng",
+  "kind": "word"
+ },
+ {
+  "id": "866db2fb017b",
+  "who": "ZHANG",
+  "text": "你的书在桌子上。",
+  "pinyin": "Nǐ de shū zài zhuōzi shang.",
+  "kind": "line"
+ },
+ {
+  "id": "431fb57ab94f",
+  "who": "CHEN",
+  "text": "我的杯子在电脑后边。",
+  "pinyin": "Wǒ de bēizi zài diànnǎo hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "d8fa8ba3408f",
+  "who": "LIU",
+  "text": "外婆，你的猫在外边。",
+  "pinyin": "Wàipó, nǐ de māo zài wàibian.",
+  "kind": "line"
+ },
+ {
+  "id": "bab795105642",
+  "who": "LEAH",
+  "text": "那些衣服都在我的房间里。",
+  "pinyin": "Nàxiē yīfu dōu zài wǒ de fángjiān li.",
+  "kind": "line"
+ },
+ {
+  "id": "55655a41137f",
+  "who": "NARRATOR",
+  "text": "出租：玉林一室一厅房子在玉林，五楼。一个房间，一个客厅，一个厨房，一个卫生间。房间里有床、桌子和椅子，客厅里有电视。房租：一个月2,500元。我住在对门，家里有一只猫。联系人：张女士，手机：135 0812 4417",
+  "pinyin": "Chūzū: Yùlín yí shì yì tīng fángzi zài Yùlín, wǔ lóu. Yí ge fángjiān, yí ge kètīng, yí ge chúfáng, yí ge wèishēngjiān. Fángjiān li yǒu chuáng, zhuōzi hé yǐzi, kètīng li yǒu diànshì. Fángzū: Yí ge yuè 2,500 yuán. Wǒ zhù zài duìmén, jiāli yǒu yì zhī māo. Liánxì rén: Zhāng nǚshì, shǒujī: 135 0812 4417",
+  "kind": "line"
+ },
+ {
+  "id": "4a78f6960d29",
+  "who": "LEAH",
+  "text": "王芳，欢迎欢迎！",
+  "pinyin": "Wáng Fāng, huānyíng huānyíng!",
+  "kind": "line"
+ },
+ {
+  "id": "008999ae1288",
+  "who": "YOUNG_F",
+  "text": "谢谢！你家很大啊！",
+  "pinyin": "Xièxie! Nǐ jiā hěn dà a!",
+  "kind": "line"
+ },
+ {
+  "id": "62dfb2dc28a5",
+  "who": "YOUNG_F",
+  "text": "厨房在哪儿？",
+  "pinyin": "Chúfáng zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "ecd544751df0",
+  "who": "YOUNG_F",
+  "text": "这些书都是你的吗？",
+  "pinyin": "Zhèxiē shū dōu shì nǐ de ma?",
+  "kind": "line"
+ },
+ {
+  "id": "4ba9b2abea64",
+  "who": "LEAH",
+  "text": "不都是。这本是张阿姨的。",
+  "pinyin": "Bù dōu shì. Zhè běn shì Zhāng āyí de.",
+  "kind": "line"
+ },
+ {
+  "id": "3e91380debe2",
+  "who": "YOUNG_F",
+  "text": "我的手机在哪儿？",
+  "pinyin": "Wǒ de shǒujī zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "9a300c41f4eb",
+  "who": "LEAH",
+  "text": "在那儿，在电视前边。",
+  "pinyin": "Zài nàr, zài diànshì qiánbian.",
+  "kind": "line"
+ },
+ {
+  "id": "a41021759910",
+  "who": "SERENA",
+  "text": "附近",
+  "pinyin": "fùjìn",
+  "kind": "word"
+ },
+ {
+  "id": "5aa7e34cb619",
+  "who": "SERENA",
+  "text": "店",
+  "pinyin": "diàn",
+  "kind": "word"
+ },
+ {
+  "id": "85af54c7775f",
+  "who": "SERENA",
+  "text": "超市",
+  "pinyin": "chāoshì",
+  "kind": "word"
+ },
+ {
+  "id": "6563935c64af",
+  "who": "SERENA",
+  "text": "饭店",
+  "pinyin": "fàndiàn",
+  "kind": "word"
+ },
+ {
+  "id": "1c3fed25ff9a",
+  "who": "SERENA",
+  "text": "书店",
+  "pinyin": "shūdiàn",
+  "kind": "word"
+ },
+ {
+  "id": "f634c0b88a59",
+  "who": "SERENA",
+  "text": "医院",
+  "pinyin": "yīyuàn",
+  "kind": "word"
+ },
+ {
+  "id": "de248db384cf",
+  "who": "SERENA",
+  "text": "小学",
+  "pinyin": "xiǎoxué",
+  "kind": "word"
+ },
+ {
+  "id": "a8d5cf28d093",
+  "who": "SERENA",
+  "text": "中学",
+  "pinyin": "zhōngxué",
+  "kind": "word"
+ },
+ {
+  "id": "f83f96d0b1d5",
+  "who": "SERENA",
+  "text": "电影院",
+  "pinyin": "diànyǐngyuàn",
+  "kind": "word"
+ },
+ {
+  "id": "ba4771af99c4",
+  "who": "SERENA",
+  "text": "去",
+  "pinyin": "qù",
+  "kind": "word"
+ },
+ {
+  "id": "f8c8a04dbd23",
+  "who": "SERENA",
+  "text": "来",
+  "pinyin": "lái",
+  "kind": "word"
+ },
+ {
+  "id": "ee15eaa457a2",
+  "who": "SERENA",
+  "text": "买",
+  "pinyin": "mǎi",
+  "kind": "word"
+ },
+ {
+  "id": "9c2ea3fca321",
+  "who": "SERENA",
+  "text": "卖",
+  "pinyin": "mài",
+  "kind": "word"
+ },
+ {
+  "id": "0a14e9d55fa4",
+  "who": "SERENA",
+  "text": "怎么",
+  "pinyin": "zěnme",
+  "kind": "word"
+ },
+ {
+  "id": "8650fbd490f9",
+  "who": "SERENA",
+  "text": "坐",
+  "pinyin": "zuò",
+  "kind": "word"
+ },
+ {
+  "id": "7051dcd09dab",
+  "who": "SERENA",
+  "text": "车",
+  "pinyin": "chē",
+  "kind": "word"
+ },
+ {
+  "id": "adc9dbc6e2de",
+  "who": "SERENA",
+  "text": "出租车",
+  "pinyin": "chūzūchē",
+  "kind": "word"
+ },
+ {
+  "id": "78b286f0905d",
+  "who": "SERENA",
+  "text": "开车",
+  "pinyin": "kāichē",
+  "kind": "word"
+ },
+ {
+  "id": "84ff78f908a4",
+  "who": "SERENA",
+  "text": "这边",
+  "pinyin": "zhèbiān",
+  "kind": "word"
+ },
+ {
+  "id": "b53a4e2faceb",
+  "who": "SERENA",
+  "text": "那边",
+  "pinyin": "nàbiān",
+  "kind": "word"
+ },
+ {
+  "id": "f87096086f93",
+  "who": "SERENA",
+  "text": "有的",
+  "pinyin": "yǒu de",
+  "kind": "word"
+ },
+ {
+  "id": "fd796d394af1",
+  "who": "SERENA",
+  "text": "有些",
+  "pinyin": "yǒuxiē",
+  "kind": "word"
+ },
+ {
+  "id": "0b238e0df9fb",
+  "who": "SERENA",
+  "text": "哪些",
+  "pinyin": "nǎxiē",
+  "kind": "word"
+ },
+ {
+  "id": "0f86b4cbaf6c",
+  "who": "SERENA",
+  "text": "小学生",
+  "pinyin": "xiǎoxuéshēng",
+  "kind": "word"
+ },
+ {
+  "id": "111d92a7e4b0",
+  "who": "SERENA",
+  "text": "中学生",
+  "pinyin": "zhōngxuéshēng",
+  "kind": "word"
+ },
+ {
+  "id": "068362c5b338",
+  "who": "SERENA",
+  "text": "小朋友",
+  "pinyin": "xiǎopéngyǒu",
+  "kind": "word"
+ },
+ {
+  "id": "03dab388d927",
+  "who": "SERENA",
+  "text": "商",
+  "pinyin": "shāng",
+  "kind": "word"
+ },
+ {
+  "id": "50686279e9e7",
+  "who": "SERENA",
+  "text": "超",
+  "pinyin": "chāo",
+  "kind": "word"
+ },
+ {
+  "id": "c8231768093e",
+  "who": "SERENA",
+  "text": "市",
+  "pinyin": "shì",
+  "kind": "word"
+ },
+ {
+  "id": "42c9e77f5c43",
+  "who": "SERENA",
+  "text": "饭",
+  "pinyin": "fàn",
+  "kind": "word"
+ },
+ {
+  "id": "15a1951426ff",
+  "who": "SERENA",
+  "text": "校",
+  "pinyin": "xiào",
+  "kind": "word"
+ },
+ {
+  "id": "107a81c50bff",
+  "who": "SERENA",
+  "text": "出",
+  "pinyin": "chū",
+  "kind": "word"
+ },
+ {
+  "id": "6a7daf86fede",
+  "who": "SERENA",
+  "text": "租",
+  "pinyin": "zū",
+  "kind": "word"
+ },
+ {
+  "id": "1cd4ea08df91",
+  "who": "SERENA",
+  "text": "开",
+  "pinyin": "kāi",
+  "kind": "word"
+ },
+ {
+  "id": "46aea3faa626",
+  "who": "SERENA",
+  "text": "火",
+  "pinyin": "huǒ",
+  "kind": "word"
+ },
+ {
+  "id": "bc6cf42da2ef",
+  "who": "SERENA",
+  "text": "怎",
+  "pinyin": "zěn",
+  "kind": "word"
+ },
+ {
+  "id": "23a8d5d50112",
+  "who": "SERENA",
+  "text": "附",
+  "pinyin": "fù",
+  "kind": "word"
+ },
+ {
+  "id": "bde30fa608c2",
+  "who": "SERENA",
+  "text": "近",
+  "pinyin": "jìn",
+  "kind": "word"
+ },
+ {
+  "id": "0aadd6b0fb76",
+  "who": "SERENA",
+  "text": "我买",
+  "pinyin": "wǒ mǎi",
+  "kind": "word"
+ },
+ {
+  "id": "d5e01ec57914",
+  "who": "SERENA",
+  "text": "买东西",
+  "pinyin": "mǎi dōngxi",
+  "kind": "word"
+ },
+ {
+  "id": "604c641e448a",
+  "who": "SERENA",
+  "text": "卖书",
+  "pinyin": "mài shū",
+  "kind": "word"
+ },
+ {
+  "id": "2d62405821ac",
+  "who": "CHEN",
+  "text": "我去超市买东西。",
+  "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
+  "kind": "line"
+ },
+ {
+  "id": "4777db87783f",
+  "who": "ZHOU",
+  "text": "我不开车，我坐出租车去公司。",
+  "pinyin": "Wǒ bù kāichē, wǒ zuò chūzūchē qù gōngsī.",
+  "kind": "line"
+ },
+ {
+  "id": "7a485c9aa849",
+  "who": "ZHANG",
+  "text": "附近有一个医院，在超市后边。",
+  "pinyin": "Fùjìn yǒu yí ge yīyuàn, zài chāoshì hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "01fee64d7f4f",
+  "who": "VARIOUS_F",
+  "text": "我家附近有两个书店，没有电影院。",
+  "pinyin": "Wǒ jiā fùjìn yǒu liǎng ge shūdiàn, méiyǒu diànyǐngyuàn.",
+  "kind": "line"
+ },
+ {
+  "id": "11e7fa2ed40e",
+  "who": "NARRATOR",
+  "text": "小区附近有什么？欢迎新邻居来玉林！小区外边有一个超市和一个小商店。超市里有书店，有的书是中文的，有的是英文的。附近有一个小学和一个中学，有很多小学生和中学生。学校前边小朋友很多，开车请慢行！医院在电影院后边。附近有很多饭店，有些很小，很有名。去火车站，可以坐出租车，也可以坐地铁。玉林社区居委会",
+  "pinyin": "Xiǎoqū fùjìn yǒu shénme? Huānyíng xīn línjū lái Yùlín! Xiǎoqū wàibian yǒu yí ge chāoshì hé yí ge xiǎo shāngdiàn. Chāoshì li yǒu shūdiàn, yǒu de shū shì Zhōngwén de, yǒu de shì Yīngwén de. Fùjìn yǒu yí ge xiǎoxué hé yí ge zhōngxué, yǒu hěn duō xiǎoxuéshēng hé zhōngxuéshēng. Xuéxiào qiánbian xiǎopéngyǒu hěn duō, kāichē qǐng màn xíng! Yīyuàn zài diànyǐngyuàn hòubian. Fùjìn yǒu hěn duō fàndiàn, yǒuxiē hěn xiǎo, hěn yǒumíng. Qù huǒchēzhàn, kěyǐ zuò chūzūchē, yě kěyǐ zuò dìtiě. Yùlín shèqū jūwěihuì",
+  "kind": "line"
+ },
+ {
+  "id": "1f71be7eeaa6",
+  "who": "LEAH",
+  "text": "赵阿姨，您好！请问，附近有超市吗？",
+  "pinyin": "Zhào āyí, nín hǎo! Qǐngwèn, fùjìn yǒu chāoshì ma?",
+  "kind": "line"
+ },
+ {
+  "id": "6d7daa2483fe",
+  "who": "OLDER_F",
+  "text": "有，小区外边有一个。",
+  "pinyin": "Yǒu, xiǎoqū wàibian yǒu yí ge.",
+  "kind": "line"
+ },
+ {
+  "id": "a39e44d78c20",
+  "who": "LEAH",
+  "text": "附近有没有书店？",
+  "pinyin": "Fùjìn yǒu méiyǒu shūdiàn?",
+  "kind": "line"
+ },
+ {
+  "id": "c564e1e63209",
+  "who": "OLDER_F",
+  "text": "有，超市里有一个书店。你怎么去？坐车去吗？",
+  "pinyin": "Yǒu, chāoshì li yǒu yí ge shūdiàn. Nǐ zěnme qù? Zuò chē qù ma?",
+  "kind": "line"
+ },
+ {
+  "id": "73c2e7b0bbdc",
+  "who": "LEAH",
+  "text": "不坐车，我走路去。医院在哪儿？",
+  "pinyin": "Bú zuò chē, wǒ zǒulù qù. Yīyuàn zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "5cdc905dbc81",
+  "who": "OLDER_F",
+  "text": "在电影院后边。",
+  "pinyin": "Zài diànyǐngyuàn hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "1870bfa8f7ef",
+  "who": "OLDER_F",
+  "text": "不客气！",
+  "pinyin": "Bú kèqi!",
+  "kind": "line"
+ },
+ {
+  "id": "1d05ce06fb2e",
+  "who": "LIU",
+  "text": "你家有几口人？",
+  "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+  "kind": "line"
+ },
+ {
+  "id": "e785ac14fa42",
+  "who": "SERENA",
+  "text": "你家有几口人？",
+  "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+  "kind": "line"
+ },
+ {
+  "id": "cc66e4225eba",
+  "who": "ZHANG",
+  "text": "你有没有哥哥？",
+  "pinyin": "Nǐ yǒu méiyǒu gēge?",
+  "kind": "line"
+ },
+ {
+  "id": "69943fbb9d7f",
+  "who": "SERENA",
+  "text": "你有没有哥哥？",
+  "pinyin": "Nǐ yǒu méiyǒu gēge?",
+  "kind": "line"
+ },
+ {
+  "id": "974c0bfbd458",
+  "who": "YOUNG_F",
+  "text": "你的电脑在哪儿？",
+  "pinyin": "Nǐ de diànnǎo zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "f243d9ae6ec3",
+  "who": "SERENA",
+  "text": "你的电脑在哪儿？",
+  "pinyin": "Nǐ de diànnǎo zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "a36838828544",
+  "who": "OLDER_F",
+  "text": "附近有超市吗？",
+  "pinyin": "Fùjìn yǒu chāoshì ma?",
+  "kind": "line"
+ },
+ {
+  "id": "4bf8f64c568a",
+  "who": "SERENA",
+  "text": "附近有超市吗？",
+  "pinyin": "Fùjìn yǒu chāoshì ma?",
+  "kind": "line"
+ },
+ {
+  "id": "8a452c74c734",
+  "who": "OLDER_M",
+  "text": "你的汉语很好啊！",
+  "pinyin": "Nǐ de Hànyǔ hěn hǎo a!",
+  "kind": "line"
+ },
+ {
+  "id": "e61bd840d248",
+  "who": "SERENA",
+  "text": "你的汉语很好啊！",
+  "pinyin": "Nǐ de Hànyǔ hěn hǎo a!",
+  "kind": "line"
+ },
+ {
+  "id": "e872ba3418ac",
+  "who": "ZHANG",
+  "text": "我有一个女儿，一个儿子。我女儿在深圳工作，我儿子在北京工作。",
+  "pinyin": "Wǒ yǒu yí ge nǚ'ér, yí ge érzi. Wǒ nǚ'ér zài Shēnzhèn gōngzuò, wǒ érzi zài Běijīng gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "49287f5ec1d4",
+  "who": "SERENA",
+  "text": "我有一个女儿，一个儿子。我女儿在深圳工作，我儿子在北京工作。",
+  "pinyin": "Wǒ yǒu yí ge nǚ'ér, yí ge érzi. Wǒ nǚ'ér zài Shēnzhèn gōngzuò, wǒ érzi zài Běijīng gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "fd9a40155ce1",
+  "who": "CHEN",
+  "text": "我的书在电脑前边，杯子在电脑后边。",
+  "pinyin": "Wǒ de shū zài diànnǎo qiánbian, bēizi zài diànnǎo hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "8a8e2307efea",
+  "who": "SERENA",
+  "text": "我的书在电脑前边，杯子在电脑后边。",
+  "pinyin": "Wǒ de shū zài diànnǎo qiánbian, bēizi zài diànnǎo hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "abc3da2288d7",
+  "who": "VARIOUS_F",
+  "text": "我家附近有一个大超市，没有书店。我去超市买东西。",
+  "pinyin": "Wǒ jiā fùjìn yǒu yí ge dà chāoshì, méiyǒu shūdiàn. Wǒ qù chāoshì mǎi dōngxi.",
+  "kind": "line"
+ },
+ {
+  "id": "d22145698069",
+  "who": "SERENA",
+  "text": "我家附近有一个大超市，没有书店。我去超市买东西。",
+  "pinyin": "Wǒ jiā fùjìn yǒu yí ge dà chāoshì, méiyǒu shūdiàn. Wǒ qù chāoshì mǎi dōngxi.",
+  "kind": "line"
+ },
+ {
+  "id": "2c8de599f8ea",
+  "who": "ZHOU",
+  "text": "我女儿十二岁，她是小学生。学校在附近，她不坐车，她走路去学校。",
+  "pinyin": "Wǒ nǚ'ér shí'èr suì, tā shì xiǎoxuéshēng. Xuéxiào zài fùjìn, tā bú zuò chē, tā zǒulù qù xuéxiào.",
+  "kind": "line"
+ },
+ {
+  "id": "bc66759adf75",
+  "who": "SERENA",
+  "text": "我女儿十二岁，她是小学生。学校在附近，她不坐车，她走路去学校。",
+  "pinyin": "Wǒ nǚ'ér shí'èr suì, tā shì xiǎoxuéshēng. Xuéxiào zài fùjìn, tā bú zuò chē, tā zǒulù qù xuéxiào.",
+  "kind": "line"
+ },
+ {
+  "id": "64ab483e6ca0",
+  "who": "SERENA",
+  "text": "宿舍在四川大学里。",
+  "pinyin": "Sùshè zài Sìchuān Dàxué lǐ.",
+  "kind": "line"
+ },
+ {
+  "id": "8f30f565bd2c",
+  "who": "SERENA",
+  "text": "桌子在床下边。",
+  "pinyin": "Zhuōzi zài chuáng xiàbian.",
+  "kind": "line"
+ },
+ {
+  "id": "47c36c02b4c0",
+  "who": "SERENA",
+  "text": "没有电视，有电脑。",
+  "pinyin": "Méiyǒu diànshì, yǒu diànnǎo.",
+  "kind": "line"
+ },
+ {
+  "id": "12740add54fd",
+  "who": "SERENA",
+  "text": "附近有一个超市。",
+  "pinyin": "Fùjìn yǒu yí ge chāoshì.",
+  "kind": "line"
+ },
+ {
+  "id": "36d120e402ce",
+  "who": "SERENA",
+  "text": "外婆家有一只猫。",
+  "pinyin": "Wàipó jiā yǒu yì zhī māo.",
+  "kind": "line"
+ },
+ {
+  "id": "c48274246ad3",
+  "who": "SERENA",
+  "text": "我没有姐姐，我有一个妹妹。",
+  "pinyin": "Wǒ méiyǒu jiějie, wǒ yǒu yí ge mèimei.",
+  "kind": "line"
+ },
+ {
+  "id": "89126b3c11e6",
+  "who": "SERENA",
+  "text": "我有一只狗。",
+  "pinyin": "Wǒ yǒu yì zhī gǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "1a050bf57889",
+  "who": "SERENA",
+  "text": "我的手机在椅子下边。",
+  "pinyin": "Wǒ de shǒujī zài yǐzi xiàbian.",
+  "kind": "line"
+ },
+ {
+  "id": "f182a60bfd6d",
+  "who": "SERENA",
+  "text": "这本书是张阿姨的。",
+  "pinyin": "Zhè běn shū shì Zhāng āyí de.",
+  "kind": "line"
+ },
+ {
+  "id": "f6f5fb0cc127",
+  "who": "SERENA",
+  "text": "附近有医院吗？",
+  "pinyin": "Fùjìn yǒu yīyuàn ma?",
+  "kind": "line"
+ },
+ {
+  "id": "8b8705129931",
+  "who": "SERENA",
+  "text": "我们怎么去？坐出租车去吗？",
+  "pinyin": "Wǒmen zěnme qù? Zuò chūzūchē qù ma?",
+  "kind": "line"
+ },
+ {
+  "id": "46affa306b3a",
+  "who": "SERENA",
+  "text": "你有没有弟弟妹妹？",
+  "pinyin": "Nǐ yǒu méiyǒu dìdi mèimei?",
+  "kind": "line"
+ },
+ {
+  "id": "6bce7be87191",
+  "who": "SERENA",
+  "text": "猫在床下边。",
+  "pinyin": "Māo zài chuáng xiàbian.",
+  "kind": "line"
+ },
+ {
+  "id": "8c297386f23c",
+  "who": "SERENA",
+  "text": "我去超市买东西。",
+  "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
+  "kind": "line"
+ },
+ {
+  "id": "1be48f683af7",
+  "who": "SERENA",
+  "text": "外婆在那个超市买东西。",
+  "pinyin": "Wàipó zài nàge chāoshì mǎi dōngxi.",
+  "kind": "line"
+ },
+ {
+  "id": "c2d156be3379",
+  "who": "SERENA",
+  "text": "叔叔好！",
+  "pinyin": "Shūshu hǎo!",
+  "kind": "line"
+ },
+ {
+  "id": "30c0e3258d7c",
+  "who": "SERENA",
+  "text": "超市里有一个书店。",
+  "pinyin": "Chāoshì li yǒu yí ge shūdiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "7725058e1777",
+  "who": "SERENA",
+  "text": "我坐出租车去公司。",
+  "pinyin": "Wǒ zuò chūzūchē qù gōngsī.",
+  "kind": "line"
+ },
+ {
+  "id": "00ec39276003",
+  "who": "SERENA",
+  "text": "这些衣服都是我的。",
+  "pinyin": "Zhèxiē yīfu dōu shì wǒ de.",
+  "kind": "line"
+ },
+ {
+  "id": "5a3b65366eea",
+  "who": "SERENA",
+  "text": "后边",
+  "pinyin": "Hòubian",
+  "kind": "line"
+ },
+ {
+  "id": "8e1b5b0d254e",
+  "who": "LEAH",
+  "text": "我的房东是张阿姨，她住在对门。她有一个女儿和一个儿子。刘浩是她的外孙。",
+  "pinyin": "Wǒ de fángdōng shì Zhāng āyí, tā zhù zài duìmén. Tā yǒu yí ge nǚ'ér hé yí ge érzi. Liú Hào shì tā de wàisūn.",
+  "kind": "line"
+ },
+ {
+  "id": "c07f9ca7af37",
+  "who": "LEAH",
+  "text": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。他们都在美国。",
+  "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: Bàba, māma, gēge, mèimei hé wǒ. Tāmen dōu zài Měiguó.",
+  "kind": "line"
+ },
+ {
+  "id": "8ae0125e20e1",
+  "who": "LEAH",
+  "text": "我家有一个房间和一个客厅。我的电脑在桌子上，书在电脑后边。",
+  "pinyin": "Wǒ jiā yǒu yí ge fángjiān hé yí ge kètīng. Wǒ de diànnǎo zài zhuōzi shang, shū zài diànnǎo hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "7583eec8e3c9",
+  "who": "LEAH",
+  "text": "我家附近有一个超市、一个书店和很多饭店。医院在超市后边。",
+  "pinyin": "Wǒ jiā fùjìn yǒu yí ge chāoshì, yí ge shūdiàn hé hěn duō fàndiàn. Yīyuàn zài chāoshì hòubian.",
+  "kind": "line"
+ },
+ {
+  "id": "477066947429",
+  "who": "LEAH",
+  "text": "我坐出租车去公司。",
+  "pinyin": "Wǒ zuò chūzūchē qù gōngsī.",
+  "kind": "line"
+ },
+ {
+  "id": "8cee493f92ae",
+  "who": "LEAH",
+  "text": "我有一个哥哥。",
+  "pinyin": "Wǒ yǒu yí ge gēge.",
+  "kind": "line"
+ },
+ {
+  "id": "f769c0c3479a",
+  "who": "LEAH",
+  "text": "附近有一个超市。",
+  "pinyin": "Fùjìn yǒu yí ge chāoshì.",
+  "kind": "line"
+ },
+ {
+  "id": "0fb811396feb",
+  "who": "LEAH",
+  "text": "我在公司工作。",
+  "pinyin": "Wǒ zài gōngsī gōngzuò.",
+  "kind": "line"
  }
 ]
