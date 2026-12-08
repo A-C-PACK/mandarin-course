@@ -197,7 +197,10 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
 - [~] U4 Unit 4 · 我的一天 + test. **Content done 2026-12-07** (draft: audio and images to do;
   coverage --strict 0 forward uses; independent rubric review and native-editor read fixed, D80–D81; scenes u04 (new,
   differs from rejected test-u04-A/B), l4-1–l4-3 in art/scenes.json). Images done 2026-12-07 (u04, l4-1, l4-2, l4-3; D82).
-- [ ] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam
+- [~] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam. **Content done 2026-12-08** (draft: audio and images to do;
+  coverage --strict 0 forward uses; HSK 1 coverage words 300/300, characters 246/246, grammar 70/70, no gaps;
+  independent rubric review and native-editor read fixed, D84–D88; scenes u05 (fixed), l5-1, x1-* in
+  art/scenes.json; exam format and sources in docs/EXAMS.md).
 - [ ] U6 Unit 6 · 怎么走？ + test
 - [ ] U7 Unit 7 · 买东西 + test
 - [ ] U8 Unit 8 · 一起去吧 + test

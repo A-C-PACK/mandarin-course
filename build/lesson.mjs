@@ -261,6 +261,8 @@ export function renderLesson(L, ctx) {
   const pos = all.findIndex((x) => x.id === L.id);
   const next = all[pos + 1];
   const nextBuilt = next && ctx.lessons[next.id];
+  // the last lesson of a unit leads to its test; a review unit's lesson leads to the level exam
+  const examNext = idx === unit.lessons.length - 1 && unit.review && ctx.tests[lv.exam.id];
   const testNext = idx === unit.lessons.length - 1 && ctx.tests[`u${unit.n}`];
   const minutes = lessonMinutes(L);
   ctx.setNewWords(L);
@@ -367,8 +369,8 @@ ${transcript(rp.model)}
 </section>`;
 
   // 9 我会了吗 Can I do it?
-  const nextHref = testNext ? `../test/unit-${unit.n}.html` : nextBuilt ? `${next.id}.html` : "../index.html";
-  const nextLabel = testNext ? `Next: unit ${unit.n} test` : nextBuilt ? `Next lesson: ${next.id.replace("-", ".")}` : "Back to the course map";
+  const nextHref = examNext ? `../test/${lv.exam.id}.html` : testNext ? `../test/unit-${unit.n}.html` : nextBuilt ? `${next.id}.html` : "../index.html";
+  const nextLabel = examNext ? `Next: the ${lv.exam.en}` : testNext ? `Next: unit ${unit.n} test` : nextBuilt ? `Next lesson: ${next.id.replace("-", ".")}` : "Back to the course map";
   sec.check = `<p>Read each statement and be honest: anything marked <i>almost</i> or <i>not yet</i> goes into <span lang="zh-Hans">复习</span> Review so it comes back soon.</p>
 <ol class="selfcheck" data-selfcheck>${L.selfCheck.map((s, i) => `<li data-sc="${i}"><div class="stmt" id="sc-${i}">${md(s)}</div><div class="chips" role="group" aria-labelledby="sc-${i}">
 <button class="chip c-yes" type="button" data-v="2" aria-pressed="false">${icon("check")}<span lang="zh-Hans">我会了</span> I can</button>

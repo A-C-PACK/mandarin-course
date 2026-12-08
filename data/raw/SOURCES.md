@@ -13,3 +13,15 @@
 | `pypinyin` (in `.venv-data`, build time only) | https://github.com/mozillazg/python-pinyin: used only to choose between CC-CEDICT readings of non-HSK words | MIT |
 
 Curated course data built from these: `data/src/hsk_words.txt` (pinyin, POS, measure word and learner gloss for all 1,011 HSK 2026 level 1–3 items, written for this course), `data/src/names.txt`, `data/src/extra_words.txt`.
+
+## Exam format (HSK 1 mock exam, Unit 5; see docs/EXAMS.md)
+
+Read 2026-12-07 for the format only; no exam items were copied. Nothing from these is stored in the repo.
+
+| Source | What it gives |
+|---|---|
+| CLEC, 新版HSK考试大纲 (released 2025-11, in force 2026-07), https://hsk.cn-bj.ufileos.com/3.0/新版HSK考试大纲1219.pdf | HSK 1 tasks (15 任务), the HSK 1 word, character and grammar lists; comprehension tested by listening and reading questions |
+| 丝绸之路国际教育科技中心 (test center), https://www.cnhsk.org/hsk | New-format structure: HSK 1 listening 20 + reading 20 items, 200 points, pass 120; 书写 from HSK 2; HSKK at levels 3–6 only |
+| Chinese Testing International, HSK 1 sample paper H10901 (copy at https://www.csuohio.edu/sites/default/files/H10901.pdf) and the HSK 1 introduction | Part types: listening 4 parts × 5 (picture true/false, choose a picture, match a dialogue A–F, sentence + 问 with 3 options), each played twice, about 15 min; reading 4 parts × 5 (word-picture true/false, sentence-picture A–F, question-answer A–F, gap from a word bank), 17 min; 3 min for the answer sheet |
+| hskmock.com, https://www.hskmock.com/en/blog/370.html; hsktest.io, https://hsktest.io/en/hsk-1 | Third-party summaries of HSK 3.0 HSK 1: 40 items, about 40 minutes, listening and reading only |
+| Not reachable: chinesetest.cn (firewall blocks automated fetches), hsktest.org.cn (did not resolve) | The official 3.0 sample paper; still to be checked (docs/EXAMS.md) |

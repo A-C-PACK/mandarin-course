@@ -241,7 +241,9 @@ function home() {
       const lessonsHtml = u.lessons.filter((l) => lessons[l.id]).map((l) => `<li><a href="lesson/${l.id}.html" data-lesson="${l.id}"><span class="n">${l.id.replace("-", ".")}</span><span class="t"><span class="zh" lang="zh-Hans">${zh(l.title)}</span><small>${esc(l.en)} · ${lessonMinutes(lessons[l.id])} min</small></span>${statusSpan(l.id)}</a></li>`).join("");
       const soonL = u.lessons.filter((l) => !lessons[l.id]).map((l) => `<li class="soon-row"><span class="n">${l.id.replace("-", ".")}</span><span class="t"><span lang="zh-Hans">${zhBare(l.title)}</span><small>${esc(l.en)} · coming soon</small></span></li>`).join("");
       const t = tests[`u${u.n}`];
-      const testRow = !u.review && t ? `<li><a href="test/unit-${u.n}.html" data-test="u${u.n}"><span class="n">${icon("target")}</span><span class="t">Unit ${u.n} test<small>${testMinutes(t)} min</small></span>${statusSpan("test-u" + u.n)}</a></li>` : "";
+      const ex = u.review && tests[lv.exam.id];
+      const testRow = !u.review && t ? `<li><a href="test/unit-${u.n}.html" data-test="u${u.n}"><span class="n">${icon("target")}</span><span class="t">Unit ${u.n} test<small>${testMinutes(t)} min</small></span>${statusSpan("test-u" + u.n)}</a></li>`
+        : ex ? `<li><a href="test/${lv.exam.id}.html" data-test="${lv.exam.id}"><span class="n">${icon("target")}</span><span class="t">${esc(lv.exam.en)}<small>${testMinutes(ex)} min</small></span>${statusSpan("test-" + lv.exam.id)}</a></li>` : "";
       const built = u.lessons.filter((l) => lessons[l.id]);
       return `<article class="unit-card${u.review ? " review" : ""}" data-unit="${u.n}" data-lessons="${built.map((l) => l.id).join(",")}">
   <div class="thumb">${img(u.image, "", 0, { sizes: "(min-width: 1100px) 360px, (min-width: 700px) 50vw, 100vw" })}</div>
@@ -316,6 +318,12 @@ function unitPage(u, lv) {
   <p>Listening, tones, reading, language, characters, writing and speaking for every can-do in this unit. Missed items go to <span lang="zh-Hans">复习</span> Review.</p>
   <div class="meta"><span>${icon("clock")}${testMinutes(t)} min</span><span class="status" data-status="test-u${u.n}"></span></div>
 </div></article>` : "";
+  const ex = u.review && tests[lv.exam.id];
+  const examCard = ex ? `<article class="lesson-card test"><div class="num">${icon("target", ' style="width:24px;height:24px"')}</div><div>
+  <h3><a href="../test/${lv.exam.id}.html">${esc(lv.exam.en)}</a></h3>
+  <p>${md(ex.cardText || "A timed sample paper in the format of the HSK, scored like the real exam. Missed items go to [[复习]] Review.")}</p>
+  <div class="meta"><span>${icon("clock")}${testMinutes(ex)} min</span><span class="status" data-status="test-${lv.exam.id}"></span></div>
+</div></article>` : "";
   const facts = u.lessons.map((l) => lessons[l.id]).filter(Boolean);
   const list = (k) => [...new Set(facts.flatMap((L) => L.summary?.[k] || []))];
   const body = `<div class="wrap col">${crumbs(depth, [["Course", "index.html"], [lv.label, `index.html#lv-${lv.id}`], [`Unit ${u.n}`]])}
@@ -326,7 +334,7 @@ function unitPage(u, lv) {
   <div class="banner">${img(u.image, SCENE_ALT[u.image] || `Illustration for unit ${u.n}: ${u.place}.`, depth, { eager: true })}</div>
 </header>
 <h2>In this unit</h2>
-<div class="cards">${cards}${testCard}</div>
+<div class="cards">${cards}${testCard}${examCard}</div>
 <div class="facts">
   <section class="fact"><h2>Grammar</h2><ul>${list("grammar").map((g) => `<li>${md(g)}</li>`).join("")}</ul></section>
   <section class="fact"><h2>Words</h2><ul>${list("vocab").map((g) => `<li>${md(g)}</li>`).join("")}</ul></section>

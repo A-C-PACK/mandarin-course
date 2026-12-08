@@ -424,15 +424,15 @@
   "alt": "At dusk in the little square of Leah's compound, Zhāng āyí leads a few neighbors in square dancing with red fans while Leah, at the edge, tries the step and laughs; a full moon rises over the trees."
  },
  "u05": {
-  "desc": "A family dinner in a small Chengdu apartment on the Mid-Autumn Festival evening: four people sit around a round table with home-cooked dishes and a plate of mooncakes, and a big full moon shines through the window.",
-  "background": "A cosy dining room with a window showing a deep-blue night sky and a big golden full moon over rooftops.",
+  "desc": "A family dinner in a small Chengdu apartment on the Mid-Autumn Festival evening: three people sit around a round table with home-cooked dishes and a plate of mooncakes, a grey tabby cat sits by the table, and a big full moon shines through the window.",
+  "background": "A cosy dining room with a window showing a deep-blue night sky and a big golden full moon over rooftops; plain walls with no writing anywhere.",
   "elements": [
    [
     [
      250,
-     60,
+     80,
      950,
-     300
+     360
     ],
     "{ZHANG}, raising a small teacup in a toast.",
     [
@@ -445,11 +445,11 @@
    [
     [
      250,
-     300,
+     380,
      900,
-     500
+     620
     ],
-    "{LIU}, smiling.",
+    "{LIU}, smiling and holding chopsticks.",
     [
      "#2B6E4B",
      "#3D6AA8",
@@ -460,9 +460,9 @@
    [
     [
      250,
-     520,
-     900,
-     720
+     640,
+     950,
+     920
     ],
     "{LEAH}, smiling and raising her cup.",
     [
@@ -474,37 +474,36 @@
    ],
    [
     [
-     250,
-     730,
-     950,
-     960
-    ],
-    "{CHEN}, laughing.",
-    [
-     "#B3261E",
-     "#FFFFFF",
-     "#1C1A17",
-     "#E8C3A0"
-    ]
-   ],
-   [
-    [
      700,
      200,
      1000,
      800
     ],
-    "A round table with several dishes of home-cooked food and a plate of round golden mooncakes with a simple flower pattern and no characters.",
+    "A round table with several dishes of home-cooked Sichuan food and a plate of round golden mooncakes with a simple flower pattern and no characters.",
     [
      "#D9A441",
      "#B3261E",
      "#2B6E4B",
      "#FFFFFF"
     ]
+   ],
+   [
+    [
+     820,
+     860,
+     1000,
+     1000
+    ],
+    "{MIMI}, sitting on the floor beside the table, looking up hopefully.",
+    [
+     "#8A8A8A",
+     "#FFFFFF",
+     "#47423B"
+    ]
    ]
   ],
   "seed": 7,
-  "alt": "Zhāng āyí, Liú Hào, Leah and Chén Jìng share a Mid-Autumn dinner with mooncakes under the full moon."
+  "alt": "Zhāng āyí, her grandson Liú Hào and Leah share a Mid-Autumn dinner with mooncakes under the full moon, while the cat Mīmi watches."
  },
  "u06": {
   "desc": "A long platform at a modern railway station in Chengdu: a sleek white high-speed train waits under a curved roof as travelers with suitcases walk along the platform.",
@@ -2130,5 +2129,446 @@
   ],
   "seed": 7,
   "alt": "On a rainy afternoon, Leah sits at her table by the window with a notebook and a pencil, smiling as she talks on her phone; rain streams down the glass behind her."
+ },
+ "l5-1": {
+  "desc": "Night on a small apartment balcony in Chengdu at the Mid-Autumn Festival: a grandmother, her grandson and a young foreign woman stand at the railing eating mooncakes and looking up at a huge full moon.",
+  "background": "A narrow balcony with a plain metal railing and a few potted plants; beyond it, a deep-blue night sky with a big round golden full moon above the dark rooftops and lit windows of other apartment blocks; no writing or signs anywhere.",
+  "elements": [
+   [
+    [
+     300,
+     60,
+     1000,
+     330
+    ],
+    "{ZHANG}, holding a small plate of mooncakes and pointing up at the moon with a smile.",
+    [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     280,
+     360,
+     1000,
+     640
+    ],
+    "{LIU}, holding a phone up to take a photo of the moon.",
+    [
+     "#2B6E4B",
+     "#3D6AA8",
+     "#FFFFFF",
+     "#1C1A17"
+    ]
+   ],
+   [
+    [
+     300,
+     670,
+     1000,
+     950
+    ],
+    "{LEAH}, holding a round mooncake with a bite taken out of it, looking up at the moon in delight.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0",
+     "#D9A441"
+    ]
+   ],
+   [
+    [
+     0,
+     550,
+     280,
+     900
+    ],
+    "A huge round golden full moon in the night sky.",
+    [
+     "#F2D27A",
+     "#1B2A4A"
+    ]
+   ]
+  ],
+  "seed": 11,
+  "alt": "On Zhāng āyí's balcony on the night of the Mid-Autumn Festival, Zhāng āyí, Liú Hào and Leah share mooncakes under a big full moon."
+ },
+ "x1-phone": {
+  "desc": "A simple exam-picture style scene: a Chinese man in his thirties sits at an office desk and talks on his cell phone.",
+  "background": "A plain light office wall and a desk with a closed laptop; no writing anywhere.",
+  "elements": [
+   [
+    [
+     150,
+     250,
+     1000,
+     750
+    ],
+    "a Chinese man in his thirties in a light-blue shirt, sitting at a desk and holding a cell phone to his ear, talking.",
+    [
+     "#6F9BD1",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A man sits at a desk and talks on his cell phone."
+ },
+ "x1-dog": {
+  "desc": "A small brown dog sits on green grass, wagging its tail.",
+  "background": "A sunny lawn with a low hedge behind; no writing.",
+  "elements": [
+   [
+    [
+     250,
+     250,
+     1000,
+     750
+    ],
+    "a small brown short-haired dog sitting on the grass, tail wagging, tongue out.",
+    [
+     "#9A6A3A",
+     "#3E7D3A",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A small brown dog sits on the grass, wagging its tail.",
+  "nopeople": true
+ },
+ "x1-cat": {
+  "desc": "A gray cat sleeps curled up on a round cushion.",
+  "background": "A plain wooden floor and a cream wall; no writing.",
+  "elements": [
+   [
+    [
+     350,
+     200,
+     1000,
+     800
+    ],
+    "a gray cat asleep, curled up on a round red cushion.",
+    [
+     "#8A8A8A",
+     "#B3261E",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A gray cat sleeps curled up on a cushion.",
+  "nopeople": true
+ },
+ "x1-snow": {
+  "desc": "A woman in a thick winter coat walks down a street in falling snow.",
+  "background": "A quiet street with snow on the ground and on bare trees, snowflakes falling; no shop signs or writing.",
+  "elements": [
+   [
+    [
+     150,
+     300,
+     1000,
+     700
+    ],
+    "a Chinese woman in a thick red winter coat, a scarf and a hat, walking through the snow.",
+    [
+     "#B3261E",
+     "#FFFFFF",
+     "#2A2A2A",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A woman in a thick winter coat and scarf walks down a street in falling snow."
+ },
+ "x1-hot": {
+  "desc": "On a hot, sunny summer day a man wipes his forehead and drinks water from a bottle.",
+  "background": "A bright street under a blazing sun, heat shimmer; no writing.",
+  "elements": [
+   [
+    [
+     150,
+     300,
+     1000,
+     700
+    ],
+    "a Chinese man in a white T-shirt and shorts, sweating, wiping his forehead with one hand and drinking from a plastic bottle of water with the other.",
+    [
+     "#FFFFFF",
+     "#4A7FB5",
+     "#E8C3A0",
+     "#F2C94C"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "On a sunny summer day, a man in a T-shirt wipes his forehead and drinks from a bottle of water."
+ },
+ "x1-getup": {
+  "desc": "Morning: a woman sits up in bed and stretches as sun comes through the curtains.",
+  "background": "A simple bedroom with light curtains glowing with morning sun and a bedside table with an alarm clock showing no numbers; no writing.",
+  "elements": [
+   [
+    [
+     200,
+     150,
+     1000,
+     850
+    ],
+    "a Chinese woman in pajamas sitting up in bed under a duvet, stretching her arms, yawning.",
+    [
+     "#F2C9D3",
+     "#FFFFFF",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "Morning sun through the curtains: a woman sits up in bed and stretches."
+ },
+ "x1-sleep": {
+  "desc": "At night, a man sleeps in bed in a dark room.",
+  "background": "A dark bedroom lit only by moonlight through the window; no writing.",
+  "elements": [
+   [
+    [
+     350,
+     100,
+     1000,
+     900
+    ],
+    "a Chinese man asleep in bed under a blue duvet, eyes closed.",
+    [
+     "#2C3E66",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "At night, a man is asleep in bed; the room is dark."
+ },
+ "x1-tv": {
+  "desc": "An older man sits on a sofa watching television.",
+  "background": "A living room with a television on a low cabinet showing a blurry landscape with no writing.",
+  "elements": [
+   [
+    [
+     250,
+     100,
+     1000,
+     550
+    ],
+    "a Chinese man in his sixties sitting on a sofa holding a remote control, watching TV.",
+    [
+     "#6B4E3D",
+     "#8A8A8A",
+     "#E8C3A0"
+    ]
+   ],
+   [
+    [
+     200,
+     600,
+     700,
+     950
+    ],
+    "a flat television on a low cabinet showing a blurred green landscape.",
+    [
+     "#1C1A17",
+     "#3E7D3A"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "An older man sits on the sofa watching television."
+ },
+ "x1-doctor": {
+  "desc": "A young doctor in a white coat with a stethoscope stands in a clinic.",
+  "background": "A clean clinic room with an examination bed; no writing or signs.",
+  "elements": [
+   [
+    [
+     100,
+     300,
+     1000,
+     700
+    ],
+    "a Chinese doctor in her thirties in a white coat with a stethoscope around her neck, smiling.",
+    [
+     "#FFFFFF",
+     "#2F6F73",
+     "#1C1A17",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A young doctor in a white coat, with a stethoscope, stands in a clinic."
+ },
+ "x1-teacher": {
+  "desc": "A teacher stands at the front of a classroom beside a blank board.",
+  "background": "A classroom with a blank green board; nothing written on it.",
+  "elements": [
+   [
+    [
+     150,
+     250,
+     1000,
+     650
+    ],
+    "a Chinese man in his forties in a sweater, standing at the front of the class holding a textbook, pointing to the blank board.",
+    [
+     "#4A6B8A",
+     "#2E5A3A",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A teacher stands at the front of a classroom beside a blank board."
+ },
+ "x1-cook": {
+  "desc": "A woman cooks at the stove in a small kitchen, stirring a wok.",
+  "background": "A small home kitchen with a gas stove and white tiles; no writing.",
+  "elements": [
+   [
+    [
+     150,
+     250,
+     1000,
+     750
+    ],
+    "a Chinese woman in an apron stirring vegetables in a wok on the stove, steam rising.",
+    [
+     "#C76B3A",
+     "#FFFFFF",
+     "#2B6E4B",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A woman cooks at the stove in a small kitchen, stirring a pan."
+ },
+ "x1-write": {
+  "desc": "A young woman sits at a desk writing Chinese characters in a squared notebook with a pencil.",
+  "background": "A desk by a window, a lamp; the notebook pages show only blank squares and pencil strokes too small to read.",
+  "elements": [
+   [
+    [
+     150,
+     200,
+     1000,
+     800
+    ],
+    "a young woman with light-brown hair writing carefully in a notebook with squared pages, with a pencil.",
+    [
+     "#24477A",
+     "#F2EDE4",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A young woman sits at a desk writing characters in a squared notebook with a pencil."
+ },
+ "x1-rice": {
+  "desc": "A bowl of white rice with a pair of chopsticks beside it.",
+  "background": "A plain wooden table; no writing.",
+  "elements": [
+   [
+    [
+     300,
+     250,
+     900,
+     750
+    ],
+    "a blue-and-white porcelain bowl full of steaming white rice, with a pair of wooden chopsticks resting beside it.",
+    [
+     "#FFFFFF",
+     "#2E5C9A",
+     "#B9825C"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A bowl of white rice with a pair of chopsticks beside it.",
+  "nopeople": true
+ },
+ "x1-read": {
+  "desc": "A young man sits in an armchair reading a book.",
+  "background": "A cosy corner with a floor lamp and a bookshelf whose spines have no writing.",
+  "elements": [
+   [
+    [
+     150,
+     250,
+     1000,
+     750
+    ],
+    "a young Chinese man in a gray sweater sitting in an armchair, reading a book with a blank cover.",
+    [
+     "#8A8A8A",
+     "#7A4E2E",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A young man sits in an armchair reading a book."
+ },
+ "x1-plane": {
+  "desc": "A white passenger plane takes off into a blue sky.",
+  "background": "A blue sky with a few clouds above a runway; no writing or logos.",
+  "elements": [
+   [
+    [
+     150,
+     100,
+     700,
+     900
+    ],
+    "a white passenger jet climbing after takeoff, with no logos or writing on it.",
+    [
+     "#FFFFFF",
+     "#6FA8DC",
+     "#8A8A8A"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "A white passenger plane takes off into a blue sky.",
+  "nopeople": true
+ },
+ "x1-class": {
+  "desc": "Young children sit at desks in a primary-school classroom, putting up their hands.",
+  "background": "A bright classroom with a blank board; no writing anywhere.",
+  "elements": [
+   [
+    [
+     300,
+     0,
+     1000,
+     1000
+    ],
+    "six Chinese primary-school children in tracksuit uniforms at their desks, eagerly raising their hands.",
+    [
+     "#2E5C9A",
+     "#FFFFFF",
+     "#B3261E",
+     "#E8C3A0"
+    ]
+   ]
+  ],
+  "seed": 3,
+  "alt": "Young children sit at their desks in a primary-school classroom, putting up their hands."
  }
 }

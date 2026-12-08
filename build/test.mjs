@@ -27,18 +27,21 @@ function taughtWords(t, ctx) {
 export function renderTest(t, ctx) {
   resetExercises();
   ctx.itemCards = true;
+  ctx.lazyPics = !!t.exam;
+  ctx.pictures = t.pictures || {};   // alt text of the pictures an exam's items use (art/scenes.json ids)
   const id = t.exam ? t.id : `u${t.unit}`;
   ctx.lessonId = id;
   const depth = 1;
   const lv = ctx.course.levels.find((x) => x.id === t.level);
   const file = t.exam ? `test/${lv.exam.id}.html` : `test/unit-${t.unit}.html`;
-  const sectionOf = [];
+  const sectionOf = [], partOf = [];
+  let qbase = 0;
   const minutes = testMinutes(t);
   if (!t.exam) ctx.setNewWords({ unit: t.unit });
 
   const sections = t.sections.map((sec, si) => {
     resetShown();
-    let html = `<section class="section-test" aria-labelledby="sec-${si}"><h2 id="sec-${si}"><span lang="zh-Hans">${zhBare(sec.skill)}</span> <span class="tag">${esc(sec.en)}${sec.time ? ` · ${sec.time} min` : ""}</span></h2>`;
+    let html = `<section class="section-test" aria-labelledby="sec-${si}"${t.exam && !sec.optional ? " data-exam" : ""}><h2 id="sec-${si}"><span lang="zh-Hans">${zhBare(sec.skill)}</span> <span class="tag">${esc(sec.en)}${sec.time ? ` · ${sec.time} min` : ""}${sec.optional ? " · not scored" : ""}</span></h2>`;
     if (sec.intro) html += `<p>${md(sec.intro)}</p>`;
     if (sec.cando) html += `<p class="small muted">Checks: ${sec.cando.map((c) => `lesson ${c.replace("-", ".")}`).join(", ")}</p>`;
     if (sec.reading) {
@@ -48,7 +51,12 @@ export function renderTest(t, ctx) {
       if (sec.reading.listen) html += `<div class="player" data-player="${audio("NARRATOR", readingPlain(sec.reading))}"><button class="btn btn-secondary btn-sm" type="button" data-play-all>${icon("play")} Listen to the text</button></div>`;
     }
     // a test's writing task is from memory: no character, pinyin-and-meaning prompt (exercises.mjs, Audit 02 §5)
-    for (const ex of sec.tasks || []) { html += exercise(ex.type === "write" ? { ...ex, memory: true } : ex, ctx); sectionOf.push(plain(sec.en)); }
+    for (const ex of sec.tasks || []) {
+      ctx.qbase = t.exam && !sec.optional ? qbase : undefined;   // exam question numbers run 1–40 across the parts
+      html += exercise(ex.type === "write" ? { ...ex, memory: true } : ex, ctx); sectionOf.push(plain(sec.en)); partOf.push(plain(ex.part || ex.title));
+      if (t.exam && !sec.optional) qbase += (ex.items || []).length;
+    }
+    ctx.qbase = undefined;
     if (sec.writing) {
       const w = sec.writing, key = `test-${id}-w${si}`;
       html += `<section class="panel"><h3>${icon("pen", ' style="width:24px;height:24px;vertical-align:-5px;color:var(--indigo)"')} ${md(w.title)}</h3><p>${md(w.task)}</p><p class="small muted">${w.min}–${w.max} characters.</p>
@@ -94,12 +102,17 @@ ${sp.prompts ? `<ol>${sp.prompts.map((p) => `<li>${md(p)}</li>`).join("")}</ol>`
   <h1 class="zh-title" lang="zh-Hans">${zh(t.title)}</h1>
   <p class="sub">${md(t.en)}</p>
   ${draftNote}
-  <div class="callout info">${icon("info")}<div><p>${md(t.intro)}</p><p style="margin-top:6px">Try the listening tasks without the transcript first: it's there for accessibility. Auto-scored parts give you a percentage (70% = passed). Writing and speaking come with a model answer and a checklist. Anything you miss goes into <a href="../review.html"><span lang="zh-Hans">复习</span> Review</a>.</p></div></div>
+  <div class="callout info">${icon("info")}<div><p>${md(t.intro)}</p><p style="margin-top:6px">${t.exam
+    ? `Try the listening without the transcript first: it's there for accessibility. Choose an answer for every question; you can change it until you press <i>Hand in and see my results</i>. Then every answer is marked and explained. Scored like the HSK: ${t.scoring.points} points a section, ${t.scoring.max} in all, ${t.scoring.pass} to pass. Anything you miss goes into <a href="../review.html"><span lang="zh-Hans">复习</span> Review</a>.`
+    : `Try the listening tasks without the transcript first: it's there for accessibility. Auto-scored parts give you a percentage (70% = passed). Writing and speaking come with a model answer and a checklist. Anything you miss goes into <a href="../review.html"><span lang="zh-Hans">复习</span> Review</a>.`}</p></div></div>
 </header>
+${t.exam && t.timer ? `<div class="exam-timer" data-timer="${t.timer}" role="group" aria-label="Exam timer"><span class="exam-clock" data-clock aria-hidden="true">${t.timer}:00</span><span class="small" data-clock-label>${t.timer} minutes for listening and reading</span><button class="btn btn-primary btn-sm" type="button" data-timer-go>${icon("clock")} Start the timer</button><button class="btn btn-ghost btn-sm" type="button" data-timer-more hidden>+5 min</button><span class="visually-hidden" data-timer-status aria-live="polite"></span></div>` : ""}
 ${sections}
-<div class="btn-row"><button class="btn btn-primary" type="button" data-finish-test>${icon("check")} See my results</button></div>
+<div class="btn-row"><button class="btn btn-primary" type="button" data-finish-test>${icon("check")} ${t.exam ? "Hand in and see my results" : "See my results"}</button></div>
 <section class="results" data-results hidden aria-live="polite" style="margin-top:var(--s5)"></section>
 </div>
-<script type="application/json" id="test-data">${JSON.stringify({ id, exam: !!t.exam, exercises: exerciseData(), sections: sectionOf, next, nextLabel }).replace(/</g, "\\u003c")}</script>`;
+<script type="application/json" id="test-data">${JSON.stringify({ id, exam: !!t.exam, exercises: exerciseData(), sections: sectionOf, parts: partOf, scoring: t.scoring || null, next, nextLabel }).replace(/</g, "\\u003c")}</script>`;
+  ctx.pictures = {};
+  ctx.lazyPics = false;
   writeFile(file, ctx.layout({ title: plainZh(t.title), depth, page: "test", body, desc: plain(t.en), level: t.level, hw: true }));
 }

@@ -30,9 +30,8 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
 - One-command clean build: about 25–45 s.
 - npm test: 0 failures in Chromium, Firefox and WebKit at both sizes.
 - axe: 0 violations. Slowest page: about 1.47 s on throttled 3G.
-- Unit 5 (review and HSK 1 mock exam) was in progress when the loop stopped. Its agent ended on a login
-  timeout. It left unreviewed, unchecked drafts uncommitted in the working tree: content/lessons/5-1.js,
-  content/tests/hsk1.js, docs/EXAMS.md, and engine edits in build/ and src/. Check those before reuse.
+- Unit 5 (review lesson 5.1 and the HSK 1 mock exam) was finished on 2026-12-08 at Austin's request:
+  content done and reviewed (D84–D88), with audio and images still to do.
 - Not started: Units 6–16, the HSK 2 and HSK 3 mocks, and the final exams.
 
 **What's weakest, and why C3 doesn't move**
@@ -434,6 +433,16 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
   李雅，现在几点？ (Whisper writes 莉雅 on all 40 seeds). Fixes in D83; all now pass, the last as
   pass-with-note in docs/AUDIO_LISTEN.md. `--verify`: 1,338/1,338 pass, 2 pass-with-note, 0 waived;
   −16.36…−15.70 LUFS, true peak ≤ −1.53 dBTP.
+- **2026-12-08** Unit 5 · 复习一 content and the HSK 1 mock exam (D84–D88; draft: audio and images to do).
+  5.1 我的第一个月: the Mid-Autumn dinner at Zhāng āyí's (Fri 25 Sep), a Saturday class with Hú lǎoshī (3 Oct),
+  Leah's email of 30 Sep; grammar G1-01 (小-/第-), G1-45 and G1-59 (no subject; clauses side by side) and the
+  structure types G1-28–31 and sentence parts G1-35, G1-37–39; practice on the Level 1 traps (二/两, 不/没,
+  几/多少, 在, word order, 是不是); look-alike character pairs (买卖, 太天, 午牛, 白百). `test/hsk1.html`: 40 items
+  in the HSK 1 format, timer, hand-in, HSK scoring and a per-part breakdown (docs/EXAMS.md). New engine item
+  types: picture options, A–F banks with an example, dialogues played twice, exam numbering 1–40. Coverage:
+  HSK 1 words 300/300, characters 246/246, grammar 70/70; 0 forward uses in Chinese text. Audit 04's lessons
+  applied to Unit 5 (只 zhī explicit, no unsourced sound-part rows, no 儿化 tone items, proper nouns
+  capitalized, keys accept 什么 for phone numbers). Rubric review and native-editor read fixed (D88).
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -961,6 +970,28 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
   (D45) also excuses the same syllable in another tone inside a listed name (莉 *lì* for 李 *lǐ* in 李雅):
   Whisper spells names by frequency, so this says nothing about the tone; such a clip is pass-with-note
   and listed for a human ear, like 陈进 for 陈静. All only add readings, so no clip that passed can fail.
+- **D84 HSK 1 mock: format from the official pre-3.0 paper, counts and pass mark from the 2026 sources.**
+  Every reachable source agrees on 40 items (20 listening, 20 reading), 200 points, 120 to pass, about
+  40 minutes, no writing or speaking at HSK 1. The official 3.0 sample paper (chinesetest.cn) could not be
+  fetched, so the part types are those of CTI's H10901 sample paper. Re-check them when the 3.0 paper is
+  reachable (docs/EXAMS.md, data/raw/SOURCES.md).
+- **D85 Exam mode.** In a level exam a click only selects; everything is marked at hand-in, as on paper.
+  The timer is the learner's to start, pause and extend, and running out never locks the page (WCAG 2.2.1).
+  Pinyin follows the learner's setting because the real HSK 1 prints it. An optional, unscored speaking part
+  prepares for the HSKK (levels 3–6 only). The exam is stored with pass 60 % (120/200) instead of 70 %.
+- **D86 u05 scene: Chén Jìng removed.** The Mid-Autumn dinner is Zhāng āyí, Liú Hào and Leah (4.1 invite;
+  Chén Jìng stays in Chengdu but isn't invited), plus Mīmi. New scenes l5-1 (balcony moon) and sixteen exam
+  pictures x1-* in art/scenes.json, not rendered yet.
+- **D87 Unit 5 character cards: no sound-part rows without a source.** 卖, 太 and 百 set `sound: false`;
+  卖's 十 is explained from 《说文》 (賣 = 出 + 買), the only etymology claim on the cards. The ten-radical
+  spotlight drops 朋 and 服 from 月 (neither 月 is "body") and 星 from 日.
+- **D88 Unit 5 reviews: disagreements.** (1) The native editor asks for 在家 *zài jiā*; the course follows
+  现汉 and its lint (DESIGN §4): *zàijiā*. (2) 咪咪 stays *Mīmi* (course spelling since 2.2), not *Mīmī*.
+  (3) 百: the editor says 白 is its sound part; no cited source in the course says so, so by D87 the card
+  names 一 and 白 as parts only. (4) The rubric reviewer asks for "Lǐ Yǎ jiě" in English; the course has
+  translated 李雅姐 as "Lǐ Yǎ" since 2.1, with the register explained in 2.1's notes. (5) The visually hidden
+  ": " in exercise headings is the engine's screen-reader separator, not a stray space. (6) 北京, 成都,
+  杭州 in the exam are listed names (always shown with pinyin), not taught characters.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on

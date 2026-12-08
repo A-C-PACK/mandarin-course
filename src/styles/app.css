@@ -997,3 +997,49 @@ p:has(ruby), li:has(> ruby), .stmt:has(ruby), h3:has(ruby) { line-height: 2.15; 
 .zi .rb { display: inline-block; line-height: 1; margin-top: -1em; text-indent: 0; }
 .gapline input.gap { display: inline-block; vertical-align: baseline; margin: 0 4px; line-height: 1.3; height: 44px; min-height: 44px; padding: 4px 6px; max-width: 100%; }
 .lesson-head h1, .page-head h1.zh-title { margin-top: var(--s4); }
+
+/* ---------- level exams: HSK-style pictures, lettered banks, timer, results (build/exercises.mjs, src/js/60-test.js) ---------- */
+.ex-intro { margin: 0 0 var(--s3); }
+.pic { display: block; width: 100%; height: auto; aspect-ratio: 1344 / 768; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-2); }
+.pic-missing { display: grid; place-items: center; padding: var(--s2) var(--s3); text-align: center; font-size: var(--fs-sm); line-height: 1.35; color: var(--ink-2);
+  background: repeating-linear-gradient(135deg, var(--surface-2) 0 14px, #EDE6DA 14px 28px); }
+.pic-missing > span { background: var(--surface); padding: 4px 8px; border-radius: var(--r-sm); }
+.q-pic { max-width: 320px; margin: 0 0 var(--s3); }
+.options.pics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.opt-pic { flex-direction: column; align-items: stretch; gap: var(--s2); padding: var(--s2); }
+.opt-pic .key { align-self: flex-start; }
+.opt-pic .pic-missing { font-size: var(--fs-xs); }
+@media (max-width: 479px) { .options.pics { grid-template-columns: 1fr 1fr; } }
+.bank { list-style: none; margin: 0 0 var(--s3); padding: 0; display: grid; gap: var(--s2); }
+.bank-pic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 479px) { .bank-pic { grid-template-columns: 1fr 1fr; } }
+.bank li { position: relative; display: flex; gap: var(--s2); align-items: center; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); }
+.bank-pic li { flex-direction: column; align-items: stretch; }
+.bank li.used { border-style: dashed; }
+.bank-used-tag { display: block; margin-top: var(--s1); }
+.q-num { font-weight: 700; min-width: 2ch; color: var(--ink); }
+.bank-key { flex: none; width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: .8rem; background: var(--indigo); color: #fff; }
+.bank-zh li .zh { font-size: var(--fs-lg); line-height: 2.1; }
+.bank-example { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; margin: 0 0 var(--s4); padding: var(--s2) var(--s3); background: var(--surface-2); border-radius: var(--r-sm); }
+.bank-example .zh { font-size: var(--fs-lg); line-height: 2.1; }
+.options.letters { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
+.options.letters .opt { justify-content: center; }
+.player.mini { display: inline-flex; padding: 0; background: none; border: 0; margin-right: var(--s2); }
+.exam-timer { position: sticky; top: 64px; z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); margin: 0 0 var(--s5);
+  padding: var(--s2) var(--s3); background: var(--surface); border: 1.5px solid var(--indigo); border-radius: var(--r-md); box-shadow: var(--shadow-1); }
+.exam-timer.over { border-color: var(--cinnabar); }
+.exam-clock { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--indigo); min-width: 4.2ch; }
+.exam-timer.over .exam-clock { color: var(--cinnabar-dark); }
+html:has(.exam-timer) { scroll-padding-top: 150px; }
+.score-of { font-size: 1.2rem; color: var(--ink-2); }
+.exam-breakdown { width: 100%; border-collapse: collapse; margin-top: var(--s3); }
+.exam-breakdown caption { text-align: left; font-weight: 700; padding-bottom: var(--s2); }
+.exam-breakdown th[scope="row"] { font-weight: 600; }
+.bank-ex-text { display: flex; flex-direction: column; gap: 0; }
+.bank-example .ex-line b { font-size: var(--fs-sm); color: var(--ink-2); margin-right: var(--s1); }
+.options.letters .opt { padding: var(--s2); }
+.options.letters .opt .key { width: auto; height: auto; border: 0; font-size: var(--fs-md); color: var(--ink); background: none; }
+.options.letters .opt.correct .key, .options.letters .opt.wrong .key { background: none; color: var(--ink); }
+.tx-line { margin: 0; }
+.tx-line b { font-size: var(--fs-sm); color: var(--ink-2); margin-right: var(--s1); }
+.options.letters .opt-letter { position: relative; overflow: hidden; }

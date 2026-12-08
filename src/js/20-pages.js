@@ -15,7 +15,7 @@ function paintStatuses() {
   var tpl = document.getElementById("st-icons");
   document.querySelectorAll("[data-status]").forEach(function (el) {
     var key = el.dataset.status, st;
-    if (key.indexOf("test-") === 0) { var t = Store.load().tests[key.slice(5)]; st = t ? (t.best >= 70 ? "done" : "doing") : "new"; }
+    if (key.indexOf("test-") === 0) { var t = Store.load().tests[key.slice(5)]; st = t ? (t.best >= (t.pass || 70) ? "done" : "doing") : "new"; }
     else st = lessonStatus(key);
     if (el.classList.contains("st") && tpl) {
       el.className = "st st-" + st;
@@ -66,7 +66,7 @@ function initProgress() {
   });
   document.querySelectorAll("[data-test-score]").forEach(function (td) {
     var t = s.tests[td.dataset.testScore];
-    if (t) td.innerHTML = '<span class="' + (t.best >= 70 ? "tag-yes" : "tag-almost") + '">' + t.best + "%</span>";
+    if (t) td.innerHTML = '<span class="' + (t.best >= (t.pass || 70) ? "tag-yes" : "tag-almost") + '">' + t.best + "%</span>";
   });
   var g = s.gym, heard = 0, right = 0;
   Object.keys(g.conf).forEach(function (t) { var row = g.conf[t]; heard += row.reduce(function (a, b) { return a + b; }, 0); right += row[t - 1]; });

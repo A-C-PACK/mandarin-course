@@ -79,7 +79,7 @@ her Moments post that day is an evening post).
 | Tue 22 Sep | WeChat (studio) | Wú Lín's holiday notice: Mid-Autumn 25–27 Sep off; mooncakes Thu 24 Sep 4 p.m.; National Day 1–7 Oct, back Thu 8 Oct 9:30; Sat 10 Oct a working day | 4.1 read |
 | Wed 23 Sep, 11:50 | the studio | Chén Jìng and Leah: the date, Mid-Autumn; tea in People's Park set for Sat 26 Sep, 2:30 p.m., at the park entrance (Leah busy Saturday morning) | 4.1 |
 | Thu 24 Sep, about 7 p.m. | the landing | Zhāng āyí invites Leah to Mid-Autumn dinner, Fri 25 Sep, 6:30 p.m. | 4.1 (more) |
-| Fri 25 Sep, 6:30 p.m. | Zhāng āyí's apartment | Mid-Autumn dinner with Zhāng āyí and Liú Hào (mooncakes, the moon) | Unit 5 |
+| Fri 25 Sep, 6:30 p.m. | Zhāng āyí's apartment | Mid-Autumn dinner with Zhāng āyí and Liú Hào (Chén Jìng not there): Leah brings fruit; Sichuan dishes; Liú Hào's parents are in Shenzhen, the family phones them that evening; Leah still can't cook and Zhāng āyí sets the cooking lesson for Monday evening; at 8 p.m. mooncakes and the moon on Zhāng āyí's balcony; Leah doesn't phone her parents (5 a.m. in Portland). From here Zhāng āyí calls Leah 小李 | 5.1 |
 | Sat 26 Sep, 9 a.m. | Leah's apartment (online) | Chinese class with Hú lǎoshī | 4.2 (mentioned) |
 | Sat 26 Sep, 2:30 p.m. | People's Park (人民公园), the teahouse by the lake | Leah and Chén Jìng: daily routines | 4.2 |
 | Sat 26 Sep, 7:30 p.m. | the little square in Leah's compound, Yùlín | Zhāng āyí's square dancing; her routine; offers to teach Leah | 4.2 (more) |
@@ -88,6 +88,9 @@ her Moments post that day is an evening post).
 | Mon 28 Sep, 10:15 | the studio / phone | Zhōu Míng calls: daughter ill, he's in at 2; meeting at 4 | 4.3 (more) |
 | Mon 28 Sep, 19:05 | WeChat (Leah at Zhāng āyí's) | Chén Jìng's call missed; Zhāng āyí teaching Leah tomato and egg stir-fry | 4.3 read |
 | Tue 29 Sep, 12:10 | WeChat (Leah at lunch at the studio) | Wáng Fāng sets a language exchange: Thu 1 Oct, 2 p.m., the café in Yùlín | u04 read |
+| Wed 30 Sep, evening | email | Leah writes to Hú lǎoshī about her first month (arrived 22 Aug, lives across from Zhāng āyí, 7:00 up, 9:30 work, Mid-Autumn dinner, 100 characters, café with Wáng Fāng tomorrow) | 5.1 read |
+| Thu 1 Oct, 2 p.m. | café in Yùlín | language exchange with Wáng Fāng (mentioned) | 5.1 (more) |
+| Sat 3 Oct, 9 a.m. | Leah's apartment (online) | weekly class with Hú lǎoshī (Friday evening in Portland): colleagues from Hangzhou and Harbin, 100 characters, the café on 1 Oct | 5.1 (more) |
 
 ## Who knows whom (end of Unit 4)
 - Leah has been to People's Park with Chén Jìng and to the Yùlín movie theater with Liú Hào and a classmate of his

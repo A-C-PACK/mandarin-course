@@ -149,6 +149,45 @@ function mixOptions(it) {
   return { ...it, options: idx.map((k) => o[k]), answer: idx.indexOf(it.answer), whyWrong: it.whyWrong ? idx.map((k) => it.whyWrong[k]) : it.whyWrong };
 }
 const fb = () => `<div class="fb" aria-live="polite"></div>`;
+
+// ---------- pictures in HSK-style items (level exams) ----------
+// An item's picture, a picture option or a picture in a lettered bank: a lesson or exam scene from art/scenes.json at
+// 400/640 px. A scene not rendered yet shows its description in a hatched box (draft builds; a full build refuses it
+// through ctx.img, which records the missing id).
+export function picture(id, alt, ctx, cls = "") {
+  const has = fs.existsSync(path.join(ROOT, "src", "img", `${id}-640.webp`));
+  if (!has) { if (ctx.img) ctx.img(id, alt, 1); return `<span class="pic pic-missing${cls ? " " + cls : ""}" role="img" aria-label="${esc(alt)}"><span aria-hidden="true">${esc(alt)}</span></span>`; }
+  const w400 = fs.existsSync(path.join(ROOT, "src", "img", `${id}-400.webp`)) ? `../img/${id}-400.webp 400w, ` : "";
+  // a level exam has ~40 pictures: they load only as the learner scrolls to them (src/js/60-test.js lazyPics), so
+  // the page stays inside the 3G load budget; a browser without JS falls back to the <noscript> copy
+  const attrs = `class="pic${cls ? " " + cls : ""}" sizes="(min-width: 700px) 240px, 45vw" width="1344" height="768" alt="${esc(alt)}" decoding="async"`;
+  if (ctx.lazyPics) return `<img ${attrs} data-src="../img/${id}-640.webp" data-srcset="${w400}../img/${id}-640.webp 640w"><noscript><img ${attrs} src="../img/${id}-640.webp"></noscript>`;
+  return `<img ${attrs.replace('" sizes=', `" src="../img/${id}-640.webp" srcset="${w400}../img/${id}-640.webp 640w" sizes=`)} loading="lazy">`;
+}
+const picAlt = (ex, ctx, id) => {
+  const a = (ex.pictures || ctx.pictures || {})[id];
+  if (!a) contentErrors.push(`${ctx.lessonId}: picture ${id} has no alt text (pictures map)`);
+  return a || id;
+};
+const LETTERS = "ABCDEFGH";
+/** A lettered bank (HSK parts that match items to pictures or sentences A–F): items answer with a bank index; the
+ *  bank's worked example (as on the paper) is shown and is not an option. Returns the items as ordinary choice items. */
+function bankItems(ex) {
+  const B = ex.bank, ids = B.items.map((_, k) => k).filter((k) => k !== B.example?.answer);
+  return ex.items.map((it) => ({ ...it, fixed: true, bankIdx: ids, options: ids.map((k) => LETTERS[k]), answer: ids.indexOf(it.answer), whyWrong: ids.map((k) => (k === it.answer ? null : it.whyWrong[k])) }));
+}
+function bankHtml(ex, ctx) {
+  const B = ex.bank;
+  const cell = (x, k) => B.kind === "pic" ? picture(x, picAlt(ex, ctx, x), ctx, "bank-pic") : `<span class="zh" lang="zh-Hans">${zh(x)}</span>`;
+  const exm = B.example;
+  let exHtml = "";
+  if (exm) {
+    const said = exm.lines ? exm.lines.map(([w, z]) => { const p = person(w); return `<span class="ex-line"><b${p.nameLang !== "en" ? ` lang="${p.nameLang}"` : ""}>${esc(p.name)}:</b> <span class="zh" lang="zh-Hans">${zh(z)}</span></span>`; }).join("") : `<span class="zh" lang="zh-Hans">${zh(exm.q)}</span>`;
+    const ids = exm.lines ? exm.lines.map(([w, z]) => audio(person(w).voice, z)) : [];
+    exHtml = `<div class="bank-example"><span class="tag">Example</span>${ids.length ? `<span class="player mini" data-player="${ids.join(",")}"><button class="btn btn-secondary btn-sm" type="button" data-play-all aria-pressed="false" aria-label="Play the example">${icon("play")} Listen</button></span>` : ""}<span class="bank-ex-text">${said}</span> <span class="bank-ex-key">→ <b>${LETTERS[exm.answer]}</b></span></div>`;
+  }
+  return `<ol class="bank bank-${B.kind}" aria-label="Answers A to ${LETTERS[B.items.length - 1]}">${B.items.map((x, k) => `<li${k === exm?.answer ? ' class="used"' : ""}><span class="bank-key" aria-hidden="true">${LETTERS[k]}</span><span class="visually-hidden">${LETTERS[k]}${k === exm?.answer ? " (used in the example)" : ""}: </span>${cell(x, k)}${k === exm?.answer ? '<span class="tag bank-used-tag" aria-hidden="true">Example</span>' : ""}</li>`).join("")}</ol>${exHtml}`;
+}
 function cardAttr(it, ctx, fallback) {
   if (!ctx.itemCards) return "";
   const c = it.card || fallback;
@@ -156,25 +195,47 @@ function cardAttr(it, ctx, fallback) {
   return ` data-card="${ctx.card(c[0], c[1], ctx.lessonId, "test", c[2] || "SERENA")}"`;
 }
 const optLabel = (o, lang) => (lang === "zh" ? `<span class="zh" lang="zh-Hans">${zh(o)}</span>` : lang === "py" ? `<span lang="zh-Latn-pinyin">${esc(o)}</span>` : lang === "char" ? `<span class="zh kai-opt" lang="zh-Hans">${zhBare(o)}</span>` : `<span class="opt-t">${md(o)}</span>`);
+// the play control of an exam item: the recording (one line or a short dialogue) plays twice, as in the HSK
+function twicePlayer(ids, i) {
+  return `<span class="player mini" data-player="${ids.concat(ids).join(",")}"><button class="btn btn-secondary btn-sm" type="button" data-play-all aria-pressed="false" aria-label="${typeof i === "string" ? i : `Listen to item ${i + 1}`} (plays twice)">${icon("play")} Listen</button></span>`;
+}
 
-function choiceItems(items, { listen = false, cols = false, kind = "choice" }, ctx) {
+function choiceItems(items, { listen = false, cols = false, kind = "choice", twice = false, ex = {} }, ctx) {
+  // in an exam (ctx.qbase set by build/test.mjs) items carry the paper's question numbers 1–40
+  const qn = (i) => (typeof ctx.qbase === "number" ? ctx.qbase + i + 1 : null);
+  const listenLabel = (i) => (qn(i) ? `Play question ${qn(i)}` : `Listen to item ${i + 1}`);
+  const numTag = (i) => (qn(i) ? `<span class="q-num">${qn(i)}</span>` : "");
   return `<ol class="items">${items.map((it, i) => {
     let prompt = "";
-    if (listen) {
+    const pic = it.pic ? `<div class="q-pic">${picture(it.pic, picAlt(ex, ctx, it.pic), ctx)}</div>` : "";
+    if (listen && it.lines) {
+      // a short dialogue (HSK listening parts 3 and 4): every line voiced by its speaker, played twice
+      const ids = it.lines.map(([w, z]) => audio(person(w).voice, z));
+      prompt = `${pic}<div class="q">${numTag(i)}${twicePlayer(ids, listenLabel(i))}<span>${it.q ? md(it.q) : "Listen and choose."}</span></div>
+<details class="model transcript"><summary>Transcript</summary><div>${it.lines.map(([w, z]) => `<p class="tx-line"><b${person(w).nameLang !== "en" ? ` lang="${person(w).nameLang}"` : ""}>${esc(person(w).name)}:</b> <span class="zh zl" lang="zh-Hans">${zh(z)}</span></p>`).join("")}</div></details>`;
+    } else if (listen) {
       const p = person(it.who);
       const id = audio(p.voice, it.text);
-      prompt = `<div class="q">${play(id, `Listen to item ${i + 1}`)}<span>${it.q ? md(it.q) : "Listen and choose."}</span></div>
-<details class="model transcript"><summary>Transcript</summary><div><p style="margin:0">${nameLabel(p)}: <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p></div></details>`;
+      prompt = `${pic}<div class="q">${numTag(i)}${twice ? twicePlayer([id], listenLabel(i)) : play(id, listenLabel(i))}<span>${it.q ? md(it.q) : "Listen and choose."}</span></div>
+<details class="model transcript"><summary>Transcript</summary><div>${twice ? `<p class="tx-line"><b${p.nameLang !== "en" ? ` lang="${p.nameLang}"` : ""}>${esc(p.name)}:</b> <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p>` : `<p style="margin:0">${nameLabel(p)}: <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p>`}</div></details>`;
     } else if (kind === "pychar") {
       prompt = it.show === "zh"
         ? `<div class="q pc-q"><span class="pc-big kai" lang="zh-Hans">${zhBare(it.zh)}</span><span>${it.q ? md(it.q) : "Which pinyin?"}</span></div>`
         : `<div class="q pc-q"><span class="pc-big" lang="zh-Latn-pinyin">${esc(it.py || lowerFirst(pinyinLine(it.zh).replace(/[.?!]$/, "")))}</span>${it.audio !== false ? play(audio("SERENA", it.zh, "word"), `Listen to item ${i + 1}`) : ""}<span>${it.q ? md(it.q) : "Which characters?"}</span></div>`;
     } else {
-      prompt = `<div class="q">${it.audio ? play(audio(person(it.audio).voice, it.q), `Listen to item ${i + 1}`) : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(fillBlanks(it.q, [it.options[it.answer]])) : md(it.q)}</span></div>`;
+      const fill = it.bankIdx ? ex.bank.items[it.bankIdx[it.answer]] : it.options[it.answer];
+      prompt = `${pic}<div class="q">${numTag(i)}${it.audio ? play(audio(person(it.audio).voice, it.q), listenLabel(i)) : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(fillBlanks(it.q, [fill])) : md(it.q)}</span></div>`;
     }
     const olang = kind === "pychar" ? (it.show === "zh" ? "py" : "char") : it.lang || (listen ? "zh" : "en");
-    const opts = it.options.map((o, k) => `<button class="opt" type="button" data-opt="${k}"><span class="key" aria-hidden="true">${"ABCDEFGH"[k]}</span>${optLabel(o, olang)}</button>`).join("");
-    return `<li class="item" data-i="${i}"${cardAttr(it, ctx, listen ? [it.text, it.en || plain(it.options[it.answer])] : null)}>${prompt}<div class="options${cols || olang === "char" || olang === "py" ? " cols" : ""}" role="group" aria-label="Answers">${opts}</div>${fb()}</li>`;
+    const opts = it.options.map((o, k) => {
+      // a bank letter keeps its own letter (the bank's example is not an option, so C may be the second button)
+      if (it.bankIdx) { const b = ex.bank.items[it.bankIdx[k]]; return `<button class="opt opt-letter" type="button" data-opt="${k}"><span class="key" aria-hidden="true">${o}</span>${ex.bank.kind === "pic" ? `<span class="visually-hidden">${o}: ${esc(picAlt(ex, ctx, b))}</span>` : `<span class="visually-hidden">${o}: </span><span class="visually-hidden" lang="zh-Hans">${zhBare(b)}</span>`}</button>`; }
+      if (olang === "pic") return `<button class="opt opt-pic" type="button" data-opt="${k}"><span class="key" aria-hidden="true">${LETTERS[k]}</span>${picture(o, picAlt(ex, ctx, o), ctx)}</button>`;
+      return `<button class="opt" type="button" data-opt="${k}"><span class="key" aria-hidden="true">${LETTERS[k]}</span>${optLabel(o, olang)}</button>`;
+    }).join("");
+    const ref = it.ref ? ` data-ref="${[].concat(it.ref).join(",")}"` : "";
+    const fallback = listen ? [it.text || (it.lines || []).map(([, z]) => z).slice(0, 1)[0], it.en || plain(it.options[it.answer])] : null;
+    return `<li class="item" data-i="${i}"${ref}${cardAttr(it, ctx, fallback)}>${prompt}<div class="options${cols || olang === "char" || olang === "py" || olang === "pic" ? " cols" : ""}${olang === "pic" ? " pics" : ""}${it.bankIdx ? " letters" : ""}" role="group" aria-label="${qn(i) ? `Question ${qn(i)}: answers` : "Answers"}">${opts}</div>${fb()}</li>`;
   }).join("")}</ol>`;
 }
 
@@ -203,11 +264,15 @@ export function exercise(ex, ctx, { number = true } = {}) {
   const data = { type: ex.type, items: [] };
   let body = "";
   if (ex.type === "choice" || ex.type === "listen" || ex.type === "pychar") {
-    ex.items.forEach((it, i) => checkChoice(it, `${where} item ${i + 1}`));
-    const items = ex.items.map(mixOptions).map((it) => ({ lang: ex.lang, ...it }));
-    body = choiceItems(items, { listen: ex.type === "listen", cols: ex.cols, kind: ex.type }, ctx);
-    const olang = (it) => (ex.type === "pychar" ? (it.show === "zh" ? "py" : "zh") : it.lang || (ex.type === "listen" ? "zh" : "en"));
-    data.items = items.map((it) => ({ answer: it.answer, why: md(it.why || ""), whyWrong: it.whyWrong.map((w) => md(w || "")), options: it.options.map((o) => plain(plainZh(o))), lang: olang(it) }));
+    const src = ex.bank ? bankItems(ex) : ex.items;
+    const nb = balance.length;
+    src.forEach((it, i) => checkChoice(it, `${where} item ${i + 1}`));
+    if (ex.lang === "pic") balance.length = nb;   // picture options have no length to balance
+    const items = src.map(mixOptions).map((it) => ({ lang: ex.lang, ...it }));
+    body = (ex.intro ? `<p class="ex-intro">${md(ex.intro)}</p>` : "") + (ex.bank ? bankHtml(ex, ctx) : "") + choiceItems(items, { listen: ex.type === "listen", cols: ex.cols, kind: ex.type, twice: ex.twice, ex }, ctx);
+    const olang = (it) => (ex.type === "pychar" ? (it.show === "zh" ? "py" : "zh") : it.bankIdx ? (ex.bank.kind === "pic" ? "en" : "zh") : it.lang === "pic" ? "en" : it.lang || (ex.type === "listen" ? "zh" : "en"));
+    const optText = (it, o, k) => it.bankIdx ? (ex.bank.kind === "pic" ? `${o}: ${plain(picAlt(ex, ctx, ex.bank.items[it.bankIdx[k]]))}` : `${o} ${plainZh(ex.bank.items[it.bankIdx[k]])}`) : it.lang === "pic" ? plain(picAlt(ex, ctx, o)) : plain(plainZh(o));
+    data.items = items.map((it) => ({ answer: it.answer, why: md(it.why || ""), whyWrong: it.whyWrong.map((w) => md(w || "")), options: it.options.map((o, k) => optText(it, o, k)), lang: olang(it) }));
     if (ex.type === "pychar") data.type = "choice";
     if (ex.type === "listen") data.type = "choice";
   } else if (ex.type === "gap") {

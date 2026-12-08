@@ -12,28 +12,64 @@ var Exercises = (function () {
   }
   function langOf(l) { return l === "zh" ? "zh-Hans" : l === "py" ? "zh-Latn-pinyin" : "en"; }
 
+  // Marks one choice item: k is the chosen option, or -1 when a level exam is handed in with the item unanswered.
+  function markChoice(item, it, k) {
+    item.dataset.done = "1";
+    var ok = k === it.answer, o = k >= 0 ? item.querySelector('.opt[data-opt="' + k + '"]') : null;
+    item.querySelectorAll(".opt").forEach(function (x) {
+      x.disabled = true;
+      if (+x.dataset.opt === it.answer) x.classList.add("correct");
+    });
+    if (o && !ok) o.classList.add("wrong");
+    if (o) o.setAttribute("aria-pressed", "true");
+    if (k < 0) item.dataset.unanswered = "1";
+    var why = ok ? it.why : k >= 0 ? (it.whyWrong[k] || it.why) : "Not answered. " + it.why;
+    feedback(item.querySelector(".fb"), ok ? "ok" : "no", (why ? " " + why : "") + (ok ? "" : ' <span class="muted">Answer: <span lang="' + langOf(it.lang) + '">' + esc(it.options[it.answer]) + "</span></span>"));
+    var tr = item.querySelector("details.transcript"); if (tr) tr.open = true;
+    return ok;
+  }
   function choice(sec, d, idx) {
     var answered = 0, right = 0;
+    // A level exam marks nothing until it is handed in (Exercises.handIn): a click only selects, and can be changed.
+    var exam = !!sec.closest("[data-exam]");
     sec.querySelectorAll(".item").forEach(function (item) {
       var it = d.items[+item.dataset.i];
       item.querySelectorAll(".opt").forEach(function (o) {
+        if (exam) o.setAttribute("aria-pressed", "false");
         o.addEventListener("click", function () {
           if (item.dataset.done) return;
-          item.dataset.done = "1";
-          var k = +o.dataset.opt, ok = k === it.answer;
-          item.querySelectorAll(".opt").forEach(function (x) {
-            x.disabled = true;
-            if (+x.dataset.opt === it.answer) x.classList.add("correct");
-          });
-          if (!ok) o.classList.add("wrong");
-          o.setAttribute("aria-pressed", "true");
-          var why = ok ? it.why : (it.whyWrong[k] || it.why);
-          feedback(item.querySelector(".fb"), ok ? "ok" : "no", (why ? " " + why : "") + (ok ? "" : ' <span class="muted">Answer: <span lang="' + langOf(it.lang) + '">' + esc(it.options[it.answer]) + "</span></span>"));
-          var tr = item.querySelector("details.transcript"); if (tr) tr.open = true;
+          var k = +o.dataset.opt;
+          if (exam) {
+            item.dataset.sel = k;
+            item.querySelectorAll(".opt").forEach(function (x) { x.setAttribute("aria-pressed", String(x === o)); });
+            return;
+          }
+          var ok = markChoice(item, it, k);
           answered++; if (ok) right++;
           if (answered === d.items.length) { scoreBox(sec, right, d.items.length); onScore(idx, right, d.items.length, sec); }
         });
       });
+    });
+  }
+  /** Level exams: how many choice items have no answer yet. */
+  function unanswered(root) {
+    return root.querySelectorAll("[data-exam] .exercise[data-ex] .item:not([data-sel]):not([data-done])").length;
+  }
+  /** Level exams: mark every choice item at once (unanswered ones count as wrong) and report each exercise's score. */
+  function handIn(root) {
+    // one announcement for the whole paper (the results), not one per item and per part
+    root.querySelectorAll("[data-exam] [aria-live]").forEach(function (el) { el.setAttribute("aria-live", "off"); });
+    root.querySelectorAll("[data-exam] .exercise[data-ex]").forEach(function (sec) {
+      var idx = +sec.dataset.ex, d = DATA[idx];
+      if (!d || d.type !== "choice") return;
+      var right = 0;
+      sec.querySelectorAll(".item").forEach(function (item) {
+        if (item.dataset.done) return;
+        if (markChoice(item, d.items[+item.dataset.i], item.dataset.sel != null ? +item.dataset.sel : -1)) right++;
+      });
+      var s = sec.querySelector(".ex-score");
+      if (s) s.textContent = right + " of " + d.items.length;
+      onScore(idx, right, d.items.length, sec);
     });
   }
 
@@ -320,5 +356,5 @@ var Exercises = (function () {
     root.querySelectorAll(".exercise[data-ex]").forEach(function (sec) { sec.__orig = sec.cloneNode(true); });
     root.querySelectorAll(".exercise[data-ex]").forEach(bind);
   }
-  return { init: init };
+  return { init: init, handIn: handIn, unanswered: unanswered };
 })();
