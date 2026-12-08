@@ -1,0 +1,109 @@
+{
+ "high_level_description": "A small, bright living room in a Chengdu apartment on a Saturday afternoon, seen from low down near the floor: a phone lies on the wooden floor underneath a wooden chair whose seat is empty; a young Chinese woman in a red cardigan crouches low and peers under the chair at it, and a foreign woman standing nearby points down at the floor under the chair, laughing. A closed laptop and a few books lie on a desk by the window.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A pale wall with no pictures or writing, a window with light curtains and a view of green plane-tree leaves, a small sofa; no signs, labels or writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     300,
+     430,
+     1000,
+     780
+    ],
+    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, crouching low on the floor beside the chair, her head lowered, peering under the chair at the phone on the floor and reaching towards it.",
+    "color_palette": [
+     "#B3261E",
+     "#FFFFFF",
+     "#B8B4AE",
+     "#1C1A17"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     150,
+     30,
+     1000,
+     330
+    ],
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, at home in a cream T-shirt and dark trousers with no jacket and no bag, standing and pointing down at the floor under the chair, laughing.",
+    "color_palette": [
+     "#F2EDE4",
+     "#47423B",
+     "#E8C3A0",
+     "#B9825C"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     420,
+     330,
+     1000,
+     560
+    ],
+    "desc": "A plain wooden chair with an empty seat; nothing on the seat.",
+    "color_palette": [
+     "#B9825C",
+     "#D9A441"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     880,
+     360,
+     980,
+     540
+    ],
+    "desc": "A black phone lying face down on the wooden floor directly underneath the chair, between the chair legs.",
+    "color_palette": [
+     "#1C1A17",
+     "#47423B",
+     "#B9825C"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     250,
+     790,
+     700,
+     1000
+    ],
+    "desc": "A wooden desk by the window with a closed grey laptop and three books whose covers and spines are plain solid colors with no writing.",
+    "color_palette": [
+     "#B9825C",
+     "#B8B4AE",
+     "#B3261E",
+     "#2B6E4B"
+    ]
+   }
+  ]
+ }
+}

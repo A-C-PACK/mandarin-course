@@ -211,17 +211,17 @@
   "alt": "Leah and her colleague Chén Jìng chat by a desk in the game studio's bright open-plan office."
  },
  "u02": {
-  "desc": "A quiet lane in the Yulin neighborhood of Chengdu: older six-story apartment blocks with balconies of potted plants and drying laundry under plane trees, and an elderly woman watering flowers on her balcony.",
-  "background": "Pale cream apartment blocks with many small balconies, tall plane trees with broad green leaves, a soft blue sky. The ground floors are plain walls and doorways, with no shops and no shop signs.",
+  "desc": "High up on the fifth-floor balcony of an older apartment block in the Yulin neighborhood of Chengdu: a small grandmother waters her potted flowers, and far below her the quiet tree-lined lane with tiny parked bicycles shows how high up she is; she is the only person in the picture.",
+  "background": "Over the balcony railing, the tops of tall plane trees and, far down below, a quiet lane with two tiny parked bicycles; across the lane a pale cream apartment block with empty balconies of potted plants and drying laundry; soft blue sky. No people on any other balcony or in the lane, no shops, no signs and no writing.",
   "elements": [
    [
     [
-     180,
-     380,
-     520,
-     640
+     150,
+     80,
+     1000,
+     460
     ],
-    "{ZHANG}, on a fifth-floor balcony, watering potted flowers with a small watering can.",
+    "{ZHANG}, standing on her balcony, watering a row of potted red flowers on the railing with a small green watering can, smiling.",
     [
      "#7A4E9C",
      "#B8B4AE",
@@ -231,50 +231,51 @@
    ],
    [
     [
-     0,
+     550,
      0,
      1000,
-     330
+     620
     ],
-    "A tall plane tree with a mottled trunk and broad green leaves.",
+    "The balcony's white railing with pots of red geraniums and green plants, and a bamboo pole of drying laundry overhead.",
     [
+     "#FFFFFF",
+     "#B3261E",
      "#2B6E4B",
-     "#6FA27F",
-     "#B9825C"
+     "#3D6AA8"
     ]
    ],
    [
     [
-     100,
-     650,
-     500,
+     450,
+     600,
+     1000,
      1000
     ],
-    "Balconies with clothes drying on poles and pots of green plants and red flowers.",
+    "Looking down over the railing: the quiet lane five floors below, very small, with two tiny parked bicycles under the green tops of plane trees, and nobody in it.",
     [
-     "#B3261E",
-     "#3D6AA8",
+     "#F2EDE4",
+     "#47423B",
+     "#2B6E4B",
      "#6FA27F"
     ]
    ],
    [
     [
-     750,
-     300,
-     1000,
+     0,
+     500,
+     450,
      1000
     ],
-    "The quiet lane below with two parked bicycles and a sleeping cat, with no signs.",
+    "The pale cream apartment block across the lane with empty balconies, potted plants and laundry, and no people.",
     [
      "#F2EDE4",
-     "#47423B",
-     "#D9A441"
+     "#B9825C",
+     "#3D6AA8"
     ]
    ]
   ],
-  "seed": 7,
-  "alt": "A quiet lane in Yùlín with older apartment blocks; Zhāng āyí waters the flowers on her balcony.",
-  "nopeople": true
+  "seed": 5434,
+  "alt": "High up on her fifth-floor balcony in Yùlín, Zhāng āyí waters her flowers above a quiet, tree-lined lane."
  },
  "u03": {
   "desc": "Inside a small, clean beef-noodle shop in Chengdu: the cook behind the counter hands a steaming bowl of noodles to a young foreign woman customer.",
@@ -1525,7 +1526,7 @@
   "alt": "In a small office, a young woman at a desk types on a computer while Leah sits opposite, filling out a paper form with a pen; a phone lies on the desk."
  },
  "l2-1": {
-  "desc": "A cozy living room in an older Chengdu apartment on a late-August afternoon: a small grandmother holds out a framed family photograph to a young foreign woman, while a young man in a green hoodie comes in through the open door behind them, and a grey tabby cat sleeps on a wooden chair.",
+  "desc": "A cozy living room in an older Chengdu apartment on a late-August afternoon: a small grandmother holds out a framed family photograph to a young foreign woman, while a young man in a green hoodie comes in through the open door behind them, and the family's grey tabby cat with white paws sleeps on a wooden chair.",
   "background": "Plain cream walls with no posters, calendars or pictures on them, a window with a potted green plant, a low wooden cabinet with a teapot and cups; no writing anywhere.",
   "elements": [
    [
@@ -1578,10 +1579,11 @@
      1000,
      780
     ],
-    "A plain wooden chair with a grey tabby cat asleep on its seat.",
+    "A plain wooden chair with {MIMI} asleep, curled up on its seat.",
     [
      "#B9825C",
      "#8A8A8A",
+     "#FFFFFF",
      "#47423B"
     ]
    ]
@@ -1590,17 +1592,17 @@
   "alt": "In Zhāng āyí's living room, Zhāng āyí holds out a framed family photo to Leah while her grandson Liú Hào, in a green hoodie, comes in through the door behind them; a cat sleeps on a chair."
  },
  "l2-2": {
-  "desc": "A small, bright living room in a Chengdu apartment on a Saturday afternoon: a young Chinese woman in a red cardigan bends down to pick up a phone from under a wooden chair, while a foreign woman points at it, laughing; a closed laptop and a few books lie on a desk by the window.",
+  "desc": "A small, bright living room in a Chengdu apartment on a Saturday afternoon, seen from low down near the floor: a phone lies on the wooden floor underneath a wooden chair whose seat is empty; a young Chinese woman in a red cardigan crouches low and peers under the chair at it, and a foreign woman standing nearby points down at the floor under the chair, laughing. A closed laptop and a few books lie on a desk by the window.",
   "background": "A pale wall with no pictures or writing, a window with light curtains and a view of green plane-tree leaves, a small sofa; no signs, labels or writing anywhere.",
   "elements": [
    [
     [
-     250,
-     380,
+     300,
+     430,
      1000,
-     760
+     780
     ],
-    "{CHEN}, bending down beside a wooden chair and reaching for a phone that lies face down on the floor under the chair.",
+    "{CHEN}, crouching low on the floor beside the chair, her head lowered, peering under the chair at the phone on the floor and reaching towards it.",
     [
      "#B3261E",
      "#FFFFFF",
@@ -1610,23 +1612,51 @@
    ],
    [
     [
-     180,
-     40,
+     150,
+     30,
      1000,
-     380
+     330
     ],
-    "{LEAH}, standing and pointing down at the chair, laughing.",
+    "{LEAH_LOOK}, at home in a cream T-shirt and dark trousers with no jacket and no bag, standing and pointing down at the floor under the chair, laughing.",
     [
-     "#24477A",
      "#F2EDE4",
-     "#E8C3A0"
+     "#47423B",
+     "#E8C3A0",
+     "#B9825C"
     ]
    ],
    [
     [
-     300,
-     760,
-     760,
+     420,
+     330,
+     1000,
+     560
+    ],
+    "A plain wooden chair with an empty seat; nothing on the seat.",
+    [
+     "#B9825C",
+     "#D9A441"
+    ]
+   ],
+   [
+    [
+     880,
+     360,
+     980,
+     540
+    ],
+    "A black phone lying face down on the wooden floor directly underneath the chair, between the chair legs.",
+    [
+     "#1C1A17",
+     "#47423B",
+     "#B9825C"
+    ]
+   ],
+   [
+    [
+     250,
+     790,
+     700,
      1000
     ],
     "A wooden desk by the window with a closed grey laptop and three books whose covers and spines are plain solid colors with no writing.",
@@ -1636,22 +1666,9 @@
      "#B3261E",
      "#2B6E4B"
     ]
-   ],
-   [
-    [
-     820,
-     400,
-     1000,
-     700
-    ],
-    "A phone lying face down on the wooden floor under the chair.",
-    [
-     "#47423B",
-     "#B9825C"
-    ]
    ]
   ],
-  "seed": 7,
+  "seed": 5739,
   "alt": "In Leah's small, bright living room, Chén Jìng in a red cardigan bends to pick up her phone from under a chair while Leah points to it; books and a laptop sit on the desk by the window."
  },
  "l2-3": {

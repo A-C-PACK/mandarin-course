@@ -222,6 +222,23 @@
   an attempt or *Show me*. US English: "the other way around", "parentheses", 1.2 "game
   company".
 
+- **2026-12-07** Unit 2 images: u02 (re-made for the fifth-floor balcony), l2-1, l2-2, l2-3
+  accepted; Unit 2 is image-complete. **Mīmi** (Audit 02) is now a cast item: a plump grey
+  tabby with a white chest and four white paws (`{MIMI}` in `tools/images.py`, `art/cast.md`),
+  drawn so in l2-1; the cat in the old u02 lane was dropped so she is the only cat in the story.
+  **u02** took three renders: the first put Zhāng āyí's balcony on the third floor, the second
+  (a tall block seen from the lane) filled every balcony with grandmothers; the third is
+  composed from beside her own balcony looking down at the tiny lane (D71); alt rewritten.
+  **l2-2** took three: twice the phone lay on the chair seat, not under it (the lesson's
+  在椅子下边); the third, with the chair's empty seat and the phone on the floor as separate
+  elements, shows it under the chair. **Retouched** (D54): l2-1 (a hanging scroll with
+  pseudo-characters half behind the plant and two wall calendars, painted out to the wall with
+  the leaves kept), l2-2 (app-icon dots on the phone's screen edge), l2-3 (a row of blobs on the
+  school frieze reading as its name, behind the railing; stitch marks like "IX" on the tote).
+  `images.py retouch` gained a keep-green option (marks behind leaves or a railing); a bug in
+  its option parsing, found the same hour, was fixed and the two affected patches redone.
+  u02's 1200 px WebP re-encoded at quality 64 (115 KB; budget 120). Alt text in scenes.json and
+  2-1/2-2/2-3.js is identical.
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -586,6 +603,12 @@
   (6) **Blanks:** 一/不 before ___ show the tone the key gives them (我有一___哥哥 → *yí*), since
   that's what the learner will say. (7) **Tests write from memory:** a prompt by pinyin, meaning
   and sound; no hints until the character is revealed. Test writing stays unscored, as before.
+- **D71 Height and "where exactly" are composed, not described**: Ideogram ignores floor
+  counts and small prepositions (fifth floor, under the chair) and fills repeated structures
+  with copies of the described person (every balcony got a grandmother). So a scene whose
+  point is a position is drawn from the position itself (from beside the fifth-floor balcony
+  looking down; a low view with the object as its own element and the place it is *not*
+  named empty), and the person who must be unique is the only person in the frame.
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check

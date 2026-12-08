@@ -70,6 +70,7 @@ PEOPLE = {
     "LIU": "a slim Chinese young man of about twenty with short black hair and a fringe, wearing a bamboo-green hoodie, jeans and white sneakers",
     "MA": "a round-faced Chinese Hui man in his late fifties with a short grey beard, wearing a small round white brimless cap, a white apron over a rust-orange shirt",
     "HUANG": "a Chinese woman doctor in her early fifties with shoulder-length black hair streaked with grey and thin dark-rimmed glasses, wearing a white coat over a dark-teal sweater",
+    "MIMI": "a plump grey tabby cat with a white chest and four white paws",  # Zhang's cat Mimi (Unit 2 on)
     "DRIVER": "a Chinese taxi driver in his fifties with short black hair, wearing a light-blue short-sleeved shirt",
 }
 # Face and hair only, for scenes where the season changes the clothes ({LEAH_LOOK}, ...).
@@ -228,7 +229,7 @@ def web(ids):
 
 
 def retouch(sid, boxes):
-    """Paint glyph-like marks out: each box (x0,y0,x1,y1[,pct] in render pixels) is filled with the
+    """Paint glyph-like marks out: each box (x0,y0,x1,y1[,pct[,keepgreen]] in render pixels) is filled with the
     median of its lighter half (the panel's own paper color) plus faint grain, so a sign or
     board becomes plain. The untouched render is kept as art/raw/ID_orig.png; the boxes go
     into the next verdict's record."""
@@ -240,16 +241,28 @@ def retouch(sid, boxes):
         os.replace(src, orig)
     a = np.asarray(Image.open(orig).convert("RGB")).copy()
     rng = np.random.default_rng(0)
-    for x0, y0, x1, y1, *pct in boxes:
-        # pct (default 50): the fill is the median of the pixels above this brightness
-        # percentile, i.e. the panel's paper without its marks; lower it on toned paper
+    for x0, y0, x1, y1, *opt in boxes:
+        # opt[0] pct (default 50): the fill is the median of the pixels above this brightness
+        # percentile, i.e. the panel's paper without its marks; lower it on toned paper.
+        # opt[1] = 1: keep foliage/railing green (g > r+20) inside the box, so
+        # marks behind a plant or a fence can go without touching what is in front.
+        pct, keep = (list(opt) + [50, 0][len(opt):])[:2]
         reg = a[y0:y1, x0:x1].reshape(-1, 3).astype(float)
-        light = reg[reg.sum(1) >= np.percentile(reg.sum(1), pct[0] if pct else 50)]
+        light = reg[reg.sum(1) >= np.percentile(reg.sum(1), pct)]
         fill = np.median(light, axis=0)
         noise = rng.normal(0, min(light.std(0).mean(), 4), (y1 - y0, x1 - x0, 1))
-        a[y0:y1, x0:x1] = np.clip(fill + noise, 0, 255).astype(np.uint8)
+        patch = np.clip(fill + noise, 0, 255).astype(np.uint8)
+        mask = np.ones((y1 - y0, x1 - x0), bool)
+        if keep:
+            r, g, b = (a[y0:y1, x0:x1, i].astype(int) for i in range(3))
+            green = Image.fromarray((g > r + 20).astype(np.uint8) * 255)
+            green = green.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(5))
+            mask = ~(np.asarray(green) > 0)
+        a[y0:y1, x0:x1][mask] = patch[mask]
     im = Image.fromarray(a)
-    for x0, y0, x1, y1, *_ in boxes:  # soften the patch edge by 1 px
+    for x0, y0, x1, y1, *opt in boxes:  # soften the patch edge by 1 px
+        if (list(opt) + [50, 0][len(opt):])[1]:
+            continue  # masked patches keep their green edges sharp
         m = 2
         box = (max(x0 - m, 0), max(y0 - m, 0), x1 + m, y1 + m)
         im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(0.8)), box[:2])

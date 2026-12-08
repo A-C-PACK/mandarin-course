@@ -155,7 +155,8 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
   pinyin/character items). **Audio done 2026-12-07** (80 clips: 13 re-keyed from the trainers,
   the rest recorded; 妈、麻、马、骂 ×2 waived, D57). Images done 2026-12-07 (u00, l0-1, l0-2; D58).
 - [~] U2 Unit 2 · 我的家 + test. **Content done 2026-12-07** (draft: audio and images to do;
-  coverage --strict 0 forward uses; independent review fixed, D66–D67).
+  coverage --strict 0 forward uses; independent review fixed, D66–D67). Images done
+  2026-12-07 (u02, l2-1, l2-2, l2-3; D71).
 - [ ] U3 Unit 3 · 吃饭了吗？ + test
 - [ ] U4 Unit 4 · 我的一天 + test
 - [ ] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam

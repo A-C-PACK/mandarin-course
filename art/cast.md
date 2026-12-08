@@ -19,6 +19,7 @@ traditional dress, no props that stand in for a nationality.
 | **马师傅 Mǎ shīfu** | 58, Hui, from Lanzhou, noodle shop | round face, short grey beard; small round white brimless cap, white apron over a rust-orange shirt | rust `#A04A10` |
 | **黄医生 Dr. Huáng** | 52, from Guangzhou, clinic doctor | shoulder-length black hair streaked with grey, thin dark-rimmed glasses; white coat over a dark-teal sweater | teal `#245F73` |
 | Taxi driver (minor) | 50s | short black hair, light-blue short-sleeved shirt | — |
+| **咪咪 Mīmi** (cat) | Zhāng āyí's cat | plump grey tabby with a white chest and four white paws (`{MIMI}`; the only cat drawn in the story, so no other cats in street scenes) | — |
 
 Mǎ shīfu's white cap is the everyday cap many Hui men wear, the one detail that marks him as
 Hui; nothing else about him is "ethnic". Dr. Huáng's glasses and white coat identify her role

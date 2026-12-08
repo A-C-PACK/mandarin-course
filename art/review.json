@@ -196,5 +196,77 @@
     "reason": "Second render (seed 146). Full size + zoomed waiting taxis, terminal glass, car rear. Roof lights and number plates on the two background taxis are blank, terminal facade plain, no signs; the open trunk lid and lights carry no marks. Driver matches the sheet (light-blue short-sleeved shirt) loading her big red suitcase into the raised trunk; Leah matches (freckles), smiling at him. Car proportions stylized but readable. Matches the alt."
    }
   ]
+ },
+ "u02": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 18:29",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "No glyph-like marks (windows, bikes, laundry plain), but Zhang's balcony has only one balcony floor and the ground floor below it, so it reads as the third floor, not the fifth (TIMELINE: fifth floor); the 'nopeople' style variant also came out more painterly and detailed than the house style. Re-prompted: looking up the block, her balcony near the top with four floors below; nopeople dropped (she is in it), 'nobody else in the lane' added.",
+    "file": "u02_rej1.png"
+   },
+   {
+    "date": "2026-12-07 18:45",
+    "verdict": "rejected",
+    "seed": 4242,
+    "reason": "Second try: the block is now tall, but the model filled nearly every balcony with grandmothers (about 18 faces, several in plum cardigans), so Zhang is no longer identifiable. Re-composed: a medium view from beside her own fifth-floor balcony looking down at the tiny lane below; she is the only person, the facing block's balconies empty.",
+    "file": "u02_rej2.png"
+   },
+   {
+    "date": "2026-12-07 18:54",
+    "verdict": "accepted",
+    "seed": 5434,
+    "reason": "Third render (seed 5434). Full size + zoomed facade, ground-floor shutters, laundry, door panels. No glyph-like marks: ground floor has plain roller shutters under a red band, door panels carry only circles, laundry plain. Zhang (perm, plum cardigan) is the only person, watering red geraniums with a green can on a high balcony; the lane with two tiny bikes is far below, the facing block has empty balconies. The trees came out as conifers rather than plane trees, and the paint is a little more detailed than the flat house style; both minor for a cover. Alt rewritten to the new composition."
+   }
+  ]
+ },
+ "l2-1": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 18:34",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed wall, photo, cabinet, door. Retouched (original l2-1_orig.png; one-off mask retouch, D54 extended): a hanging scroll with pseudo-character columns half behind the plant, and two wall calendars with pseudo-text headers and a date grid, were painted out to the wall color measured around them; inside the scroll's box, leaf-green pixels were kept so the plant is untouched (the scroll and calendars are gone, the small orange picture behind the plant stays). Family photo: six small smiling faces, no marks. Cast matches: Zhang (perm, plum cardigan), Leah (freckles), Liu Hao (green hoodie, fringe) waving in the open door; Mimi is the grey tabby with white chest and paws asleep on the chair (now the cast-sheet cat). Matches the alt."
+   }
+  ]
+ },
+ "l2-2": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 18:37",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "No glyph-like marks (books plain, laptop screen dark), but the phone lies on the chair seat, not under the chair, and the lesson's point is 在椅子下面; Leah also wears her shoulder bag inside her own apartment, and the laptop is open (prompt: closed). Re-prompted: Chen kneels and reaches under the seat, phone on the floor between the chair legs, Leah at home in T-shirt with no jacket or bag.",
+    "file": "l2-2_rej1.png"
+   },
+   {
+    "date": "2026-12-07 18:49",
+    "verdict": "rejected",
+    "seed": 9525,
+    "reason": "Second try: Leah now without jacket or bag, but Chen again reaches for the phone on the chair seat, not under it, and Leah sits on a stool; the laptop is open. Re-composed from a low viewpoint: the chair with an explicitly empty seat as its own element, the phone as a separate element on the floor between the legs, Chen crouching and peering under.",
+    "file": "l2-2_rej2.png"
+   },
+   {
+    "date": "2026-12-07 18:59",
+    "verdict": "accepted",
+    "seed": 5739,
+    "reason": "Third render (seed 5739). Phone now on the floor under the chair (the lesson's 在椅子下边), Chen crouching and reaching under it, Leah at home in a T-shirt (freckles) pointing down at it. Retouched (original l2-2_orig.png): a few colored app-icon dots on the phone's visible screen edge, painted dark (UI rule). The phone reads as a phone in a tilted case; laptop open but its screen faces away and is blank; books plain; curtains and window clear. Matches the alt."
+   }
+  ]
+ },
+ "l2-3": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 18:42",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed gate, railing, school facade, tote, left-hand buildings. Retouched (original l2-3_orig.png): a row of dot-and-stroke blobs on the school's frieze behind the railing that read as a school name, painted out with the railing kept (retouch keep-green option); two cross-stitch marks like 'IX' on the canvas tote, painted plain. Left buildings: a plain teal awning over a barred gate, no signs. Liu Hao (green hoodie, fringe) points down the lane; Leah (freckles) holds an empty canvas tote; school with red track behind the green railing; nobody else. Matches the alt."
+   }
+  ]
  }
 }

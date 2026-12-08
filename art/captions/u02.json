@@ -1,10 +1,10 @@
 {
- "high_level_description": "A quiet lane in the Yulin neighborhood of Chengdu: older six-storey apartment blocks with balconies of potted plants and drying laundry under plane trees, and an elderly woman watering flowers on her balcony.",
+ "high_level_description": "High up on the fifth-floor balcony of an older apartment block in the Yulin neighborhood of Chengdu: a small grandmother waters her potted flowers, and far below her the quiet tree-lined lane with tiny parked bicycles shows how high up she is; she is the only person in the picture.",
  "style_description": {
-  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, a place with no people, figures or faces except any described, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
   "lighting": "Gentle daylight with soft shadows.",
   "medium": "Gouache painting on textured paper.",
-  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
   "color_palette": [
    "#FAF7F2",
    "#F2EDE4",
@@ -25,17 +25,17 @@
   ]
  },
  "compositional_deconstruction": {
-  "background": "Pale cream apartment blocks with many small balconies, tall plane trees with broad green leaves, a soft blue sky. The ground floors are plain walls and doorways, with no shops and no shop signs.",
+  "background": "Over the balcony railing, the tops of tall plane trees and, far down below, a quiet lane with two tiny parked bicycles; across the lane a pale cream apartment block with empty balconies of potted plants and drying laundry; soft blue sky. No people on any other balcony or in the lane, no shops, no signs and no writing.",
   "elements": [
    {
     "type": "obj",
     "bbox": [
-     180,
-     380,
-     520,
-     640
+     150,
+     80,
+     1000,
+     460
     ],
-    "desc": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers, on a second-floor balcony, watering potted flowers with a small watering can.",
+    "desc": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers, standing on her balcony, watering a row of potted red flowers on the railing with a small green watering can, smiling.",
     "color_palette": [
      "#7A4E9C",
      "#B8B4AE",
@@ -46,46 +46,48 @@
    {
     "type": "obj",
     "bbox": [
-     0,
+     550,
      0,
      1000,
-     330
+     620
     ],
-    "desc": "A tall plane tree with a mottled trunk and broad green leaves.",
+    "desc": "The balcony's white railing with pots of red geraniums and green plants, and a bamboo pole of drying laundry overhead.",
     "color_palette": [
+     "#FFFFFF",
+     "#B3261E",
      "#2B6E4B",
-     "#6FA27F",
-     "#B9825C"
+     "#3D6AA8"
     ]
    },
    {
     "type": "obj",
     "bbox": [
-     100,
-     650,
-     500,
+     450,
+     600,
+     1000,
      1000
     ],
-    "desc": "Balconies with clothes drying on poles and pots of green plants and red flowers.",
+    "desc": "Looking down over the railing: the quiet lane five floors below, very small, with two tiny parked bicycles under the green tops of plane trees, and nobody in it.",
     "color_palette": [
-     "#B3261E",
-     "#3D6AA8",
+     "#F2EDE4",
+     "#47423B",
+     "#2B6E4B",
      "#6FA27F"
     ]
    },
    {
     "type": "obj",
     "bbox": [
-     750,
-     300,
-     1000,
+     0,
+     500,
+     450,
      1000
     ],
-    "desc": "The quiet lane below with two parked bicycles and a sleeping cat, with no signs.",
+    "desc": "The pale cream apartment block across the lane with empty balconies, potted plants and laundry, and no people.",
     "color_palette": [
      "#F2EDE4",
-     "#47423B",
-     "#D9A441"
+     "#B9825C",
+     "#3D6AA8"
     ]
    }
   ]
