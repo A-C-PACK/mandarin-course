@@ -4,6 +4,31 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 **Fixes** section at the top and are done before the next backlog item.
 
 ## Fixes (from audits)
+AUDIT 02 (audits/02.md). C3 has been 2 and C6/C8 3 for two audits: one more audit without
+improvement = STUCK, so fix every listed point, not only the headline ones.
+- [ ] A2-C10 Full build at HEAD: 欢迎 clip key (gym spells "huān yíng"); build must pass on a clean
+  checkout before every commit that touches content or the gym.
+- [ ] A2-C3 Pinyin by word everywhere (GB/T 16159, DESIGN §4): Tone gym's 100 words (bú kèqi,
+  Běijīng, dì-yī…), gloss tooltips (qù nǎr, wǎn'ān, hěn hǎochī, huānyíng); a lint that fails on
+  syllable-spaced pinyin for a lexicon word. 兴 review card plays xīng for xìng (E3): fix the clip
+  key/recording. US English: "the other way round", "brackets" → parentheses (0-1, 0-2,
+  build/lesson.mjs), 1.2 writing model's English keeps "game".
+- [ ] A2-C2 英文 taught or glossed where it is first used (1.1 WeChat reading, 1.3 form, test card);
+  remove non-names from the lexicon's `names` source so coverage catches them; gloss 普通话, 四川话 in
+  1.3; re-run coverage with the fixed source.
+- [ ] A2-C5 Test "write from memory" hides the character, pinyin and stroke count until answered
+  (prompt by meaning + pinyin or audio; Trace only after).
+- [ ] A2-C6 Chinese text ≥ 18 px everywhere (tab bar, chat sender names, breadcrumbs, prompt box,
+  self-check chips, card part labels) or no Chinese there; names never split by a gap (陈静, 杭州);
+  even ruby line spacing in English prose; no wrap inside "6–9"; 1.1 formula chips correct
+  (Subject + 姓 + surname / Subject + 叫 + full name); Patterns "coming" list deduped and in order;
+  404.html with root-relative paths.
+- [ ] A2-C7 复习: cards enter review when a step is completed, not when opened (no 111 due cards
+  after browsing).
+- [ ] A2-C8 Audio: 什么 word card that passes without a waiver (other voice/carrier/word clip from a
+  passing sentence); 一点儿 lines with an -r Whisper hears (target ≥ 8/10 by the prompted pass, not
+  only F3); list remaining waivers for Austin's ear.
+
 AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
 - [x] A1-C3 Chinese errors: E1 阿姨王 → *ā yí Wáng* (1-1.js:294, and make the generator capitalize
   surnames after titles); E2 u01.js:148 → 我的微信号就是我的手机号码。; E3 欢 card: 又 is a
