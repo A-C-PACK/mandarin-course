@@ -505,14 +505,14 @@
   "approved": true
  },
  "WULIN": {
-  "character": "Wú Lín 吴琳 (25), admin assistant in the game studio's office in Chengdu, makes Leah's staff card (1.3); recurring colleague. Brisk, friendly, efficient. Must sound unlike Chén Jìng, Leah, YOUNG_F and the minor-female voice.",
+  "character": "Wú Lín 吴林 (25), admin assistant in the game studio's office in Chengdu, makes Leah's staff card (1.3); recurring colleague. Brisk, friendly, efficient. Must sound unlike Chén Jìng, Leah, YOUNG_F and the minor-female voice.",
   "sex": "f",
   "age": 25,
   "f0": [
    180,
    280
   ],
-  "line": "李雅，你好！我是行政部的吴琳。你的工卡我来办，先帮我填一下这张表，好吗？",
+  "line": "李雅，你好！我是行政部的吴林。你的工卡我来办，先帮我填一下这张表，好吗？",
   "candidates": {
    "D1": {
     "design": "二十五岁的公司行政女职员，说话干脆利落、热情，声音清亮、中音，语速稍快，说标准普通话",

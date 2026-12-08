@@ -36,7 +36,7 @@ All Python here runs on the Spanish course's venv, read-only (Decision D9):
 | YOUNG_F | Wáng Fāng 王芳 (20), Jīn Mǐn 金敏: young women (18–24); recast A1-C8 | D8 | designed (ZH), seed 788 | 299 Hz | 0.75 |
 | GAO | 高峰 Gāo Fēng (mid-30s), doctor from Chongqing; recast A1-C8 | P1 | preset dylan + "用平和、友好的语气说话" | 158 Hz | 0.75 |
 | DAWEI | 大卫 Dàwèi (35), British teacher (native-sounding: see below); recast A1-C8 | P2 | preset aiden + "用友好、自然的语气说中文" | 168 Hz | 0.75 |
-| WULIN | 吴琳 Wú Lín (25), the studio's admin assistant, recurring colleague; recast A3-C8 | D4 | designed (EN), seed 944 | 206 Hz | 0.75 |
+| WULIN | 吴林 Wú Lín (25), the studio's admin assistant, recurring colleague; recast A3-C8 | D4 | designed (EN), seed 944 | 206 Hz | 0.75 |
 | SERENA | single syllables and isolated words (character cards, tone drills, tone gym) | — | preset serena, carrier sentence, not cloned (Austin's pick) | — | 0.80 |
 
 Descriptions and reference lines are in `voices/cast.json`; the full measurements in
@@ -326,10 +326,10 @@ Round 1: Round 1 (D1-D4, line 你好！我是大学生…加个微信吧…): al
 
 Why D8: Second round (calmer reference line). 299 Hz, the top of the band for a 20-year-old, steady (1.3 st across lines, 1.2 across seeds), every test line read exactly, and the most distinct from every cast woman (max 0.44, to the minor-female voice; Leah 0.29, important because Wáng Fāng talks with Leah in 1.2). Mandarin probability 0.972 on the reference is a little below the others (0.996+), but its cloned test line scores 0.995 and its transcript is exact.
 
-### WULIN: 吴琳 Wú Lín (F, 25; band 180–280 Hz) — D4 chosen (Audit 03, A3-C8)
+### WULIN: 吴林 Wú Lín (F, 25; band 180–280 Hz) — D4 chosen (Audit 03, A3-C8)
 
 Audit 03 found Wú Lín, a recurring colleague (1.3), on the minor-female voice with five minor roles. She
-now has her own voice. Reference line: 李雅，你好！我是行政部的吴琳。你的工卡我来办，先帮我填一下这张表，好吗？
+now has her own voice. Reference line: 李雅，你好！我是行政部的吴林。你的工卡我来办，先帮我填一下这张表，好吗？
 
 | Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | closest cast voices | Judgment |
 |---|---|---|---|---|---|---|---|---|---|---|---|
