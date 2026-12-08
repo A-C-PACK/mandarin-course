@@ -95,6 +95,11 @@ explanation.
 - **Pinyin is always set in Source Sans 3**, never Fraunces: the Fraunces subset has no
   ǎ ǐ ǒ ǔ ǖ ǘ ǜ (the course re-subset Source Sans 3 from upstream to include Latin
   Extended-A and B's pinyin vowels; the Spanish course's subset lacked them).
+- **Latin subsets (D62):** the three Latin files in `src/fonts/` are cut to Basic Latin, Latin-1,
+  the pinyin vowels (ā á ǎ à … ǖ ǘ ǚ ǜ and capitals), combining tone marks, general punctuation,
+  € ™ − and arrows, keeping the weight axis and kern/liga/figure features (pyftsubset; Fraunces
+  37 → 31 KB, Source Sans 3 34 → 25 KB, italic 33 → 25 KB). The italic face is only fetched when
+  a page shows italic text, so UI labels are quoted, not set in `<i>`.
 
 | Token | Size (rem) | Line height | Use |
 |---|---|---|---|
@@ -112,9 +117,16 @@ Chinese is never smaller than 18 px anywhere, because complex characters blur be
 Measure: English body max 68ch; Chinese body max 34 characters per line.
 
 ## 4. Pinyin layout (ruby)
-- Markup: one `<ruby>` per **word** containing per-character pairs:
-  `<ruby class="w">中<rt>zhōng</rt>国<rt>guó</rt></ruby>`. Words are separated by a thin
-  gap (`margin-inline: .08em`), so the learner sees word boundaries as in written pinyin.
+- Markup: one `<ruby>` per **word** with one `<rt>` holding the word's pinyin, each syllable a
+  tone-colored span: `<ruby class="w">中国<rt><span class="t1">zhōng</span><span class="t2">guó</span></rt></ruby>`
+  (a one-character word keeps `<rt class="t1">`). Words are separated by a thin gap
+  (`margin-inline: .08em`), so the learner sees word boundaries as in written pinyin.
+  (Changed in D62: with one `<rt>` per character, a syllable wider than its character pushed
+  the word's characters apart, "什 么"; the word now stays together and its pinyin is written
+  as one word, "shénme", with an apostrophe before a vowel-initial syllable. A glossed phrase
+  keeps the spaces between its words: "hěn hǎochī".)
+- Closing punctuation never starts a line: a word and the punctuation after it sit in one
+  `<span class="nb">` (no wrap), so a title can't end with a lone "？" on its own line.
 - `rt` has `lang="zh-Latn-pinyin"` on the ruby container's pinyin line and
   `aria-hidden="true"`: screen readers read the characters once (`lang="zh-Hans"`); each
   Chinese line also has its full pinyin in the transcript panel for screen-reader users,
@@ -151,25 +163,26 @@ Inherited from the Spanish course unchanged unless noted:
 | **Top bar** | Brand (links to course map) · level pill · *复习 Review* (with due count) · *Pinyin* setting · *My progress*. Collapses to icons + labels under 600 px; never hides the way home. |
 | **Breadcrumb** | `Course › HSK 1 › Unit 1 › 1.2 你是哪国人？`, `aria-label="Breadcrumb"`. |
 | **Buttons** | Primary (cinnabar fill, white text), secondary (white, indigo border), ghost (text + icon), icon button (44 px, with `aria-label`). |
-| **Unit card** | Illustration, unit number, title (zh, with pinyin) + subtitle (en), lesson rows, test row, progress bar "2 of 3 lessons". |
+| **Unit card** | At most two per row (a third column squeezed lesson titles to ~240 px at 1440). Illustration, unit number, title (zh, with pinyin) + subtitle (en), lesson rows, test row, progress bar "2 of 3 lessons". |
 | **Lesson row** | Number, title, can-do in English, minutes, status icon + text (*New / In progress / Done*). |
 | **Stepper** | Desktop: vertical sticky list on the left. Phone: "Step 3 of 9 · 练 Practice" with a segmented bar; a list opens on tap. Steps are links. |
 | **Step header** | Step name (zh + en) + one-line instruction (en, bold) + time. |
-| **Audio button** | Round play/pause 44 px, `aria-label="Listen: <text>"`, playing state with a progress ring. |
+| **Audio button** | Round play/pause 44 px, `aria-label="Listen: <text>"` (exercise items: "Listen to item n"), playing state with a progress ring. The icon is a CSS mask on `::before` (`--i-play` / `--i-pause`), not inline SVG; other icons are `<use>` references to one `<symbol>` sprite per page (D62, page weight). |
 | **Player bar** | *Play all* · speed *1× / 0.75×* (levels 1–2; level 3 also 0.85×) · *Characters / Pinyin / English* toggles. |
 | **Dialogue line** | Avatar (surname character in a colored ring, e.g. 陈) + name, Chinese line with ruby, English (hidden until toggled), play button. |
+| **Grammar table** | Striped rows in a scrolling wrapper. Under 480 px a table of 3+ columns becomes one card per row, each cell headed by its column name (`data-th`); the header row stays for screen readers (D62). |
 | **Grammar box** | Title, 2–4 sentence explanation, a **pattern formula** (Subject + 在 + place + Verb, with colored slots), 2–4 examples from the dialogue (voiced), a "Watch out" note. |
 | **Tone focus box** *(new)* | Pitch-contour drawing (as in Mandarin Tone Trainer: plain round-ended lines, no arrowheads, Austin's preference), the words from the lesson that show the point, voiced, plus a 3–5 item tone-ID check. |
 | **Exercise** | Number, instruction, items, *Check*, feedback (✓/✕ + explanation). Types: choice, gap (typed characters; pinyin accepted where stated; punctuation and width normalized), order (word tiles), match, listen-and-choose, **tone ID** *(new)*, **pinyin ↔ character** *(new)*, **write it** *(new: Hanzi Writer quiz, trace then from memory)*, say (speech recognition `zh-CN` where supported; the mic fills the box), build-your-own (free text + model + checklist). |
 | **Vocabulary grid** | Groups with heading; each item = characters + pinyin + audio + English + part of speech; measure word shown for nouns (一**本**书). |
 | **Character card** *(new)* | Big character (WenKai) · pinyin + meaning · components: radical (with its Sixty Radicals name) + phonetic or other part, each tappable · a memory note · stroke count + *Show strokes* (animation) · words in this course that use it · *Write it* if on the handwriting list. |
-| **Reading card** | Styled as its genre (WeChat chat, menu, notice, ticket, blog) with real semantics; questions below; tap any word for pinyin + gloss. |
+| **Reading card** | Styled as its genre (WeChat chat, menu, notice, ticket, blog) with real semantics; questions below; tap any word for pinyin + gloss. In a chat, the sender name's pinyin is 11 px, never smaller. |
 | **Culture card** | Gold tint, small illustration or icon, title, 80–150 words, a "Chengdu / elsewhere" contrast where useful, sources in a footnote. |
 | **Role-play card** | Situation, *Your role* / *Their role*, numbered steps, voiced model performance, *Record yourself*, *Practice with AI* (copy prompt; one partner only; "帮助 / help" for a hint in English, "结束 / finish" to end). |
 | **Writing box** | Task, character target, textarea (saved locally) with live character count, model answer (reveal), checklist. |
 | **Self-check** | Each can-do bullet with three chips: *我会了 I can / 差不多 Almost / 还不会 Not yet*; weak ones go to 复习. |
 | **Callouts** | Info (indigo tint), tip (gold tint), success (bamboo tint), error (error tint), each with an icon and a text label. |
-| **Toast** | Polite live region, auto-hides after 4 s. |
+| **Toast** | Polite live region, auto-hides after 4 s, and hides at once if keyboard focus moves under it. |
 
 ## 7. Illustration style
 One style for the whole course, made with Ideogram 4 on this machine:

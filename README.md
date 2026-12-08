@@ -24,10 +24,13 @@ npm run serve        # http://localhost:8800/
 ## Checks
 
 ```
-npm test             # qa/crawl.mjs: every page in Chromium, Firefox and WebKit at 390×844 and 1440×900
+npm test             # qa/crawl.mjs: every page in Chromium, Firefox and WebKit at 390×844 and 1440×900,
+                     #   axe, throttled-3G load of every lesson and test (2 s budget, 1.5 s target), smoke walk-through
+                     #   (QA_PORT=… to run beside another crawl; node qa/crawl.mjs --perf-only for load times alone)
 npm run lint         # qa/zh_lint.mjs: full-width punctuation, traditional characters, pinyin for every word, [[…]] marking, 一/不, US English
 npm run contrast     # qa/contrast.mjs: every color pair in DESIGN.md §2
 npm run langcheck    # qa/lang_check.mjs: language of parts on the built site (zh-Hans / zh-Latn-pinyin / en)
+npm run a11y         # qa/a11y_walk.mjs: keyboard-only walk + ARIA tree of lesson 1.1, the test, tone gym, review (docs/ACCESSIBILITY.md)
 node qa/shoot.mjs index.html "lesson/1-1.html#step-3" [--fold]   # screenshots → qa/out/review/
 ```
 

@@ -1,7 +1,7 @@
 {
  "hero": {
-  "desc": "A leafy residential street in Chengdu on a sunny autumn morning: a young foreign woman chats with her elderly neighbor and the neighbor's grandson under ginkgo trees outside a six-storey apartment building.",
-  "background": "Older six-storey apartment buildings with balconies full of potted plants, under tall ginkgo trees with golden-green leaves and a soft blue sky.",
+  "desc": "A flat, simple editorial illustration of a residential street in Chengdu on a sunny autumn morning: a young foreign woman chats with her elderly neighbor and the neighbor's grandson under ginkgo trees outside an apartment building.",
+  "background": "The pale cream and terracotta wall of an older apartment building drawn as large flat color blocks with a few plain windows, two ginkgo trees with simple flat golden leaf shapes, and a soft blue sky.",
   "elements": [
    [
     [
@@ -55,7 +55,7 @@
      330,
      1000
     ],
-    "Ginkgo branches with fan-shaped golden-green leaves across the top of the picture.",
+    "A few simple flat ginkgo leaf shapes in gold and green along the top edge of the picture.",
     [
      "#D9A441",
      "#6FA27F",
@@ -76,8 +76,8 @@
     ]
    ]
   ],
-  "seed": 7,
-  "alt": "Leah chats with her neighbor Zhāng āyí, who is carrying vegetables home, and her grandson Liú Hào under the ginkgo trees of a Chengdu street."
+  "seed": 42,
+  "alt": "Leah chats with her neighbor Zhāng āyí, who is carrying vegetables home, and her grandson Liú Hào outside their apartment building on a Chengdu street, under ginkgo branches."
  },
  "u00": {
   "desc": "Late summer afternoon outside a huge modern airport in Chengdu: a young foreign woman who has just arrived walks out through the glass doors pulling a large wheeled suitcase, looking up at the city with excitement.",
@@ -1394,7 +1394,7 @@
   "alt": "On Leah's first morning, Chén Jìng welcomes her at the glass door of the game studio's open-plan office while Manager Zhōu Míng walks over to meet her."
  },
  "l1-2": {
-  "desc": "A busy, cosy cafe in Chengdu during an evening language-exchange meetup: a foreign woman and her Chinese woman colleague sit at a wooden table opposite a friendly Chinese man in his thirties who has just joined them, with cups of tea on the table.",
+  "desc": "A busy, cosy cafe in Chengdu during an evening language-exchange meetup: a foreign woman and her Chinese woman colleague sit at a wooden table opposite a friendly Chinese man in his thirties who has just joined them, with cups of coffee on the table.",
   "background": "A warm cafe interior with brick walls, hanging plants, warm pendant lamps and other tables of people chatting far in the background; shelves of plain jars with no labels; no menus, no signs and no writing.",
   "elements": [
    [
@@ -1449,7 +1449,7 @@
      1000,
      750
     ],
-    "A wooden table with exactly three cups of tea and nothing else on it.",
+    "A wooden table with exactly three cups of coffee and nothing else on it.",
     [
      "#FFFFFF",
      "#B9825C",
@@ -1458,7 +1458,7 @@
    ]
   ],
   "seed": 7,
-  "alt": "At the evening language exchange in a busy café, Leah and Chén Jìng sit at a table with a man in his thirties who has just come over to chat; three cups of tea are on the table."
+  "alt": "At the evening language exchange in a busy café, Leah and Chén Jìng sit at a table with a man in his thirties who has just come over to chat; three cups of coffee are on the table."
  },
  "l1-3": {
   "desc": "A small, bright office at a video-game studio in Chengdu: a young Chinese woman at her desk works at a computer while a foreign woman sits across the desk filling in a paper form with a pen, and a phone lies on the desk.",

@@ -72,5 +72,5 @@ function playBtn(id) {
   return '<button class="play" type="button" data-audio="' + id + '"' + (Audio_.has(id) ? "" : " data-missing") + ' aria-label="Listen">' + playIcons() + "</button>";
 }
 function playIcons() {
-  return '<svg class="i-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>';
+  return ""; // the play/pause icon is drawn by CSS (.play::before)
 }

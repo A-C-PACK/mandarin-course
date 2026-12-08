@@ -7,6 +7,15 @@ function toast(msg) {
   t.hidden = false;
   clearTimeout(toast._t);
   toast._t = setTimeout(function () { t.hidden = true; }, 4000);
+  // a toast never hides the control that has keyboard focus (WCAG 2.2 2.4.11, docs/ACCESSIBILITY.md)
+  if (!toast._f) {
+    toast._f = true;
+    document.addEventListener("focusin", function (e) {
+      if (t.hidden || !e.target.getBoundingClientRect) return;
+      var a = t.getBoundingClientRect(), b = e.target.getBoundingClientRect();
+      if (a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom) t.hidden = true;
+    });
+  }
 }
 function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 function zhSpan(s) { return '<span lang="zh-Hans">' + esc(s) + "</span>"; }
@@ -223,6 +232,19 @@ function initTableHints() {
 
 // ---------- stroke order (Hanzi Writer, vendored; numbered frames under reduced motion) ----------
 var reduceMotion = function () { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; };
+/** Hanzi Writer is fetched when a page first needs it (a write-it card nears the screen, or "show strokes" is
+ *  pressed), not with the page: 11 KB less on every lesson's first load (Audit 01 §10). cb(true) once it's there,
+ *  cb(false) if it can't be loaded (offline before it was cached): callers fall back to paper / static frames. */
+var hwWaiting = null;
+function loadHW(root, cb) {
+  if (window.HanziWriter) { cb(true); return; }
+  if (hwWaiting) { hwWaiting.push(cb); return; }
+  hwWaiting = [cb];
+  var s = document.createElement("script");
+  s.src = root + "assets/hanzi-writer.min.js";
+  s.onload = s.onerror = function () { var w = hwWaiting, ok = !!window.HanziWriter; hwWaiting = null; w.forEach(function (f) { f(ok); }); };
+  document.head.appendChild(s);
+}
 function hwLoader(root) {
   return function (ch, onLoad, onError) {
     fetch(root + "hw/" + encodeURIComponent(ch) + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(onLoad, onError);
@@ -243,7 +265,8 @@ function strokeFrames(box, ch, root) {
 function animateStrokes(box, ch, root) {
   box.hidden = false;
   box.innerHTML = "";
-  if (reduceMotion() || !window.HanziWriter) { strokeFrames(box, ch, root); return; }
+  if (reduceMotion()) { strokeFrames(box, ch, root); return; }
+  if (!window.HanziWriter) { loadHW(root, function (ok) { if (ok) animateStrokes(box, ch, root); else strokeFrames(box, ch, root); }); return; }
   var size = Math.min(200, box.clientWidth || 200);
   var w = HanziWriter.create(box, ch, { width: size, height: size, padding: 8, strokeColor: "#1C1A17", radicalColor: "#B3261E", outlineColor: "#E2DACD", delayBetweenStrokes: 250, charDataLoader: hwLoader(root), onLoadCharDataError: function () { box.textContent = "Stroke data isn't available."; } });
   w.animateCharacter();

@@ -166,7 +166,7 @@ ${body}
 ${footer(depth)}
 <div class="toast" role="status" aria-live="polite" hidden></div>
 ${slowScript(body)}
-${hw ? `<script src="${r}assets/hanzi-writer.min.js" defer></script>\n` : ""}${extraScripts.map((s) => `<script src="${r}${s}?v=${VERSION}" defer></script>\n`).join("")}<script src="${r}assets/app.js?v=${VERSION}" defer></script>
+${extraScripts.map((s) => `<script src="${r}${s}?v=${VERSION}" defer></script>\n`).join("")}<script src="${r}assets/app.js?v=${VERSION}" defer></script>
 </body>
 </html>
 `;

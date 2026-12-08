@@ -55,7 +55,7 @@ export function lessonMinutes(L) {
 
 // ---------- grammar box ----------
 function grammarBox(g, ctx) {
-  const tbl = g.table ? `<div class="gtable-wrap" tabindex="0" role="region" aria-label="${esc(plain(g.title))}: table"><table class="gtable">${g.table.caption ? `<caption class="visually-hidden">${md(g.table.caption)}</caption>` : ""}<thead><tr>${g.table.head.map((h) => `<th scope="col">${md(h)}</th>`).join("")}</tr></thead><tbody>${g.table.rows.map((r) => `<tr>${r.map((c, k) => (g.table.zhCols || [0]).includes(k) ? `<td>${zhs(c)}</td>` : `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
+  const tbl = g.table ? `<div class="gtable-wrap" tabindex="0" role="region" aria-label="${esc(plain(g.title))}: table"><table class="gtable${g.table.head.length >= 3 ? " stack" : ""}">${g.table.caption ? `<caption class="visually-hidden">${md(g.table.caption)}</caption>` : ""}<thead><tr>${g.table.head.map((h) => `<th scope="col">${md(h)}</th>`).join("")}</tr></thead><tbody>${g.table.rows.map((r) => `<tr>${r.map((c, k) => { const th = g.table.head.length >= 3 ? ` data-th="${esc(plain(g.table.head[k] || ""))}"` : ""; return (g.table.zhCols || [0]).includes(k) ? `<td${th}>${zhs(c)}</td>` : `<td${th}>${md(c)}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : "";
   const ex = (g.examples || []).map(([who, z, en]) => {
     const id = audio(person(who).voice, z);
     return `<li class="ex">${play(id, "Listen: " + plain(en))}<span><span class="zh zl" lang="zh-Hans">${zh(z)}</span><span class="en" lang="en">${md(en)}</span></span></li>`;
@@ -240,7 +240,7 @@ export function renderLesson(L, ctx) {
   const more = (L.listen.more || []).map((m) => { const d = dialogue(m.lines); return `<h3 style="margin-top:var(--s6)">${md(m.title)}</h3><p class="situation">${md(m.situation)}</p>${player(d.ids, L.level)}<div class="hide-en" data-dialogue>${d.html}</div>${transcript(m.lines)}${m.questions ? exercise({ type: "choice", title: `Answer the questions: ${m.title}`, items: m.questions }, ctx) : ""}`; }).join("");
   sec.listen = `<div class="scene-img">${ctx.img(L.image.id, L.image.alt, depth, { eager: true })}</div>
 <p class="situation">${md(L.listen.situation)} <span class="register">${icon("people", ' style="width:16px;height:16px"')} ${md(L.register)}</span></p>
-<p class="callout info">${icon("ear")}<span><b>First listen without the text.</b> Press <i>Play all</i> and answer the first question. Then show the characters and listen again.</span></p>
+<p class="callout info">${icon("ear")}<span><b>First listen without the text.</b> Press “Play all” and answer the first question. Then show the characters and listen again.</span></p>
 ${exercise({ type: "choice", title: L.listen.gist.q, items: [{ ...L.listen.gist, q: "Your answer:" }] }, ctx, { number: false })}
 ${player(dlg.ids, L.level, { zhOff: true })}
 <div class="hide-en hide-zh" data-dialogue>${dlg.html}</div>
@@ -337,7 +337,7 @@ ${transcript(rp.model)}
 <div class="btn-row" style="margin-top:var(--s5)" data-finish-row><button class="btn btn-primary" type="button" data-finish>${icon("check")} Finish the lesson</button></div>`;
 
   const N = STEPS.length;
-  const stepsHtml = STEPS.map(([k, z, en], i) => `<section class="step" id="step-${i + 1}" data-step="${i + 1}" aria-labelledby="h-${k}">
+  const stepsHtml = STEPS.map(([k, z, en], i) => `<section class="step${i ? "" : " active"}" id="step-${i + 1}" data-step="${i + 1}" aria-labelledby="h-${k}">
 <div class="step-head"><span class="num">Step ${i + 1} of ${N}</span><h2 id="h-${k}">${stepName(k, z, en, true)}</h2></div>
 <p class="instr">${md(L.instructions?.[k] || DEFAULT_INSTR[k])}</p>
 ${sec[k]}

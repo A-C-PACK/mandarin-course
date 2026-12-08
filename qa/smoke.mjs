@@ -7,6 +7,7 @@ import path from "node:path";
 import { chromium } from "playwright";
 
 const KEY = "kks-progress-v1";
+const DIST_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..", process.env.SERVE_DIR || "dist");
 export async function smoke(BASE, pages, draft) {
   const out = [];
   const ok = (c, msg) => out.push((c ? "ok: " : "") + msg);
@@ -179,6 +180,31 @@ export async function smoke(BASE, pages, draft) {
     ok(await page.locator("[data-results] .score-big").isVisible(), "a test shows a score");
   }
   ok(errors.length === 0, `no page errors during the walk-through${errors.length ? ": " + errors.join(" | ") : ""}`);
+
+  // graceful degradation (Audit 01 §10): a browser with no speech recognition and no Hanzi Writer
+  // (deleted before any script runs; the script request fails) still runs the lesson with no errors
+  const lessonWith = (sel) => pages.filter((p) => p.startsWith("lesson/")).find((p) => fs.readFileSync(path.join(DIST_DIR, p), "utf8").includes(sel)) || lesson;
+  const ctx3 = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  await ctx3.addInitScript(() => { delete window.SpeechRecognition; delete window.webkitSpeechRecognition; });
+  await ctx3.route(/hanzi-writer\.min\.js/, (r) => r.abort());
+  const p3 = await ctx3.newPage();
+  const errs3 = [];
+  p3.on("pageerror", (e) => errs3.push(e.message));
+  await p3.goto(BASE + lessonWith('data-type="say"'));
+  await p3.evaluate(() => document.querySelectorAll(".step").forEach((s) => s.classList.add("active")));
+  await p3.waitForTimeout(300);
+  const sayNote = await p3.locator(".exercise[data-type=say] [data-say-note]").first().textContent().catch(() => "");
+  const micShown = await p3.locator(".exercise[data-type=say] [data-mic]:visible").count();
+  ok(/can't listen/.test(sayNote || "") && micShown === 0, "without speech recognition, say-it hides the microphone and asks for typing");
+  const w = p3.locator(".exercise[data-type=write]").first();
+  if (await w.count()) {
+    await w.scrollIntoViewIfNeeded();
+    await p3.waitForTimeout(800);
+    const st = await w.locator("[data-wstatus]").first().textContent();
+    ok(/paper/i.test(st || ""), "without Hanzi Writer, write-it falls back to copying on paper");
+  }
+  ok(errs3.length === 0, `no page errors without speech recognition or Hanzi Writer${errs3.length ? ": " + errs3.join(" | ") : ""}`);
+  await ctx3.close();
   await browser.close();
   return out;
 }

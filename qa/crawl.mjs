@@ -1,12 +1,12 @@
 // npm test: the whole-site check.
-//   node qa/crawl.mjs [--browsers chromium,firefox,webkit] [--shots] [--only lesson/1-1]
+//   node qa/crawl.mjs [--browsers chromium,firefox,webkit] [--shots] [--only lesson/1-1] [--perf-only]
 // Ported from the Spanish course (qa/crawl.mjs). In a draft build (dist/build.json draft: true) clips
 // that aren't recorded yet are expected: their buttons carry data-missing and aren't counted as broken.
 // 1. Static link check: every href/src in dist/ resolves to a file (and #fragment to an id).
 // 2. Every page in Chromium, Firefox and WebKit at 390×844 and 1440×900: console errors,
 //    page errors, failed requests, horizontal overflow; lesson pages are walked step by step.
 // 3. axe-core (WCAG 2.2 A/AA rules) on every page and lesson step, both sizes (Chromium).
-// 4. Load time of the home page and one lesson on a throttled connection (Chromium).
+// 4. Load time on a throttled connection (Chromium): every lesson and test, plus one page of every other type.
 // 5. A smoke test of the interactive parts (audio, exercises, progress export/import).
 // Writes qa/out/report.json (+ screenshots with --shots) and exits 1 on any failure.
 import fs from "node:fs";
@@ -16,13 +16,14 @@ import AxeBuilder from "@axe-core/playwright";
 import { serve } from "../tools/serve.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-const DIST = path.join(ROOT, "dist");
+const DIST = path.join(ROOT, process.env.SERVE_DIR || "dist");   // SERVE_DIR: same as tools/serve.mjs
 const OUT = path.join(ROOT, "qa", "out");
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const BROWSERS = arg("--browsers", "chromium,firefox,webkit").split(",");
 const SHOTS = process.argv.includes("--shots");
 const ONLY = arg("--only", "");
-const PORT = 8811;
+const PERF_ONLY = process.argv.includes("--perf-only");   // links + throttled timing only (quick page-weight check)
+const PORT = +process.env.QA_PORT || 8811;   // QA_PORT: run beside another crawl
 const BASE = `http://127.0.0.1:${PORT}/`;
 const DRAFT = JSON.parse(fs.readFileSync(path.join(DIST, "build.json"), "utf8")).draft;
 const MISSING = new Set();
@@ -110,7 +111,7 @@ async function visit(browser, bname, size, p, page) {
   return res;
 }
 
-for (const bname of BROWSERS) {
+for (const bname of PERF_ONLY ? [] : BROWSERS) {
   const browser = await engines[bname].launch();
   for (const [size, vp] of Object.entries(SIZES)) {
     const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1 });
@@ -130,7 +131,7 @@ for (const bname of BROWSERS) {
 }
 
 // ---------- 3b. markup sweep: reveal every feedback, then look for raw content markup ----------
-if (BROWSERS.includes("chromium")) {
+if (BROWSERS.includes("chromium") && !PERF_ONLY) {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: SIZES.phone });
   const page = await ctx.newPage();
@@ -171,11 +172,14 @@ if (BROWSERS.includes("chromium")) {
   console.log(`markup sweep: ${target.length} pages (${swept} with all feedback revealed)`);
 }
 
-// ---------- 4. throttled load (one page of every type) ----------
-if (BROWSERS.includes("chromium") && !ONLY) {
+// ---------- 4. throttled load (every lesson and test, one page of every other type) ----------
+// Audit 01 §10: checking one lesson missed the heaviest. Budget 2 s (RUBRIC C10, a failure); target 1.5 s
+// (reported as "over target", not a failure).
+const PERF_TARGET = 1500;
+if (BROWSERS.includes("chromium") && (!ONLY || PERF_ONLY)) {
   const browser = await chromium.launch();
-  const types = ["index.html", "review.html", "patterns.html", "tones.html", "progress.html", "how-it-works.html"];
-  for (const pre of ["unit/", "lesson/", "test/"]) { const x = pages.filter((q) => q.startsWith(pre)); if (x.length) types.push(x[x.length - 1]); }
+  const types = ONLY ? target : ["index.html", "review.html", "patterns.html", "tones.html", "progress.html", "how-it-works.html"];
+  if (!ONLY) { const u = pages.filter((q) => q.startsWith("unit/")); if (u.length) types.push(u[u.length - 1]); types.push(...pages.filter((q) => q.startsWith("lesson/") || q.startsWith("test/"))); }
   for (const p of types) {
     const ctx = await browser.newContext({ viewport: SIZES.phone });
     const page = await ctx.newPage();
@@ -192,11 +196,13 @@ if (BROWSERS.includes("chromium") && !ONLY) {
     await ctx.close();
   }
   await browser.close();
+  const over = Object.entries(report.perf).filter(([, v]) => v.loadMs > PERF_TARGET).map(([k, v]) => `${k} ${v.loadMs}`);
+  console.log(`perf: ${types.length} pages, slowest ${Math.max(...Object.values(report.perf).map((v) => v.loadMs))} ms; over the ${PERF_TARGET} ms target: ${over.join(", ") || "none"}`);
   console.log("perf:", JSON.stringify(report.perf));
 }
 
 // ---------- 5. smoke test of interactions (Chromium, phone) ----------
-if (BROWSERS.includes("chromium") && !ONLY) {
+if (BROWSERS.includes("chromium") && !ONLY && !PERF_ONLY) {
   const { smoke } = await import("./smoke.mjs");
   try { report.smoke = await smoke(BASE, pages, DRAFT); } catch (e) { report.smoke = [`smoke crashed: ${e.message}`]; }
   report.smoke.filter((s) => !s.startsWith("ok")).forEach((s) => fail(`smoke: ${s}`));

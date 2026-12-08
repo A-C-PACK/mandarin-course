@@ -18,9 +18,10 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
   for Dàwèi (or make him a learner whose Mandarin is plausible in the cast voice); 1.2's "four
   people" uses four voices. Check the 12 clips where Whisper dropped 儿 (一点儿, 哪儿) with an
   erhua check or by ear; record the result.
-- [ ] A1-C6 UI: course-map lesson titles at 1440 (no lone "？", use the row width); hero image
+- [x] A1-C6 UI: course-map lesson titles at 1440 (no lone "？", use the row width); hero image
   re-rendered in house style B; Leah's freckles consistent (cast sheet + retouch/re-render);
-  l1-2 alt "tea" vs coffee cups.
+  l1-2 alt "tea" vs coffee cups. **Done 2026-12-07** (D62): two cards per row, punctuation inside
+  the word's ruby; hero seed 42 in style B; freckles "always", l1-1 retouched; alt says coffee.
 - [x] A1-C5 Assessment: test reading section shows no pinyin (or only New) regardless of the
   learner's setting; a test item for the 0.2 greeting-reply can-do. **Done 2026-12-07** (D60):
   characters only (glosses and untaught names keep pinyin); 谢谢你/对不起 reply items; E2 model.
@@ -29,16 +30,20 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
   forward-use; same check for 1.2, 1.3. **Done 2026-12-07** (D59): 1.1 150 → 135, 1.2 125, 1.3
   140 → 130; 60–80 shown to be unreachable with the HSK character load, SYLLABUS now 100–135.
   Left for the build owner: *How it works* text (build.mjs) and the sitting split (lesson.mjs).
-- [ ] A1-C10 Lesson HTML 290–500 KB → cut (lazy step data/JSON, shared assets); throttled timing
-  checks every lesson, not only 1.3.
-- [ ] A1-C9 Manual keyboard + screen-reader pass recorded in docs/ (VoiceOver/NVDA-style via
-  Playwright accessibility tree + keyboard-only walk-through).
+- [x] A1-C10 Lesson HTML 290–500 KB → cut (lazy step data/JSON, shared assets); throttled timing
+  checks every lesson, not only 1.3. **Done 2026-12-07** (D62): 229–379 KB; every lesson and test
+  timed, 1315–1459 ms (was 1693–1916); smoke test without speech recognition / Hanzi Writer.
+- [x] A1-C9 Manual keyboard + screen-reader pass recorded in docs/ (VoiceOver/NVDA-style via
+  Playwright accessibility tree + keyboard-only walk-through). **Done 2026-12-07** (D62):
+  docs/ACCESSIBILITY.md, `npm run a11y`; 125 obscured focus stops fixed, item play-button names.
 - [x] A1-C11 A Chengdu culture note in Unit 1 (or Unit 0), sourced. **Done 2026-12-07**: 1.2's
   culture step (Chengdu, Sichuanese) with three sources and a check item.
-- [ ] UI from the Unit 0 review (D52): ruby spacing on multi-syllable glossed words; no ruby where
+- [x] UI from the Unit 0 review (D52): ruby spacing on multi-syllable glossed words; no ruby where
   the pinyin follows inline ("七 qī"); chat sender-name ruby ≥ 11 px or hidden; gap hint example
   per unit (Unit 0: sān / san1); 4-column tables stacked as cards under 480 px. Content side done
-  2026-12-07 (D61): `example` per gap exercise; `[[=七]] <<qī>>` in 60 places.
+  2026-12-07 (D61): `example` per gap exercise; `[[=七]] <<qī>>` in 60 places. Layout side done
+  2026-12-07 (D62): one `<rt>` per word (no more spread characters), sender-name pinyin 11 px,
+  3+-column tables as cards under 480 px.
 
 ## Foundation
 - [x] F0 Curriculum design: SYLLABUS.md, DESIGN.md, PLAN.md, PROGRESS.md; HSK 2026 lists

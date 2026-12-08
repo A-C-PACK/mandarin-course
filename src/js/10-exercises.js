@@ -214,6 +214,19 @@ var Exercises = (function () {
 
   // Write it: Hanzi Writer quiz, trace first (outline shown), then from memory (no outline).
   function write(sec, d, idx) {
+    // Hanzi Writer loads on demand: once the exercise comes near the screen (or straight away without
+    // IntersectionObserver); until then the cards wait, and if it can't load they fall back to paper
+    if (!window.HanziWriter) {
+      var go = function () { loadHW(ROOT, function () { writeNow(sec, d, idx); }); };
+      if ("IntersectionObserver" in window) {
+        var wio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { wio.disconnect(); go(); } }, { rootMargin: "600px" });
+        wio.observe(sec);
+      } else go();
+      return;
+    }
+    writeNow(sec, d, idx);
+  }
+  function writeNow(sec, d, idx) {
     var fallback = sec.querySelector("[data-write-fallback]");
     if (!window.HanziWriter) { if (fallback) fallback.hidden = false; }
     sec.querySelectorAll("[data-write]").forEach(function (card) {

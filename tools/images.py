@@ -9,6 +9,7 @@ Run with the Spanish course's venv (Decision D9; it has Pillow):
     $PY tools/images.py accept ID "reason"      # record in art/review.json, then publish WebP
     $PY tools/images.py reject ID "reason" [--seed N]  # raw -> art/raw/ID_rejN.png, new seed, re-queue
     $PY tools/images.py retouch ID x0,y0,x1,y1 ...  # paint boxes plain (keeps ID_orig.png)
+    $PY tools/images.py freckle ID x,y,r ...         # paint a cast detail (freckles) on a face (keeps ID_orig.png)
     $PY tools/images.py web ID [ID ...]         # raw PNG -> src/img/ID-{1200,640}.webp
     $PY tools/images.py status                  # accepted / waiting / to render / rejected
 
@@ -256,6 +257,27 @@ def retouch(sid, boxes):
     print(sid, "retouched", boxes, "->", src.name, "(original", orig.name + ")")
 
 
+def freckle(sid, dots):
+    """Paint a few freckles (x,y,r in render pixels) onto a face, for a render that's right except for a
+    cast detail the sheet fixes (art/cast.md: Leah has a few freckles across her nose). Soft round dots in
+    the freckle color of the accepted renders (sampled from l1-2); the untouched render is kept as
+    art/raw/ID_orig.png, and the dots go into the next verdict's record."""
+    import numpy as np
+    from PIL import Image
+    src = RAW / f"{sid}.png"
+    orig = RAW / f"{sid}_orig.png"
+    if not orig.exists():
+        os.replace(src, orig)
+    a = np.asarray(Image.open(orig).convert("RGB")).astype(float)
+    col = np.array([190, 112, 80], float)
+    yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+    for x, y, r in dots:
+        m = np.clip(1.15 - np.sqrt((xx - x) ** 2 + (yy - y) ** 2) / r, 0, 1)[..., None] * 0.85
+        a = a * (1 - m) + col * m
+    Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(src)
+    print(sid, "freckles", len(dots), "->", src.name, "(original", orig.name + ")")
+
+
 def verdict(sid, status, reason, **extra):
     review = load(REVIEW, {})
     entry = review.setdefault(sid, {"status": None, "history": []})
@@ -310,6 +332,8 @@ if __name__ == "__main__":
             i = args.index("--seed")
             seed, args = args[i + 1], args[:i] + args[i + 2:]
         reject(args[0], " ".join(args[1:]), seed)
+    elif cmd == "freckle":  # freckle ID x,y,r [...]
+        freckle(args[0], [tuple(float(v) for v in b.split(",")) for b in args[1:]])
     elif cmd == "retouch":  # retouch ID x0,y0,x1,y1 [...]
         retouch(args[0], [tuple(int(v) for v in b.split(",")) for b in args[1:]])
     else:

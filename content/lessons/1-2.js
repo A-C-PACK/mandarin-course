@@ -2,7 +2,7 @@
 // Story: Wednesday 26 August 2026, 7:30 p.m., the language-exchange evening at a café in Yùlín (docs/TIMELINE.md).
 export default {
   register: "[[你]] all around: adults of similar age at a relaxed language-exchange evening",
-  image: { id: "l1-2", alt: "At the evening language exchange in a busy café, Leah and Chén Jìng sit at a table with a man in his thirties who has just come over to chat; three cups of tea are on the table." },
+  image: { id: "l1-2", alt: "At the evening language exchange in a busy café, Leah and Chén Jìng sit at a table with a man in his thirties who has just come over to chat; three cups of coffee are on the table." },
   teaches: {
     words: ["哪", "国", "都", "们", "我们", "你们", "他们", "她们", "工作", "医生", "学生", "大学", "大学生", "同学", "公司", "住", "在", "哪儿", "哪里", "汉语", "学习", "说", "会", "一点儿", "一点", "哪国人", "同事",
       "啊"],

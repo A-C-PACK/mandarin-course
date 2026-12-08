@@ -185,7 +185,7 @@ main { display: block; padding-bottom: var(--s8); }
 .level-hsk1 .level-head { border-color: var(--bamboo); } .level-hsk2 .level-head { border-color: var(--indigo); } .level-hsk3 .level-head { border-color: var(--cinnabar); }
 .units { display: grid; gap: var(--s5); }
 @media (min-width: 700px) { .units { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1100px) { .units { grid-template-columns: repeat(3, 1fr); } }
+/* two columns at most: a third column left lesson titles a ~240 px column at 1440 (Audit 01 §6) */
 .unit-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden;
   box-shadow: var(--shadow-1); display: flex; flex-direction: column; }
 .unit-card .thumb { aspect-ratio: 1344 / 768; background: var(--surface-2); }
@@ -202,7 +202,7 @@ main { display: block; padding-bottom: var(--s8); }
   padding: 10px 0; min-height: 48px; text-decoration: none; color: var(--ink); }
 .lesson-list a:hover .t { text-decoration: underline; color: var(--indigo); }
 .lesson-list .n { font-weight: 700; color: var(--ink-3); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
-.lesson-list .t { font-weight: 600; line-height: 1.3; min-width: 0; }
+.lesson-list .t { font-weight: 600; line-height: 1.3; min-width: 0; line-break: strict; }
 .lesson-list .t small { display: block; font-weight: 400; color: var(--ink-3); font-size: var(--fs-xs); }
 .lesson-list .st svg, .lesson-list .n svg { width: 22px; height: 22px; }
 .st-done { color: var(--bamboo); } .st-doing { color: var(--indigo); } .st-new { color: var(--line-strong); }
@@ -302,10 +302,14 @@ main { display: block; padding-bottom: var(--s8); }
 .play { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--indigo); background: var(--surface); color: var(--indigo);
   display: inline-grid; place-items: center; cursor: pointer; flex: none; padding: 0; position: relative; transition: background-color .15s var(--ease); }
 .play:hover { background: var(--indigo-tint); }
-.play svg { width: 18px; height: 18px; }
-.play .i-pause { display: none; }
+/* the play/pause icon is a mask on ::before, not inline SVG (a lesson has ~130 play buttons; page weight, Audit 01 §10) */
+.play::before { content: ""; display: block; width: 18px; height: 18px; background: currentColor;
+  -webkit-mask: var(--i-play) center / contain no-repeat; mask: var(--i-play) center / contain no-repeat; }
+.play.playing::before { -webkit-mask-image: var(--i-pause); mask-image: var(--i-pause); }
+:root { --i-play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5.5v13l11-6.5z'/%3E%3C/svg%3E");
+  --i-pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='6.5' y='5' width='4' height='14' rx='1'/%3E%3Crect x='13.5' y='5' width='4' height='14' rx='1'/%3E%3C/svg%3E"); }
+@media (forced-colors: active) { .play::before { forced-color-adjust: none; background: ButtonText; } }
 .play.playing { background: var(--indigo); color: #fff; }
-.play.playing .i-play { display: none; } .play.playing .i-pause { display: block; }
 .play.sm { width: 44px; height: 44px; border-width: 1.5px; }
 .player { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; padding: var(--s3); background: var(--surface-2);
   border-radius: var(--r-md); margin-bottom: var(--s4); }
@@ -345,6 +349,18 @@ main { display: block; padding-bottom: var(--s8); }
 .gtable-wrap.on-paper { --cover: var(--paper); }
 .table-hint { font-size: var(--fs-xs); color: var(--ink-3); margin: 4px 0 0; }
 @media (max-width: 599px) { .gtable { font-size: var(--fs-sm); } .gtable th, .gtable td { padding: 6px 8px; } }
+/* tables of three or more columns become one card per row on narrow phones (D52, Audit 01 §6):
+   each cell shows its column heading above it (data-th); the header row stays for screen readers */
+@media (max-width: 479px) {
+  .gtable.stack { width: 100%; }
+  .gtable.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .gtable.stack tbody, .gtable.stack tr, .gtable.stack td { display: block; }
+  .gtable.stack tr, .gtable.stack tbody tr:nth-child(even) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 6px 12px; margin-bottom: var(--s2); }
+  .gtable.stack td { border: 0; padding: 4px 0; }
+  .gtable.stack td + td { border-top: 1px dashed var(--line); }
+  .gtable.stack td[data-th]::before { content: attr(data-th); display: block; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }
+  .gtable.stack td[data-th=""]::before { display: none; }
+}
 .gtable th, .gtable td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .gtable th { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); }
 .gtable tbody tr:nth-child(even) { background: var(--surface-2); }
@@ -452,6 +468,7 @@ details.model > div { padding: 0 var(--s4) var(--s4); }
 .bubble.me { margin-left: auto; background: #E2F6D5; border-radius: 14px 14px 4px 14px; }
 .bubble.now { outline: 3px solid var(--indigo); outline-offset: 1px; }
 .bubble .from { display: block; font-size: var(--fs-xs); font-weight: 700; color: var(--ink-3); }
+.bubble .from rt { font-size: 11px; } /* never below 11 px (D52: the sender name's pinyin was 8 px) */
 .bubble time { display: block; text-align: right; font-size: .72rem; color: var(--ink-3); }
 .doc.form { font-size: var(--fs-md); }
 .doc.form dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--s2) var(--s4); margin: 0; }
@@ -570,11 +587,11 @@ h1 .zh-title, h1.zh-title { letter-spacing: .02em; }
 .kai { font-family: var(--font-kai); font-weight: 400; }
 .zh-label { font-family: var(--font-zh); font-weight: 700; }
 .en-label { font-family: var(--font-body); }
-/* one <ruby> per word, one <rt> per character; words separated by a thin gap */
+/* one <ruby> per word with one <rt>: a word's syllables sit together over its characters (D62); words separated by a thin gap */
 ruby.w { ruby-position: over; ruby-align: center; margin-inline: .08em; }
 rt { font-size: var(--fs-py); font-weight: 500; line-height: 1; letter-spacing: 0; color: var(--ink-2); text-align: center; font-style: normal; }
-rt.t1 { color: var(--t1); } rt.t2 { color: var(--t2); } rt.t3 { color: var(--t3); } rt.t4 { color: var(--t4); } rt.t5 { color: var(--t5); }
-.tc-off rt { color: var(--ink-2) !important; }
+rt.t1, rt .t1 { color: var(--t1); } rt.t2, rt .t2 { color: var(--t2); } rt.t3, rt .t3 { color: var(--t3); } rt.t4, rt .t4 { color: var(--t4); } rt.t5, rt .t5 { color: var(--t5); }
+.tc-off rt, .tc-off rt span { color: var(--ink-2) !important; }
 /* line height grows only while pinyin is shown, so turning it off leaves no gaps */
 .py-all .zl, .py-new .zl { line-height: 2.5; }
 .py-off rt, .py-new ruby.w:not(.nw) rt { display: none; }
@@ -627,6 +644,8 @@ rt.t1 { color: var(--t1); } rt.t2 { color: var(--t2); } rt.t3 { color: var(--t3)
   .tabbar .long { display: none; }
   .tabbar .badge { position: absolute; top: 2px; left: calc(50% + 6px); min-width: 18px; height: 18px; font-size: .625rem; }
   body { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }
+  /* keyboard focus never lands under the fixed tab bar (WCAG 2.2 2.4.11; docs/ACCESSIBILITY.md) */
+  html { scroll-padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
   .toast { bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
   .brand-text small { display: block; }
 }
@@ -866,7 +885,7 @@ details.transcript { margin-bottom: var(--s4); }
 .q-stage { display: flex; flex-direction: column; align-items: center; gap: var(--s2); margin-bottom: var(--s4); }
 .gym-hear { width: 64px; height: 64px; }
 .q-stage .gym-hear { width: 96px; height: 96px; border-width: 3px; }
-.q-stage .gym-hear svg { width: 36px; height: 36px; }
+.q-stage .gym-hear::before { width: 36px; height: 36px; }
 .q-row { margin-bottom: var(--s3); }
 .q-row.wait .gym-opt { border-style: dashed; } .q-row.wait .tone-pic { opacity: .35; }
 .q-label { font-size: var(--fs-xs); font-weight: 700; color: var(--ink-3); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }

@@ -38,7 +38,7 @@ export function exerciseData() { return [...exData]; }
 
 export function play(id, label = "Listen", cls = "") {
   const miss = isMissing(id);
-  return `<button class="play ${cls}" type="button" data-audio="${id}"${miss ? " data-missing" : ""} aria-label="${esc(label)}">${icon("play").replace("<svg", '<svg class="i-play"')}${icon("pause").replace("<svg", '<svg class="i-pause"')}</button>`;
+  return `<button class="play ${cls}" type="button" data-audio="${id}"${miss ? " data-missing" : ""} aria-label="${esc(label)}"></button>`; // icon drawn by CSS (.play::before): ~130 buttons a lesson
 }
 
 export function nameLabel(p) {
@@ -161,14 +161,14 @@ function choiceItems(items, { listen = false, cols = false, kind = "choice" }, c
     if (listen) {
       const p = person(it.who);
       const id = audio(p.voice, it.text);
-      prompt = `<div class="q">${play(id, "Listen")}<span>${it.q ? md(it.q) : "Listen and choose."}</span></div>
+      prompt = `<div class="q">${play(id, `Listen to item ${i + 1}`)}<span>${it.q ? md(it.q) : "Listen and choose."}</span></div>
 <details class="model transcript"><summary>Transcript</summary><div><p style="margin:0">${nameLabel(p)}: <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p></div></details>`;
     } else if (kind === "pychar") {
       prompt = it.show === "zh"
         ? `<div class="q pc-q"><span class="pc-big kai" lang="zh-Hans">${zhBare(it.zh)}</span><span>${it.q ? md(it.q) : "Which pinyin?"}</span></div>`
-        : `<div class="q pc-q"><span class="pc-big" lang="zh-Latn-pinyin">${esc(it.py || lowerFirst(pinyinLine(it.zh).replace(/[.?!]$/, "")))}</span>${it.audio !== false ? play(audio("SERENA", it.zh, "word"), "Listen") : ""}<span>${it.q ? md(it.q) : "Which characters?"}</span></div>`;
+        : `<div class="q pc-q"><span class="pc-big" lang="zh-Latn-pinyin">${esc(it.py || lowerFirst(pinyinLine(it.zh).replace(/[.?!]$/, "")))}</span>${it.audio !== false ? play(audio("SERENA", it.zh, "word"), `Listen to item ${i + 1}`) : ""}<span>${it.q ? md(it.q) : "Which characters?"}</span></div>`;
     } else {
-      prompt = `<div class="q">${it.audio ? play(audio(person(it.audio).voice, it.q), "Listen") : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(it.q) : md(it.q)}</span></div>`;
+      prompt = `<div class="q">${it.audio ? play(audio(person(it.audio).voice, it.q), `Listen to item ${i + 1}`) : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(it.q) : md(it.q)}</span></div>`;
     }
     const olang = kind === "pychar" ? (it.show === "zh" ? "py" : "char") : it.lang || (listen ? "zh" : "en");
     const opts = it.options.map((o, k) => `<button class="opt" type="button" data-opt="${k}"><span class="key" aria-hidden="true">${"ABCDEFGH"[k]}</span>${optLabel(o, olang)}</button>`).join("");
@@ -195,7 +195,7 @@ export function exercise(ex, ctx, { number = true } = {}) {
       const parts = it.text.split("___");
       const ans = parts.length - 1 === 1 && !Array.isArray(it.answers[0]) ? [it.answers] : it.answers.map((a) => [].concat(a));
       const line = parts.map((p, k) => k < parts.length - 1 ? `${zh(p)}<input class="gap" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="zh-Hans" data-g="${g}" aria-label="Gap ${++g} of ${parts.length - 1}${it.en ? ": " + esc(plain(it.en)) : ""}" style="width:${Math.max(2, Math.max(...ans[k].map((x) => [...plainZh(x)].length))) * 1.3 + 1.6}em">` : zh(p)).join("");
-      const lis = it.listen ? `<div class="q">${play(audio(person(it.listen.who).voice, it.listen.text), "Listen")}<span>Listen and write.</span></div><details class="model transcript"><summary>Transcript</summary><div><p class="zh zl" lang="zh-Hans" style="margin:0">${zh(it.listen.text)}</p></div></details>` : "";
+      const lis = it.listen ? `<div class="q">${play(audio(person(it.listen.who).voice, it.listen.text), `Listen to item ${i + 1}`)}<span>Listen and write.</span></div><details class="model transcript"><summary>Transcript</summary><div><p class="zh zl" lang="zh-Hans" style="margin:0">${zh(it.listen.text)}</p></div></details>` : "";
       const full = it.text.replace(/___/g, (() => { let k = 0; return () => ans[k++][0]; })());
       return `<li class="item" data-i="${i}"${cardAttr(it, ctx, it.en ? [full, it.en] : null)}>${lis}<div class="gapline zh" lang="zh-Hans">${line}</div>${it.en ? `<div class="hint" lang="en">${md(it.en)}</div>` : ""}${fb()}</li>`;
     }).join("")}</ol>${ex.pinyin ? `<p class="small muted">Type characters, or pinyin with tone marks or numbers (<span lang="zh-Latn-pinyin">${esc(ex.example || "xìng")}</span> or <span lang="zh-Latn-pinyin">${esc(markToNum(ex.example || "xìng"))}</span>).</p>` : `<p class="small muted">Type in characters with your pinyin keyboard.</p>`}`;
@@ -245,7 +245,7 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
       const id = audio(it.who ? person(it.who).voice : "SERENA", it.zh, "word");
       const cs = hanChars(it.zh);
       const rows = cs.map((c, k) => `<div class="tone-row" data-row="${k}"${k ? " data-wait" : ""}><span class="tone-row-label">${cs.length > 1 ? `Syllable ${k + 1}` : "Tone"}</span><div class="options tone-opts" role="group" aria-label="${cs.length > 1 ? `Tone of syllable ${k + 1}` : "Tone"}">${toneOptions(k > 0)}</div></div>`).join("");
-      return `<li class="item tone-item" data-i="${i}"${cardAttr(it, ctx, [it.zh, it.en || ""])}><div class="q">${play(id, "Listen")}<span>${it.q ? md(it.q) : "Listen. Which tone does each syllable have?"}</span></div>${rows}<div class="tone-reveal" hidden><span class="zh" lang="zh-Hans">${zh(it.zh)}</span> <span class="tf-mini" aria-hidden="true">${tonePic(syllables(it.zh).map(toneOf), { guides: false })}</span></div>${fb()}</li>`;
+      return `<li class="item tone-item" data-i="${i}"${cardAttr(it, ctx, [it.zh, it.en || ""])}><div class="q">${play(id, `Listen to item ${i + 1}`)}<span>${it.q ? md(it.q) : "Listen. Which tone does each syllable have?"}</span></div>${rows}<div class="tone-reveal" hidden><span class="zh" lang="zh-Hans">${zh(it.zh)}</span> <span class="tf-mini" aria-hidden="true">${tonePic(syllables(it.zh).map(toneOf), { guides: false })}</span></div>${fb()}</li>`;
     }).join("")}</ol>`;
     data.items = ex.items.map((it) => {
       const sy = syllables(it.zh), tones = sy.map(toneOf);
@@ -265,7 +265,7 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
   const checkBtn = ["gap", "order"].includes(ex.type) ? `<button class="btn btn-primary btn-sm" type="button" data-check>${icon("check")} Check</button>` : "";
   const actions = ex.type === "build" || ex.type === "write" ? "" : `<div class="ex-actions">${checkBtn}<button class="btn btn-ghost btn-sm" type="button" data-retry hidden>${icon("repeat")} Try again</button><span class="ex-score" aria-live="polite"></span></div>`;
   return `<section class="exercise" data-ex="${exData.length - 1}" data-type="${data.type}" aria-labelledby="ex${n}-t">
-<header>${number ? `<span class="exnum" aria-hidden="true">${++shown}</span>` : ""}<h3 id="ex${n}-t"><span class="kind">${KIND[ex.type]}</span>${md(ex.title)}</h3></header>
+<header>${number ? `<span class="exnum" aria-hidden="true">${++shown}</span>` : ""}<h3 id="ex${n}-t"><span class="kind"${plain(ex.title).toLowerCase().startsWith(KIND[ex.type].toLowerCase()) ? ' aria-hidden="true"' : ""}>${KIND[ex.type]}</span><span class="visually-hidden">: </span>${md(ex.title)}</h3></header>
 ${body}${actions}</section>`;
 }
 

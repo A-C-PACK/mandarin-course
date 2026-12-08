@@ -17,3 +17,4 @@ qa/out/
 /art/logs/
 # status dashboard (F11): regenerated every minute
 /status/
+/.dist-*/

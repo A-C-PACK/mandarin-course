@@ -314,9 +314,11 @@ export function setZhContext(ctx) { CTX = { newWords: new Set(), ...ctx }; }
 export function tclass(syl) { return "t" + (toneOf(syl) || 5); }
 // A word written as several pinyin words (names "Wáng Fāng", "nǐ hǎo", "dì-yī") gets one <ruby> per
 // written word, so its pinyin keeps the space instead of running together ("WángFāng").
-function groups(tk) {
+function groups(tk) { return tk.gloss ? [[...tk.t].length] : wordSizes(tk); }
+// syllables per written pinyin word ("hěn hǎochī" → [1, 2]); one group when it can't be split
+function wordSizes(tk) {
   const n = [...tk.t].length;
-  if (!tk.wpy || !/[\s-]/.test(tk.wpy) || tk.gloss) return [n];
+  if (!tk.wpy || !/[\s-]/.test(tk.wpy)) return [n];
   const sizes = [];
   for (const chunk of tk.wpy.trim().split(/[\s-]+/)) {
     let k = 0;
@@ -346,11 +348,20 @@ function rubyWord(tk) {
   cs.forEach((c) => USED.add(c));
   if (NO_PY && !tk.gloss && !(isName(tk) && !NO_PY.has(tk.word))) return esc(tk.t);
   const isNew = CTX.newWords.has(tk.word) || tk.gloss;
+  // a glossed phrase stays one <ruby> (one tooltip target); its pinyin keeps the spaces between words
+  const starts = new Set();
+  if (tk.gloss) wordSizes(tk).reduce((a, b) => (starts.add(a), a + b), 0);
   let i = 0;
   return groups(tk).map((g) => {
-    const pairs = cs.slice(i, i + g).map((c, k) => `${esc(c)}<rt lang="zh-Latn-pinyin" aria-hidden="true" class="${tclass(tk.py[i + k] || "")}">${esc(tk.py[i + k] || "")}</rt>`).join("");
+    const chars = cs.slice(i, i + g), py = tk.py.slice(i, i + g).map((x) => x || "");
     i += g;
-    return `<ruby class="w${isNew ? " nw" : ""}">${pairs}</ruby>`;
+    const cls = `w${isNew ? " nw" : ""}`;
+    if (g === 1) return `<ruby class="${cls}">${esc(chars[0])}<rt lang="zh-Latn-pinyin" aria-hidden="true" class="${tclass(py[0])}">${esc(py[0])}</rt></ruby>`;
+    // A word of several characters gets ONE <rt> with its syllables joined (word pinyin, "shénme"), each
+    // syllable a tone-colored span. Per-character <rt>s pushed the characters apart wherever a syllable is
+    // wider than its character (D52, Audit 01 §6); an apostrophe marks a vowel-initial syllable (Xī'ān).
+    const syl = py.map((x, k) => `${k && starts.has(i - g + k) ? " " : ""}<span class="${tclass(x)}">${k && !starts.has(i - g + k) && /^[aoeāáǎàōóǒòēéěè]/i.test(x) ? "'" : ""}${esc(x)}</span>`).join("");
+    return `<ruby class="${cls}">${chars.map(esc).join("")}<rt lang="zh-Latn-pinyin" aria-hidden="true">${syl}</rt></ruby>`;
   }).join("");
 }
 function pySpan(text) {
@@ -371,7 +382,13 @@ function render(tokens) {
     }
     html += rubyWord(tk);
   }
-  return html;
+  // closing punctuation never starts a line (Audit 01 §6, the lone "？"): it goes inside the word's <ruby>
+  // (which doesn't wrap) as a second base with an empty annotation, so the pinyin stays over the word.
+  // Browsers treat a ruby box like an inline object, so the usual no-break-before-"？" rule doesn't reach
+  // across it; a word joiner didn't help either, and a nowrap wrapper span stopped Firefox breaking after it.
+  // A zero-width space after the ruby keeps the break opportunity the punctuation gave (Firefox breaks a line
+  // of nowrap rubies only at text between them).
+  return html.replace(/<\/rt><\/ruby>([，。？！、：；”’）》…]+)/g, "</rt>$1<rt></rt></ruby>\u200b");
 }
 
 function tokensOf(text, where = text) {

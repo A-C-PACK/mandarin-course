@@ -1,5 +1,5 @@
 {
- "high_level_description": "A leafy residential street in Chengdu on a sunny autumn morning: a young foreign woman chats with her elderly neighbor and the neighbor's grandson under ginkgo trees outside a six-storey apartment building.",
+ "high_level_description": "A flat, simple editorial illustration of a residential street in Chengdu on a sunny autumn morning: a young foreign woman chats with her elderly neighbor and the neighbor's grandson under ginkgo trees outside an apartment building.",
  "style_description": {
   "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
   "lighting": "Gentle daylight with soft shadows.",
@@ -25,7 +25,7 @@
   ]
  },
  "compositional_deconstruction": {
-  "background": "Older six-storey apartment buildings with balconies full of potted plants, under tall ginkgo trees with golden-green leaves and a soft blue sky.",
+  "background": "The pale cream and terracotta wall of an older apartment building drawn as large flat color blocks with a few plain windows, two ginkgo trees with simple flat golden leaf shapes, and a soft blue sky.",
   "elements": [
    {
     "type": "obj",
@@ -67,7 +67,7 @@
      1000,
      860
     ],
-    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, turned towards the grandmother, smiling and listening.",
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, turned towards the grandmother, smiling and listening.",
     "color_palette": [
      "#24477A",
      "#F2EDE4",
@@ -83,7 +83,7 @@
      330,
      1000
     ],
-    "desc": "Ginkgo branches with fan-shaped golden-green leaves across the top of the picture.",
+    "desc": "A few simple flat ginkgo leaf shapes in gold and green along the top edge of the picture.",
     "color_palette": [
      "#D9A441",
      "#6FA27F",

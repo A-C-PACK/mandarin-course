@@ -11,7 +11,7 @@ traditional dress, no props that stand in for a nationality.
 
 | Who | Age, origin | Look (as prompted) | Signature color |
 |---|---|---|---|
-| **Leah Carter** 李雅 | 27, American, Portland | white (European-American) woman, shoulder-length wavy light-brown hair, a few freckles across the nose (added after a render where her face drifted; hero and l1-1 were rendered before this); indigo-blue denim jacket over a cream T-shirt, dark trousers, small canvas shoulder bag | indigo `#24477A` |
+| **Leah Carter** 李雅 | 27, American, Portland | white (European-American) woman, shoulder-length wavy light-brown hair, a few freckles across the nose and cheeks: **always** (decided in D62, Audit 01 §6: added to the prompt after a render where her face drifted, and kept because most scenes have them; the hero was re-rendered with them and l1-1 retouched with `tools/images.py freckle`); indigo-blue denim jacket over a cream T-shirt, dark trousers, small canvas shoulder bag | indigo `#24477A` |
 | **陈静 Chén Jìng** | 29, from Hangzhou, game designer | straight black hair in a neat high ponytail; cinnabar-red cardigan over a white T-shirt, light-grey trousers | cinnabar `#B3261E` |
 | **周明 Zhōu Míng** | 45, from Harbin, Leah's manager | tall, short black hair greying at the temples, calm square face; dark-brown zip jacket over a pale-blue collared shirt | brown `#6B4F2A` |
 | **张阿姨 Zhāng āyí** | 67, Chengdu, retired teacher, landlady | small and lively, short curly grey permed hair; plum-purple knitted cardigan over a patterned blouse | plum `#7A4E9C` |

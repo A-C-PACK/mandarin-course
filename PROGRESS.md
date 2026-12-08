@@ -153,6 +153,26 @@
   note in 1.2's culture step (20.94 million people in 2020, Sichuanese: zh ch sh → z c s so 是
   sounds like 四, 要得, 巴适; sourced) with a check question. 11 changed lines to record (listed in
   the fix report; `tools/audio.py` records what the draft manifest has without audio).
+- **2026-12-07** Audit 01 UI, technical and accessibility fixes (D62; A1-C6, A1-C10, A1-C9, D52's
+  layout items). **Course map:** at most two unit cards per row (titles had a ~240 px column at 1440),
+  and closing punctuation sits inside the word's ruby, so no "？" starts a line (checked at every
+  width from 40 to 300 px in Chromium, Firefox and WebKit). **Ruby:** one `<rt>` per word, syllables
+  as tone-colored spans ("shénme" over 什么, no more "什 么"); glossed phrases keep their word spaces;
+  chat sender-name pinyin 11 px; 3+-column grammar tables become cards under 480 px. **Images:** hero
+  re-rendered in style B (6 candidates; seed 42 accepted, the old one kept as hero_styleA.png);
+  Leah's freckles fixed as "always" in art/cast.md and painted onto l1-1 (`images.py freckle`, the
+  only render without them besides the old hero); l1-2 alt "tea" → "coffee". **Page weight:**
+  icons as a per-page `<use>` sprite, play/pause drawn by CSS, Hanzi Writer loaded on demand, step 1
+  rendered active (its fonts are found before app.js runs), Latin fonts subset, the one `<i>` that
+  pulled the 33 KB italic font removed. Lesson HTML 289–500 KB → 229–379 KB (gzip 32–43 → 30–39 KB);
+  throttled 3G load, now checked for every lesson and test: 0-1 1693 → 1315, 0-2 1850 → 1391,
+  1-1 1887 → 1431, 1-2 1916 → 1459, 1-3 1856 → 1407, test 1419 → 1450 (run-to-run noise:
+  its HTML went 185 → 172 KB), home 1765 → 1648 ms (new hero 50 → 32 KB). **Accessibility:** keyboard walk + ARIA-tree check recorded in docs/ACCESSIBILITY.md
+  (`npm run a11y`): 125 focus stops hidden under the phone tab bar → 0 (`scroll-padding-bottom`),
+  toasts hide when focus moves under them, exercise play buttons named "Listen to item n", doubled
+  exercise headings fixed. Smoke test now also runs a lesson with speech recognition deleted and
+  Hanzi Writer blocked. npm test 0 failures (3 browsers × 2 sizes, axe 0), lint 0, langcheck 0,
+  contrast all pass.
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -440,6 +460,21 @@
   says 我会说普通话、杭州话 (glossed) rather than 普通话和杭州话, since 和 comes in Unit 2. The 欢 card left
   1.1 with 欢迎; its component note in `data/hanzi.json` now says 又 stands in for 雚 (歡), so 2.2's
   card starts right (rerunning `build_hanzi.py` would undo it).
+- **D62 Audit 01 UI and technical fixes: how they were made** (A1-C6, A1-C10, A1-C9, D52).
+  *Ruby:* one `<rt>` per word rather than per character: per-character pinyin wider than its
+  character pushed the word apart ("什 么"); word pinyin is how written pinyin works anyway, and the
+  syllable spans keep the tone colors. *No lone "？":* the punctuation goes inside the word's `<ruby>`
+  (an extra base with an empty `<rt>`), plus a zero-width space after it as the line-break point;
+  a nowrap wrapper span stopped Firefox breaking at all, and a word joiner didn't stop Chromium.
+  *Page weight:* the lesson-data JSON stays inline (moving it to a fetched file would save ~5 KB
+  gzipped but make every exercise wait on a second request and change the smoke test's data
+  source); the load time came mostly from requests on the critical path (the italic font pulled by
+  one `<i>`, Hanzi Writer, bold CJK chunks found only after app.js showed step 1), not from HTML
+  bytes. Target 1.5 s for lessons is reported, not failed; 2 s stays the failure line. *Freckles:*
+  always, because six of the eight renders of her had them; retouching l1-1 keeps its accepted faces (D54).
+  *Hero:* a new background wording (flat color blocks, a few leaf shapes) was what moved Ideogram
+  to style B; the same wording on the old seed still came out painterly.
+
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check
