@@ -1,9 +1,9 @@
 [
  {
-  "id": "4d8189a6aac7",
-  "who": "VARIOUS_F",
+  "id": "87a4307480e6",
+  "who": "OLDER_F",
   "text": "李雅，你好！跟我说：一、二、三、四、五。",
-  "pinyin": "Lǐ Yǎ, nǐ hǎo! Gēn wǒ shuō: Yī, èr, sān, sì, wǔ.",
+  "pinyin": "Lǐ Yǎ, nǐ hǎo! Gēn wǒ shuō: yī, èr, sān, sì, wǔ.",
   "kind": "line"
  },
  {
@@ -14,8 +14,8 @@
   "kind": "line"
  },
  {
-  "id": "a9dadbf92998",
-  "who": "VARIOUS_F",
+  "id": "daf92c5df31c",
+  "who": "OLDER_F",
   "text": "六、七、八、九、十。",
   "pinyin": "Liù, qī, bā, jiǔ, shí.",
   "kind": "line"
@@ -28,8 +28,8 @@
   "kind": "line"
  },
  {
-  "id": "1b764695cf6b",
-  "who": "VARIOUS_F",
+  "id": "0e94ea5695e2",
+  "who": "OLDER_F",
   "text": "四、十。四、十。",
   "pinyin": "Sì, shí. Sì, shí.",
   "kind": "line"
@@ -42,8 +42,8 @@
   "kind": "line"
  },
  {
-  "id": "91615737d6ad",
-  "who": "VARIOUS_F",
+  "id": "7d19d2c6959b",
+  "who": "OLDER_F",
   "text": "妈、麻、马、骂。",
   "pinyin": "Mā, má, mǎ, mà.",
   "kind": "line"
@@ -56,8 +56,8 @@
   "kind": "line"
  },
  {
-  "id": "3512070f1ce8",
-  "who": "VARIOUS_F",
+  "id": "407dc3bc8928",
+  "who": "OLDER_F",
   "text": "妈妈。妈妈。",
   "pinyin": "Māma. Māma.",
   "kind": "line"
@@ -70,8 +70,8 @@
   "kind": "line"
  },
  {
-  "id": "f41d28ea5ca4",
-  "who": "VARIOUS_F",
+  "id": "59cd63987e45",
+  "who": "OLDER_F",
   "text": "很好！再见！",
   "pinyin": "Hěn hǎo! Zàijiàn!",
   "kind": "line"
@@ -294,29 +294,29 @@
   "kind": "word"
  },
  {
-  "id": "7c6d8d53ccfc",
-  "who": "VARIOUS_F",
+  "id": "ce66502fce6a",
+  "who": "OLDER_F",
   "text": "十。",
   "pinyin": "Shí.",
   "kind": "line"
  },
  {
-  "id": "2ec1e7228305",
-  "who": "VARIOUS_F",
+  "id": "6a28fadd88f0",
+  "who": "OLDER_F",
   "text": "九。",
   "pinyin": "Jiǔ.",
   "kind": "line"
  },
  {
-  "id": "be015e4dbd4a",
-  "who": "VARIOUS_F",
+  "id": "a34e37262f2b",
+  "who": "OLDER_F",
   "text": "七。",
   "pinyin": "Qī.",
   "kind": "line"
  },
  {
-  "id": "c288ce2322ac",
-  "who": "VARIOUS_F",
+  "id": "2a50ea8c5120",
+  "who": "OLDER_F",
   "text": "二。",
   "pinyin": "Èr.",
   "kind": "line"
@@ -343,8 +343,8 @@
   "kind": "line"
  },
  {
-  "id": "38b589af2c15",
-  "who": "VARIOUS_F",
+  "id": "a5269420df35",
+  "who": "OLDER_F",
   "text": "一、二、三。",
   "pinyin": "Yī, èr, sān.",
   "kind": "line"
@@ -357,8 +357,8 @@
   "kind": "line"
  },
  {
-  "id": "d867dab67ee2",
-  "who": "VARIOUS_F",
+  "id": "c5acb207ceff",
+  "who": "OLDER_F",
   "text": "七、八。",
   "pinyin": "Qī, bā.",
   "kind": "line"
@@ -371,8 +371,8 @@
   "kind": "line"
  },
  {
-  "id": "13055a3aa116",
-  "who": "VARIOUS_F",
+  "id": "1af4dbb4fc6a",
+  "who": "OLDER_F",
   "text": "十、九、八。",
   "pinyin": "Shí, jiǔ, bā.",
   "kind": "line"
@@ -385,8 +385,8 @@
   "kind": "line"
  },
  {
-  "id": "228daaaeb24f",
-  "who": "VARIOUS_F",
+  "id": "27090565e4e5",
+  "who": "OLDER_F",
   "text": "四、三。",
   "pinyin": "Sì, sān.",
   "kind": "line"
@@ -399,8 +399,8 @@
   "kind": "line"
  },
  {
-  "id": "fc4eb2b1fac0",
-  "who": "VARIOUS_F",
+  "id": "8375b12514ae",
+  "who": "OLDER_F",
   "text": "很好！",
   "pinyin": "Hěn hǎo!",
   "kind": "line"
@@ -679,10 +679,10 @@
   "kind": "line"
  },
  {
-  "id": "7fbc70b813c3",
+  "id": "ff6cdd58786b",
   "who": "LEAH",
-  "text": "一点点。我用拼音。",
-  "pinyin": "Yìdiǎndiǎn. Wǒ yòng pīnyīn.",
+  "text": "一点点。我用拼音打字。",
+  "pinyin": "Yìdiǎndiǎn. Wǒ yòng pīnyīn dǎ zì.",
   "kind": "line"
  },
  {
@@ -707,10 +707,10 @@
   "kind": "line"
  },
  {
-  "id": "dc10b98a8c94",
+  "id": "bc265ae5c7dd",
   "who": "LEAH",
-  "text": "晚安！张阿姨，再见！",
-  "pinyin": "Wǎn'ān! Zhāng āyí, zàijiàn!",
+  "text": "张阿姨，晚安！",
+  "pinyin": "Zhāng āyí, wǎn'ān!",
   "kind": "line"
  },
  {
@@ -805,10 +805,10 @@
   "kind": "line"
  },
  {
-  "id": "4133c2b4a800",
+  "id": "5b05573c707c",
   "who": "LEAH",
-  "text": "我叫他周明，好吗？",
-  "pinyin": "Wǒ jiào tā Zhōu Míng, hǎo ma?",
+  "text": "我可以叫他周明吗？",
+  "pinyin": "Wǒ kěyǐ jiào tā Zhōu Míng ma?",
   "kind": "line"
  },
  {
@@ -833,8 +833,8 @@
   "kind": "line"
  },
  {
-  "id": "d5237e801d04",
-  "who": "VARIOUS_M",
+  "id": "5450fddb5c28",
+  "who": "OLDER_M",
   "text": "你好！你是……？",
   "pinyin": "Nǐ hǎo! Nǐ shì...?",
   "kind": "line"
@@ -847,8 +847,8 @@
   "kind": "line"
  },
  {
-  "id": "34da4cd693e7",
-  "who": "VARIOUS_M",
+  "id": "8d704dc94b24",
+  "who": "OLDER_M",
   "text": "我姓孙。",
   "pinyin": "Wǒ xìng Sūn.",
   "kind": "line"
@@ -861,10 +861,10 @@
   "kind": "line"
  },
  {
-  "id": "5c5371168384",
-  "who": "VARIOUS_M",
-  "text": "你好，你好。我是老师，你叫我孙老师。",
-  "pinyin": "Nǐ hǎo, nǐ hǎo. Wǒ shì lǎoshī, nǐ jiào wǒ Sūn lǎoshī.",
+  "id": "fcb6f5b86063",
+  "who": "OLDER_M",
+  "text": "你好，你好。我是老师，叫我孙老师就行。",
+  "pinyin": "Nǐ hǎo, nǐ hǎo. Wǒ shì lǎoshī, jiào wǒ Sūn lǎoshī jiù xíng.",
   "kind": "line"
  },
  {
@@ -875,8 +875,8 @@
   "kind": "line"
  },
  {
-  "id": "9249ac8c4e30",
-  "who": "VARIOUS_M",
+  "id": "c8dd3eae0a93",
+  "who": "OLDER_M",
   "text": "我也很高兴认识你。再见！",
   "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ. Zàijiàn!",
   "kind": "line"
@@ -889,8 +889,8 @@
   "kind": "line"
  },
  {
-  "id": "b1942831373b",
-  "who": "VARIOUS_M",
+  "id": "e0c3ef83b6a9",
+  "who": "GAO",
   "text": "你们好！",
   "pinyin": "Nǐmen hǎo!",
   "kind": "line"
@@ -903,8 +903,8 @@
   "kind": "line"
  },
  {
-  "id": "ead081025f5e",
-  "who": "VARIOUS_M",
+  "id": "88e6e6014098",
+  "who": "GAO",
   "text": "我叫高峰。李雅，你是哪国人？",
   "pinyin": "Wǒ jiào Gāo Fēng. Lǐ Yǎ, nǐ shì nǎ guó rén?",
   "kind": "line"
@@ -917,8 +917,8 @@
   "kind": "line"
  },
  {
-  "id": "25cd3e388caa",
-  "who": "VARIOUS_M",
+  "id": "6abe42cd317f",
+  "who": "GAO",
   "text": "你会说汉语啊！你是美国哪儿人？",
   "pinyin": "Nǐ huì shuō Hànyǔ a! Nǐ shì Měiguó nǎr rén?",
   "kind": "line"
@@ -931,8 +931,8 @@
   "kind": "line"
  },
  {
-  "id": "4d5b3af3ae54",
-  "who": "VARIOUS_M",
+  "id": "d4efce2a8280",
+  "who": "GAO",
   "text": "不是，我是重庆人。",
   "pinyin": "Bú shì, wǒ shì Chóngqìng rén.",
   "kind": "line"
@@ -945,10 +945,10 @@
   "kind": "line"
  },
  {
-  "id": "b9ae50ec021f",
-  "who": "VARIOUS_M",
-  "text": "我是医生。李雅，你是老师吗？",
-  "pinyin": "Wǒ shì yīshēng. Lǐ Yǎ, nǐ shì lǎoshī ma?",
+  "id": "f14c867a1444",
+  "who": "GAO",
+  "text": "我在医院工作，我是医生。李雅，你是老师吗？",
+  "pinyin": "Wǒ zài yīyuàn gōngzuò, wǒ shì yīshēng. Lǐ Yǎ, nǐ shì lǎoshī ma?",
   "kind": "line"
  },
  {
@@ -966,8 +966,8 @@
   "kind": "line"
  },
  {
-  "id": "3e1631b7b270",
-  "who": "VARIOUS_M",
+  "id": "25ffd8801b6a",
+  "who": "GAO",
   "text": "我会说一点儿英语。",
   "pinyin": "Wǒ huì shuō yìdiǎnr Yīngyǔ.",
   "kind": "line"
@@ -980,15 +980,15 @@
   "kind": "line"
  },
  {
-  "id": "738e0974f153",
-  "who": "VARIOUS_M",
+  "id": "de36c4e513b3",
+  "who": "GAO",
   "text": "好，我们都会说一点儿！",
   "pinyin": "Hǎo, wǒmen dōu huì shuō yìdiǎnr!",
   "kind": "line"
  },
  {
-  "id": "5525e587c291",
-  "who": "VARIOUS_F",
+  "id": "0900c9c4f07d",
+  "who": "YOUNG_F",
   "text": "你们好！我叫王芳。你们是学生吗？",
   "pinyin": "Nǐmen hǎo! Wǒ jiào Wáng Fāng. Nǐmen shì xuésheng ma?",
   "kind": "line"
@@ -1001,8 +1001,8 @@
   "kind": "line"
  },
  {
-  "id": "c845803ed4c0",
-  "who": "VARIOUS_F",
+  "id": "5928942e3dc6",
+  "who": "YOUNG_F",
   "text": "我是大学生，在四川大学学习英语。",
   "pinyin": "Wǒ shì dàxuéshēng, zài Sìchuān Dàxué xuéxí Yīngyǔ.",
   "kind": "line"
@@ -1015,8 +1015,8 @@
   "kind": "line"
  },
  {
-  "id": "b77fea897a81",
-  "who": "VARIOUS_F",
+  "id": "ecc06eacc084",
+  "who": "YOUNG_F",
   "text": "我住在玉林。你们呢？",
   "pinyin": "Wǒ zhù zài Yùlín. Nǐmen ne?",
   "kind": "line"
@@ -1029,15 +1029,15 @@
   "kind": "line"
  },
  {
-  "id": "a7b246515e2e",
-  "who": "VARIOUS_F",
+  "id": "799db86d7231",
+  "who": "YOUNG_F",
   "text": "啊，我们都住在玉林！",
   "pinyin": "A, wǒmen dōu zhù zài Yùlín!",
   "kind": "line"
  },
  {
-  "id": "7c33303d1ba3",
-  "who": "VARIOUS_F",
+  "id": "53ee075a69f7",
+  "who": "WULIN",
   "text": "李雅，你好！我问你几个问题。",
   "pinyin": "Lǐ Yǎ, nǐ hǎo! Wǒ wèn nǐ jǐ ge wèntí.",
   "kind": "line"
@@ -1050,8 +1050,8 @@
   "kind": "line"
  },
  {
-  "id": "e563e6c0f9ab",
-  "who": "VARIOUS_F",
+  "id": "70d451d0408b",
+  "who": "WULIN",
   "text": "你今年多大？",
   "pinyin": "Nǐ jīnnián duō dà?",
   "kind": "line"
@@ -1064,8 +1064,8 @@
   "kind": "line"
  },
  {
-  "id": "2e6d3f8b96c6",
-  "who": "VARIOUS_F",
+  "id": "d36eb3d51dfb",
+  "who": "WULIN",
   "text": "你的手机号码是多少？",
   "pinyin": "Nǐ de shǒujī hàomǎ shì duōshao?",
   "kind": "line"
@@ -1078,8 +1078,8 @@
   "kind": "line"
  },
  {
-  "id": "4486694bec64",
-  "who": "VARIOUS_F",
+  "id": "c8b39e989c91",
+  "who": "WULIN",
   "text": "幺三八，二六五七，零四幺八。那你的微信呢？",
   "pinyin": "Yāo sān bā, èr liù wǔ qī, líng sì yāo bā. Nà nǐ de Wēixìn ne?",
   "kind": "line"
@@ -1092,29 +1092,29 @@
   "kind": "line"
  },
  {
-  "id": "8d1df2519038",
-  "who": "VARIOUS_F",
+  "id": "c534dee8b735",
+  "who": "WULIN",
   "text": "好。",
   "pinyin": "Hǎo.",
   "kind": "line"
  },
  {
-  "id": "1f30e4b87712",
+  "id": "e479eeb3f0c4",
   "who": "LEAH",
-  "text": "名字写中文吗？",
-  "pinyin": "Míngzi xiě Zhōngwén ma?",
+  "text": "名字用中文写吗？",
+  "pinyin": "Míngzi yòng Zhōngwén xiě ma?",
   "kind": "line"
  },
  {
-  "id": "227794ee4535",
-  "who": "VARIOUS_F",
+  "id": "c112c068d308",
+  "who": "WULIN",
   "text": "中文、英文都写。",
   "pinyin": "Zhōngwén, Yīngwén dōu xiě.",
   "kind": "line"
  },
  {
-  "id": "e393e327c631",
-  "who": "VARIOUS_F",
+  "id": "902989ffd7d6",
+  "who": "WULIN",
   "text": "李雅，你是我们第一个美国同事！",
   "pinyin": "Lǐ Yǎ, nǐ shì wǒmen dì-yī ge Měiguó tóngshì!",
   "kind": "line"
@@ -1127,8 +1127,8 @@
   "kind": "line"
  },
  {
-  "id": "eff48e997cfc",
-  "who": "VARIOUS_F",
+  "id": "57d8a16ddab6",
+  "who": "WULIN",
   "text": "是啊！大家都很高兴。",
   "pinyin": "Shì a! Dàjiā dōu hěn gāoxìng.",
   "kind": "line"
@@ -1141,8 +1141,8 @@
   "kind": "line"
  },
  {
-  "id": "43adf639bdc6",
-  "who": "VARIOUS_F",
+  "id": "60e1c06d75d1",
+  "who": "WULIN",
   "text": "我？我二十五。",
   "pinyin": "Wǒ? Wǒ èrshíwǔ.",
   "kind": "line"
@@ -1379,13 +1379,6 @@
   "kind": "word"
  },
  {
-  "id": "881a1e3c73b7",
-  "who": "SERENA",
-  "text": "兴",
-  "pinyin": "xīng",
-  "kind": "word"
- },
- {
   "id": "d1bdae474a32",
   "who": "SERENA",
   "text": "请",
@@ -1554,10 +1547,10 @@
   "kind": "line"
  },
  {
-  "id": "0d5a554b9d51",
+  "id": "5c1ca9538647",
   "who": "LEAH",
-  "text": "是也不是！中文名字，我姓李，叫李雅。英文名字，我叫Leah Carter。",
-  "pinyin": "Shì yě bú shì! Zhōngwén míngzi, wǒ xìng Lǐ, jiào Lǐ Yǎ. Yīngwén míngzi, wǒ jiào Leah Carter.",
+  "text": "是，也不是！中文名字，我姓李，叫李雅。英文名字，我叫Leah Carter。",
+  "pinyin": "Shì, yě bú shì! Zhōngwén míngzi, wǒ xìng Lǐ, jiào Lǐ Yǎ. Yīngwén míngzi, wǒ jiào Leah Carter.",
   "kind": "line"
  },
  {
@@ -1596,8 +1589,8 @@
   "kind": "line"
  },
  {
-  "id": "02617ac2a9e6",
-  "who": "VARIOUS_F",
+  "id": "3ce3fa11e2c6",
+  "who": "OLDER_F",
   "text": "你好！你是……？",
   "pinyin": "Nǐ hǎo! Nǐ shì...?",
   "kind": "line"
@@ -1610,8 +1603,8 @@
   "kind": "line"
  },
  {
-  "id": "f1572ecc1d1a",
-  "who": "VARIOUS_F",
+  "id": "d2315225060e",
+  "who": "OLDER_F",
   "text": "我姓赵。",
   "pinyin": "Wǒ xìng Zhào.",
   "kind": "line"
@@ -1624,8 +1617,8 @@
   "kind": "line"
  },
  {
-  "id": "0b0f87544923",
-  "who": "VARIOUS_F",
+  "id": "43a1c5889586",
+  "who": "OLDER_F",
   "text": "我也很高兴认识你。李雅，好名字！",
   "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ. Lǐ Yǎ, hǎo míngzi!",
   "kind": "line"
@@ -1638,8 +1631,8 @@
   "kind": "line"
  },
  {
-  "id": "347106b13028",
-  "who": "VARIOUS_F",
+  "id": "198d759cbd44",
+  "who": "OLDER_F",
   "text": "再见！",
   "pinyin": "Zàijiàn!",
   "kind": "line"
@@ -1974,15 +1967,15 @@
   "kind": "word"
  },
  {
-  "id": "6dd1c403c6af",
-  "who": "VARIOUS_F",
+  "id": "b023abe3aac8",
+  "who": "YOUNG_F",
   "text": "你们好，我叫金敏。我是韩国人，我在四川大学学习汉语。",
   "pinyin": "Nǐmen hǎo, wǒ jiào Jīn Mǐn. Wǒ shì Hánguó rén, wǒ zài Sìchuān Dàxué xuéxí Hànyǔ.",
   "kind": "line"
  },
  {
-  "id": "a600b68b39d7",
-  "who": "VARIOUS_M",
+  "id": "c77c6163e0be",
+  "who": "DAWEI",
   "text": "我叫大卫，我是英国人。我在成都工作，我是老师。",
   "pinyin": "Wǒ jiào Dàwèi, wǒ shì Yīngguó rén. Wǒ zài Chéngdū gōngzuò, wǒ shì lǎoshī.",
   "kind": "line"
@@ -2002,10 +1995,10 @@
   "kind": "line"
  },
  {
-  "id": "5cd60c44e3bb",
+  "id": "68d83d5246d1",
   "who": "NARRATOR",
-  "text": "高峰。你好！我叫高峰，我是重庆人。。我是医生，我在成都工作，住在玉林。。我学习英语，会说一点儿英语。我不是英语老师，我是学生！。你是哪国人？你会说汉语吗？我们都是学生！",
-  "pinyin": "Gāo Fēng. Nǐ hǎo! Wǒ jiào Gāo Fēng, wǒ shì Chóngqìng rén.. Wǒ shì yīshēng, wǒ zài Chéngdū gōngzuò, zhù zài Yùlín.. Wǒ xuéxí Yīngyǔ, huì shuō yìdiǎnr Yīngyǔ. Wǒ bú shì Yīngyǔ lǎoshī, wǒ shì xuésheng!. Nǐ shì nǎ guó rén? Nǐ huì shuō Hànyǔ ma? Wǒmen dōu shì xuésheng!",
+  "text": "高峰。你好！我叫高峰，我是重庆人。。我是医生，我在成都工作，住在玉林。。我学习英语，会说一点儿英语。。你是哪国人？你会说汉语吗？我们一起学习吧！",
+  "pinyin": "Gāo Fēng. Nǐ hǎo! Wǒ jiào Gāo Fēng, wǒ shì Chóngqìng rén.. Wǒ shì yīshēng, wǒ zài Chéngdū gōngzuò, zhù zài Yùlín.. Wǒ xuéxí Yīngyǔ, huì shuō yìdiǎnr Yīngyǔ.. Nǐ shì nǎ guó rén? Nǐ huì shuō Hànyǔ ma? Wǒmen yìqǐ xuéxí ba!",
   "kind": "line"
  },
  {
@@ -2275,6 +2268,13 @@
   "kind": "word"
  },
  {
+  "id": "b57245c10b55",
+  "who": "SERENA",
+  "text": "这个",
+  "pinyin": "zhège",
+  "kind": "word"
+ },
+ {
   "id": "27a41c7847eb",
   "who": "SERENA",
   "text": "今",
@@ -2338,10 +2338,10 @@
   "kind": "line"
  },
  {
-  "id": "0d826cd92cc9",
-  "who": "VARIOUS_M",
-  "text": "我住幺零八。",
-  "pinyin": "Wǒ zhù yāo líng bā.",
+  "id": "ece08e44b757",
+  "who": "OLDER_M",
+  "text": "我住在幺零八。",
+  "pinyin": "Wǒ zhù zài yāo líng bā.",
   "kind": "line"
  },
  {
@@ -2352,13 +2352,6 @@
   "kind": "line"
  },
  {
-  "id": "b57245c10b55",
-  "who": "SERENA",
-  "text": "这个",
-  "pinyin": "zhège",
-  "kind": "word"
- },
- {
   "id": "c48bd662c825",
   "who": "SERENA",
   "text": "我的",
@@ -2366,10 +2359,10 @@
   "kind": "word"
  },
  {
-  "id": "d3dcaf5be4c9",
+  "id": "17f536c684c2",
   "who": "NARRATOR",
-  "text": "玉林语言交换报名表名字：王芳。英文名字：Fiona。国籍：中国。年龄：20岁。手机号码：139 8012 6615。微信号：wangfang_cd。工作：大学生（四川大学）。会说：普通话、英语、四川话。学习：英语。自我介绍：大家好！我叫王芳，今年二十岁，是成都人。我是大学生，在四川大学学习英语。我住在玉林。我会说一点儿英语。我有很多问题！很高兴认识大家！。",
-  "pinyin": "Yùlín yǔyán jiāohuàn bàomíng biǎo míngzi: Wáng Fāng. Yīngwén míngzi: Fiona. Guójí: Zhōngguó. Niánlíng: 20 suì. Shǒujī hàomǎ: 139 8012 6615. Wēixìn hào: Wangfang_cd. Gōngzuò: Dàxuéshēng (Sìchuān Dàxué). Huì shuō: Pǔtōnghuà, Yīngyǔ, Sìchuānhuà. Xuéxí: Yīngyǔ. Zìwǒ jièshào: Dàjiā hǎo! Wǒ jiào Wáng Fāng, jīnnián èrshí suì, shì Chéngdū rén. Wǒ shì dàxuéshēng, zài Sìchuān Dàxué xuéxí Yīngyǔ. Wǒ zhù zài Yùlín. Wǒ huì shuō yìdiǎnr Yīngyǔ. Wǒ yǒu hěn duō wèntí! Hěn gāoxìng rènshi dàjiā!.",
+  "text": "玉林语言交换报名表名字：王芳。英文名字：Fiona。国籍：中国。年龄：20岁。手机号码：139 8012 6615。微信号：wangfang_cd。大学：四川大学。会说：普通话、英语、四川话。学习：英语。自我介绍：大家好！我叫王芳，今年二十岁，是成都人。我是大学生，在四川大学学习英语。我住在玉林。我会说一点儿英语。我有很多问题想问大家！很高兴认识大家！。",
+  "pinyin": "Yùlín yǔyán jiāohuàn bàomíng biǎo míngzi: Wáng Fāng. Yīngwén míngzi: Fiona. Guójí: Zhōngguó. Niánlíng: 20 suì. Shǒujī hàomǎ: 139 8012 6615. Wēixìn hào: Wangfang_cd. Dàxué: Sìchuān Dàxué. Huì shuō: Pǔtōnghuà, Yīngyǔ, Sìchuānhuà. Xuéxí: Yīngyǔ. Zìwǒ jièshào: Dàjiā hǎo! Wǒ jiào Wáng Fāng, jīnnián èrshí suì, shì Chéngdū rén. Wǒ shì dàxuéshēng, zài Sìchuān Dàxué xuéxí Yīngyǔ. Wǒ zhù zài Yùlín. Wǒ huì shuō yìdiǎnr Yīngyǔ. Wǒ yǒu hěn duō wèntí xiǎng wèn dàjiā! Hěn gāoxìng rènshi dàjiā!.",
   "kind": "line"
  },
  {
@@ -2457,10 +2450,24 @@
   "kind": "line"
  },
  {
+  "id": "f87977ce5048",
+  "who": "GAO",
+  "text": "你是哪国人？",
+  "pinyin": "Nǐ shì nǎ guó rén?",
+  "kind": "line"
+ },
+ {
   "id": "f4c50db0e57d",
   "who": "SERENA",
   "text": "你是哪国人？",
   "pinyin": "Nǐ shì nǎ guó rén?",
+  "kind": "line"
+ },
+ {
+  "id": "e563e6c0f9ab",
+  "who": "VARIOUS_F",
+  "text": "你今年多大？",
+  "pinyin": "Nǐ jīnnián duō dà?",
   "kind": "line"
  },
  {
@@ -2674,1651 +2681,6 @@
   "kind": "line"
  },
  {
-  "id": "2e6da87708e2",
-  "who": "LEAH",
-  "text": "你是李雅吗？",
-  "pinyin": "Nǐ shì Lǐ Yǎ ma?",
-  "kind": "line"
- },
- {
-  "id": "e07ebef43e93",
-  "who": "LEAH",
-  "text": "你是陈静吗？",
-  "pinyin": "Nǐ shì Chén Jìng ma?",
-  "kind": "line"
- },
- {
-  "id": "79356ab2cfd7",
-  "who": "LEAH",
-  "text": "你是经理吗？",
-  "pinyin": "Nǐ shì jīnglǐ ma?",
-  "kind": "line"
- },
- {
-  "id": "b4e87c9cf8e1",
-  "who": "SERENA",
-  "text": "麻",
-  "pinyin": "má",
-  "kind": "syllable"
- },
- {
-  "id": "62c885ec515a",
-  "who": "SERENA",
-  "text": "骂",
-  "pinyin": "mà",
-  "kind": "syllable"
- },
- {
-  "id": "1c161a9efb85",
-  "who": "SERENA",
-  "text": "拔",
-  "pinyin": "bá",
-  "kind": "syllable"
- },
- {
-  "id": "47a50edbf176",
-  "who": "SERENA",
-  "text": "把",
-  "pinyin": "bǎ",
-  "kind": "syllable"
- },
- {
-  "id": "a487bdb308bd",
-  "who": "SERENA",
-  "text": "爸",
-  "pinyin": "bà",
-  "kind": "syllable"
- },
- {
-  "id": "55b18fdc5f0d",
-  "who": "SERENA",
-  "text": "搭",
-  "pinyin": "dā",
-  "kind": "syllable"
- },
- {
-  "id": "db3879a56cca",
-  "who": "SERENA",
-  "text": "达",
-  "pinyin": "dá",
-  "kind": "syllable"
- },
- {
-  "id": "9758dd87350c",
-  "who": "SERENA",
-  "text": "打",
-  "pinyin": "dǎ",
-  "kind": "syllable"
- },
- {
-  "id": "8d9435843b3e",
-  "who": "SERENA",
-  "text": "汤",
-  "pinyin": "tāng",
-  "kind": "syllable"
- },
- {
-  "id": "b7ecceeb88c8",
-  "who": "SERENA",
-  "text": "糖",
-  "pinyin": "táng",
-  "kind": "syllable"
- },
- {
-  "id": "29ac8fe0c969",
-  "who": "SERENA",
-  "text": "躺",
-  "pinyin": "tǎng",
-  "kind": "syllable"
- },
- {
-  "id": "272b5b585a58",
-  "who": "SERENA",
-  "text": "烫",
-  "pinyin": "tàng",
-  "kind": "syllable"
- },
- {
-  "id": "4dc0250b4fd4",
-  "who": "SERENA",
-  "text": "使",
-  "pinyin": "shǐ",
-  "kind": "syllable"
- },
- {
-  "id": "184cf72f767f",
-  "who": "SERENA",
-  "text": "衣",
-  "pinyin": "yī",
-  "kind": "syllable"
- },
- {
-  "id": "9fad8328486d",
-  "who": "SERENA",
-  "text": "椅",
-  "pinyin": "yǐ",
-  "kind": "syllable"
- },
- {
-  "id": "f5be184bbd96",
-  "who": "SERENA",
-  "text": "意",
-  "pinyin": "yì",
-  "kind": "syllable"
- },
- {
-  "id": "9396ec001454",
-  "who": "SERENA",
-  "text": "屋",
-  "pinyin": "wū",
-  "kind": "syllable"
- },
- {
-  "id": "687a846b19fa",
-  "who": "SERENA",
-  "text": "无",
-  "pinyin": "wú",
-  "kind": "syllable"
- },
- {
-  "id": "a20769545660",
-  "who": "SERENA",
-  "text": "物",
-  "pinyin": "wù",
-  "kind": "syllable"
- },
- {
-  "id": "22caa66cf7cc",
-  "who": "SERENA",
-  "text": "飞",
-  "pinyin": "fēi",
-  "kind": "syllable"
- },
- {
-  "id": "71b96a29031a",
-  "who": "SERENA",
-  "text": "肥",
-  "pinyin": "féi",
-  "kind": "syllable"
- },
- {
-  "id": "bad3ff83d410",
-  "who": "SERENA",
-  "text": "匪",
-  "pinyin": "fěi",
-  "kind": "syllable"
- },
- {
-  "id": "5cc5766668a2",
-  "who": "SERENA",
-  "text": "费",
-  "pinyin": "fèi",
-  "kind": "syllable"
- },
- {
-  "id": "63dc49f70560",
-  "who": "SERENA",
-  "text": "通",
-  "pinyin": "tōng",
-  "kind": "syllable"
- },
- {
-  "id": "2fd6872f93dd",
-  "who": "SERENA",
-  "text": "桶",
-  "pinyin": "tǒng",
-  "kind": "syllable"
- },
- {
-  "id": "8a87b847287d",
-  "who": "SERENA",
-  "text": "痛",
-  "pinyin": "tòng",
-  "kind": "syllable"
- },
- {
-  "id": "02c3f3ab1ecd",
-  "who": "SERENA",
-  "text": "青",
-  "pinyin": "qīng",
-  "kind": "syllable"
- },
- {
-  "id": "1c567bb32634",
-  "who": "SERENA",
-  "text": "情",
-  "pinyin": "qíng",
-  "kind": "syllable"
- },
- {
-  "id": "c9dbcbd5811f",
-  "who": "SERENA",
-  "text": "庆",
-  "pinyin": "qìng",
-  "kind": "syllable"
- },
- {
-  "id": "9570484ed7ef",
-  "who": "SERENA",
-  "text": "接",
-  "pinyin": "jiē",
-  "kind": "syllable"
- },
- {
-  "id": "9668556797ad",
-  "who": "SERENA",
-  "text": "节",
-  "pinyin": "jié",
-  "kind": "syllable"
- },
- {
-  "id": "282860df1470",
-  "who": "SERENA",
-  "text": "姐",
-  "pinyin": "jiě",
-  "kind": "syllable"
- },
- {
-  "id": "08cdb298d7c0",
-  "who": "SERENA",
-  "text": "借",
-  "pinyin": "jiè",
-  "kind": "syllable"
- },
- {
-  "id": "5d74ee072e2d",
-  "who": "SERENA",
-  "text": "咸",
-  "pinyin": "xián",
-  "kind": "syllable"
- },
- {
-  "id": "03b9f4cbadd5",
-  "who": "SERENA",
-  "text": "险",
-  "pinyin": "xiǎn",
-  "kind": "syllable"
- },
- {
-  "id": "f643343c9298",
-  "who": "SERENA",
-  "text": "线",
-  "pinyin": "xiàn",
-  "kind": "syllable"
- },
- {
-  "id": "020f2a1fea02",
-  "who": "SERENA",
-  "text": "锅",
-  "pinyin": "guō",
-  "kind": "syllable"
- },
- {
-  "id": "72f42196b8db",
-  "who": "SERENA",
-  "text": "果",
-  "pinyin": "guǒ",
-  "kind": "syllable"
- },
- {
-  "id": "da8ed010a9de",
-  "who": "SERENA",
-  "text": "过",
-  "pinyin": "guò",
-  "kind": "syllable"
- },
- {
-  "id": "2240c609353f",
-  "who": "SERENA",
-  "text": "知",
-  "pinyin": "zhī",
-  "kind": "syllable"
- },
- {
-  "id": "c6712b6a1aa6",
-  "who": "SERENA",
-  "text": "直",
-  "pinyin": "zhí",
-  "kind": "syllable"
- },
- {
-  "id": "fc1c86200dc9",
-  "who": "SERENA",
-  "text": "纸",
-  "pinyin": "zhǐ",
-  "kind": "syllable"
- },
- {
-  "id": "46147928f35a",
-  "who": "SERENA",
-  "text": "志",
-  "pinyin": "zhì",
-  "kind": "syllable"
- },
- {
-  "id": "c59895f8109d",
-  "who": "SERENA",
-  "text": "灰",
-  "pinyin": "huī",
-  "kind": "syllable"
- },
- {
-  "id": "39f665fc98a1",
-  "who": "SERENA",
-  "text": "回",
-  "pinyin": "huí",
-  "kind": "syllable"
- },
- {
-  "id": "71d97c734516",
-  "who": "SERENA",
-  "text": "悔",
-  "pinyin": "huǐ",
-  "kind": "syllable"
- },
- {
-  "id": "9469907f85a9",
-  "who": "SERENA",
-  "text": "优",
-  "pinyin": "yōu",
-  "kind": "syllable"
- },
- {
-  "id": "a5647c58c73a",
-  "who": "SERENA",
-  "text": "油",
-  "pinyin": "yóu",
-  "kind": "syllable"
- },
- {
-  "id": "b26a509e6149",
-  "who": "SERENA",
-  "text": "有",
-  "pinyin": "yǒu",
-  "kind": "syllable"
- },
- {
-  "id": "40ec16b8c7ed",
-  "who": "SERENA",
-  "text": "又",
-  "pinyin": "yòu",
-  "kind": "syllable"
- },
- {
-  "id": "85ae944efab8",
-  "who": "SERENA",
-  "text": "穿",
-  "pinyin": "chuān",
-  "kind": "syllable"
- },
- {
-  "id": "eeefd64ce14e",
-  "who": "SERENA",
-  "text": "船",
-  "pinyin": "chuán",
-  "kind": "syllable"
- },
- {
-  "id": "6ae662633623",
-  "who": "SERENA",
-  "text": "喘",
-  "pinyin": "chuǎn",
-  "kind": "syllable"
- },
- {
-  "id": "53838481e945",
-  "who": "SERENA",
-  "text": "串",
-  "pinyin": "chuàn",
-  "kind": "syllable"
- },
- {
-  "id": "7ecaeec8684d",
-  "who": "SERENA",
-  "text": "烟",
-  "pinyin": "yān",
-  "kind": "syllable"
- },
- {
-  "id": "5a558f85e4b8",
-  "who": "SERENA",
-  "text": "盐",
-  "pinyin": "yán",
-  "kind": "syllable"
- },
- {
-  "id": "aaacf0d20e5a",
-  "who": "SERENA",
-  "text": "眼",
-  "pinyin": "yǎn",
-  "kind": "syllable"
- },
- {
-  "id": "25430da17ae4",
-  "who": "SERENA",
-  "text": "验",
-  "pinyin": "yàn",
-  "kind": "syllable"
- },
- {
-  "id": "005de7d9b016",
-  "who": "SERENA",
-  "text": "书",
-  "pinyin": "shū",
-  "kind": "syllable"
- },
- {
-  "id": "09f56d88de69",
-  "who": "SERENA",
-  "text": "熟",
-  "pinyin": "shú",
-  "kind": "syllable"
- },
- {
-  "id": "c2c71be0ae27",
-  "who": "SERENA",
-  "text": "鼠",
-  "pinyin": "shǔ",
-  "kind": "syllable"
- },
- {
-  "id": "995441930e24",
-  "who": "SERENA",
-  "text": "树",
-  "pinyin": "shù",
-  "kind": "syllable"
- },
- {
-  "id": "ed209a7ba6ae",
-  "who": "SERENA",
-  "text": "方",
-  "pinyin": "fāng",
-  "kind": "syllable"
- },
- {
-  "id": "a0c20522f540",
-  "who": "SERENA",
-  "text": "房",
-  "pinyin": "fáng",
-  "kind": "syllable"
- },
- {
-  "id": "ea379af6b339",
-  "who": "SERENA",
-  "text": "访",
-  "pinyin": "fǎng",
-  "kind": "syllable"
- },
- {
-  "id": "8ac6580714ae",
-  "who": "SERENA",
-  "text": "放",
-  "pinyin": "fàng",
-  "kind": "syllable"
- },
- {
-  "id": "6c495f02640c",
-  "who": "SERENA",
-  "text": "逼",
-  "pinyin": "bī",
-  "kind": "syllable"
- },
- {
-  "id": "42a28ca78dca",
-  "who": "SERENA",
-  "text": "鼻",
-  "pinyin": "bí",
-  "kind": "syllable"
- },
- {
-  "id": "288dd01b8b43",
-  "who": "SERENA",
-  "text": "笔",
-  "pinyin": "bǐ",
-  "kind": "syllable"
- },
- {
-  "id": "af7cedba2b52",
-  "who": "SERENA",
-  "text": "必",
-  "pinyin": "bì",
-  "kind": "syllable"
- },
- {
-  "id": "706874d259c3",
-  "who": "SERENA",
-  "text": "温",
-  "pinyin": "wēn",
-  "kind": "syllable"
- },
- {
-  "id": "ec52a447ac22",
-  "who": "SERENA",
-  "text": "吻",
-  "pinyin": "wěn",
-  "kind": "syllable"
- },
- {
-  "id": "44be43c6e65b",
-  "who": "SERENA",
-  "text": "腰",
-  "pinyin": "yāo",
-  "kind": "syllable"
- },
- {
-  "id": "3c820114c1b2",
-  "who": "SERENA",
-  "text": "摇",
-  "pinyin": "yáo",
-  "kind": "syllable"
- },
- {
-  "id": "9264058fef91",
-  "who": "SERENA",
-  "text": "咬",
-  "pinyin": "yǎo",
-  "kind": "syllable"
- },
- {
-  "id": "8304ee300102",
-  "who": "SERENA",
-  "text": "药",
-  "pinyin": "yào",
-  "kind": "syllable"
- },
- {
-  "id": "f29c27a72dd8",
-  "who": "SERENA",
-  "text": "骑",
-  "pinyin": "qí",
-  "kind": "syllable"
- },
- {
-  "id": "ca3c0f5d3907",
-  "who": "SERENA",
-  "text": "西",
-  "pinyin": "xī",
-  "kind": "syllable"
- },
- {
-  "id": "c7e9e45a17ea",
-  "who": "SERENA",
-  "text": "洗",
-  "pinyin": "xǐ",
-  "kind": "syllable"
- },
- {
-  "id": "d2724df4098e",
-  "who": "SERENA",
-  "text": "细",
-  "pinyin": "xì",
-  "kind": "syllable"
- },
- {
-  "id": "a45f55a439de",
-  "who": "SERENA",
-  "text": "猪",
-  "pinyin": "zhū",
-  "kind": "syllable"
- },
- {
-  "id": "217f630ac0e1",
-  "who": "SERENA",
-  "text": "竹",
-  "pinyin": "zhú",
-  "kind": "syllable"
- },
- {
-  "id": "7064c959bf78",
-  "who": "SERENA",
-  "text": "主",
-  "pinyin": "zhǔ",
-  "kind": "syllable"
- },
- {
-  "id": "cacc50237f22",
-  "who": "SERENA",
-  "text": "鸡",
-  "pinyin": "jī",
-  "kind": "syllable"
- },
- {
-  "id": "b0022894c4d7",
-  "who": "SERENA",
-  "text": "急",
-  "pinyin": "jí",
-  "kind": "syllable"
- },
- {
-  "id": "0ce37478a631",
-  "who": "SERENA",
-  "text": "记",
-  "pinyin": "jì",
-  "kind": "syllable"
- },
- {
-  "id": "4f9b215fa1fb",
-  "who": "SERENA",
-  "text": "夫",
-  "pinyin": "fū",
-  "kind": "syllable"
- },
- {
-  "id": "74547714355c",
-  "who": "SERENA",
-  "text": "福",
-  "pinyin": "fú",
-  "kind": "syllable"
- },
- {
-  "id": "afac6740d9f6",
-  "who": "SERENA",
-  "text": "府",
-  "pinyin": "fǔ",
-  "kind": "syllable"
- },
- {
-  "id": "01053f3d0c06",
-  "who": "SERENA",
-  "text": "父",
-  "pinyin": "fù",
-  "kind": "syllable"
- },
- {
-  "id": "9dc3590989f1",
-  "who": "SERENA",
-  "text": "弯",
-  "pinyin": "wān",
-  "kind": "syllable"
- },
- {
-  "id": "de10df62cb04",
-  "who": "SERENA",
-  "text": "玩",
-  "pinyin": "wán",
-  "kind": "syllable"
- },
- {
-  "id": "c00fee29f397",
-  "who": "SERENA",
-  "text": "晚",
-  "pinyin": "wǎn",
-  "kind": "syllable"
- },
- {
-  "id": "c070278846c9",
-  "who": "SERENA",
-  "text": "万",
-  "pinyin": "wàn",
-  "kind": "syllable"
- },
- {
-  "id": "6c08347c2980",
-  "who": "SERENA",
-  "text": "英",
-  "pinyin": "yīng",
-  "kind": "syllable"
- },
- {
-  "id": "e121e04dc7f8",
-  "who": "SERENA",
-  "text": "赢",
-  "pinyin": "yíng",
-  "kind": "syllable"
- },
- {
-  "id": "1cea50077520",
-  "who": "SERENA",
-  "text": "影",
-  "pinyin": "yǐng",
-  "kind": "syllable"
- },
- {
-  "id": "edb725ebe651",
-  "who": "SERENA",
-  "text": "硬",
-  "pinyin": "yìng",
-  "kind": "syllable"
- },
- {
-  "id": "8c346d477b26",
-  "who": "SERENA",
-  "text": "冤",
-  "pinyin": "yuān",
-  "kind": "syllable"
- },
- {
-  "id": "d7cebd655f27",
-  "who": "SERENA",
-  "text": "园",
-  "pinyin": "yuán",
-  "kind": "syllable"
- },
- {
-  "id": "3d4d95364ecd",
-  "who": "SERENA",
-  "text": "远",
-  "pinyin": "yuǎn",
-  "kind": "syllable"
- },
- {
-  "id": "5212f4aa04db",
-  "who": "SERENA",
-  "text": "院",
-  "pinyin": "yuàn",
-  "kind": "syllable"
- },
- {
-  "id": "1d39d8e4ac72",
-  "who": "SERENA",
-  "text": "夺",
-  "pinyin": "duó",
-  "kind": "syllable"
- },
- {
-  "id": "4e1e0b2e9759",
-  "who": "SERENA",
-  "text": "朵",
-  "pinyin": "duǒ",
-  "kind": "syllable"
- },
- {
-  "id": "3b896a4801e7",
-  "who": "SERENA",
-  "text": "剁",
-  "pinyin": "duò",
-  "kind": "syllable"
- },
- {
-  "id": "d84ba7a45973",
-  "who": "SERENA",
-  "text": "低",
-  "pinyin": "dī",
-  "kind": "syllable"
- },
- {
-  "id": "64a1c67fb0eb",
-  "who": "SERENA",
-  "text": "敌",
-  "pinyin": "dí",
-  "kind": "syllable"
- },
- {
-  "id": "7922bc5aa220",
-  "who": "SERENA",
-  "text": "底",
-  "pinyin": "dǐ",
-  "kind": "syllable"
- },
- {
-  "id": "532c0ce62b1c",
-  "who": "SERENA",
-  "text": "弟",
-  "pinyin": "dì",
-  "kind": "syllable"
- },
- {
-  "id": "db31ed9f195c",
-  "who": "SERENA",
-  "text": "梯",
-  "pinyin": "tī",
-  "kind": "syllable"
- },
- {
-  "id": "67cec76d1e02",
-  "who": "SERENA",
-  "text": "体",
-  "pinyin": "tǐ",
-  "kind": "syllable"
- },
- {
-  "id": "c15989be8a37",
-  "who": "SERENA",
-  "text": "替",
-  "pinyin": "tì",
-  "kind": "syllable"
- },
- {
-  "id": "810e1aeabdb6",
-  "who": "SERENA",
-  "text": "星",
-  "pinyin": "xīng",
-  "kind": "syllable"
- },
- {
-  "id": "8cb77d6e857e",
-  "who": "SERENA",
-  "text": "形",
-  "pinyin": "xíng",
-  "kind": "syllable"
- },
- {
-  "id": "4e8e2814f15b",
-  "who": "SERENA",
-  "text": "醒",
-  "pinyin": "xǐng",
-  "kind": "syllable"
- },
- {
-  "id": "4bedbd8ebc7f",
-  "who": "SERENA",
-  "text": "眯",
-  "pinyin": "mī",
-  "kind": "syllable"
- },
- {
-  "id": "956550975712",
-  "who": "SERENA",
-  "text": "迷",
-  "pinyin": "mí",
-  "kind": "syllable"
- },
- {
-  "id": "65b19bc9d0ae",
-  "who": "SERENA",
-  "text": "米",
-  "pinyin": "mǐ",
-  "kind": "syllable"
- },
- {
-  "id": "4c1fa2b2feab",
-  "who": "SERENA",
-  "text": "蜜",
-  "pinyin": "mì",
-  "kind": "syllable"
- },
- {
-  "id": "902903f614a0",
-  "who": "SERENA",
-  "text": "哥哥",
-  "pinyin": "gē ge",
-  "kind": "word"
- },
- {
-  "id": "58b7c5feae39",
-  "who": "SERENA",
-  "text": "桌子",
-  "pinyin": "zhuō zi",
-  "kind": "word"
- },
- {
-  "id": "953709ed438e",
-  "who": "SERENA",
-  "text": "衣服",
-  "pinyin": "yī fu",
-  "kind": "word"
- },
- {
-  "id": "a5873ec36933",
-  "who": "SERENA",
-  "text": "东西",
-  "pinyin": "dōng xi",
-  "kind": "word"
- },
- {
-  "id": "fd50270cc0c8",
-  "who": "SERENA",
-  "text": "休息",
-  "pinyin": "xiū xi",
-  "kind": "word"
- },
- {
-  "id": "52ef2af6fda6",
-  "who": "SERENA",
-  "text": "今天",
-  "pinyin": "jīn tiān",
-  "kind": "word"
- },
- {
-  "id": "aebbc7cbe0c6",
-  "who": "SERENA",
-  "text": "咖啡",
-  "pinyin": "kā fēi",
-  "kind": "word"
- },
- {
-  "id": "caccdb74eb74",
-  "who": "SERENA",
-  "text": "飞机",
-  "pinyin": "fēi jī",
-  "kind": "word"
- },
- {
-  "id": "29a5df6f495a",
-  "who": "SERENA",
-  "text": "星期",
-  "pinyin": "xīng qī",
-  "kind": "word"
- },
- {
-  "id": "2efad741b0f5",
-  "who": "SERENA",
-  "text": "沙发",
-  "pinyin": "shā fā",
-  "kind": "word"
- },
- {
-  "id": "5b47be0c365d",
-  "who": "SERENA",
-  "text": "喝茶",
-  "pinyin": "hē chá",
-  "kind": "word"
- },
- {
-  "id": "166f5b8ded45",
-  "who": "SERENA",
-  "text": "公园",
-  "pinyin": "gōng yuán",
-  "kind": "word"
- },
- {
-  "id": "abd998e0a337",
-  "who": "SERENA",
-  "text": "欢迎",
-  "pinyin": "huān yíng",
-  "kind": "word"
- },
- {
-  "id": "eff056367f23",
-  "who": "SERENA",
-  "text": "非常",
-  "pinyin": "fēi cháng",
-  "kind": "word"
- },
- {
-  "id": "22d4e5c9bcd8",
-  "who": "SERENA",
-  "text": "生活",
-  "pinyin": "shēng huó",
-  "kind": "word"
- },
- {
-  "id": "9fd304704dcc",
-  "who": "SERENA",
-  "text": "喝水",
-  "pinyin": "hē shuǐ",
-  "kind": "word"
- },
- {
-  "id": "a10993d78341",
-  "who": "SERENA",
-  "text": "身体",
-  "pinyin": "shēn tǐ",
-  "kind": "word"
- },
- {
-  "id": "d5fd0fcb13c5",
-  "who": "SERENA",
-  "text": "机场",
-  "pinyin": "jī chǎng",
-  "kind": "word"
- },
- {
-  "id": "d618360681c7",
-  "who": "SERENA",
-  "text": "铅笔",
-  "pinyin": "qiān bǐ",
-  "kind": "word"
- },
- {
-  "id": "a4db9ea545da",
-  "who": "SERENA",
-  "text": "方法",
-  "pinyin": "fāng fǎ",
-  "kind": "word"
- },
- {
-  "id": "4da9253c8a43",
-  "who": "SERENA",
-  "text": "开始",
-  "pinyin": "kāi shǐ",
-  "kind": "word"
- },
- {
-  "id": "6ac7cd5bb669",
-  "who": "SERENA",
-  "text": "吃饭",
-  "pinyin": "chī fàn",
-  "kind": "word"
- },
- {
-  "id": "e35befaeeff5",
-  "who": "SERENA",
-  "text": "商店",
-  "pinyin": "shāng diàn",
-  "kind": "word"
- },
- {
-  "id": "fb82c03ff2da",
-  "who": "SERENA",
-  "text": "天气",
-  "pinyin": "tiān qì",
-  "kind": "word"
- },
- {
-  "id": "c7acecf4d528",
-  "who": "SERENA",
-  "text": "音乐",
-  "pinyin": "yīn yuè",
-  "kind": "word"
- },
- {
-  "id": "d3a6bd14d4d4",
-  "who": "SERENA",
-  "text": "朋友",
-  "pinyin": "péng you",
-  "kind": "word"
- },
- {
-  "id": "744ce94b1b02",
-  "who": "SERENA",
-  "text": "房子",
-  "pinyin": "fáng zi",
-  "kind": "word"
- },
- {
-  "id": "973cc79cf878",
-  "who": "SERENA",
-  "text": "裙子",
-  "pinyin": "qún zi",
-  "kind": "word"
- },
- {
-  "id": "799c1186d681",
-  "who": "SERENA",
-  "text": "孩子",
-  "pinyin": "hái zi",
-  "kind": "word"
- },
- {
-  "id": "3d35a3b9997d",
-  "who": "SERENA",
-  "text": "爷爷",
-  "pinyin": "yé ye",
-  "kind": "word"
- },
- {
-  "id": "7361121066a8",
-  "who": "SERENA",
-  "text": "明天",
-  "pinyin": "míng tiān",
-  "kind": "word"
- },
- {
-  "id": "0b4a07e3029c",
-  "who": "SERENA",
-  "text": "房间",
-  "pinyin": "fáng jiān",
-  "kind": "word"
- },
- {
-  "id": "086777c1c4d1",
-  "who": "SERENA",
-  "text": "时间",
-  "pinyin": "shí jiān",
-  "kind": "word"
- },
- {
-  "id": "6537da530142",
-  "who": "SERENA",
-  "text": "昨天",
-  "pinyin": "zuó tiān",
-  "kind": "word"
- },
- {
-  "id": "c6d018892f77",
-  "who": "SERENA",
-  "text": "国家",
-  "pinyin": "guó jiā",
-  "kind": "word"
- },
- {
-  "id": "95b6bda6b990",
-  "who": "SERENA",
-  "text": "结婚",
-  "pinyin": "jié hūn",
-  "kind": "word"
- },
- {
-  "id": "df666e140e2b",
-  "who": "SERENA",
-  "text": "银行",
-  "pinyin": "yín háng",
-  "kind": "word"
- },
- {
-  "id": "752c87eb7826",
-  "who": "SERENA",
-  "text": "回答",
-  "pinyin": "huí dá",
-  "kind": "word"
- },
- {
-  "id": "5d8d8e7afeeb",
-  "who": "SERENA",
-  "text": "足球",
-  "pinyin": "zú qiú",
-  "kind": "word"
- },
- {
-  "id": "e59364b074d1",
-  "who": "SERENA",
-  "text": "邮局",
-  "pinyin": "yóu jú",
-  "kind": "word"
- },
- {
-  "id": "c9977bc90cf8",
-  "who": "SERENA",
-  "text": "苹果",
-  "pinyin": "píng guǒ",
-  "kind": "word"
- },
- {
-  "id": "92eb9716c2ed",
-  "who": "SERENA",
-  "text": "牛奶",
-  "pinyin": "niú nǎi",
-  "kind": "word"
- },
- {
-  "id": "1e3b9232d1a0",
-  "who": "SERENA",
-  "text": "游泳",
-  "pinyin": "yóu yǒng",
-  "kind": "word"
- },
- {
-  "id": "188a7c830a7d",
-  "who": "SERENA",
-  "text": "词典",
-  "pinyin": "cí diǎn",
-  "kind": "word"
- },
- {
-  "id": "64ad8564a762",
-  "who": "SERENA",
-  "text": "啤酒",
-  "pinyin": "pí jiǔ",
-  "kind": "word"
- },
- {
-  "id": "3c73fea88157",
-  "who": "SERENA",
-  "text": "没有",
-  "pinyin": "méi yǒu",
-  "kind": "word"
- },
- {
-  "id": "4eb9c28655ca",
-  "who": "SERENA",
-  "text": "学校",
-  "pinyin": "xué xiào",
-  "kind": "word"
- },
- {
-  "id": "b3c7dc51253b",
-  "who": "SERENA",
-  "text": "颜色",
-  "pinyin": "yán sè",
-  "kind": "word"
- },
- {
-  "id": "c6cf2e7259c6",
-  "who": "SERENA",
-  "text": "邮票",
-  "pinyin": "yóu piào",
-  "kind": "word"
- },
- {
-  "id": "97c18871a91f",
-  "who": "SERENA",
-  "text": "然后",
-  "pinyin": "rán hòu",
-  "kind": "word"
- },
- {
-  "id": "412931917777",
-  "who": "SERENA",
-  "text": "游戏",
-  "pinyin": "yóu xì",
-  "kind": "word"
- },
- {
-  "id": "113c3ae69498",
-  "who": "SERENA",
-  "text": "喜欢",
-  "pinyin": "xǐ huan",
-  "kind": "word"
- },
- {
-  "id": "ab32fed664d4",
-  "who": "SERENA",
-  "text": "姐姐",
-  "pinyin": "jiě jie",
-  "kind": "word"
- },
- {
-  "id": "ed855bf84c2f",
-  "who": "SERENA",
-  "text": "早上",
-  "pinyin": "zǎo shang",
-  "kind": "word"
- },
- {
-  "id": "565a5de7b4e6",
-  "who": "SERENA",
-  "text": "椅子",
-  "pinyin": "yǐ zi",
-  "kind": "word"
- },
- {
-  "id": "0c2dbdf4bb72",
-  "who": "SERENA",
-  "text": "奶奶",
-  "pinyin": "nǎi nai",
-  "kind": "word"
- },
- {
-  "id": "b1d732fdf970",
-  "who": "SERENA",
-  "text": "北京",
-  "pinyin": "Běi jīng",
-  "kind": "word"
- },
- {
-  "id": "7ed2bf1645bf",
-  "who": "SERENA",
-  "text": "好吃",
-  "pinyin": "hǎo chī",
-  "kind": "word"
- },
- {
-  "id": "9f686896c1cc",
-  "who": "SERENA",
-  "text": "火车",
-  "pinyin": "huǒ chē",
-  "kind": "word"
- },
- {
-  "id": "cbb62fb3f763",
-  "who": "SERENA",
-  "text": "每天",
-  "pinyin": "měi tiān",
-  "kind": "word"
- },
- {
-  "id": "6038285e0a82",
-  "who": "SERENA",
-  "text": "旅游",
-  "pinyin": "lǚ yóu",
-  "kind": "word"
- },
- {
-  "id": "a1f996c6b410",
-  "who": "SERENA",
-  "text": "起床",
-  "pinyin": "qǐ chuáng",
-  "kind": "word"
- },
- {
-  "id": "e8c44935f373",
-  "who": "SERENA",
-  "text": "女孩",
-  "pinyin": "nǚ hái",
-  "kind": "word"
- },
- {
-  "id": "49e09c198089",
-  "who": "SERENA",
-  "text": "网球",
-  "pinyin": "wǎng qiú",
-  "kind": "word"
- },
- {
-  "id": "627194995211",
-  "who": "SERENA",
-  "text": "小时",
-  "pinyin": "xiǎo shí",
-  "kind": "word"
- },
- {
-  "id": "5355a05385e7",
-  "who": "SERENA",
-  "text": "水果",
-  "pinyin": "shuǐ guǒ",
-  "kind": "word"
- },
- {
-  "id": "396be71d5981",
-  "who": "SERENA",
-  "text": "手表",
-  "pinyin": "shǒu biǎo",
-  "kind": "word"
- },
- {
-  "id": "54544eb15a2b",
-  "who": "SERENA",
-  "text": "可以",
-  "pinyin": "kě yǐ",
-  "kind": "word"
- },
- {
-  "id": "39b3368b62f7",
-  "who": "SERENA",
-  "text": "雨伞",
-  "pinyin": "yǔ sǎn",
-  "kind": "word"
- },
- {
-  "id": "bab999c4b5fd",
-  "who": "SERENA",
-  "text": "洗澡",
-  "pinyin": "xǐ zǎo",
-  "kind": "word"
- },
- {
-  "id": "64443b60c1e9",
-  "who": "SERENA",
-  "text": "老板",
-  "pinyin": "lǎo bǎn",
-  "kind": "word"
- },
- {
-  "id": "59725489b751",
-  "who": "SERENA",
-  "text": "好看",
-  "pinyin": "hǎo kàn",
-  "kind": "word"
- },
- {
-  "id": "926bbe3807fe",
-  "who": "SERENA",
-  "text": "米饭",
-  "pinyin": "mǐ fàn",
-  "kind": "word"
- },
- {
-  "id": "7199c0a0fd30",
-  "who": "SERENA",
-  "text": "可乐",
-  "pinyin": "kě lè",
-  "kind": "word"
- },
- {
-  "id": "1c015ac1870e",
-  "who": "SERENA",
-  "text": "礼物",
-  "pinyin": "lǐ wù",
-  "kind": "word"
- },
- {
-  "id": "d11b00d10f45",
-  "who": "SERENA",
-  "text": "考试",
-  "pinyin": "kǎo shì",
-  "kind": "word"
- },
- {
-  "id": "00ebe9b196b3",
-  "who": "SERENA",
-  "text": "眼镜",
-  "pinyin": "yǎn jìng",
-  "kind": "word"
- },
- {
-  "id": "08e22cf149f4",
-  "who": "SERENA",
-  "text": "爸爸",
-  "pinyin": "bà ba",
-  "kind": "word"
- },
- {
-  "id": "b6a1aba6b57e",
-  "who": "SERENA",
-  "text": "漂亮",
-  "pinyin": "piào liang",
-  "kind": "word"
- },
- {
-  "id": "9e5c6174e312",
-  "who": "SERENA",
-  "text": "弟弟",
-  "pinyin": "dì di",
-  "kind": "word"
- },
- {
-  "id": "ec3c4955dc73",
-  "who": "SERENA",
-  "text": "妹妹",
-  "pinyin": "mèi mei",
-  "kind": "word"
- },
- {
-  "id": "074ba02e29d5",
-  "who": "SERENA",
-  "text": "面包",
-  "pinyin": "miàn bāo",
-  "kind": "word"
- },
- {
-  "id": "2e80205a16cb",
-  "who": "SERENA",
-  "text": "汽车",
-  "pinyin": "qì chē",
-  "kind": "word"
- },
- {
-  "id": "f2a67ea0c1c8",
-  "who": "SERENA",
-  "text": "上班",
-  "pinyin": "shàng bān",
-  "kind": "word"
- },
- {
-  "id": "dc444d799548",
-  "who": "SERENA",
-  "text": "唱歌",
-  "pinyin": "chàng gē",
-  "kind": "word"
- },
- {
-  "id": "5e7d388ef348",
-  "who": "SERENA",
-  "text": "蛋糕",
-  "pinyin": "dàn gāo",
-  "kind": "word"
- },
- {
-  "id": "cebe1ef67ebd",
-  "who": "SERENA",
-  "text": "电梯",
-  "pinyin": "diàn tī",
-  "kind": "word"
- },
- {
-  "id": "edbd49d14722",
-  "who": "SERENA",
-  "text": "去年",
-  "pinyin": "qù nián",
-  "kind": "word"
- },
- {
-  "id": "857b07326d84",
-  "who": "SERENA",
-  "text": "地图",
-  "pinyin": "dì tú",
-  "kind": "word"
- },
- {
-  "id": "ac3defe67e47",
-  "who": "SERENA",
-  "text": "面条",
-  "pinyin": "miàn tiáo",
-  "kind": "word"
- },
- {
-  "id": "f56b449b7178",
-  "who": "SERENA",
-  "text": "复习",
-  "pinyin": "fù xí",
-  "kind": "word"
- },
- {
-  "id": "d6e93b4e0e58",
-  "who": "SERENA",
-  "text": "电脑",
-  "pinyin": "diàn nǎo",
-  "kind": "word"
- },
- {
-  "id": "3e417c9736ae",
-  "who": "SERENA",
-  "text": "上海",
-  "pinyin": "Shàng hǎi",
-  "kind": "word"
- },
- {
-  "id": "acac64ed24e4",
-  "who": "SERENA",
-  "text": "地铁",
-  "pinyin": "dì tiě",
-  "kind": "word"
- },
- {
-  "id": "c02478092033",
-  "who": "SERENA",
-  "text": "下雨",
-  "pinyin": "xià yǔ",
-  "kind": "word"
- },
- {
-  "id": "0086ad20687c",
-  "who": "SERENA",
-  "text": "跳舞",
-  "pinyin": "tiào wǔ",
-  "kind": "word"
- },
- {
-  "id": "8222d08dcc3b",
-  "who": "SERENA",
-  "text": "现在",
-  "pinyin": "xiàn zài",
-  "kind": "word"
- },
- {
-  "id": "02916c8e70be",
-  "who": "SERENA",
-  "text": "睡觉",
-  "pinyin": "shuì jiào",
-  "kind": "word"
- },
- {
-  "id": "9d0c55429f11",
-  "who": "SERENA",
-  "text": "电视",
-  "pinyin": "diàn shì",
-  "kind": "word"
- },
- {
-  "id": "66c7762643b4",
-  "who": "SERENA",
-  "text": "教室",
-  "pinyin": "jiào shì",
-  "kind": "word"
- },
- {
-  "id": "3ccbb6b779ee",
-  "who": "SERENA",
-  "text": "不吃",
-  "pinyin": "bù chī",
-  "kind": "word"
- },
- {
-  "id": "004f0ccfbe54",
-  "who": "SERENA",
-  "text": "不忙",
-  "pinyin": "bù máng",
-  "kind": "word"
- },
- {
-  "id": "979bdf78f731",
-  "who": "SERENA",
-  "text": "不好",
-  "pinyin": "bù hǎo",
-  "kind": "word"
- },
- {
-  "id": "982c50fb4185",
-  "who": "SERENA",
-  "text": "不是",
-  "pinyin": "bú shì",
-  "kind": "word"
- },
- {
-  "id": "dab6e82972ee",
-  "who": "SERENA",
-  "text": "不去",
-  "pinyin": "bú qù",
-  "kind": "word"
- },
- {
-  "id": "ea0ac4da45b7",
-  "who": "SERENA",
-  "text": "一年",
-  "pinyin": "yì nián",
-  "kind": "word"
- },
- {
-  "id": "1cfdc1d0f048",
-  "who": "SERENA",
-  "text": "一起",
-  "pinyin": "yìqǐ",
-  "kind": "word"
- },
- {
-  "id": "abb1fd0ad807",
-  "who": "SERENA",
-  "text": "一样",
-  "pinyin": "yíyàng",
-  "kind": "word"
- },
- {
-  "id": "1c6628abac76",
-  "who": "SERENA",
-  "text": "第一",
-  "pinyin": "dì yī",
-  "kind": "word"
- },
- {
-  "id": "ce66502fce6a",
-  "who": "OLDER_F",
-  "text": "十。",
-  "pinyin": "Shí.",
-  "kind": "line"
- },
- {
-  "id": "a34e37262f2b",
-  "who": "OLDER_F",
-  "text": "七。",
-  "pinyin": "Qī.",
-  "kind": "line"
- },
- {
-  "id": "2a50ea8c5120",
-  "who": "OLDER_F",
-  "text": "二。",
-  "pinyin": "Èr.",
-  "kind": "line"
- },
- {
-  "id": "8375b12514ae",
-  "who": "OLDER_F",
-  "text": "很好！",
-  "pinyin": "Hěn hǎo!",
-  "kind": "line"
- },
- {
   "id": "b49111854102",
   "who": "ZHANG",
   "text": "李雅，你看，这是我们家的照片。",
@@ -4452,10 +2814,10 @@
   "kind": "line"
  },
  {
-  "id": "ac8509308140",
+  "id": "702a0c074644",
   "who": "LIU",
-  "text": "不在，他们在深圳工作。我爸爸是重庆人，我妈妈是成都人。",
-  "pinyin": "Bú zài, tāmen zài Shēnzhèn gōngzuò. Wǒ bàba shì Chóngqìng rén, wǒ māma shì Chéngdū rén.",
+  "text": "不，他们在深圳工作。我爸爸是重庆人，我妈妈是成都人。",
+  "pinyin": "Bù, tāmen zài Shēnzhèn gōngzuò. Wǒ bàba shì Chóngqìng rén, wǒ māma shì Chéngdū rén.",
   "kind": "line"
  },
  {
@@ -4592,17 +2954,17 @@
   "kind": "line"
  },
  {
-  "id": "0d3cfe296bdd",
+  "id": "600d8a0960c2",
   "who": "LEAH",
-  "text": "这件是我的，那件也是我的。这件不是。",
-  "pinyin": "Zhè jiàn shì wǒ de, nà jiàn yě shì wǒ de. Zhè jiàn bú shì.",
+  "text": "这两件是我的，那件不是。",
+  "pinyin": "Zhè liǎng jiàn shì wǒ de, nà jiàn bú shì.",
   "kind": "line"
  },
  {
-  "id": "f93dcbb83e54",
+  "id": "f8e530d7b93f",
   "who": "ZHANG",
-  "text": "啊，这件是我的！",
-  "pinyin": "A, zhè jiàn shì wǒ de!",
+  "text": "啊，那件是我的！",
+  "pinyin": "A, nà jiàn shì wǒ de!",
   "kind": "line"
  },
  {
@@ -4669,10 +3031,10 @@
   "kind": "line"
  },
  {
-  "id": "9ce5b7feac2d",
+  "id": "612f2cd4ccd1",
   "who": "LIU",
-  "text": "在那边，学校前边。",
-  "pinyin": "Zài nàbiān, xuéxiào qiánbian.",
+  "text": "在那边，学校后边。",
+  "pinyin": "Zài nàbiān, xuéxiào hòubian.",
   "kind": "line"
  },
  {
@@ -4767,10 +3129,10 @@
   "kind": "line"
  },
  {
-  "id": "94b6987007a9",
+  "id": "bcbbb69afc0f",
   "who": "LEAH",
-  "text": "那边，电影院前边。",
-  "pinyin": "Nàbiān, diànyǐngyuàn qiánbian.",
+  "text": "那边，学校前边。",
+  "pinyin": "Nàbiān, xuéxiào qiánbian.",
   "kind": "line"
  },
  {
@@ -4795,6 +3157,41 @@
   "kind": "word"
  },
  {
+  "id": "08e22cf149f4",
+  "who": "SERENA",
+  "text": "爸爸",
+  "pinyin": "bàba",
+  "kind": "word"
+ },
+ {
+  "id": "902903f614a0",
+  "who": "SERENA",
+  "text": "哥哥",
+  "pinyin": "gēge",
+  "kind": "word"
+ },
+ {
+  "id": "ab32fed664d4",
+  "who": "SERENA",
+  "text": "姐姐",
+  "pinyin": "jiějie",
+  "kind": "word"
+ },
+ {
+  "id": "9e5c6174e312",
+  "who": "SERENA",
+  "text": "弟弟",
+  "pinyin": "dìdi",
+  "kind": "word"
+ },
+ {
+  "id": "ec3c4955dc73",
+  "who": "SERENA",
+  "text": "妹妹",
+  "pinyin": "mèimei",
+  "kind": "word"
+ },
+ {
   "id": "66ed2168065c",
   "who": "SERENA",
   "text": "儿子",
@@ -4809,10 +3206,38 @@
   "kind": "word"
  },
  {
+  "id": "799c1186d681",
+  "who": "SERENA",
+  "text": "孩子",
+  "pinyin": "háizi",
+  "kind": "word"
+ },
+ {
+  "id": "3d35a3b9997d",
+  "who": "SERENA",
+  "text": "爷爷",
+  "pinyin": "yéye",
+  "kind": "word"
+ },
+ {
+  "id": "0c2dbdf4bb72",
+  "who": "SERENA",
+  "text": "奶奶",
+  "pinyin": "nǎinai",
+  "kind": "word"
+ },
+ {
   "id": "057432953cba",
   "who": "SERENA",
   "text": "外婆",
   "pinyin": "wàipó",
+  "kind": "word"
+ },
+ {
+  "id": "d3a6bd14d4d4",
+  "who": "SERENA",
+  "text": "朋友",
+  "pinyin": "péngyou",
   "kind": "word"
  },
  {
@@ -4858,6 +3283,20 @@
   "kind": "word"
  },
  {
+  "id": "b26a509e6149",
+  "who": "SERENA",
+  "text": "有",
+  "pinyin": "yǒu",
+  "kind": "word"
+ },
+ {
+  "id": "3c73fea88157",
+  "who": "SERENA",
+  "text": "没有",
+  "pinyin": "méiyǒu",
+  "kind": "word"
+ },
+ {
   "id": "c4a7526e6e07",
   "who": "SERENA",
   "text": "和",
@@ -4900,10 +3339,31 @@
   "kind": "word"
  },
  {
+  "id": "a487bdb308bd",
+  "who": "SERENA",
+  "text": "爸",
+  "pinyin": "bà",
+  "kind": "word"
+ },
+ {
   "id": "2d7cdf429ab8",
   "who": "SERENA",
   "text": "哥",
   "pinyin": "gē",
+  "kind": "word"
+ },
+ {
+  "id": "282860df1470",
+  "who": "SERENA",
+  "text": "姐",
+  "pinyin": "jiě",
+  "kind": "word"
+ },
+ {
+  "id": "532c0ce62b1c",
+  "who": "SERENA",
+  "text": "弟",
+  "pinyin": "dì",
   "kind": "word"
  },
  {
@@ -4987,7 +3447,7 @@
   "id": "41d30925215d",
   "who": "YOUNG_F",
   "text": "我家有四口人：爸爸、妈妈、哥哥和我。我哥哥在北京工作。",
-  "pinyin": "Wǒ jiā yǒu sì kǒu rén: Bàba, māma, gēge hé wǒ. Wǒ gēge zài Běijīng gōngzuò.",
+  "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ. Wǒ gēge zài Běijīng gōngzuò.",
   "kind": "line"
  },
  {
@@ -5078,7 +3538,7 @@
   "id": "f729851d13df",
   "who": "LEAH",
   "text": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
-  "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: Bàba, māma, gēge, mèimei hé wǒ.",
+  "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
   "kind": "line"
  },
  {
@@ -5110,11 +3570,18 @@
   "kind": "line"
  },
  {
-  "id": "6205e7d1f981",
+  "id": "fa3e27f11869",
   "who": "LEAH",
-  "text": "是，我有一只小狗，在我爸爸妈妈家。",
-  "pinyin": "Shì, wǒ yǒu yì zhī xiǎo gǒu, zài wǒ bàba māma jiā.",
+  "text": "对，我有一只小狗，在我爸爸妈妈家。",
+  "pinyin": "Duì, wǒ yǒu yì zhī xiǎo gǒu, zài wǒ bàba māma jiā.",
   "kind": "line"
+ },
+ {
+  "id": "0b4a07e3029c",
+  "who": "SERENA",
+  "text": "房间",
+  "pinyin": "fángjiān",
+  "kind": "word"
  },
  {
   "id": "9183dd51e3e2",
@@ -5138,6 +3605,48 @@
   "kind": "word"
  },
  {
+  "id": "a5873ec36933",
+  "who": "SERENA",
+  "text": "东西",
+  "pinyin": "dōngxi",
+  "kind": "word"
+ },
+ {
+  "id": "58b7c5feae39",
+  "who": "SERENA",
+  "text": "桌子",
+  "pinyin": "zhuōzi",
+  "kind": "word"
+ },
+ {
+  "id": "565a5de7b4e6",
+  "who": "SERENA",
+  "text": "椅子",
+  "pinyin": "yǐzi",
+  "kind": "word"
+ },
+ {
+  "id": "d6e93b4e0e58",
+  "who": "SERENA",
+  "text": "电脑",
+  "pinyin": "diànnǎo",
+  "kind": "word"
+ },
+ {
+  "id": "9d0c55429f11",
+  "who": "SERENA",
+  "text": "电视",
+  "pinyin": "diànshì",
+  "kind": "word"
+ },
+ {
+  "id": "005de7d9b016",
+  "who": "SERENA",
+  "text": "书",
+  "pinyin": "shū",
+  "kind": "word"
+ },
+ {
   "id": "23dc99885a8d",
   "who": "SERENA",
   "text": "本",
@@ -5149,6 +3658,13 @@
   "who": "SERENA",
   "text": "杯子",
   "pinyin": "bēizi",
+  "kind": "word"
+ },
+ {
+  "id": "953709ed438e",
+  "who": "SERENA",
+  "text": "衣服",
+  "pinyin": "yīfu",
   "kind": "word"
  },
  {
@@ -5211,14 +3727,14 @@
   "id": "135f928d2dc4",
   "who": "SERENA",
   "text": "这里",
-  "pinyin": "zhèlǐ",
+  "pinyin": "zhèli",
   "kind": "word"
  },
  {
   "id": "bbc91eb0c867",
   "who": "SERENA",
   "text": "那里",
-  "pinyin": "nàlǐ",
+  "pinyin": "nàli",
   "kind": "word"
  },
  {
@@ -5264,6 +3780,20 @@
   "kind": "word"
  },
  {
+  "id": "abd998e0a337",
+  "who": "SERENA",
+  "text": "欢迎",
+  "pinyin": "huānyíng",
+  "kind": "word"
+ },
+ {
+  "id": "a0c20522f540",
+  "who": "SERENA",
+  "text": "房",
+  "pinyin": "fáng",
+  "kind": "word"
+ },
+ {
   "id": "dfe4704168f3",
   "who": "SERENA",
   "text": "间",
@@ -5275,6 +3805,13 @@
   "who": "SERENA",
   "text": "桌",
   "pinyin": "zhuō",
+  "kind": "word"
+ },
+ {
+  "id": "9fad8328486d",
+  "who": "SERENA",
+  "text": "椅",
+  "pinyin": "yǐ",
   "kind": "word"
  },
  {
@@ -5306,10 +3843,24 @@
   "kind": "word"
  },
  {
+  "id": "ca3c0f5d3907",
+  "who": "SERENA",
+  "text": "西",
+  "pinyin": "xī",
+  "kind": "word"
+ },
+ {
   "id": "6dc57e075878",
   "who": "SERENA",
   "text": "杯",
   "pinyin": "bēi",
+  "kind": "word"
+ },
+ {
+  "id": "184cf72f767f",
+  "who": "SERENA",
+  "text": "衣",
+  "pinyin": "yī",
   "kind": "word"
  },
  {
@@ -5365,7 +3916,7 @@
   "id": "55655a41137f",
   "who": "NARRATOR",
   "text": "出租：玉林一室一厅房子在玉林，五楼。一个房间，一个客厅，一个厨房，一个卫生间。房间里有床、桌子和椅子，客厅里有电视。房租：一个月2,500元。我住在对门，家里有一只猫。联系人：张女士，手机：135 0812 4417",
-  "pinyin": "Chūzū: Yùlín yí shì yì tīng fángzi zài Yùlín, wǔ lóu. Yí ge fángjiān, yí ge kètīng, yí ge chúfáng, yí ge wèishēngjiān. Fángjiān li yǒu chuáng, zhuōzi hé yǐzi, kètīng li yǒu diànshì. Fángzū: Yí ge yuè 2,500 yuán. Wǒ zhù zài duìmén, jiāli yǒu yì zhī māo. Liánxì rén: Zhāng nǚshì, shǒujī: 135 0812 4417",
+  "pinyin": "Chūzū: Yùlín yí shì yì tīng fángzi zài Yùlín, wǔ lóu. Yí ge fángjiān, yí ge kètīng, yí ge chúfáng, yí ge wèishēngjiān. Fángjiān li yǒu chuáng, zhuōzi hé yǐzi, kètīng li yǒu diànshì. Fángzū: Yí ge yuè 2,500 yuán. Wǒ zhù zài duìmén, jiāli yǒu yì zhī māo. Liánxìrén: Zhāng nǚshì, shǒujī: 135 0812 4417",
   "kind": "line"
  },
  {
@@ -5425,6 +3976,13 @@
   "kind": "word"
  },
  {
+  "id": "e35befaeeff5",
+  "who": "SERENA",
+  "text": "商店",
+  "pinyin": "shāngdiàn",
+  "kind": "word"
+ },
+ {
   "id": "5aa7e34cb619",
   "who": "SERENA",
   "text": "店",
@@ -5457,6 +4015,13 @@
   "who": "SERENA",
   "text": "医院",
   "pinyin": "yīyuàn",
+  "kind": "word"
+ },
+ {
+  "id": "4eb9c28655ca",
+  "who": "SERENA",
+  "text": "学校",
+  "pinyin": "xuéxiào",
   "kind": "word"
  },
  {
@@ -5544,6 +4109,20 @@
   "kind": "word"
  },
  {
+  "id": "9f686896c1cc",
+  "who": "SERENA",
+  "text": "火车",
+  "pinyin": "huǒchē",
+  "kind": "word"
+ },
+ {
+  "id": "caccdb74eb74",
+  "who": "SERENA",
+  "text": "飞机",
+  "pinyin": "fēijī",
+  "kind": "word"
+ },
+ {
   "id": "84ff78f908a4",
   "who": "SERENA",
   "text": "这边",
@@ -5596,7 +4175,7 @@
   "id": "068362c5b338",
   "who": "SERENA",
   "text": "小朋友",
-  "pinyin": "xiǎopéngyǒu",
+  "pinyin": "xiǎopéngyou",
   "kind": "word"
  },
  {
@@ -5628,10 +4207,24 @@
   "kind": "word"
  },
  {
+  "id": "5212f4aa04db",
+  "who": "SERENA",
+  "text": "院",
+  "pinyin": "yuàn",
+  "kind": "word"
+ },
+ {
   "id": "15a1951426ff",
   "who": "SERENA",
   "text": "校",
   "pinyin": "xiào",
+  "kind": "word"
+ },
+ {
+  "id": "1cea50077520",
+  "who": "SERENA",
+  "text": "影",
+  "pinyin": "yǐng",
   "kind": "word"
  },
  {
@@ -5653,6 +4246,13 @@
   "who": "SERENA",
   "text": "开",
   "pinyin": "kāi",
+  "kind": "word"
+ },
+ {
+  "id": "22caa66cf7cc",
+  "who": "SERENA",
+  "text": "飞",
+  "pinyin": "fēi",
   "kind": "word"
  },
  {
@@ -5733,10 +4333,10 @@
   "kind": "line"
  },
  {
-  "id": "11e7fa2ed40e",
+  "id": "c7e75887234b",
   "who": "NARRATOR",
-  "text": "小区附近有什么？欢迎新邻居来玉林！小区外边有一个超市和一个小商店。超市里有书店，有的书是中文的，有的是英文的。附近有一个小学和一个中学，有很多小学生和中学生。学校前边小朋友很多，开车请慢行！医院在电影院后边。附近有很多饭店，有些很小，很有名。去火车站，可以坐出租车，也可以坐地铁。玉林社区居委会",
-  "pinyin": "Xiǎoqū fùjìn yǒu shénme? Huānyíng xīn línjū lái Yùlín! Xiǎoqū wàibian yǒu yí ge chāoshì hé yí ge xiǎo shāngdiàn. Chāoshì li yǒu shūdiàn, yǒu de shū shì Zhōngwén de, yǒu de shì Yīngwén de. Fùjìn yǒu yí ge xiǎoxué hé yí ge zhōngxué, yǒu hěn duō xiǎoxuéshēng hé zhōngxuéshēng. Xuéxiào qiánbian xiǎopéngyǒu hěn duō, kāichē qǐng màn xíng! Yīyuàn zài diànyǐngyuàn hòubian. Fùjìn yǒu hěn duō fàndiàn, yǒuxiē hěn xiǎo, hěn yǒumíng. Qù huǒchēzhàn, kěyǐ zuò chūzūchē, yě kěyǐ zuò dìtiě. Yùlín shèqū jūwěihuì",
+  "text": "小区附近有什么？欢迎新邻居来玉林！小区外边有一个小超市，电影院后边有一个大超市。大超市里有书店，有的书是中文的，有的是英文的。附近有一个小学和一个中学，有很多小学生和中学生。学校前边小朋友很多，开车请慢行！医院在大超市后边。附近有很多饭店，有些很小，也很有名。去火车站，可以坐出租车，也可以坐地铁。玉林社区居委会",
+  "pinyin": "Xiǎoqū fùjìn yǒu shénme? Huānyíng xīn línjū lái Yùlín! Xiǎoqū wàibian yǒu yí ge xiǎo chāoshì, diànyǐngyuàn hòubian yǒu yí ge dà chāoshì. Dà chāoshì li yǒu shūdiàn, yǒu de shū shì Zhōngwén de, yǒu de shì Yīngwén de. Fùjìn yǒu yí ge xiǎoxué hé yí ge zhōngxué, yǒu hěn duō xiǎoxuéshēng hé zhōngxuéshēng. Xuéxiào qiánbian xiǎopéngyou hěn duō, kāichē qǐng màn xíng! Yīyuàn zài dà chāoshì hòubian. Fùjìn yǒu hěn duō fàndiàn, yǒuxiē hěn xiǎo, yě hěn yǒumíng. Qù huǒchēzhàn, kěyǐ zuò chūzūchē, yě kěyǐ zuò dìtiě. Yùlín shèqū jūwěihuì",
   "kind": "line"
  },
  {
@@ -5761,10 +4361,10 @@
   "kind": "line"
  },
  {
-  "id": "c564e1e63209",
+  "id": "6ab18c45f631",
   "who": "OLDER_F",
-  "text": "有，超市里有一个书店。你怎么去？坐车去吗？",
-  "pinyin": "Yǒu, chāoshì li yǒu yí ge shūdiàn. Nǐ zěnme qù? Zuò chē qù ma?",
+  "text": "有，大超市里有一个书店。你怎么去？坐车去吗？",
+  "pinyin": "Yǒu, dà chāoshì li yǒu yí ge shūdiàn. Nǐ zěnme qù? Zuò chē qù ma?",
   "kind": "line"
  },
  {
@@ -5775,10 +4375,10 @@
   "kind": "line"
  },
  {
-  "id": "5cdc905dbc81",
+  "id": "8fa49b6089c6",
   "who": "OLDER_F",
-  "text": "在电影院后边。",
-  "pinyin": "Zài diànyǐngyuàn hòubian.",
+  "text": "在大超市后边。",
+  "pinyin": "Zài dà chāoshì hòubian.",
   "kind": "line"
  },
  {
@@ -6065,7 +4665,7 @@
   "id": "c07f9ca7af37",
   "who": "LEAH",
   "text": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。他们都在美国。",
-  "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: Bàba, māma, gēge, mèimei hé wǒ. Tāmen dōu zài Měiguó.",
+  "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ. Tāmen dōu zài Měiguó.",
   "kind": "line"
  },
  {
@@ -6087,27 +4687,6 @@
   "who": "LEAH",
   "text": "我坐出租车去公司。",
   "pinyin": "Wǒ zuò chūzūchē qù gōngsī.",
-  "kind": "line"
- },
- {
-  "id": "8cee493f92ae",
-  "who": "LEAH",
-  "text": "我有一个哥哥。",
-  "pinyin": "Wǒ yǒu yí ge gēge.",
-  "kind": "line"
- },
- {
-  "id": "f769c0c3479a",
-  "who": "LEAH",
-  "text": "附近有一个超市。",
-  "pinyin": "Fùjìn yǒu yí ge chāoshì.",
-  "kind": "line"
- },
- {
-  "id": "0fb811396feb",
-  "who": "LEAH",
-  "text": "我在公司工作。",
-  "pinyin": "Wǒ zài gōngsī gōngzuò.",
   "kind": "line"
  },
  {
@@ -6643,6 +5222,20 @@
   "kind": "word"
  },
  {
+  "id": "5355a05385e7",
+  "who": "SERENA",
+  "text": "水果",
+  "pinyin": "shuǐguǒ",
+  "kind": "word"
+ },
+ {
+  "id": "c9977bc90cf8",
+  "who": "SERENA",
+  "text": "苹果",
+  "pinyin": "píngguǒ",
+  "kind": "word"
+ },
+ {
   "id": "82a76db5b3c7",
   "who": "SERENA",
   "text": "鸡蛋",
@@ -6713,10 +5306,24 @@
   "kind": "word"
  },
  {
+  "id": "72f42196b8db",
+  "who": "SERENA",
+  "text": "果",
+  "pinyin": "guǒ",
+  "kind": "word"
+ },
+ {
   "id": "3248af09cd5c",
   "who": "SERENA",
   "text": "水",
   "pinyin": "shuǐ",
+  "kind": "word"
+ },
+ {
+  "id": "cacc50237f22",
+  "who": "SERENA",
+  "text": "鸡",
+  "pinyin": "jī",
   "kind": "word"
  },
  {
@@ -6790,6 +5397,13 @@
   "kind": "line"
  },
  {
+  "id": "3287a642e2b1",
+  "who": "NARRATOR",
+  "text": "小王水果苹果：六元一斤香蕉：3.5元一斤西瓜：两元一斤，一半也卖！鸡蛋：一元一个，十个九元买二十元，送一个苹果！现金、微信、支付宝都可以。",
+  "pinyin": "Xiǎo Wáng shuǐguǒ píngguǒ: liù yuán yì jīn xiāngjiāo: 3.5 yuán yì jīn xīguā: liǎng yuán yì jīn, yíbàn yě mài! Jīdàn: Yì yuán yí ge, shí ge jiǔ yuán mǎi èrshí yuán, sòng yí ge píngguǒ! Xiànjīn, Wēixìn, Zhīfùbǎo dōu kěyǐ.",
+  "kind": "line"
+ },
+ {
   "id": "2fc4da99faca",
   "who": "LEAH",
   "text": "太贵了！五块，好吗？",
@@ -6860,6 +5474,13 @@
   "kind": "word"
  },
  {
+  "id": "926bbe3807fe",
+  "who": "SERENA",
+  "text": "米饭",
+  "pinyin": "mǐfàn",
+  "kind": "word"
+ },
+ {
   "id": "7fb41a78b5fa",
   "who": "SERENA",
   "text": "面条儿",
@@ -6888,6 +5509,13 @@
   "kind": "word"
  },
  {
+  "id": "074ba02e29d5",
+  "who": "SERENA",
+  "text": "面包",
+  "pinyin": "miànbāo",
+  "kind": "word"
+ },
+ {
   "id": "453d74d57545",
   "who": "SERENA",
   "text": "包子",
@@ -6909,10 +5537,24 @@
   "kind": "word"
  },
  {
+  "id": "92eb9716c2ed",
+  "who": "SERENA",
+  "text": "牛奶",
+  "pinyin": "niúnǎi",
+  "kind": "word"
+ },
+ {
   "id": "925e88388767",
   "who": "SERENA",
   "text": "想",
   "pinyin": "xiǎng",
+  "kind": "word"
+ },
+ {
+  "id": "54544eb15a2b",
+  "who": "SERENA",
+  "text": "可以",
+  "pinyin": "kěyǐ",
   "kind": "word"
  },
  {
@@ -6941,6 +5583,13 @@
   "who": "SERENA",
   "text": "师傅",
   "pinyin": "shīfu",
+  "kind": "word"
+ },
+ {
+  "id": "65b19bc9d0ae",
+  "who": "SERENA",
+  "text": "米",
+  "pinyin": "mǐ",
   "kind": "word"
  },
  {
@@ -7007,6 +5656,13 @@
   "kind": "word"
  },
  {
+  "id": "b51ddb1cffcf",
+  "who": "LIU",
+  "text": "我想吃包子，还想喝一杯牛奶。",
+  "pinyin": "Wǒ xiǎng chī bāozi, hái xiǎng hē yì bēi niúnǎi.",
+  "kind": "line"
+ },
+ {
   "id": "2a7016e93c99",
   "who": "ZHOU",
   "text": "我要一碗米饭，我不吃面条儿。",
@@ -7028,6 +5684,13 @@
   "kind": "line"
  },
  {
+  "id": "5b47be0c365d",
+  "who": "SERENA",
+  "text": "喝茶",
+  "pinyin": "hē chá",
+  "kind": "word"
+ },
+ {
   "id": "8538c3fcec89",
   "who": "LEAH",
   "text": "我想吃牛肉面。",
@@ -7039,6 +5702,13 @@
   "who": "LEAH",
   "text": "我还想喝一杯茶。",
   "pinyin": "Wǒ hái xiǎng hē yì bēi chá.",
+  "kind": "line"
+ },
+ {
+  "id": "8655d50a127e",
+  "who": "NARRATOR",
+  "text": "马师傅兰州牛肉面牛肉面（大碗）：十六元。牛肉面（小碗）：十四元。加牛肉：十元。加鸡蛋：两元一个。牛肉饺子：十个十五元。包子：三元一个。米饭：两元一碗。牛奶：五元一杯。茶、水：免费。",
+  "pinyin": "Mǎ shīfu Lánzhōu niúròumiàn niúròumiàn (dà wǎn): shíliù yuán. Niúròumiàn (xiǎo wǎn): shísì yuán. Jiā niúròu: Shí yuán. Jiā jīdàn: Liǎng yuán yí ge. Niúròu jiǎozi: Shí ge shíwǔ yuán. Bāozi: Sān yuán yí ge. Mǐfàn: Liǎng yuán yì wǎn. Niúnǎi: Wǔ yuán yì bēi. Chá, shuǐ: Miǎnfèi.",
   "kind": "line"
  },
  {
@@ -7098,6 +5768,13 @@
   "kind": "line"
  },
  {
+  "id": "113c3ae69498",
+  "who": "SERENA",
+  "text": "喜欢",
+  "pinyin": "xǐhuan",
+  "kind": "word"
+ },
+ {
   "id": "8c1abb081928",
   "who": "SERENA",
   "text": "爱",
@@ -7109,6 +5786,13 @@
   "who": "SERENA",
   "text": "觉得",
   "pinyin": "juéde",
+  "kind": "word"
+ },
+ {
+  "id": "eff056367f23",
+  "who": "SERENA",
+  "text": "非常",
+  "pinyin": "fēicháng",
   "kind": "word"
  },
  {
@@ -7140,6 +5824,20 @@
   "kind": "word"
  },
  {
+  "id": "7ed2bf1645bf",
+  "who": "SERENA",
+  "text": "好吃",
+  "pinyin": "hǎochī",
+  "kind": "word"
+ },
+ {
+  "id": "59725489b751",
+  "who": "SERENA",
+  "text": "好看",
+  "pinyin": "hǎokàn",
+  "kind": "word"
+ },
+ {
   "id": "ea18dc4dbe6d",
   "who": "SERENA",
   "text": "好听",
@@ -7151,6 +5849,13 @@
   "who": "SERENA",
   "text": "好玩儿",
   "pinyin": "hǎowánr",
+  "kind": "word"
+ },
+ {
+  "id": "b6a1aba6b57e",
+  "who": "SERENA",
+  "text": "漂亮",
+  "pinyin": "piàoliang",
   "kind": "word"
  },
  {
@@ -7252,6 +5957,13 @@
   "kind": "word"
  },
  {
+  "id": "de10df62cb04",
+  "who": "SERENA",
+  "text": "玩",
+  "pinyin": "wán",
+  "kind": "word"
+ },
+ {
   "id": "d62e76f3c7e9",
   "who": "SERENA",
   "text": "非",
@@ -7280,6 +5992,13 @@
   "kind": "word"
  },
  {
+  "id": "c00fee29f397",
+  "who": "SERENA",
+  "text": "晚",
+  "pinyin": "wǎn",
+  "kind": "word"
+ },
+ {
   "id": "a92615c4c5c4",
   "who": "SERENA",
   "text": "做",
@@ -7301,6 +6020,13 @@
   "kind": "word"
  },
  {
+  "id": "68049e51fe75",
+  "who": "CHEN",
+  "text": "我不喜欢吃辣的，我爱吃甜的。",
+  "pinyin": "Wǒ bù xǐhuan chī là de, wǒ ài chī tián de.",
+  "kind": "line"
+ },
+ {
   "id": "db7258a1c382",
   "who": "ZHOU",
   "text": "这个牛肉面有点儿贵，也有点儿辣。",
@@ -7319,6 +6045,13 @@
   "who": "ZHANG",
   "text": "外边很热，喝一杯茶吧！",
   "pinyin": "Wàibian hěn rè, hē yì bēi chá ba!",
+  "kind": "line"
+ },
+ {
+  "id": "e8dba11720cb",
+  "who": "NARRATOR",
+  "text": "李雅的朋友圈成都菜真好吃！张阿姨请我吃晚饭：麻婆豆腐和回锅肉，非常好吃，有点儿辣！刘浩觉得不辣，他爱吃辣的。张阿姨家很漂亮，她的猫咪咪也很漂亮。我不会做饭。我早饭吃面包，午饭和晚饭都在外边吃。张阿姨说：“你来我家，我教你做饭吧！”太好了！陈静：真好看！我也想吃！王芳：你喜欢吃辣的？我带你去吃火锅吧！",
+  "pinyin": "Lǐ Yǎ de péngyouquān Chéngdū cài zhēn hǎochī! Zhāng āyí qǐng wǒ chī wǎnfàn: mápó dòufu hé huíguōròu, fēicháng hǎochī, yǒudiǎnr là! Liú Hào juéde bú là, tā ài chī là de. Zhāng āyí jiā hěn piàoliang, tā de māo Mīmi yě hěn piàoliang. Wǒ bú huì zuòfàn. Wǒ zǎofàn chī miànbāo, wǔfàn hé wǎnfàn dōu zài wàibian chī. Zhāng āyí shuō: \"Nǐ lái wǒ jiā, wǒ jiāo nǐ zuòfàn ba!\" tài hǎo le! Chén Jìng: Zhēn hǎokàn! Wǒ yě xiǎng chī! Wáng Fāng: Nǐ xǐhuan chī là de? Wǒ dài nǐ qù chī huǒguō ba!",
   "kind": "line"
  },
  {
@@ -7441,6 +6174,20 @@
   "kind": "line"
  },
  {
+  "id": "686c9bc4b85e",
+  "who": "VARIOUS_F",
+  "text": "西瓜两块一斤，一半八块。",
+  "pinyin": "Xīguā liǎng kuài yì jīn, yíbàn bā kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "123e0763ca6c",
+  "who": "SERENA",
+  "text": "西瓜两块一斤，一半八块。",
+  "pinyin": "Xīguā liǎng kuài yì jīn, yíbàn bā kuài.",
+  "kind": "line"
+ },
+ {
   "id": "33208450b892",
   "who": "MA",
   "text": "小碗十四，大碗十六，鸡蛋两块一个。",
@@ -7458,14 +6205,28 @@
   "id": "185051685a63",
   "who": "ZHOU",
   "text": "我不喜欢喝牛奶，我爱喝茶。",
-  "pinyin": "Wǒ bù xǐhuan hē niúnǎi, wǒ ài hēchá.",
+  "pinyin": "Wǒ bù xǐhuan hē niúnǎi, wǒ ài hē chá.",
   "kind": "line"
  },
  {
   "id": "18e47e8a6107",
   "who": "SERENA",
   "text": "我不喜欢喝牛奶，我爱喝茶。",
-  "pinyin": "Wǒ bù xǐhuan hē niúnǎi, wǒ ài hēchá.",
+  "pinyin": "Wǒ bù xǐhuan hē niúnǎi, wǒ ài hē chá.",
+  "kind": "line"
+ },
+ {
+  "id": "a39a5fea7140",
+  "who": "LEAH",
+  "text": "张阿姨的菜非常好吃，有点儿辣，也有点儿麻。",
+  "pinyin": "Zhāng āyí de cài fēicháng hǎochī, yǒudiǎnr là, yě yǒudiǎnr má.",
+  "kind": "line"
+ },
+ {
+  "id": "ef92d1303b75",
+  "who": "SERENA",
+  "text": "张阿姨的菜非常好吃，有点儿辣，也有点儿麻。",
+  "pinyin": "Zhāng āyí de cài fēicháng hǎochī, yǒudiǎnr là, yě yǒudiǎnr má.",
   "kind": "line"
  },
  {
@@ -7511,10 +6272,45 @@
   "kind": "line"
  },
  {
+  "id": "a83186e0e481",
+  "who": "SERENA",
+  "text": "给你一百。找你二十。",
+  "pinyin": "Gěi nǐ yìbǎi. Zhǎo nǐ èrshí.",
+  "kind": "line"
+ },
+ {
+  "id": "f5484a7a50a9",
+  "who": "SERENA",
+  "text": "我要两杯茶。",
+  "pinyin": "Wǒ yào liǎng bēi chá.",
+  "kind": "line"
+ },
+ {
+  "id": "64a4495fb178",
+  "who": "SERENA",
+  "text": "我想吃饺子。",
+  "pinyin": "Wǒ xiǎng chī jiǎozi.",
+  "kind": "line"
+ },
+ {
   "id": "412bfe57488c",
   "who": "SERENA",
   "text": "可以开一下空调吗？",
   "pinyin": "Kěyǐ kāi yíxià kōngtiáo ma?",
+  "kind": "line"
+ },
+ {
+  "id": "ea4bf09f4b33",
+  "who": "SERENA",
+  "text": "这个菜有点儿辣，我不太喜欢。",
+  "pinyin": "Zhège cài yǒudiǎnr là, wǒ bú tài xǐhuan.",
+  "kind": "line"
+ },
+ {
+  "id": "ce22b3a85ea5",
+  "who": "SERENA",
+  "text": "不要喝凉水，喝热茶吧！",
+  "pinyin": "Búyào hē liángshuǐ, hē rè chá ba!",
   "kind": "line"
  },
  {
@@ -7525,10 +6321,24 @@
   "kind": "line"
  },
  {
+  "id": "33ae4070de92",
+  "who": "SERENA",
+  "text": "我想喝一杯茶。",
+  "pinyin": "Wǒ xiǎng hē yì bēi chá.",
+  "kind": "line"
+ },
+ {
   "id": "b6aa9f27a117",
   "who": "SERENA",
   "text": "你觉得成都菜怎么样？",
   "pinyin": "Nǐ juéde Chéngdū cài zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "26db105fe533",
+  "who": "SERENA",
+  "text": "我喜欢吃面条儿也喜欢吃米饭。",
+  "pinyin": "Wǒ xǐhuan chī miàntiáor yě xǐhuan chī mǐfàn.",
   "kind": "line"
  },
  {
@@ -7549,7 +6359,7 @@
   "id": "d2d7c99918ec",
   "who": "SERENA",
   "text": "我不想喝茶。",
-  "pinyin": "Wǒ bù xiǎng hēchá.",
+  "pinyin": "Wǒ bù xiǎng hē chá.",
   "kind": "line"
  },
  {
@@ -7564,6 +6374,13 @@
   "who": "SERENA",
   "text": "一碗牛肉面，还要两个鸡蛋。",
   "pinyin": "Yì wǎn niúròumiàn, hái yào liǎng ge jīdàn.",
+  "kind": "line"
+ },
+ {
+  "id": "84a6df358200",
+  "who": "LEAH",
+  "text": "我在菜市场买两斤苹果，五块一斤，很便宜。",
+  "pinyin": "Wǒ zài càishìchǎng mǎi liǎng jīn píngguǒ, wǔ kuài yì jīn, hěn piányi.",
   "kind": "line"
  },
  {
@@ -7593,5 +6410,3694 @@
   "text": "真好吃！有点儿辣。马师傅，多少钱？",
   "pinyin": "Zhēn hǎochī! Yǒudiǎnr là. Mǎ shīfu, duōshao qián?",
   "kind": "line"
+ },
+ {
+  "id": "a9f6f43aa802",
+  "who": "CHEN",
+  "text": "李雅，现在几点？",
+  "pinyin": "Lǐ Yǎ, xiànzài jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "7b82ec7f6fc6",
+  "who": "LEAH",
+  "text": "十一点五十。",
+  "pinyin": "Shíyī diǎn wǔshí.",
+  "kind": "line"
+ },
+ {
+  "id": "e40d17410b8e",
+  "who": "CHEN",
+  "text": "我们去吃午饭吧！",
+  "pinyin": "Wǒmen qù chī wǔfàn ba!",
+  "kind": "line"
+ },
+ {
+  "id": "b20888b75b58",
+  "who": "LEAH",
+  "text": "好！对了，今天几号？",
+  "pinyin": "Hǎo! Duì le, jīntiān jǐ hào?",
+  "kind": "line"
+ },
+ {
+  "id": "2cc584d643ca",
+  "who": "CHEN",
+  "text": "九月二十三号，星期三。",
+  "pinyin": "Jiǔyuè èrshísān hào, xīngqīsān.",
+  "kind": "line"
+ },
+ {
+  "id": "57ec66a0409e",
+  "who": "LEAH",
+  "text": "中秋节是几月几号？",
+  "pinyin": "Zhōngqiū Jié shì jǐ yuè jǐ hào?",
+  "kind": "line"
+ },
+ {
+  "id": "3c5e6236f92b",
+  "who": "CHEN",
+  "text": "今年是九月二十五号，星期五。那天我们放假。",
+  "pinyin": "Jīnnián shì jiǔyuè èrshíwǔ hào, xīngqīwǔ. Nà tiān wǒmen fàngjià.",
+  "kind": "line"
+ },
+ {
+  "id": "e08f4562eced",
+  "who": "LEAH",
+  "text": "太好了！你去杭州吗？",
+  "pinyin": "Tài hǎo le! Nǐ qù Hángzhōu ma?",
+  "kind": "line"
+ },
+ {
+  "id": "5764b1abf955",
+  "who": "CHEN",
+  "text": "不去。国庆节去。星期六你有时间吗？我们去人民公园喝茶吧！",
+  "pinyin": "Bú qù. Guóqìng Jié qù. Xīngqīliù nǐ yǒu shíjiān ma? Wǒmen qù Rénmín Gōngyuán hē chá ba!",
+  "kind": "line"
+ },
+ {
+  "id": "ffb6b211c191",
+  "who": "LEAH",
+  "text": "好啊！几点？",
+  "pinyin": "Hǎo a! Jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "59400c6218e2",
+  "who": "CHEN",
+  "text": "上午十点，怎么样？",
+  "pinyin": "Shàngwǔ shí diǎn, zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "31835eda398b",
+  "who": "LEAH",
+  "text": "星期六上午我有事。下午可以吗？",
+  "pinyin": "Xīngqīliù shàngwǔ wǒ yǒushì. Xiàwǔ kěyǐ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "2dfee91832f6",
+  "who": "CHEN",
+  "text": "可以！下午两点半，在公园门口见。",
+  "pinyin": "Kěyǐ! Xiàwǔ liǎng diǎn bàn, zài gōngyuán ménkǒu jiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "eed4550c7bf1",
+  "who": "LEAH",
+  "text": "好，星期六下午两点半，公园门口见！",
+  "pinyin": "Hǎo, xīngqīliù xiàwǔ liǎng diǎn bàn, gōngyuán ménkǒu jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "013271301df8",
+  "who": "ZHANG",
+  "text": "李雅，明天是中秋节。你明天晚上有时间吗？",
+  "pinyin": "Lǐ Yǎ, míngtiān shì Zhōngqiū Jié. Nǐ míngtiān wǎnshang yǒu shíjiān ma?",
+  "kind": "line"
+ },
+ {
+  "id": "d098f55d1093",
+  "who": "LEAH",
+  "text": "有。阿姨，什么事？",
+  "pinyin": "Yǒu. Āyí, shénme shì?",
+  "kind": "line"
+ },
+ {
+  "id": "793f2a5bff38",
+  "who": "ZHANG",
+  "text": "来我家吃晚饭吧！刘浩也来。",
+  "pinyin": "Lái wǒ jiā chī wǎnfàn ba! Liú Hào yě lái.",
+  "kind": "line"
+ },
+ {
+  "id": "226d7c884eed",
+  "who": "LEAH",
+  "text": "太好了！谢谢阿姨！几点？",
+  "pinyin": "Tài hǎo le! Xièxie āyí! Jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "bca16ba24ed0",
+  "who": "ZHANG",
+  "text": "晚上六点半。我们一起吃月饼，看月亮。",
+  "pinyin": "Wǎnshang liù diǎn bàn. Wǒmen yìqǐ chī yuèbing, kàn yuèliang.",
+  "kind": "line"
+ },
+ {
+  "id": "b98b7015ebc5",
+  "who": "LEAH",
+  "text": "好！明天晚上六点半见！",
+  "pinyin": "Hǎo! Míngtiān wǎnshang liù diǎn bàn jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "9d34ab6b81a8",
+  "who": "CHEN",
+  "text": "李雅，这儿的茶怎么样？",
+  "pinyin": "Lǐ Yǎ, zhèr de chá zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "054405948667",
+  "who": "LEAH",
+  "text": "很好喝！人真多啊！",
+  "pinyin": "Hěn hǎohē! Rén zhēn duō a!",
+  "kind": "line"
+ },
+ {
+  "id": "534cc61c16b0",
+  "who": "CHEN",
+  "text": "成都人都爱来公园喝茶。你上班忙不忙？",
+  "pinyin": "Chéngdū rén dōu ài lái gōngyuán hē chá. Nǐ shàngbān máng bu máng?",
+  "kind": "line"
+ },
+ {
+  "id": "045532efdc79",
+  "who": "LEAH",
+  "text": "有点儿忙。我每天七点起床，八点半坐出租车去公司。",
+  "pinyin": "Yǒudiǎnr máng. Wǒ měi tiān qī diǎn qǐchuáng, bā diǎn bàn zuò chūzūchē qù gōngsī.",
+  "kind": "line"
+ },
+ {
+  "id": "a9bfc51b8ebf",
+  "who": "CHEN",
+  "text": "你几点到公司？",
+  "pinyin": "Nǐ jǐ diǎn dào gōngsī?",
+  "kind": "line"
+ },
+ {
+  "id": "993d21983d95",
+  "who": "LEAH",
+  "text": "九点二十到，九点半上班。你呢？",
+  "pinyin": "Jiǔ diǎn èrshí dào, jiǔ diǎn bàn shàngbān. Nǐ ne?",
+  "kind": "line"
+ },
+ {
+  "id": "c06363fed05e",
+  "who": "CHEN",
+  "text": "我八点起床，不吃早饭。我们六点半下班，可是最近很忙，有时候晚上十点回家。",
+  "pinyin": "Wǒ bā diǎn qǐchuáng, bù chī zǎofàn. Wǒmen liù diǎn bàn xiàbān, kěshì zuìjìn hěn máng, yǒushíhou wǎnshang shí diǎn huíjiā.",
+  "kind": "line"
+ },
+ {
+  "id": "0a97b5d864ba",
+  "who": "LEAH",
+  "text": "十点？太晚了！",
+  "pinyin": "Shí diǎn? Tài wǎn le!",
+  "kind": "line"
+ },
+ {
+  "id": "5d538a4ae7e7",
+  "who": "CHEN",
+  "text": "是啊。所以星期六和星期天我在家休息，睡到十点！",
+  "pinyin": "Shì a. Suǒyǐ xīngqīliù hé xīngqītiān wǒ zàijiā xiūxi, shuì dào shí diǎn!",
+  "kind": "line"
+ },
+ {
+  "id": "c2be9680c038",
+  "who": "LEAH",
+  "text": "我也在家休息，睡到九点！",
+  "pinyin": "Wǒ yě zàijiā xiūxi, shuì dào jiǔ diǎn!",
+  "kind": "line"
+ },
+ {
+  "id": "1aebc1b1fb5f",
+  "who": "CHEN",
+  "text": "你一个星期上几次中文课？",
+  "pinyin": "Nǐ yí ge xīngqī shàng jǐ cì Zhōngwén kè?",
+  "kind": "line"
+ },
+ {
+  "id": "5c32dbbc7429",
+  "who": "LEAH",
+  "text": "一次，星期六上午。我和胡老师在网上上课，她在美国。",
+  "pinyin": "Yí cì, xīngqīliù shàngwǔ. Wǒ hé Hú lǎoshī zài wǎngshàng shàngkè, tā zài Měiguó.",
+  "kind": "line"
+ },
+ {
+  "id": "70d41fe81fb0",
+  "who": "CHEN",
+  "text": "怪不得你星期六上午有事！",
+  "pinyin": "Guàibude nǐ xīngqīliù shàngwǔ yǒushì!",
+  "kind": "line"
+ },
+ {
+  "id": "11e2a3708dfa",
+  "who": "LEAH",
+  "text": "是啊！这儿真好！",
+  "pinyin": "Shì a! Zhèr zhēn hǎo!",
+  "kind": "line"
+ },
+ {
+  "id": "291cd51de250",
+  "who": "CHEN",
+  "text": "下次我们再来吧！",
+  "pinyin": "Xiàcì wǒmen zài lái ba!",
+  "kind": "line"
+ },
+ {
+  "id": "63029864e9c4",
+  "who": "LEAH",
+  "text": "阿姨，您每天都来跳舞吗？",
+  "pinyin": "Āyí, nín měi tiān dōu lái tiàowǔ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "e9942017f462",
+  "who": "ZHANG",
+  "text": "是啊！每天晚上七点半到八点半。",
+  "pinyin": "Shì a! Měi tiān wǎnshang qī diǎn bàn dào bā diǎn bàn.",
+  "kind": "line"
+ },
+ {
+  "id": "b19d6b9aff74",
+  "who": "LEAH",
+  "text": "您每天几点起床？",
+  "pinyin": "Nín měi tiān jǐ diǎn qǐchuáng?",
+  "kind": "line"
+ },
+ {
+  "id": "b3b260e36fcf",
+  "who": "ZHANG",
+  "text": "五点半。六点去菜市场买菜，上午做饭，中午休息。",
+  "pinyin": "Wǔ diǎn bàn. Liù diǎn qù càishìchǎng mǎi cài, shàngwǔ zuòfàn, zhōngwǔ xiūxi.",
+  "kind": "line"
+ },
+ {
+  "id": "80c2811190e4",
+  "who": "LEAH",
+  "text": "五点半？太早了！",
+  "pinyin": "Wǔ diǎn bàn? Tài zǎo le!",
+  "kind": "line"
+ },
+ {
+  "id": "aa360af00a1e",
+  "who": "ZHANG",
+  "text": "不早！我晚上九点半睡觉。跳舞对身体好，你也来跳吧！",
+  "pinyin": "Bù zǎo! Wǒ wǎnshang jiǔ diǎn bàn shuìjiào. Tiàowǔ duì shēntǐ hǎo, nǐ yě lái tiào ba!",
+  "kind": "line"
+ },
+ {
+  "id": "fbee6a78a417",
+  "who": "LEAH",
+  "text": "我不会跳……",
+  "pinyin": "Wǒ bú huì tiào...",
+  "kind": "line"
+ },
+ {
+  "id": "1090a84fcf80",
+  "who": "ZHANG",
+  "text": "没事，我教你！",
+  "pinyin": "Méishì, wǒ jiāo nǐ!",
+  "kind": "line"
+ },
+ {
+  "id": "5ee9557426f7",
+  "who": "LEAH",
+  "text": "好，下次我再来！",
+  "pinyin": "Hǎo, xiàcì wǒ zài lái!",
+  "kind": "line"
+ },
+ {
+  "id": "a7cae1c39124",
+  "who": "LIU",
+  "text": "喂，李雅姐！我是刘浩。",
+  "pinyin": "Wèi, Lǐ Yǎ jiě! Wǒ shì Liú Hào.",
+  "kind": "line"
+ },
+ {
+  "id": "4e1c2c77597c",
+  "who": "LEAH",
+  "text": "喂，刘浩，你好！",
+  "pinyin": "Wèi, Liú Hào, nǐ hǎo!",
+  "kind": "line"
+ },
+ {
+  "id": "7134fcbe22f3",
+  "who": "LIU",
+  "text": "你在做什么呢？",
+  "pinyin": "Nǐ zài zuò shénme ne?",
+  "kind": "line"
+ },
+ {
+  "id": "6011e1048e14",
+  "who": "LEAH",
+  "text": "我在家写汉字呢。今天天气不好，下雨了。",
+  "pinyin": "Wǒ zàijiā xiě Hànzì ne. Jīntiān tiānqì bù hǎo, xiàyǔ le.",
+  "kind": "line"
+ },
+ {
+  "id": "20f6e8b1a2eb",
+  "who": "LIU",
+  "text": "你会写多少个汉字？",
+  "pinyin": "Nǐ huì xiě duōshao ge Hànzì?",
+  "kind": "line"
+ },
+ {
+  "id": "fcf26945a3a2",
+  "who": "LEAH",
+  "text": "我会写一百个了！",
+  "pinyin": "Wǒ huì xiě yìbǎi ge le!",
+  "kind": "line"
+ },
+ {
+  "id": "a58a00adf790",
+  "who": "LIU",
+  "text": "真棒！李雅姐，你今天晚上能来看电影吗？我和两个同学买了三张票，可是一个同学生病了，不能来。",
+  "pinyin": "Zhēn bàng! Lǐ Yǎ jiě, nǐ jīntiān wǎnshang néng lái kàn diànyǐng ma? Wǒ hé liǎng ge tóngxué mǎi le sān zhāng piào, kěshì yí ge tóngxué shēngbìng le, bù néng lái.",
+  "kind": "line"
+ },
+ {
+  "id": "d5923cff7e99",
+  "who": "LEAH",
+  "text": "他生病了？他去看病了吗？",
+  "pinyin": "Tā shēngbìng le? Tā qù kànbìng le ma?",
+  "kind": "line"
+ },
+ {
+  "id": "c8132edf1037",
+  "who": "LIU",
+  "text": "去了。医生说没事，他想在宿舍睡觉。",
+  "pinyin": "Qù le. Yīshēng shuō méishì, tā xiǎng zài sùshè shuìjiào.",
+  "kind": "line"
+ },
+ {
+  "id": "bd97b67a86de",
+  "who": "LEAH",
+  "text": "电影几点？在哪儿？",
+  "pinyin": "Diànyǐng jǐ diǎn? Zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "475007c88117",
+  "who": "LIU",
+  "text": "晚上七点半，在学校后边的电影院。",
+  "pinyin": "Wǎnshang qī diǎn bàn, zài xuéxiào hòubian de diànyǐngyuàn.",
+  "kind": "line"
+ },
+ {
+  "id": "a3d7adfabf91",
+  "who": "LEAH",
+  "text": "能来！我七点二十到电影院门口。",
+  "pinyin": "Néng lái! Wǒ qī diǎn èrshí dào diànyǐngyuàn ménkǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "03ebb099a15f",
+  "who": "LIU",
+  "text": "好！外婆说你昨天去人民公园了？",
+  "pinyin": "Hǎo! Wàipó shuō nǐ zuótiān qù Rénmín Gōngyuán le?",
+  "kind": "line"
+ },
+ {
+  "id": "c657f86c048a",
+  "who": "LEAH",
+  "text": "对，我和陈静去喝茶了。晚上我看见你外婆跳舞了！",
+  "pinyin": "Duì, wǒ hé Chén Jìng qù hē chá le. Wǎnshang wǒ kànjiàn nǐ wàipó tiàowǔ le!",
+  "kind": "line"
+ },
+ {
+  "id": "f4847ffb8243",
+  "who": "LIU",
+  "text": "哈哈！好，晚上见！",
+  "pinyin": "Hāhā! Hǎo, wǎnshang jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "ba10f9dd4911",
+  "who": "ZHOU",
+  "text": "喂，李雅吗？我是周明。",
+  "pinyin": "Wèi, Lǐ Yǎ ma? Wǒ shì Zhōu Míng.",
+  "kind": "line"
+ },
+ {
+  "id": "d7be5352f772",
+  "who": "ZHOU",
+  "text": "你现在在公司吗？",
+  "pinyin": "Nǐ xiànzài zài gōngsī ma?",
+  "kind": "line"
+ },
+ {
+  "id": "cab85cbb95d3",
+  "who": "LEAH",
+  "text": "在，我正在看邮件呢。",
+  "pinyin": "Zài, wǒ zhèngzài kàn yóujiàn ne.",
+  "kind": "line"
+ },
+ {
+  "id": "f13f8690e94a",
+  "who": "ZHOU",
+  "text": "我女儿病了，我带她去医院看病了。我下午两点到公司。",
+  "pinyin": "Wǒ nǚ'ér bìng le, wǒ dài tā qù yīyuàn kànbìng le. Wǒ xiàwǔ liǎng diǎn dào gōngsī.",
+  "kind": "line"
+ },
+ {
+  "id": "bbd65321fc1d",
+  "who": "LEAH",
+  "text": "她怎么样了？",
+  "pinyin": "Tā zěnmeyàng le?",
+  "kind": "line"
+ },
+ {
+  "id": "de3d0b8c084f",
+  "who": "ZHOU",
+  "text": "没事，医生说她要在家休息。我们今天四点开会，好吗？你能和陈静说一下吗？",
+  "pinyin": "Méishì, yīshēng shuō tā yào zàijiā xiūxi. Wǒmen jīntiān sì diǎn kāihuì, hǎo ma? Nǐ néng hé Chén Jìng shuō yíxià ma?",
+  "kind": "line"
+ },
+ {
+  "id": "2f3d92f0bfe4",
+  "who": "LEAH",
+  "text": "好的，我知道了。",
+  "pinyin": "Hǎo de, wǒ zhīdào le.",
+  "kind": "line"
+ },
+ {
+  "id": "3f180f399942",
+  "who": "ZHOU",
+  "text": "谢谢！下午见。",
+  "pinyin": "Xièxie! Xiàwǔ jiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "8222d08dcc3b",
+  "who": "SERENA",
+  "text": "现在",
+  "pinyin": "xiànzài",
+  "kind": "word"
+ },
+ {
+  "id": "049fcd3e1a7d",
+  "who": "SERENA",
+  "text": "分",
+  "pinyin": "fēn",
+  "kind": "word"
+ },
+ {
+  "id": "876b2ebdef13",
+  "who": "SERENA",
+  "text": "分钟",
+  "pinyin": "fēnzhōng",
+  "kind": "word"
+ },
+ {
+  "id": "627194995211",
+  "who": "SERENA",
+  "text": "小时",
+  "pinyin": "xiǎoshí",
+  "kind": "word"
+ },
+ {
+  "id": "086777c1c4d1",
+  "who": "SERENA",
+  "text": "时间",
+  "pinyin": "shíjiān",
+  "kind": "word"
+ },
+ {
+  "id": "52ef2af6fda6",
+  "who": "SERENA",
+  "text": "今天",
+  "pinyin": "jīntiān",
+  "kind": "word"
+ },
+ {
+  "id": "7361121066a8",
+  "who": "SERENA",
+  "text": "明天",
+  "pinyin": "míngtiān",
+  "kind": "word"
+ },
+ {
+  "id": "6537da530142",
+  "who": "SERENA",
+  "text": "昨天",
+  "pinyin": "zuótiān",
+  "kind": "word"
+ },
+ {
+  "id": "fee6cee4540f",
+  "who": "SERENA",
+  "text": "天",
+  "pinyin": "tiān",
+  "kind": "word"
+ },
+ {
+  "id": "4b26ef81a512",
+  "who": "SERENA",
+  "text": "日",
+  "pinyin": "rì",
+  "kind": "word"
+ },
+ {
+  "id": "3522b230b3c2",
+  "who": "SERENA",
+  "text": "月",
+  "pinyin": "yuè",
+  "kind": "word"
+ },
+ {
+  "id": "29a5df6f495a",
+  "who": "SERENA",
+  "text": "星期",
+  "pinyin": "xīngqī",
+  "kind": "word"
+ },
+ {
+  "id": "0e7a132c0526",
+  "who": "SERENA",
+  "text": "星期一",
+  "pinyin": "xīngqīyī",
+  "kind": "word"
+ },
+ {
+  "id": "a46c028413a0",
+  "who": "SERENA",
+  "text": "星期二",
+  "pinyin": "xīngqī'èr",
+  "kind": "word"
+ },
+ {
+  "id": "7781f039b32e",
+  "who": "SERENA",
+  "text": "星期三",
+  "pinyin": "xīngqīsān",
+  "kind": "word"
+ },
+ {
+  "id": "53d8c08ce668",
+  "who": "SERENA",
+  "text": "星期四",
+  "pinyin": "xīngqīsì",
+  "kind": "word"
+ },
+ {
+  "id": "ef405043539c",
+  "who": "SERENA",
+  "text": "星期五",
+  "pinyin": "xīngqīwǔ",
+  "kind": "word"
+ },
+ {
+  "id": "a3ab95fb28e6",
+  "who": "SERENA",
+  "text": "星期六",
+  "pinyin": "xīngqīliù",
+  "kind": "word"
+ },
+ {
+  "id": "7ada312534d4",
+  "who": "SERENA",
+  "text": "星期天",
+  "pinyin": "xīngqītiān",
+  "kind": "word"
+ },
+ {
+  "id": "039b3800d965",
+  "who": "SERENA",
+  "text": "星期日",
+  "pinyin": "xīngqīrì",
+  "kind": "word"
+ },
+ {
+  "id": "fef92834c69b",
+  "who": "SERENA",
+  "text": "明年",
+  "pinyin": "míngnián",
+  "kind": "word"
+ },
+ {
+  "id": "edbd49d14722",
+  "who": "SERENA",
+  "text": "去年",
+  "pinyin": "qùnián",
+  "kind": "word"
+ },
+ {
+  "id": "ed855bf84c2f",
+  "who": "SERENA",
+  "text": "早上",
+  "pinyin": "zǎoshang",
+  "kind": "word"
+ },
+ {
+  "id": "f4b58462be75",
+  "who": "SERENA",
+  "text": "上午",
+  "pinyin": "shàngwǔ",
+  "kind": "word"
+ },
+ {
+  "id": "54ae82c9f0df",
+  "who": "SERENA",
+  "text": "中午",
+  "pinyin": "zhōngwǔ",
+  "kind": "word"
+ },
+ {
+  "id": "cc4fdcdbe7ae",
+  "who": "SERENA",
+  "text": "下午",
+  "pinyin": "xiàwǔ",
+  "kind": "word"
+ },
+ {
+  "id": "6792d3555196",
+  "who": "SERENA",
+  "text": "晚上",
+  "pinyin": "wǎnshang",
+  "kind": "word"
+ },
+ {
+  "id": "ea8e4d026e35",
+  "who": "SERENA",
+  "text": "没事",
+  "pinyin": "méishì",
+  "kind": "word"
+ },
+ {
+  "id": "1397ec129450",
+  "who": "SERENA",
+  "text": "现",
+  "pinyin": "xiàn",
+  "kind": "word"
+ },
+ {
+  "id": "1fd3eb61107f",
+  "who": "SERENA",
+  "text": "钟",
+  "pinyin": "zhōng",
+  "kind": "word"
+ },
+ {
+  "id": "9d1edd89640f",
+  "who": "SERENA",
+  "text": "时",
+  "pinyin": "shí",
+  "kind": "word"
+ },
+ {
+  "id": "d541ff6465fe",
+  "who": "SERENA",
+  "text": "明",
+  "pinyin": "míng",
+  "kind": "word"
+ },
+ {
+  "id": "94cfb0f10690",
+  "who": "SERENA",
+  "text": "昨",
+  "pinyin": "zuó",
+  "kind": "word"
+ },
+ {
+  "id": "810e1aeabdb6",
+  "who": "SERENA",
+  "text": "星",
+  "pinyin": "xīng",
+  "kind": "word"
+ },
+ {
+  "id": "56b656af085d",
+  "who": "SERENA",
+  "text": "期",
+  "pinyin": "qī",
+  "kind": "word"
+ },
+ {
+  "id": "3c708c2b0fd2",
+  "who": "SERENA",
+  "text": "四点十四",
+  "pinyin": "sì diǎn shísì",
+  "kind": "word"
+ },
+ {
+  "id": "3baa9b22fcfa",
+  "who": "SERENA",
+  "text": "十点四十",
+  "pinyin": "shí diǎn sìshí",
+  "kind": "word"
+ },
+ {
+  "id": "96255d61af40",
+  "who": "CHEN",
+  "text": "现在十点四十。",
+  "pinyin": "Xiànzài shí diǎn sìshí.",
+  "kind": "line"
+ },
+ {
+  "id": "88a836366b79",
+  "who": "ZHOU",
+  "text": "我们下午三点开会。",
+  "pinyin": "Wǒmen xiàwǔ sān diǎn kāihuì.",
+  "kind": "line"
+ },
+ {
+  "id": "b41247814a2e",
+  "who": "LIU",
+  "text": "我的生日是十月十四号。",
+  "pinyin": "Wǒ de shēngrì shì shíyuè shísì hào.",
+  "kind": "line"
+ },
+ {
+  "id": "a112ebc2fc74",
+  "who": "ZHANG",
+  "text": "今天星期天，明天星期一。",
+  "pinyin": "Jīntiān xīngqītiān, míngtiān xīngqīyī.",
+  "kind": "line"
+ },
+ {
+  "id": "d4474e4357cf",
+  "who": "LEAH",
+  "text": "现在几点？",
+  "pinyin": "Xiànzài jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "b5c0a11705a2",
+  "who": "LEAH",
+  "text": "上午十点半。",
+  "pinyin": "Shàngwǔ shí diǎn bàn.",
+  "kind": "line"
+ },
+ {
+  "id": "81173d547e78",
+  "who": "LEAH",
+  "text": "今天九月二十三号，星期三。",
+  "pinyin": "Jīntiān jiǔyuè èrshísān hào, xīngqīsān.",
+  "kind": "line"
+ },
+ {
+  "id": "74c1f4d454a2",
+  "who": "LEAH",
+  "text": "星期六下午你有时间吗？",
+  "pinyin": "Xīngqīliù xiàwǔ nǐ yǒu shíjiān ma?",
+  "kind": "line"
+ },
+ {
+  "id": "46f0ea50371b",
+  "who": "LEAH",
+  "text": "好，两点半在公园门口见！",
+  "pinyin": "Hǎo, liǎng diǎn bàn zài gōngyuán ménkǒu jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "ede46b581380",
+  "who": "NARRATOR",
+  "text": "中秋节快乐！大家好！今年的中秋节是9月25日（星期五）。9月25日—27日，公司放假。9月24日（星期四）下午四点，大家来吃月饼！国庆节：10月1日—7日放假，10月8日（星期四）上午九点半上班。10月10日（星期六）也上班。行政部：吴林9月22日",
+  "pinyin": "Zhōngqiū Jié kuàilè! Dàjiā hǎo! Jīnnián de Zhōngqiū Jié shì 9 yuè 25 rì (xīngqīwǔ). 9 yuè 25 rì —27 rì, gōngsī fàngjià. 9 yuè 24 rì (xīngqīsì) xiàwǔ sì diǎn, dàjiā lái chī yuèbing! Guóqìng Jié: 10 yuè 1 rì —7 rì fàngjià, 10 yuè 8 rì (xīngqīsì) shàngwǔ jiǔ diǎn bàn shàngbān. 10 yuè 10 rì (xīngqīliù) yě shàngbān. Xíngzhèng bù: Wú Lín 9 yuè 22 rì",
+  "kind": "line"
+ },
+ {
+  "id": "24ea7fea8c41",
+  "who": "LEAH",
+  "text": "王芳，星期六你有时间吗？",
+  "pinyin": "Wáng Fāng, xīngqīliù nǐ yǒu shíjiān ma?",
+  "kind": "line"
+ },
+ {
+  "id": "ad1e98ac0158",
+  "who": "YOUNG_F",
+  "text": "星期六我有事。星期天可以吗？",
+  "pinyin": "Xīngqīliù wǒ yǒushì. Xīngqītiān kěyǐ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "81e4c25be4d3",
+  "who": "LEAH",
+  "text": "没事，星期天也可以。几点？",
+  "pinyin": "Méishì, xīngqītiān yě kěyǐ. Jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "ca3b6ef85cfd",
+  "who": "YOUNG_F",
+  "text": "下午三点，怎么样？",
+  "pinyin": "Xiàwǔ sān diǎn, zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "9b8b5c0f9f77",
+  "who": "LEAH",
+  "text": "三点我有事。四点可以吗？",
+  "pinyin": "Sān diǎn wǒ yǒushì. Sì diǎn kěyǐ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "27a3369db27f",
+  "who": "YOUNG_F",
+  "text": "可以！在咖啡馆见吧。",
+  "pinyin": "Kěyǐ! Zài kāfēiguǎn jiàn ba.",
+  "kind": "line"
+ },
+ {
+  "id": "4c4d30ee9b3f",
+  "who": "LEAH",
+  "text": "好，星期天下午四点，咖啡馆见！",
+  "pinyin": "Hǎo, xīngqītiān xiàwǔ sì diǎn, kāfēiguǎn jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "a1f996c6b410",
+  "who": "SERENA",
+  "text": "起床",
+  "pinyin": "qǐchuáng",
+  "kind": "word"
+ },
+ {
+  "id": "02916c8e70be",
+  "who": "SERENA",
+  "text": "睡觉",
+  "pinyin": "shuìjiào",
+  "kind": "word"
+ },
+ {
+  "id": "f7f4253cbce2",
+  "who": "SERENA",
+  "text": "睡",
+  "pinyin": "shuì",
+  "kind": "word"
+ },
+ {
+  "id": "f2a67ea0c1c8",
+  "who": "SERENA",
+  "text": "上班",
+  "pinyin": "shàngbān",
+  "kind": "word"
+ },
+ {
+  "id": "e664f2a6d2e6",
+  "who": "SERENA",
+  "text": "下班",
+  "pinyin": "xiàbān",
+  "kind": "word"
+ },
+ {
+  "id": "82448bad20cd",
+  "who": "SERENA",
+  "text": "上课",
+  "pinyin": "shàngkè",
+  "kind": "word"
+ },
+ {
+  "id": "56b534599040",
+  "who": "SERENA",
+  "text": "下课",
+  "pinyin": "xiàkè",
+  "kind": "word"
+ },
+ {
+  "id": "eba4bec2c6f3",
+  "who": "SERENA",
+  "text": "课",
+  "pinyin": "kè",
+  "kind": "word"
+ },
+ {
+  "id": "d6a76222b398",
+  "who": "SERENA",
+  "text": "上学",
+  "pinyin": "shàngxué",
+  "kind": "word"
+ },
+ {
+  "id": "4b4a1ec50db6",
+  "who": "SERENA",
+  "text": "读书",
+  "pinyin": "dúshū",
+  "kind": "word"
+ },
+ {
+  "id": "b9cae00a834f",
+  "who": "SERENA",
+  "text": "读",
+  "pinyin": "dú",
+  "kind": "word"
+ },
+ {
+  "id": "39f665fc98a1",
+  "who": "SERENA",
+  "text": "回",
+  "pinyin": "huí",
+  "kind": "word"
+ },
+ {
+  "id": "62124467ec21",
+  "who": "SERENA",
+  "text": "到",
+  "pinyin": "dào",
+  "kind": "word"
+ },
+ {
+  "id": "85ae944efab8",
+  "who": "SERENA",
+  "text": "穿",
+  "pinyin": "chuān",
+  "kind": "word"
+ },
+ {
+  "id": "fd50270cc0c8",
+  "who": "SERENA",
+  "text": "休息",
+  "pinyin": "xiūxi",
+  "kind": "word"
+ },
+ {
+  "id": "5a397467990e",
+  "who": "SERENA",
+  "text": "每",
+  "pinyin": "měi",
+  "kind": "word"
+ },
+ {
+  "id": "c2bfb43e4886",
+  "who": "SERENA",
+  "text": "次",
+  "pinyin": "cì",
+  "kind": "word"
+ },
+ {
+  "id": "6014d3acde4b",
+  "who": "SERENA",
+  "text": "白天",
+  "pinyin": "báitiān",
+  "kind": "word"
+ },
+ {
+  "id": "7a619750295e",
+  "who": "SERENA",
+  "text": "时候",
+  "pinyin": "shíhou",
+  "kind": "word"
+ },
+ {
+  "id": "6656aff392f5",
+  "who": "SERENA",
+  "text": "忙",
+  "pinyin": "máng",
+  "kind": "word"
+ },
+ {
+  "id": "9e6b777a0a1a",
+  "who": "SERENA",
+  "text": "班",
+  "pinyin": "bān",
+  "kind": "word"
+ },
+ {
+  "id": "33d936ae4e93",
+  "who": "SERENA",
+  "text": "休",
+  "pinyin": "xiū",
+  "kind": "word"
+ },
+ {
+  "id": "623f0741e56b",
+  "who": "SERENA",
+  "text": "息",
+  "pinyin": "xī",
+  "kind": "word"
+ },
+ {
+  "id": "b5c3b16f6af0",
+  "who": "SERENA",
+  "text": "白",
+  "pinyin": "bái",
+  "kind": "word"
+ },
+ {
+  "id": "8e271761932b",
+  "who": "SERENA",
+  "text": "候",
+  "pinyin": "hòu",
+  "kind": "word"
+ },
+ {
+  "id": "8394a8c8f0f4",
+  "who": "LIU",
+  "text": "星期一我八点上课，十一点四十下课。",
+  "pinyin": "Xīngqīyī wǒ bā diǎn shàngkè, shíyī diǎn sìshí xiàkè.",
+  "kind": "line"
+ },
+ {
+  "id": "72a5502baf39",
+  "who": "ZHOU",
+  "text": "我女儿每天七点半去上学。",
+  "pinyin": "Wǒ nǚ'ér měi tiān qī diǎn bàn qù shàngxué.",
+  "kind": "line"
+ },
+ {
+  "id": "e437b518b1c6",
+  "who": "CHEN",
+  "text": "我一个星期去两次公园。",
+  "pinyin": "Wǒ yí ge xīngqī qù liǎng cì gōngyuán.",
+  "kind": "line"
+ },
+ {
+  "id": "6b052d89f595",
+  "who": "ZHANG",
+  "text": "晚上有点儿冷，多穿一点儿衣服！",
+  "pinyin": "Wǎnshang yǒudiǎnr lěng, duō chuān yìdiǎnr yīfu!",
+  "kind": "line"
+ },
+ {
+  "id": "301e867138a5",
+  "who": "NARRATOR",
+  "text": "刘浩的课表星期一：上午8:00—11:40上课。星期二：上午10:00—11:40上课，下午2:00—5:40上课。星期三：下午2:00—3:40上课。星期四：上午8:00—11:40上课。星期五：上午8:00—9:40上课。星期六、星期天：去外婆家！。",
+  "pinyin": "Liú Hào de kèbiǎo xīngqīyī: shàngwǔ 8:00—11:40 shàngkè. Xīngqī'èr: Shàngwǔ 10:00—11:40 shàngkè, xiàwǔ 2:00—5:40 shàngkè. Xīngqīsān: Xiàwǔ 2:00—3:40 shàngkè. Xīngqīsì: Shàngwǔ 8:00—11:40 shàngkè. Xīngqīwǔ: Shàngwǔ 8:00—9:40 shàngkè. Xīngqīliù, xīngqītiān: Qù wàipó jiā!.",
+  "kind": "line"
+ },
+ {
+  "id": "757065bf1d0a",
+  "who": "LEAH",
+  "text": "刘浩，你每天几点起床？",
+  "pinyin": "Liú Hào, nǐ měi tiān jǐ diǎn qǐchuáng?",
+  "kind": "line"
+ },
+ {
+  "id": "a51195cfd856",
+  "who": "LIU",
+  "text": "七点。星期一我八点上课。李雅姐，你呢？",
+  "pinyin": "Qī diǎn. Xīngqīyī wǒ bā diǎn shàngkè. Lǐ Yǎ jiě, nǐ ne?",
+  "kind": "line"
+ },
+ {
+  "id": "86b5aa375fc1",
+  "who": "LEAH",
+  "text": "我也七点起床，九点半上班，六点半下班。",
+  "pinyin": "Wǒ yě qī diǎn qǐchuáng, jiǔ diǎn bàn shàngbān, liù diǎn bàn xiàbān.",
+  "kind": "line"
+ },
+ {
+  "id": "d6ed056e6d9a",
+  "who": "LIU",
+  "text": "你晚上做什么？",
+  "pinyin": "Nǐ wǎnshang zuò shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "840b6a5849df",
+  "who": "LEAH",
+  "text": "我学中文，十一点睡觉。你一个星期上几天课？",
+  "pinyin": "Wǒ xué Zhōngwén, shíyī diǎn shuìjiào. Nǐ yí ge xīngqī shàng jǐ tiān kè?",
+  "kind": "line"
+ },
+ {
+  "id": "f92275983834",
+  "who": "LIU",
+  "text": "五天。星期六和星期天我来外婆家。",
+  "pinyin": "Wǔ tiān. Xīngqīliù hé xīngqītiān wǒ lái wàipó jiā.",
+  "kind": "line"
+ },
+ {
+  "id": "203489e3a7b9",
+  "who": "LEAH",
+  "text": "明天我们和张阿姨一起去跳舞吧！",
+  "pinyin": "Míngtiān wǒmen hé Zhāng āyí yìqǐ qù tiàowǔ ba!",
+  "kind": "line"
+ },
+ {
+  "id": "ecc079dd8f5e",
+  "who": "LIU",
+  "text": "哈哈，好啊！",
+  "pinyin": "Hāhā, hǎo a!",
+  "kind": "line"
+ },
+ {
+  "id": "0ba5280aea08",
+  "who": "SERENA",
+  "text": "喂",
+  "pinyin": "wèi",
+  "kind": "word"
+ },
+ {
+  "id": "ee7792f35de7",
+  "who": "SERENA",
+  "text": "打电话",
+  "pinyin": "dǎ diànhuà",
+  "kind": "word"
+ },
+ {
+  "id": "f5b2b42fdd7a",
+  "who": "SERENA",
+  "text": "说话",
+  "pinyin": "shuōhuà",
+  "kind": "word"
+ },
+ {
+  "id": "64371b2dfe10",
+  "who": "SERENA",
+  "text": "知道",
+  "pinyin": "zhīdào",
+  "kind": "word"
+ },
+ {
+  "id": "26e4788ff0a6",
+  "who": "SERENA",
+  "text": "听见",
+  "pinyin": "tīngjiàn",
+  "kind": "word"
+ },
+ {
+  "id": "1cd2f158f07b",
+  "who": "SERENA",
+  "text": "看见",
+  "pinyin": "kànjiàn",
+  "kind": "word"
+ },
+ {
+  "id": "7d0ab0f5fd86",
+  "who": "SERENA",
+  "text": "正在",
+  "pinyin": "zhèngzài",
+  "kind": "word"
+ },
+ {
+  "id": "41a161717750",
+  "who": "SERENA",
+  "text": "能",
+  "pinyin": "néng",
+  "kind": "word"
+ },
+ {
+  "id": "6e88fe669cec",
+  "who": "SERENA",
+  "text": "电影",
+  "pinyin": "diànyǐng",
+  "kind": "word"
+ },
+ {
+  "id": "cb02a5701032",
+  "who": "SERENA",
+  "text": "唱",
+  "pinyin": "chàng",
+  "kind": "word"
+ },
+ {
+  "id": "3408fb3263c8",
+  "who": "SERENA",
+  "text": "歌",
+  "pinyin": "gē",
+  "kind": "word"
+ },
+ {
+  "id": "18e9ede67e29",
+  "who": "SERENA",
+  "text": "汉字",
+  "pinyin": "Hànzì",
+  "kind": "word"
+ },
+ {
+  "id": "fb82c03ff2da",
+  "who": "SERENA",
+  "text": "天气",
+  "pinyin": "tiānqì",
+  "kind": "word"
+ },
+ {
+  "id": "c02478092033",
+  "who": "SERENA",
+  "text": "下雨",
+  "pinyin": "xiàyǔ",
+  "kind": "word"
+ },
+ {
+  "id": "bde0af054de5",
+  "who": "SERENA",
+  "text": "雨",
+  "pinyin": "yǔ",
+  "kind": "word"
+ },
+ {
+  "id": "507d05a7b978",
+  "who": "SERENA",
+  "text": "雪",
+  "pinyin": "xuě",
+  "kind": "word"
+ },
+ {
+  "id": "836ebb1ab65b",
+  "who": "SERENA",
+  "text": "生病",
+  "pinyin": "shēngbìng",
+  "kind": "word"
+ },
+ {
+  "id": "42f0d46b09f5",
+  "who": "SERENA",
+  "text": "病",
+  "pinyin": "bìng",
+  "kind": "word"
+ },
+ {
+  "id": "43036be00a25",
+  "who": "SERENA",
+  "text": "看病",
+  "pinyin": "kànbìng",
+  "kind": "word"
+ },
+ {
+  "id": "ab3ffde1b0f8",
+  "who": "SERENA",
+  "text": "正",
+  "pinyin": "zhèng",
+  "kind": "word"
+ },
+ {
+  "id": "9758dd87350c",
+  "who": "SERENA",
+  "text": "打",
+  "pinyin": "dǎ",
+  "kind": "word"
+ },
+ {
+  "id": "2240c609353f",
+  "who": "SERENA",
+  "text": "知",
+  "pinyin": "zhī",
+  "kind": "word"
+ },
+ {
+  "id": "279034ab57ed",
+  "who": "SERENA",
+  "text": "道",
+  "pinyin": "dào",
+  "kind": "word"
+ },
+ {
+  "id": "f325373dee58",
+  "who": "SERENA",
+  "text": "下雨了",
+  "pinyin": "xiàyǔ le",
+  "kind": "word"
+ },
+ {
+  "id": "bc25aeb264eb",
+  "who": "SERENA",
+  "text": "知道了",
+  "pinyin": "zhīdào le",
+  "kind": "word"
+ },
+ {
+  "id": "4b0347e1ed4e",
+  "who": "SERENA",
+  "text": "去了",
+  "pinyin": "qù le",
+  "kind": "word"
+ },
+ {
+  "id": "d6eb7a9a77f2",
+  "who": "CHEN",
+  "text": "我在家玩手机呢。",
+  "pinyin": "Wǒ zàijiā wán shǒujī ne.",
+  "kind": "line"
+ },
+ {
+  "id": "c598d12dfad8",
+  "who": "ZHANG",
+  "text": "我在唱歌呢，没听见电话。",
+  "pinyin": "Wǒ zài chànggē ne, méi tīngjiàn diànhuà.",
+  "kind": "line"
+ },
+ {
+  "id": "29b963cc8ab3",
+  "who": "ZHOU",
+  "text": "哈尔滨冬天非常冷，常常下雪。",
+  "pinyin": "Hā'ěrbīn dōngtiān fēicháng lěng, chángcháng xiàxuě.",
+  "kind": "line"
+ },
+ {
+  "id": "dd7a83c097db",
+  "who": "LIU",
+  "text": "外婆在和邻居说话。",
+  "pinyin": "Wàipó zài hé línjū shuōhuà.",
+  "kind": "line"
+ },
+ {
+  "id": "b8628f35f4f6",
+  "who": "LEAH",
+  "text": "喂，是刘浩吗？",
+  "pinyin": "Wèi, shì Liú Hào ma?",
+  "kind": "line"
+ },
+ {
+  "id": "4a5759b51721",
+  "who": "LEAH",
+  "text": "我在写汉字呢。",
+  "pinyin": "Wǒ zài xiě Hànzì ne.",
+  "kind": "line"
+ },
+ {
+  "id": "3ea353ca4c5a",
+  "who": "LEAH",
+  "text": "我能来！",
+  "pinyin": "Wǒ néng lái!",
+  "kind": "line"
+ },
+ {
+  "id": "fba1aa2f5d0a",
+  "who": "LEAH",
+  "text": "下雨了。",
+  "pinyin": "Xiàyǔ le.",
+  "kind": "line"
+ },
+ {
+  "id": "d8cc47d545f5",
+  "who": "LEAH",
+  "text": "昨天我去人民公园了。",
+  "pinyin": "Zuótiān wǒ qù Rénmín Gōngyuán le.",
+  "kind": "line"
+ },
+ {
+  "id": "dc444d799548",
+  "who": "SERENA",
+  "text": "唱歌",
+  "pinyin": "chànggē",
+  "kind": "word"
+ },
+ {
+  "id": "99872da640b1",
+  "who": "CHEN",
+  "text": "李雅，我给你打电话了，你没听见吗？",
+  "pinyin": "Lǐ Yǎ, wǒ gěi nǐ dǎ diànhuà le, nǐ méi tīngjiàn ma?",
+  "kind": "line"
+ },
+ {
+  "id": "0ff82ff2db54",
+  "who": "LEAH",
+  "text": "对不起！我在张阿姨家呢。她在教我做饭！",
+  "pinyin": "Duìbuqǐ! Wǒ zài Zhāng āyí jiā ne. Tā zài jiāo wǒ zuòfàn!",
+  "kind": "line"
+ },
+ {
+  "id": "47133043b361",
+  "who": "CHEN",
+  "text": "真的吗？你会做什么了？",
+  "pinyin": "Zhēnde ma? Nǐ huì zuò shénme le?",
+  "kind": "line"
+ },
+ {
+  "id": "d4961ef919d4",
+  "who": "LEAH",
+  "text": "我会做番茄炒蛋了！张阿姨说很好吃。",
+  "pinyin": "Wǒ huì zuò fānqié chǎo dàn le! Zhāng āyí shuō hěn hǎochī.",
+  "kind": "line"
+ },
+ {
+  "id": "cdf729d6849a",
+  "who": "CHEN",
+  "text": "太好了！昨天的电影怎么样？",
+  "pinyin": "Tài hǎo le! Zuótiān de diànyǐng zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "9c16caa1836d",
+  "who": "LEAH",
+  "text": "很好看！有中文字幕，我认识一些字！",
+  "pinyin": "Hěn hǎokàn! Yǒu Zhōngwén zìmù, wǒ rènshi yìxiē zì!",
+  "kind": "line"
+ },
+ {
+  "id": "c842fcb1308f",
+  "who": "CHEN",
+  "text": "你真棒！明天见！",
+  "pinyin": "Nǐ zhēn bàng! Míngtiān jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "971a9b780f91",
+  "who": "CHEN",
+  "text": "喂，李雅！我是陈静。你在做什么呢？",
+  "pinyin": "Wèi, Lǐ Yǎ! Wǒ shì Chén Jìng. Nǐ zài zuò shénme ne?",
+  "kind": "line"
+ },
+ {
+  "id": "3a898f146d81",
+  "who": "LEAH",
+  "text": "喂，陈静！我在家看电视呢。",
+  "pinyin": "Wèi, Chén Jìng! Wǒ zàijiā kàn diànshì ne.",
+  "kind": "line"
+ },
+ {
+  "id": "ec853585a393",
+  "who": "CHEN",
+  "text": "你今天去哪儿了？",
+  "pinyin": "Nǐ jīntiān qù nǎr le?",
+  "kind": "line"
+ },
+ {
+  "id": "0325609e9569",
+  "who": "LEAH",
+  "text": "上午我去超市了。下午下雨了，我没出去。",
+  "pinyin": "Shàngwǔ wǒ qù chāoshì le. Xiàwǔ xiàyǔ le, wǒ méi chūqu.",
+  "kind": "line"
+ },
+ {
+  "id": "e5a6fca48c7c",
+  "who": "CHEN",
+  "text": "今天晚上你能来唱歌吗？",
+  "pinyin": "Jīntiān wǎnshang nǐ néng lái chànggē ma?",
+  "kind": "line"
+ },
+ {
+  "id": "ac82bc0c0c55",
+  "who": "LEAH",
+  "text": "能！可是我不会唱中文歌。",
+  "pinyin": "Néng! Kěshì wǒ bú huì chàng Zhōngwén gē.",
+  "kind": "line"
+ },
+ {
+  "id": "283c84c4fe83",
+  "who": "CHEN",
+  "text": "没事！八点，在玉林路见吧。",
+  "pinyin": "Méishì! Bā diǎn, zài Yùlín Lù jiàn ba.",
+  "kind": "line"
+ },
+ {
+  "id": "99a74726907c",
+  "who": "LEAH",
+  "text": "好，八点见！",
+  "pinyin": "Hǎo, bā diǎn jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "ba4c1901da19",
+  "who": "CHEN",
+  "text": "现在几点？",
+  "pinyin": "Xiànzài jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "77602a2da286",
+  "who": "SERENA",
+  "text": "现在十二点半。",
+  "pinyin": "Xiànzài shí'èr diǎn bàn.",
+  "kind": "line"
+ },
+ {
+  "id": "b77b4f40fb95",
+  "who": "LIU",
+  "text": "你每天几点起床？",
+  "pinyin": "Nǐ měi tiān jǐ diǎn qǐchuáng?",
+  "kind": "line"
+ },
+ {
+  "id": "5b51bed77fb0",
+  "who": "SERENA",
+  "text": "我每天七点起床。",
+  "pinyin": "Wǒ měi tiān qī diǎn qǐchuáng.",
+  "kind": "line"
+ },
+ {
+  "id": "0e65028937c6",
+  "who": "ZHANG",
+  "text": "喂，李雅，你在做什么呢？",
+  "pinyin": "Wèi, Lǐ Yǎ, nǐ zài zuò shénme ne?",
+  "kind": "line"
+ },
+ {
+  "id": "5b0f822521fb",
+  "who": "SERENA",
+  "text": "我在做饭呢。",
+  "pinyin": "Wǒ zài zuòfàn ne.",
+  "kind": "line"
+ },
+ {
+  "id": "2d3dde9228c3",
+  "who": "ZHOU",
+  "text": "你明天能来公司吗？",
+  "pinyin": "Nǐ míngtiān néng lái gōngsī ma?",
+  "kind": "line"
+ },
+ {
+  "id": "d1b92b6c93f4",
+  "who": "SERENA",
+  "text": "能，我九点半到。",
+  "pinyin": "Néng, wǒ jiǔ diǎn bàn dào.",
+  "kind": "line"
+ },
+ {
+  "id": "13e37a996766",
+  "who": "CHEN",
+  "text": "你昨天去公园了吗？",
+  "pinyin": "Nǐ zuótiān qù gōngyuán le ma?",
+  "kind": "line"
+ },
+ {
+  "id": "5d99650d0b5f",
+  "who": "SERENA",
+  "text": "我昨天没去公园。",
+  "pinyin": "Wǒ zuótiān méi qù gōngyuán.",
+  "kind": "line"
+ },
+ {
+  "id": "12cfc52060be",
+  "who": "WULIN",
+  "text": "大家好！十月八号，星期四，上午九点半上班。",
+  "pinyin": "Dàjiā hǎo! Shíyuè bā hào, xīngqīsì, shàngwǔ jiǔ diǎn bàn shàngbān.",
+  "kind": "line"
+ },
+ {
+  "id": "6d4758a986dd",
+  "who": "SERENA",
+  "text": "大家好！十月八号，星期四，上午九点半上班。",
+  "pinyin": "Dàjiā hǎo! Shíyuè bā hào, xīngqīsì, shàngwǔ jiǔ diǎn bàn shàngbān.",
+  "kind": "line"
+ },
+ {
+  "id": "30e72e46c244",
+  "who": "ZHANG",
+  "text": "我每天早上五点半起床，晚上九点半睡觉。",
+  "pinyin": "Wǒ měi tiān zǎoshang wǔ diǎn bàn qǐchuáng, wǎnshang jiǔ diǎn bàn shuìjiào.",
+  "kind": "line"
+ },
+ {
+  "id": "de9181d5a52d",
+  "who": "SERENA",
+  "text": "我每天早上五点半起床，晚上九点半睡觉。",
+  "pinyin": "Wǒ měi tiān zǎoshang wǔ diǎn bàn qǐchuáng, wǎnshang jiǔ diǎn bàn shuìjiào.",
+  "kind": "line"
+ },
+ {
+  "id": "dd033b75d2f0",
+  "who": "LIU",
+  "text": "我星期一到星期五上课，星期六和星期天去外婆家。",
+  "pinyin": "Wǒ xīngqīyī dào xīngqīwǔ shàngkè, xīngqīliù hé xīngqītiān qù wàipó jiā.",
+  "kind": "line"
+ },
+ {
+  "id": "27923546cd1d",
+  "who": "SERENA",
+  "text": "我星期一到星期五上课，星期六和星期天去外婆家。",
+  "pinyin": "Wǒ xīngqīyī dào xīngqīwǔ shàngkè, xīngqīliù hé xīngqītiān qù wàipó jiā.",
+  "kind": "line"
+ },
+ {
+  "id": "2eadf0863e02",
+  "who": "CHEN",
+  "text": "李雅，我在路上呢，七点二十到。",
+  "pinyin": "Lǐ Yǎ, wǒ zài lùshang ne, qī diǎn èrshí dào.",
+  "kind": "line"
+ },
+ {
+  "id": "0defdd28b5b2",
+  "who": "SERENA",
+  "text": "李雅，我在路上呢，七点二十到。",
+  "pinyin": "Lǐ Yǎ, wǒ zài lùshang ne, qī diǎn èrshí dào.",
+  "kind": "line"
+ },
+ {
+  "id": "2c2bb54559e3",
+  "who": "LEAH",
+  "text": "星期天我和刘浩去看电影了，电影很好看。",
+  "pinyin": "Xīngqītiān wǒ hé Liú Hào qù kàn diànyǐng le, diànyǐng hěn hǎokàn.",
+  "kind": "line"
+ },
+ {
+  "id": "f5a416263924",
+  "who": "SERENA",
+  "text": "星期天我和刘浩去看电影了，电影很好看。",
+  "pinyin": "Xīngqītiān wǒ hé Liú Hào qù kàn diànyǐng le, diànyǐng hěn hǎokàn.",
+  "kind": "line"
+ },
+ {
+  "id": "caf7cf160d6c",
+  "who": "SERENA",
+  "text": "我在公司吃午饭呢。",
+  "pinyin": "Wǒ zài gōngsī chī wǔfàn ne.",
+  "kind": "line"
+ },
+ {
+  "id": "f1a3b344dcbc",
+  "who": "SERENA",
+  "text": "星期四下午两点见！",
+  "pinyin": "Xīngqīsì xiàwǔ liǎng diǎn jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "56a67c95c4cf",
+  "who": "SERENA",
+  "text": "星期四上午我有事。",
+  "pinyin": "Xīngqīsì shàngwǔ wǒ yǒushì.",
+  "kind": "line"
+ },
+ {
+  "id": "72b57578772d",
+  "who": "SERENA",
+  "text": "我们一个小时说英语，一个小时说中文！",
+  "pinyin": "Wǒmen yí ge xiǎoshí shuō Yīngyǔ, yí ge xiǎoshí shuō Zhōngwén!",
+  "kind": "line"
+ },
+ {
+  "id": "b94cb76be329",
+  "who": "SERENA",
+  "text": "现在几点？",
+  "pinyin": "Xiànzài jǐ diǎn?",
+  "kind": "line"
+ },
+ {
+  "id": "02caf1ecfbda",
+  "who": "SERENA",
+  "text": "我一个星期上两次中文课。",
+  "pinyin": "Wǒ yí ge xīngqī shàng liǎng cì Zhōngwén kè.",
+  "kind": "line"
+ },
+ {
+  "id": "07cbdaf50b50",
+  "who": "SERENA",
+  "text": "你在做什么呢？",
+  "pinyin": "Nǐ zài zuò shénme ne?",
+  "kind": "line"
+ },
+ {
+  "id": "690be7608c26",
+  "who": "SERENA",
+  "text": "外边下雨了。",
+  "pinyin": "Wàibian xiàyǔ le.",
+  "kind": "line"
+ },
+ {
+  "id": "6b85de2dfc21",
+  "who": "SERENA",
+  "text": "我昨天没去上班。",
+  "pinyin": "Wǒ zuótiān méi qù shàngbān.",
+  "kind": "line"
+ },
+ {
+  "id": "8da56ca9b86b",
+  "who": "SERENA",
+  "text": "我们去看电影。今天晚上你能来吗？",
+  "pinyin": "Wǒmen qù kàn diànyǐng. Jīntiān wǎnshang nǐ néng lái ma?",
+  "kind": "line"
+ },
+ {
+  "id": "494d9de4960c",
+  "who": "SERENA",
+  "text": "这个电影真好看，我想再看一次！",
+  "pinyin": "Zhège diànyǐng zhēn hǎokàn, wǒ xiǎng zài kàn yí cì!",
+  "kind": "line"
+ },
+ {
+  "id": "06184da2a1c0",
+  "who": "SERENA",
+  "text": "跳舞对身体好。",
+  "pinyin": "Tiàowǔ duì shēntǐ hǎo.",
+  "kind": "line"
+ },
+ {
+  "id": "3821838fbb3f",
+  "who": "SERENA",
+  "text": "我每天九点半上班。",
+  "pinyin": "Wǒ měi tiān jiǔ diǎn bàn shàngbān.",
+  "kind": "line"
+ },
+ {
+  "id": "f63f2a377aa8",
+  "who": "SERENA",
+  "text": "我们星期六下午两点在人民公园见。",
+  "pinyin": "Wǒmen xīngqīliù xiàwǔ liǎng diǎn zài Rénmín Gōngyuán jiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "d81c5d3f682b",
+  "who": "SERENA",
+  "text": "我和陈静去喝茶了。",
+  "pinyin": "Wǒ hé Chén Jìng qù hē chá le.",
+  "kind": "line"
+ },
+ {
+  "id": "1c40a1db82da",
+  "who": "SERENA",
+  "text": "两点零五分。",
+  "pinyin": "Liǎng diǎn líng wǔ fēn.",
+  "kind": "line"
+ },
+ {
+  "id": "e16152014c42",
+  "who": "SERENA",
+  "text": "今天十月五号，星期一。",
+  "pinyin": "Jīntiān shíyuè wǔ hào, xīngqīyī.",
+  "kind": "line"
+ },
+ {
+  "id": "6da9a9a9a8ff",
+  "who": "SERENA",
+  "text": "我会写汉字了。",
+  "pinyin": "Wǒ huì xiě Hànzì le.",
+  "kind": "line"
+ },
+ {
+  "id": "55b7afd2544d",
+  "who": "SERENA",
+  "text": "我明天有事，不能来。",
+  "pinyin": "Wǒ míngtiān yǒushì, bù néng lái.",
+  "kind": "line"
+ },
+ {
+  "id": "9436202a6495",
+  "who": "SERENA",
+  "text": "他在打电话呢。",
+  "pinyin": "Tā zài dǎ diànhuà ne.",
+  "kind": "line"
+ },
+ {
+  "id": "df11b5d43355",
+  "who": "LEAH",
+  "text": "喂，你好！我是李雅。",
+  "pinyin": "Wèi, nǐ hǎo! Wǒ shì Lǐ Yǎ.",
+  "kind": "line"
+ },
+ {
+  "id": "c10b767d1e91",
+  "who": "LEAH",
+  "text": "我在家写汉字呢。我会写一百个汉字了！",
+  "pinyin": "Wǒ zàijiā xiě Hànzì ne. Wǒ huì xiě yìbǎi ge Hànzì le!",
+  "kind": "line"
+ },
+ {
+  "id": "62631ff6a5dd",
+  "who": "LEAH",
+  "text": "昨天我和陈静去人民公园喝茶了。我没去超市。",
+  "pinyin": "Zuótiān wǒ hé Chén Jìng qù Rénmín Gōngyuán hē chá le. Wǒ méi qù chāoshì.",
+  "kind": "line"
+ },
+ {
+  "id": "4162d14c1a2b",
+  "who": "LEAH",
+  "text": "我每天七点起床，九点半上班，六点半下班。晚上我学中文，十一点睡觉。",
+  "pinyin": "Wǒ měi tiān qī diǎn qǐchuáng, jiǔ diǎn bàn shàngbān, liù diǎn bàn xiàbān. Wǎnshang wǒ xué Zhōngwén, shíyī diǎn shuìjiào.",
+  "kind": "line"
+ },
+ {
+  "id": "f81251723ea3",
+  "who": "LEAH",
+  "text": "星期六下午你有时间吗？两点半，在人民公园门口见，怎么样？好，星期六见！",
+  "pinyin": "Xīngqīliù xiàwǔ nǐ yǒu shíjiān ma? Liǎng diǎn bàn, zài Rénmín Gōngyuán ménkǒu jiàn, zěnmeyàng? Hǎo, xīngqīliù jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "b94b5dce9869",
+  "who": "ZHANG",
+  "text": "小李，来了！欢迎欢迎！",
+  "pinyin": "Xiǎo Lǐ, lái le! Huānyíng huānyíng!",
+  "kind": "line"
+ },
+ {
+  "id": "1902b08c005e",
+  "who": "LEAH",
+  "text": "阿姨好！中秋节快乐！这是给您买的水果。",
+  "pinyin": "Āyí hǎo! Zhōngqiū Jié kuàilè! Zhè shì gěi nín mǎi de shuǐguǒ.",
+  "kind": "line"
+ },
+ {
+  "id": "fcaabe4fd6f1",
+  "who": "ZHANG",
+  "text": "谢谢你！刘浩在客厅看电视呢。",
+  "pinyin": "Xièxie nǐ! Liú Hào zài kètīng kàn diànshì ne.",
+  "kind": "line"
+ },
+ {
+  "id": "b5a1e5f07e73",
+  "who": "LIU",
+  "text": "李雅姐，中秋节快乐！",
+  "pinyin": "Lǐ Yǎ jiě, Zhōngqiū Jié kuàilè!",
+  "kind": "line"
+ },
+ {
+  "id": "d8f7e2fd1b82",
+  "who": "LEAH",
+  "text": "中秋节快乐！你爸爸妈妈今天也来吗？",
+  "pinyin": "Zhōngqiū Jié kuàilè! Nǐ bàba māma jīntiān yě lái ma?",
+  "kind": "line"
+ },
+ {
+  "id": "d4773dc9207e",
+  "who": "LIU",
+  "text": "不来，他们在深圳。晚上我们给他们打电话。",
+  "pinyin": "Bù lái, tāmen zài Shēnzhèn. Wǎnshang wǒmen gěi tāmen dǎ diànhuà.",
+  "kind": "line"
+ },
+ {
+  "id": "a0fe5109dac9",
+  "who": "ZHANG",
+  "text": "来，吃饭吧！今天的菜都是四川菜。小李，你现在会做饭了吗？",
+  "pinyin": "Lái, chīfàn ba! Jīntiān de cài dōu shì Sìchuān cài. Xiǎo Lǐ, nǐ xiànzài huì zuòfàn le ma?",
+  "kind": "line"
+ },
+ {
+  "id": "ac0d3bfeea52",
+  "who": "LEAH",
+  "text": "还不会。中午我在公司吃饭，晚上吃马师傅的牛肉面。",
+  "pinyin": "Hái bú huì. Zhōngwǔ wǒ zài gōngsī chīfàn, wǎnshang chī Mǎ shīfu de niúròumiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "b3669ec4a4c3",
+  "who": "ZHANG",
+  "text": "每天吃面条儿？星期一晚上来我家，我教你做饭！",
+  "pinyin": "Měi tiān chī miàntiáor? Xīngqīyī wǎnshang lái wǒ jiā, wǒ jiāo nǐ zuòfàn!",
+  "kind": "line"
+ },
+ {
+  "id": "a2d7404b236d",
+  "who": "LEAH",
+  "text": "好啊！谢谢阿姨！",
+  "pinyin": "Hǎo a! Xièxie āyí!",
+  "kind": "line"
+ },
+ {
+  "id": "a927e2a90c32",
+  "who": "LIU",
+  "text": "外婆，八点了！我们去阳台吃月饼、看月亮吧！",
+  "pinyin": "Wàipó, bā diǎn le! Wǒmen qù yángtái chī yuèbing, kàn yuèliang ba!",
+  "kind": "line"
+ },
+ {
+  "id": "ab6795b0ddd8",
+  "who": "ZHANG",
+  "text": "好！小李，这是你在中国的第一个中秋节吧？",
+  "pinyin": "Hǎo! Xiǎo Lǐ, zhè shì nǐ zài Zhōngguó de dì-yī ge Zhōngqiū Jié ba?",
+  "kind": "line"
+ },
+ {
+  "id": "4d2eb4bc1177",
+  "who": "LEAH",
+  "text": "对！今天的月亮真大，真漂亮！",
+  "pinyin": "Duì! Jīntiān de yuèliang zhēn dà, zhēn piàoliang!",
+  "kind": "line"
+ },
+ {
+  "id": "082b2c016233",
+  "who": "LIU",
+  "text": "李雅姐，你也给你爸爸妈妈打电话吧！",
+  "pinyin": "Lǐ Yǎ jiě, nǐ yě gěi nǐ bàba māma dǎ diànhuà ba!",
+  "kind": "line"
+ },
+ {
+  "id": "6d790286e0fb",
+  "who": "LEAH",
+  "text": "现在波特兰是早上五点，他们在睡觉呢！",
+  "pinyin": "Xiànzài Bōtèlán shì zǎoshang wǔ diǎn, tāmen zài shuìjiào ne!",
+  "kind": "line"
+ },
+ {
+  "id": "451d7c9ab78d",
+  "who": "ZHANG",
+  "text": "明天再打电话吧。来，吃月饼！",
+  "pinyin": "Míngtiān zài dǎ diànhuà ba. Lái, chī yuèbing!",
+  "kind": "line"
+ },
+ {
+  "id": "23946c7c0a89",
+  "who": "OLDER_F",
+  "text": "李雅，你好！你的邮件我看了。你在成都怎么样？",
+  "pinyin": "Lǐ Yǎ, nǐ hǎo! Nǐ de yóujiàn wǒ kàn le. Nǐ zài Chéngdū zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "686904e9a05f",
+  "who": "LEAH",
+  "text": "胡老师好！我很好！工作很忙，可是我很喜欢。",
+  "pinyin": "Hú lǎoshī hǎo! Wǒ hěn hǎo! Gōngzuò hěn máng, kěshì wǒ hěn xǐhuan.",
+  "kind": "line"
+ },
+ {
+  "id": "22e03ecef3e1",
+  "who": "OLDER_F",
+  "text": "你的同事都是成都人吗？",
+  "pinyin": "Nǐ de tóngshì dōu shì Chéngdū rén ma?",
+  "kind": "line"
+ },
+ {
+  "id": "147ef9ce0403",
+  "who": "LEAH",
+  "text": "不都是。陈静是杭州人，周经理是哈尔滨人。我是公司第一个美国人！",
+  "pinyin": "Bù dōu shì. Chén Jìng shì Hángzhōu rén, Zhōu jīnglǐ shì Hā'ěrbīn rén. Wǒ shì gōngsī dì-yī ge Měiguó rén!",
+  "kind": "line"
+ },
+ {
+  "id": "ec9795f7043a",
+  "who": "OLDER_F",
+  "text": "你现在会写多少个汉字？",
+  "pinyin": "Nǐ xiànzài huì xiě duōshao ge Hànzì?",
+  "kind": "line"
+ },
+ {
+  "id": "9a7125df3f81",
+  "who": "LEAH",
+  "text": "一百个！我每天晚上写汉字。",
+  "pinyin": "Yìbǎi ge! Wǒ měi tiān wǎnshang xiě Hànzì.",
+  "kind": "line"
+ },
+ {
+  "id": "7edda6505ab1",
+  "who": "OLDER_F",
+  "text": "真好！国庆节你做什么了？",
+  "pinyin": "Zhēn hǎo! Guóqìng Jié nǐ zuò shénme le?",
+  "kind": "line"
+ },
+ {
+  "id": "ab3dfec6acbe",
+  "who": "LEAH",
+  "text": "十月一号我和王芳去咖啡馆了。我们一个小时说英语，一个小时说中文。",
+  "pinyin": "Shíyuè yī hào wǒ hé Wáng Fāng qù kāfēiguǎn le. Wǒmen yí ge xiǎoshí shuō Yīngyǔ, yí ge xiǎoshí shuō Zhōngwén.",
+  "kind": "line"
+ },
+ {
+  "id": "cc5330461db3",
+  "who": "OLDER_F",
+  "text": "很好！我们开始上课吧。",
+  "pinyin": "Hěn hǎo! Wǒmen kāishǐ shàngkè ba.",
+  "kind": "line"
+ },
+ {
+  "id": "982c50fb4185",
+  "who": "SERENA",
+  "text": "不是",
+  "pinyin": "bú shì",
+  "kind": "word"
+ },
+ {
+  "id": "1c6628abac76",
+  "who": "SERENA",
+  "text": "第一",
+  "pinyin": "dì-yī",
+  "kind": "word"
+ },
+ {
+  "id": "5423a5b1fe74",
+  "who": "MA",
+  "text": "小碗十四块，大碗十六块。",
+  "pinyin": "Xiǎo wǎn shísì kuài, dà wǎn shíliù kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "5f621d6219e6",
+  "who": "CHEN",
+  "text": "我不是成都人，我是杭州人。",
+  "pinyin": "Wǒ bú shì Chéngdū rén, wǒ shì Hángzhōu rén.",
+  "kind": "line"
+ },
+ {
+  "id": "60ffa29e971e",
+  "who": "ZHOU",
+  "text": "我女儿十二岁，在小学上学。",
+  "pinyin": "Wǒ nǚ'ér shí'èr suì, zài xiǎoxué shàngxué.",
+  "kind": "line"
+ },
+ {
+  "id": "404d28333f8a",
+  "who": "LIU",
+  "text": "我星期一上午八点有课。",
+  "pinyin": "Wǒ xīngqīyī shàngwǔ bā diǎn yǒu kè.",
+  "kind": "line"
+ },
+ {
+  "id": "d3cb128256b7",
+  "who": "NARRATOR",
+  "text": "我的第一个月胡老师，您好！我八月二十二号到成都，现在住在玉林，在张阿姨家对面。张阿姨六十七岁，人很好。我每天七点起床，九点半上班。同事陈静每天和我说中文。中午我在公司吃饭，晚上吃牛肉面。中秋节我在张阿姨家吃饭了，四川菜非常好吃！现在我会写一百个汉字了。明天是国庆节，我和王芳去咖啡馆学习。星期六上午九点见！李雅",
+  "pinyin": "Wǒ de dì-yī ge yuè Hú lǎoshī, nín hǎo! Wǒ bāyuè èrshí'èr hào dào Chéngdū, xiànzài zhù zài Yùlín, zài Zhāng āyí jiā duìmiàn. Zhāng āyí liùshíqī suì, rén hěn hǎo. Wǒ měi tiān qī diǎn qǐchuáng, jiǔ diǎn bàn shàngbān. Tóngshì Chén Jìng měi tiān hé wǒ shuō Zhōngwén. Zhōngwǔ wǒ zài gōngsī chīfàn, wǎnshang chī niúròumiàn. Zhōngqiū Jié wǒ zài Zhāng āyí jiā chīfàn le, Sìchuān cài fēicháng hǎochī! Xiànzài wǒ huì xiě yìbǎi ge Hànzì le. Míngtiān shì Guóqìng Jié, wǒ hé Wáng Fāng qù kāfēiguǎn xuéxí. Xīngqīliù shàngwǔ jiǔ diǎn jiàn! Lǐ Yǎ",
+  "kind": "line"
+ },
+ {
+  "id": "2dca65090244",
+  "who": "OLDER_F",
+  "text": "李雅，你好！你在成都怎么样？",
+  "pinyin": "Lǐ Yǎ, nǐ hǎo! Nǐ zài Chéngdū zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "c985051b5bf2",
+  "who": "LEAH",
+  "text": "胡老师好！我很好。我住在玉林，我家不大，可是很漂亮。",
+  "pinyin": "Hú lǎoshī hǎo! Wǒ hěn hǎo. Wǒ zhù zài Yùlín, wǒ jiā bú dà, kěshì hěn piàoliang.",
+  "kind": "line"
+ },
+ {
+  "id": "67cdc2fb0a4c",
+  "who": "OLDER_F",
+  "text": "你的同事是哪国人？",
+  "pinyin": "Nǐ de tóngshì shì nǎ guó rén?",
+  "kind": "line"
+ },
+ {
+  "id": "3269eb01a88d",
+  "who": "LEAH",
+  "text": "他们都是中国人。陈静是杭州人，她每天和我说中文。",
+  "pinyin": "Tāmen dōu shì Zhōngguó rén. Chén Jìng shì Hángzhōu rén, tā měi tiān hé wǒ shuō Zhōngwén.",
+  "kind": "line"
+ },
+ {
+  "id": "143a71a924c6",
+  "who": "OLDER_F",
+  "text": "你每天几点上班？",
+  "pinyin": "Nǐ měi tiān jǐ diǎn shàngbān?",
+  "kind": "line"
+ },
+ {
+  "id": "7a778ec742d8",
+  "who": "LEAH",
+  "text": "九点半上班，六点半下班。",
+  "pinyin": "Jiǔ diǎn bàn shàngbān, liù diǎn bàn xiàbān.",
+  "kind": "line"
+ },
+ {
+  "id": "14d6bc7cbf22",
+  "who": "OLDER_F",
+  "text": "星期六你做什么了？",
+  "pinyin": "Xīngqīliù nǐ zuò shénme le?",
+  "kind": "line"
+ },
+ {
+  "id": "630f446a8baa",
+  "who": "LEAH",
+  "text": "我和陈静去人民公园喝茶了。现在我会写一百个汉字了！",
+  "pinyin": "Wǒ hé Chén Jìng qù Rénmín Gōngyuán hē chá le. Xiànzài wǒ huì xiě yìbǎi ge Hànzì le!",
+  "kind": "line"
+ },
+ {
+  "id": "dd4daf4bdf27",
+  "who": "LEAH",
+  "text": "胡老师，您国庆节去中国吗？",
+  "pinyin": "Hú lǎoshī, nín Guóqìng Jié qù Zhōngguó ma?",
+  "kind": "line"
+ },
+ {
+  "id": "bde778f95418",
+  "who": "OLDER_F",
+  "text": "不去，我要工作。好，下次上课见！",
+  "pinyin": "Bú qù, wǒ yào gōngzuò. Hǎo, xiàcì shàngkè jiàn!",
+  "kind": "line"
+ },
+ {
+  "id": "3f7d517bed66",
+  "who": "VARIOUS_F",
+  "text": "打电话",
+  "pinyin": "Dǎ diànhuà",
+  "kind": "line"
+ },
+ {
+  "id": "69926877594c",
+  "who": "VARIOUS_M",
+  "text": "喝茶",
+  "pinyin": "Hē chá",
+  "kind": "line"
+ },
+ {
+  "id": "1eccea917c36",
+  "who": "YOUNG_F",
+  "text": "谢谢",
+  "pinyin": "Xièxie",
+  "kind": "line"
+ },
+ {
+  "id": "95c2ac97a98d",
+  "who": "VARIOUS_M",
+  "text": "一只猫",
+  "pinyin": "Yì zhī māo",
+  "kind": "line"
+ },
+ {
+  "id": "4c2a468dd7f4",
+  "who": "SERENA",
+  "text": "一只猫",
+  "pinyin": "Yì zhī māo",
+  "kind": "line"
+ },
+ {
+  "id": "9f046c282a42",
+  "who": "VARIOUS_F",
+  "text": "很热",
+  "pinyin": "Hěn rè",
+  "kind": "line"
+ },
+ {
+  "id": "aa233d6f2dd4",
+  "who": "SERENA",
+  "text": "很热",
+  "pinyin": "Hěn rè",
+  "kind": "line"
+ },
+ {
+  "id": "42042dc0e998",
+  "who": "VARIOUS_F",
+  "text": "我每天早上七点起床。",
+  "pinyin": "Wǒ měi tiān zǎoshang qī diǎn qǐchuáng.",
+  "kind": "line"
+ },
+ {
+  "id": "f05cf3845912",
+  "who": "SERENA",
+  "text": "我每天早上七点起床。",
+  "pinyin": "Wǒ měi tiān zǎoshang qī diǎn qǐchuáng.",
+  "kind": "line"
+ },
+ {
+  "id": "ccbf906343ad",
+  "who": "VARIOUS_M",
+  "text": "我家有一只小狗。",
+  "pinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "e87372607912",
+  "who": "SERENA",
+  "text": "我家有一只小狗。",
+  "pinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.",
+  "kind": "line"
+ },
+ {
+  "id": "272a85eafa99",
+  "who": "YOUNG_F",
+  "text": "我们去饭店吃饭吧。",
+  "pinyin": "Wǒmen qù fàndiàn chīfàn ba.",
+  "kind": "line"
+ },
+ {
+  "id": "77dad3d7475d",
+  "who": "SERENA",
+  "text": "我们去饭店吃饭吧。",
+  "pinyin": "Wǒmen qù fàndiàn chīfàn ba.",
+  "kind": "line"
+ },
+ {
+  "id": "66906ae5895b",
+  "who": "OLDER_M",
+  "text": "我儿子是医生。",
+  "pinyin": "Wǒ érzi shì yīshēng.",
+  "kind": "line"
+ },
+ {
+  "id": "b8693934cb1d",
+  "who": "SERENA",
+  "text": "我儿子是医生。",
+  "pinyin": "Wǒ érzi shì yīshēng.",
+  "kind": "line"
+ },
+ {
+  "id": "34d678677728",
+  "who": "VARIOUS_F",
+  "text": "外边下雨了。",
+  "pinyin": "Wàibian xiàyǔ le.",
+  "kind": "line"
+ },
+ {
+  "id": "75ed70ccc1fa",
+  "who": "VARIOUS_F",
+  "text": "你好！",
+  "pinyin": "Nǐ hǎo!",
+  "kind": "line"
+ },
+ {
+  "id": "78605c8cdb69",
+  "who": "VARIOUS_M",
+  "text": "你好！很高兴认识你。",
+  "pinyin": "Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+  "kind": "line"
+ },
+ {
+  "id": "395a48deb1c0",
+  "who": "VARIOUS_M",
+  "text": "这些苹果多少钱一斤？",
+  "pinyin": "Zhèxiē píngguǒ duōshao qián yì jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "a0b797396222",
+  "who": "VARIOUS_F",
+  "text": "五块。",
+  "pinyin": "Wǔ kuài.",
+  "kind": "line"
+ },
+ {
+  "id": "f914032d6cad",
+  "who": "SERENA",
+  "text": "这些苹果多少钱一斤？",
+  "pinyin": "Zhèxiē píngguǒ duōshao qián yì jīn?",
+  "kind": "line"
+ },
+ {
+  "id": "1d6c9cefde0b",
+  "who": "VARIOUS_M",
+  "text": "你喜欢喝茶吗？",
+  "pinyin": "Nǐ xǐhuan hē chá ma?",
+  "kind": "line"
+ },
+ {
+  "id": "085389772b5e",
+  "who": "VARIOUS_F",
+  "text": "喜欢，我每天都喝。",
+  "pinyin": "Xǐhuan, wǒ měi tiān dōu hē.",
+  "kind": "line"
+ },
+ {
+  "id": "b8cf999595f2",
+  "who": "SERENA",
+  "text": "你喜欢喝茶吗？",
+  "pinyin": "Nǐ xǐhuan hē chá ma?",
+  "kind": "line"
+ },
+ {
+  "id": "a25e61e02530",
+  "who": "VARIOUS_M",
+  "text": "我们怎么去？",
+  "pinyin": "Wǒmen zěnme qù?",
+  "kind": "line"
+ },
+ {
+  "id": "c166b6e5dabc",
+  "who": "VARIOUS_F",
+  "text": "坐出租车去吧。",
+  "pinyin": "Zuò chūzūchē qù ba.",
+  "kind": "line"
+ },
+ {
+  "id": "ecfa2c2afb54",
+  "who": "SERENA",
+  "text": "坐出租车去吧。",
+  "pinyin": "Zuò chūzūchē qù ba.",
+  "kind": "line"
+ },
+ {
+  "id": "1da6a868c3b1",
+  "who": "VARIOUS_F",
+  "text": "你家有几口人？",
+  "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+  "kind": "line"
+ },
+ {
+  "id": "c0c3401f54c0",
+  "who": "VARIOUS_M",
+  "text": "四口人：爸爸、妈妈、姐姐和我。",
+  "pinyin": "Sì kǒu rén: bàba, māma, jiějie hé wǒ.",
+  "kind": "line"
+ },
+ {
+  "id": "0118a94d7967",
+  "who": "VARIOUS_M",
+  "text": "你在做什么呢？",
+  "pinyin": "Nǐ zài zuò shénme ne?",
+  "kind": "line"
+ },
+ {
+  "id": "fbd916832922",
+  "who": "VARIOUS_F",
+  "text": "我在写汉字呢。",
+  "pinyin": "Wǒ zài xiě Hànzì ne.",
+  "kind": "line"
+ },
+ {
+  "id": "f0bb13118c38",
+  "who": "SERENA",
+  "text": "我在写汉字呢。",
+  "pinyin": "Wǒ zài xiě Hànzì ne.",
+  "kind": "line"
+ },
+ {
+  "id": "1d2db3beb1ad",
+  "who": "VARIOUS_M",
+  "text": "我是北京人，现在在成都工作。",
+  "pinyin": "Wǒ shì Běijīng rén, xiànzài zài Chéngdū gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "9d799c1fa3ae",
+  "who": "NARRATOR",
+  "text": "问：他现在在哪儿工作？",
+  "pinyin": "Wèn: Tā xiànzài zài nǎr gōngzuò?",
+  "kind": "line"
+ },
+ {
+  "id": "6d4653a2c919",
+  "who": "SERENA",
+  "text": "我现在在成都工作。",
+  "pinyin": "Wǒ xiànzài zài Chéngdū gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "0b1eba09bc0e",
+  "who": "VARIOUS_F",
+  "text": "我女儿今年九岁，是小学生。",
+  "pinyin": "Wǒ nǚ'ér jīnnián jiǔ suì, shì xiǎoxuéshēng.",
+  "kind": "line"
+ },
+ {
+  "id": "5d508eac17a4",
+  "who": "NARRATOR",
+  "text": "问：她女儿今年多大？",
+  "pinyin": "Wèn: Tā nǚ'ér jīnnián duō dà?",
+  "kind": "line"
+ },
+ {
+  "id": "6dde5d9dc82d",
+  "who": "SERENA",
+  "text": "我女儿今年九岁。",
+  "pinyin": "Wǒ nǚ'ér jīnnián jiǔ suì.",
+  "kind": "line"
+ },
+ {
+  "id": "af511f7f6b18",
+  "who": "VARIOUS_M",
+  "text": "明天星期六，我们下午三点在学校见吧。",
+  "pinyin": "Míngtiān xīngqīliù, wǒmen xiàwǔ sān diǎn zài xuéxiào jiàn ba.",
+  "kind": "line"
+ },
+ {
+  "id": "b9a30ec45d91",
+  "who": "NARRATOR",
+  "text": "问：他们几点见？",
+  "pinyin": "Wèn: Tāmen jǐ diǎn jiàn?",
+  "kind": "line"
+ },
+ {
+  "id": "2cc0091e5b76",
+  "who": "SERENA",
+  "text": "我们下午三点在学校见吧。",
+  "pinyin": "Wǒmen xiàwǔ sān diǎn zài xuéxiào jiàn ba.",
+  "kind": "line"
+ },
+ {
+  "id": "43a11abbfd3e",
+  "who": "VARIOUS_F",
+  "text": "这件衣服太贵了，我不买了。",
+  "pinyin": "Zhè jiàn yīfu tài guì le, wǒ bù mǎi le.",
+  "kind": "line"
+ },
+ {
+  "id": "de7e020b7cbb",
+  "who": "NARRATOR",
+  "text": "问：她觉得这件衣服怎么样？",
+  "pinyin": "Wèn: Tā juéde zhè jiàn yīfu zěnmeyàng?",
+  "kind": "line"
+ },
+ {
+  "id": "7e195ec30478",
+  "who": "SERENA",
+  "text": "这件衣服太贵了。",
+  "pinyin": "Zhè jiàn yīfu tài guì le.",
+  "kind": "line"
+ },
+ {
+  "id": "02aba1d10651",
+  "who": "VARIOUS_M",
+  "text": "我昨天生病了，没去上班，在家睡觉。",
+  "pinyin": "Wǒ zuótiān shēngbìng le, méi qù shàngbān, zàijiā shuìjiào.",
+  "kind": "line"
+ },
+ {
+  "id": "bf612a1c9bed",
+  "who": "NARRATOR",
+  "text": "问：他昨天在哪儿？",
+  "pinyin": "Wèn: Tā zuótiān zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "f24b12f62b44",
+  "who": "SERENA",
+  "text": "我昨天没去上班，在家睡觉。",
+  "pinyin": "Wǒ zuótiān méi qù shàngbān, zàijiā shuìjiào.",
+  "kind": "line"
+ },
+ {
+  "id": "92081a073ff7",
+  "who": "SERENA",
+  "text": "下雪",
+  "pinyin": "Xiàxuě",
+  "kind": "line"
+ },
+ {
+  "id": "899c704a2b37",
+  "who": "SERENA",
+  "text": "她在做饭。",
+  "pinyin": "Tā zài zuòfàn.",
+  "kind": "line"
+ },
+ {
+  "id": "e61ba795cf99",
+  "who": "SERENA",
+  "text": "他坐飞机去北京。",
+  "pinyin": "Tā zuò fēijī qù Běijīng.",
+  "kind": "line"
+ },
+ {
+  "id": "d32844b9a5a2",
+  "who": "SERENA",
+  "text": "小朋友们在学校上课。",
+  "pinyin": "Xiǎopéngyoumen zài xuéxiào shàngkè.",
+  "kind": "line"
+ },
+ {
+  "id": "077d958e8b1d",
+  "who": "SERENA",
+  "text": "今天太热了，我想喝水。",
+  "pinyin": "Jīntiān tài rè le, wǒ xiǎng hē shuǐ.",
+  "kind": "line"
+ },
+ {
+  "id": "abd52b64bed2",
+  "who": "SERENA",
+  "text": "爸爸在看电视呢。",
+  "pinyin": "Bàba zài kàn diànshì ne.",
+  "kind": "line"
+ },
+ {
+  "id": "06d1188b3ef1",
+  "who": "SERENA",
+  "text": "我的手机在哪儿？",
+  "pinyin": "Wǒ de shǒujī zài nǎr?",
+  "kind": "line"
+ },
+ {
+  "id": "f857c1f402b1",
+  "who": "SERENA",
+  "text": "你们想吃什么？",
+  "pinyin": "Nǐmen xiǎng chī shénme?",
+  "kind": "line"
+ },
+ {
+  "id": "e3019969056a",
+  "who": "SERENA",
+  "text": "您贵姓？",
+  "pinyin": "Nín guìxìng?",
+  "kind": "line"
+ },
+ {
+  "id": "4c65b3532111",
+  "who": "SERENA",
+  "text": "今天星期几？",
+  "pinyin": "Jīntiān xīngqī jǐ?",
+  "kind": "line"
+ },
+ {
+  "id": "e147d14415ce",
+  "who": "SERENA",
+  "text": "我妈妈在医院工作。",
+  "pinyin": "Wǒ māma zài yīyuàn gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "f6cdcd19888e",
+  "who": "SERENA",
+  "text": "我女儿今年五岁。",
+  "pinyin": "Wǒ nǚ'ér jīnnián wǔ suì.",
+  "kind": "line"
+ },
+ {
+  "id": "14406dd313f9",
+  "who": "SERENA",
+  "text": "这个包子三块钱。",
+  "pinyin": "Zhège bāozi sān kuài qián.",
+  "kind": "line"
+ },
+ {
+  "id": "e73d80fbe6b2",
+  "who": "SERENA",
+  "text": "我会说汉语，不会写汉字。",
+  "pinyin": "Wǒ huì shuō Hànyǔ, bú huì xiě Hànzì.",
+  "kind": "line"
+ },
+ {
+  "id": "87edce03f942",
+  "who": "LEAH",
+  "text": "我叫李雅，我是美国人。",
+  "pinyin": "Wǒ jiào Lǐ Yǎ, wǒ shì Měiguó rén.",
+  "kind": "line"
+ },
+ {
+  "id": "0c33ba2c008f",
+  "who": "LEAH",
+  "text": "我住在成都玉林。附近有一个超市，还有很多饭店。",
+  "pinyin": "Wǒ zhù zài Chéngdū Yùlín. Fùjìn yǒu yí ge chāoshì, háiyǒu hěn duō fàndiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "1b39b700a32d",
+  "who": "LEAH",
+  "text": "我喜欢吃四川菜，也喜欢吃牛肉面。",
+  "pinyin": "Wǒ xǐhuan chī Sìchuān cài, yě xǐhuan chī niúròumiàn.",
+  "kind": "line"
+ },
+ {
+  "id": "251e2ed74dc2",
+  "who": "LEAH",
+  "text": "我每天七点起床，九点半上班。",
+  "pinyin": "Wǒ měi tiān qī diǎn qǐchuáng, jiǔ diǎn bàn shàngbān.",
+  "kind": "line"
+ },
+ {
+  "id": "2e6da87708e2",
+  "who": "LEAH",
+  "text": "你是李雅吗？",
+  "pinyin": "Nǐ shì Lǐ Yǎ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "e07ebef43e93",
+  "who": "LEAH",
+  "text": "你是陈静吗？",
+  "pinyin": "Nǐ shì Chén Jìng ma?",
+  "kind": "line"
+ },
+ {
+  "id": "79356ab2cfd7",
+  "who": "LEAH",
+  "text": "你是经理吗？",
+  "pinyin": "Nǐ shì jīnglǐ ma?",
+  "kind": "line"
+ },
+ {
+  "id": "8cee493f92ae",
+  "who": "LEAH",
+  "text": "我有一个哥哥。",
+  "pinyin": "Wǒ yǒu yí ge gēge.",
+  "kind": "line"
+ },
+ {
+  "id": "f769c0c3479a",
+  "who": "LEAH",
+  "text": "附近有一个超市。",
+  "pinyin": "Fùjìn yǒu yí ge chāoshì.",
+  "kind": "line"
+ },
+ {
+  "id": "0fb811396feb",
+  "who": "LEAH",
+  "text": "我在公司工作。",
+  "pinyin": "Wǒ zài gōngsī gōngzuò.",
+  "kind": "line"
+ },
+ {
+  "id": "52e088613e31",
+  "who": "LEAH",
+  "text": "我想喝茶。",
+  "pinyin": "Wǒ xiǎng hē chá.",
+  "kind": "line"
+ },
+ {
+  "id": "df98d3d131ea",
+  "who": "LEAH",
+  "text": "我喜欢吃辣的。",
+  "pinyin": "Wǒ xǐhuan chī là de.",
+  "kind": "line"
+ },
+ {
+  "id": "70e906583508",
+  "who": "LEAH",
+  "text": "我每天七点起床。",
+  "pinyin": "Wǒ měi tiān qī diǎn qǐchuáng.",
+  "kind": "line"
+ },
+ {
+  "id": "127d54c7ef36",
+  "who": "LEAH",
+  "text": "我会说一点儿中文。",
+  "pinyin": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+  "kind": "line"
+ },
+ {
+  "id": "120342fabd83",
+  "who": "LEAH",
+  "text": "我在做饭呢。",
+  "pinyin": "Wǒ zài zuòfàn ne.",
+  "kind": "line"
+ },
+ {
+  "id": "b4e87c9cf8e1",
+  "who": "SERENA",
+  "text": "麻",
+  "pinyin": "má",
+  "kind": "syllable"
+ },
+ {
+  "id": "62c885ec515a",
+  "who": "SERENA",
+  "text": "骂",
+  "pinyin": "mà",
+  "kind": "syllable"
+ },
+ {
+  "id": "1c161a9efb85",
+  "who": "SERENA",
+  "text": "拔",
+  "pinyin": "bá",
+  "kind": "syllable"
+ },
+ {
+  "id": "47a50edbf176",
+  "who": "SERENA",
+  "text": "把",
+  "pinyin": "bǎ",
+  "kind": "syllable"
+ },
+ {
+  "id": "55b18fdc5f0d",
+  "who": "SERENA",
+  "text": "搭",
+  "pinyin": "dā",
+  "kind": "syllable"
+ },
+ {
+  "id": "db3879a56cca",
+  "who": "SERENA",
+  "text": "达",
+  "pinyin": "dá",
+  "kind": "syllable"
+ },
+ {
+  "id": "8d9435843b3e",
+  "who": "SERENA",
+  "text": "汤",
+  "pinyin": "tāng",
+  "kind": "syllable"
+ },
+ {
+  "id": "b7ecceeb88c8",
+  "who": "SERENA",
+  "text": "糖",
+  "pinyin": "táng",
+  "kind": "syllable"
+ },
+ {
+  "id": "29ac8fe0c969",
+  "who": "SERENA",
+  "text": "躺",
+  "pinyin": "tǎng",
+  "kind": "syllable"
+ },
+ {
+  "id": "272b5b585a58",
+  "who": "SERENA",
+  "text": "烫",
+  "pinyin": "tàng",
+  "kind": "syllable"
+ },
+ {
+  "id": "4dc0250b4fd4",
+  "who": "SERENA",
+  "text": "使",
+  "pinyin": "shǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "f5be184bbd96",
+  "who": "SERENA",
+  "text": "意",
+  "pinyin": "yì",
+  "kind": "syllable"
+ },
+ {
+  "id": "9396ec001454",
+  "who": "SERENA",
+  "text": "屋",
+  "pinyin": "wū",
+  "kind": "syllable"
+ },
+ {
+  "id": "687a846b19fa",
+  "who": "SERENA",
+  "text": "无",
+  "pinyin": "wú",
+  "kind": "syllable"
+ },
+ {
+  "id": "a20769545660",
+  "who": "SERENA",
+  "text": "物",
+  "pinyin": "wù",
+  "kind": "syllable"
+ },
+ {
+  "id": "71b96a29031a",
+  "who": "SERENA",
+  "text": "肥",
+  "pinyin": "féi",
+  "kind": "syllable"
+ },
+ {
+  "id": "bad3ff83d410",
+  "who": "SERENA",
+  "text": "匪",
+  "pinyin": "fěi",
+  "kind": "syllable"
+ },
+ {
+  "id": "5cc5766668a2",
+  "who": "SERENA",
+  "text": "费",
+  "pinyin": "fèi",
+  "kind": "syllable"
+ },
+ {
+  "id": "63dc49f70560",
+  "who": "SERENA",
+  "text": "通",
+  "pinyin": "tōng",
+  "kind": "syllable"
+ },
+ {
+  "id": "2fd6872f93dd",
+  "who": "SERENA",
+  "text": "桶",
+  "pinyin": "tǒng",
+  "kind": "syllable"
+ },
+ {
+  "id": "8a87b847287d",
+  "who": "SERENA",
+  "text": "痛",
+  "pinyin": "tòng",
+  "kind": "syllable"
+ },
+ {
+  "id": "02c3f3ab1ecd",
+  "who": "SERENA",
+  "text": "青",
+  "pinyin": "qīng",
+  "kind": "syllable"
+ },
+ {
+  "id": "1c567bb32634",
+  "who": "SERENA",
+  "text": "情",
+  "pinyin": "qíng",
+  "kind": "syllable"
+ },
+ {
+  "id": "c9dbcbd5811f",
+  "who": "SERENA",
+  "text": "庆",
+  "pinyin": "qìng",
+  "kind": "syllable"
+ },
+ {
+  "id": "9570484ed7ef",
+  "who": "SERENA",
+  "text": "接",
+  "pinyin": "jiē",
+  "kind": "syllable"
+ },
+ {
+  "id": "9668556797ad",
+  "who": "SERENA",
+  "text": "节",
+  "pinyin": "jié",
+  "kind": "syllable"
+ },
+ {
+  "id": "08cdb298d7c0",
+  "who": "SERENA",
+  "text": "借",
+  "pinyin": "jiè",
+  "kind": "syllable"
+ },
+ {
+  "id": "5d74ee072e2d",
+  "who": "SERENA",
+  "text": "咸",
+  "pinyin": "xián",
+  "kind": "syllable"
+ },
+ {
+  "id": "03b9f4cbadd5",
+  "who": "SERENA",
+  "text": "险",
+  "pinyin": "xiǎn",
+  "kind": "syllable"
+ },
+ {
+  "id": "f643343c9298",
+  "who": "SERENA",
+  "text": "线",
+  "pinyin": "xiàn",
+  "kind": "syllable"
+ },
+ {
+  "id": "020f2a1fea02",
+  "who": "SERENA",
+  "text": "锅",
+  "pinyin": "guō",
+  "kind": "syllable"
+ },
+ {
+  "id": "da8ed010a9de",
+  "who": "SERENA",
+  "text": "过",
+  "pinyin": "guò",
+  "kind": "syllable"
+ },
+ {
+  "id": "c6712b6a1aa6",
+  "who": "SERENA",
+  "text": "直",
+  "pinyin": "zhí",
+  "kind": "syllable"
+ },
+ {
+  "id": "fc1c86200dc9",
+  "who": "SERENA",
+  "text": "纸",
+  "pinyin": "zhǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "46147928f35a",
+  "who": "SERENA",
+  "text": "志",
+  "pinyin": "zhì",
+  "kind": "syllable"
+ },
+ {
+  "id": "c59895f8109d",
+  "who": "SERENA",
+  "text": "灰",
+  "pinyin": "huī",
+  "kind": "syllable"
+ },
+ {
+  "id": "71d97c734516",
+  "who": "SERENA",
+  "text": "悔",
+  "pinyin": "huǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "9469907f85a9",
+  "who": "SERENA",
+  "text": "优",
+  "pinyin": "yōu",
+  "kind": "syllable"
+ },
+ {
+  "id": "a5647c58c73a",
+  "who": "SERENA",
+  "text": "油",
+  "pinyin": "yóu",
+  "kind": "syllable"
+ },
+ {
+  "id": "40ec16b8c7ed",
+  "who": "SERENA",
+  "text": "又",
+  "pinyin": "yòu",
+  "kind": "syllable"
+ },
+ {
+  "id": "eeefd64ce14e",
+  "who": "SERENA",
+  "text": "船",
+  "pinyin": "chuán",
+  "kind": "syllable"
+ },
+ {
+  "id": "6ae662633623",
+  "who": "SERENA",
+  "text": "喘",
+  "pinyin": "chuǎn",
+  "kind": "syllable"
+ },
+ {
+  "id": "53838481e945",
+  "who": "SERENA",
+  "text": "串",
+  "pinyin": "chuàn",
+  "kind": "syllable"
+ },
+ {
+  "id": "7ecaeec8684d",
+  "who": "SERENA",
+  "text": "烟",
+  "pinyin": "yān",
+  "kind": "syllable"
+ },
+ {
+  "id": "5a558f85e4b8",
+  "who": "SERENA",
+  "text": "盐",
+  "pinyin": "yán",
+  "kind": "syllable"
+ },
+ {
+  "id": "aaacf0d20e5a",
+  "who": "SERENA",
+  "text": "眼",
+  "pinyin": "yǎn",
+  "kind": "syllable"
+ },
+ {
+  "id": "25430da17ae4",
+  "who": "SERENA",
+  "text": "验",
+  "pinyin": "yàn",
+  "kind": "syllable"
+ },
+ {
+  "id": "09f56d88de69",
+  "who": "SERENA",
+  "text": "熟",
+  "pinyin": "shú",
+  "kind": "syllable"
+ },
+ {
+  "id": "c2c71be0ae27",
+  "who": "SERENA",
+  "text": "鼠",
+  "pinyin": "shǔ",
+  "kind": "syllable"
+ },
+ {
+  "id": "995441930e24",
+  "who": "SERENA",
+  "text": "树",
+  "pinyin": "shù",
+  "kind": "syllable"
+ },
+ {
+  "id": "ed209a7ba6ae",
+  "who": "SERENA",
+  "text": "方",
+  "pinyin": "fāng",
+  "kind": "syllable"
+ },
+ {
+  "id": "ea379af6b339",
+  "who": "SERENA",
+  "text": "访",
+  "pinyin": "fǎng",
+  "kind": "syllable"
+ },
+ {
+  "id": "8ac6580714ae",
+  "who": "SERENA",
+  "text": "放",
+  "pinyin": "fàng",
+  "kind": "syllable"
+ },
+ {
+  "id": "6c495f02640c",
+  "who": "SERENA",
+  "text": "逼",
+  "pinyin": "bī",
+  "kind": "syllable"
+ },
+ {
+  "id": "42a28ca78dca",
+  "who": "SERENA",
+  "text": "鼻",
+  "pinyin": "bí",
+  "kind": "syllable"
+ },
+ {
+  "id": "288dd01b8b43",
+  "who": "SERENA",
+  "text": "笔",
+  "pinyin": "bǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "af7cedba2b52",
+  "who": "SERENA",
+  "text": "必",
+  "pinyin": "bì",
+  "kind": "syllable"
+ },
+ {
+  "id": "706874d259c3",
+  "who": "SERENA",
+  "text": "温",
+  "pinyin": "wēn",
+  "kind": "syllable"
+ },
+ {
+  "id": "ec52a447ac22",
+  "who": "SERENA",
+  "text": "吻",
+  "pinyin": "wěn",
+  "kind": "syllable"
+ },
+ {
+  "id": "44be43c6e65b",
+  "who": "SERENA",
+  "text": "腰",
+  "pinyin": "yāo",
+  "kind": "syllable"
+ },
+ {
+  "id": "3c820114c1b2",
+  "who": "SERENA",
+  "text": "摇",
+  "pinyin": "yáo",
+  "kind": "syllable"
+ },
+ {
+  "id": "9264058fef91",
+  "who": "SERENA",
+  "text": "咬",
+  "pinyin": "yǎo",
+  "kind": "syllable"
+ },
+ {
+  "id": "8304ee300102",
+  "who": "SERENA",
+  "text": "药",
+  "pinyin": "yào",
+  "kind": "syllable"
+ },
+ {
+  "id": "f29c27a72dd8",
+  "who": "SERENA",
+  "text": "骑",
+  "pinyin": "qí",
+  "kind": "syllable"
+ },
+ {
+  "id": "c7e9e45a17ea",
+  "who": "SERENA",
+  "text": "洗",
+  "pinyin": "xǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "d2724df4098e",
+  "who": "SERENA",
+  "text": "细",
+  "pinyin": "xì",
+  "kind": "syllable"
+ },
+ {
+  "id": "a45f55a439de",
+  "who": "SERENA",
+  "text": "猪",
+  "pinyin": "zhū",
+  "kind": "syllable"
+ },
+ {
+  "id": "217f630ac0e1",
+  "who": "SERENA",
+  "text": "竹",
+  "pinyin": "zhú",
+  "kind": "syllable"
+ },
+ {
+  "id": "7064c959bf78",
+  "who": "SERENA",
+  "text": "主",
+  "pinyin": "zhǔ",
+  "kind": "syllable"
+ },
+ {
+  "id": "b0022894c4d7",
+  "who": "SERENA",
+  "text": "急",
+  "pinyin": "jí",
+  "kind": "syllable"
+ },
+ {
+  "id": "0ce37478a631",
+  "who": "SERENA",
+  "text": "记",
+  "pinyin": "jì",
+  "kind": "syllable"
+ },
+ {
+  "id": "4f9b215fa1fb",
+  "who": "SERENA",
+  "text": "夫",
+  "pinyin": "fū",
+  "kind": "syllable"
+ },
+ {
+  "id": "74547714355c",
+  "who": "SERENA",
+  "text": "福",
+  "pinyin": "fú",
+  "kind": "syllable"
+ },
+ {
+  "id": "afac6740d9f6",
+  "who": "SERENA",
+  "text": "府",
+  "pinyin": "fǔ",
+  "kind": "syllable"
+ },
+ {
+  "id": "01053f3d0c06",
+  "who": "SERENA",
+  "text": "父",
+  "pinyin": "fù",
+  "kind": "syllable"
+ },
+ {
+  "id": "9dc3590989f1",
+  "who": "SERENA",
+  "text": "弯",
+  "pinyin": "wān",
+  "kind": "syllable"
+ },
+ {
+  "id": "c070278846c9",
+  "who": "SERENA",
+  "text": "万",
+  "pinyin": "wàn",
+  "kind": "syllable"
+ },
+ {
+  "id": "6c08347c2980",
+  "who": "SERENA",
+  "text": "英",
+  "pinyin": "yīng",
+  "kind": "syllable"
+ },
+ {
+  "id": "e121e04dc7f8",
+  "who": "SERENA",
+  "text": "赢",
+  "pinyin": "yíng",
+  "kind": "syllable"
+ },
+ {
+  "id": "edb725ebe651",
+  "who": "SERENA",
+  "text": "硬",
+  "pinyin": "yìng",
+  "kind": "syllable"
+ },
+ {
+  "id": "8c346d477b26",
+  "who": "SERENA",
+  "text": "冤",
+  "pinyin": "yuān",
+  "kind": "syllable"
+ },
+ {
+  "id": "d7cebd655f27",
+  "who": "SERENA",
+  "text": "园",
+  "pinyin": "yuán",
+  "kind": "syllable"
+ },
+ {
+  "id": "3d4d95364ecd",
+  "who": "SERENA",
+  "text": "远",
+  "pinyin": "yuǎn",
+  "kind": "syllable"
+ },
+ {
+  "id": "1d39d8e4ac72",
+  "who": "SERENA",
+  "text": "夺",
+  "pinyin": "duó",
+  "kind": "syllable"
+ },
+ {
+  "id": "4e1e0b2e9759",
+  "who": "SERENA",
+  "text": "朵",
+  "pinyin": "duǒ",
+  "kind": "syllable"
+ },
+ {
+  "id": "3b896a4801e7",
+  "who": "SERENA",
+  "text": "剁",
+  "pinyin": "duò",
+  "kind": "syllable"
+ },
+ {
+  "id": "d84ba7a45973",
+  "who": "SERENA",
+  "text": "低",
+  "pinyin": "dī",
+  "kind": "syllable"
+ },
+ {
+  "id": "64a1c67fb0eb",
+  "who": "SERENA",
+  "text": "敌",
+  "pinyin": "dí",
+  "kind": "syllable"
+ },
+ {
+  "id": "7922bc5aa220",
+  "who": "SERENA",
+  "text": "底",
+  "pinyin": "dǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "db31ed9f195c",
+  "who": "SERENA",
+  "text": "梯",
+  "pinyin": "tī",
+  "kind": "syllable"
+ },
+ {
+  "id": "67cec76d1e02",
+  "who": "SERENA",
+  "text": "体",
+  "pinyin": "tǐ",
+  "kind": "syllable"
+ },
+ {
+  "id": "c15989be8a37",
+  "who": "SERENA",
+  "text": "替",
+  "pinyin": "tì",
+  "kind": "syllable"
+ },
+ {
+  "id": "8cb77d6e857e",
+  "who": "SERENA",
+  "text": "形",
+  "pinyin": "xíng",
+  "kind": "syllable"
+ },
+ {
+  "id": "4e8e2814f15b",
+  "who": "SERENA",
+  "text": "醒",
+  "pinyin": "xǐng",
+  "kind": "syllable"
+ },
+ {
+  "id": "4bedbd8ebc7f",
+  "who": "SERENA",
+  "text": "眯",
+  "pinyin": "mī",
+  "kind": "syllable"
+ },
+ {
+  "id": "956550975712",
+  "who": "SERENA",
+  "text": "迷",
+  "pinyin": "mí",
+  "kind": "syllable"
+ },
+ {
+  "id": "4c1fa2b2feab",
+  "who": "SERENA",
+  "text": "蜜",
+  "pinyin": "mì",
+  "kind": "syllable"
+ },
+ {
+  "id": "aebbc7cbe0c6",
+  "who": "SERENA",
+  "text": "咖啡",
+  "pinyin": "kāfēi",
+  "kind": "word"
+ },
+ {
+  "id": "2efad741b0f5",
+  "who": "SERENA",
+  "text": "沙发",
+  "pinyin": "shāfā",
+  "kind": "word"
+ },
+ {
+  "id": "166f5b8ded45",
+  "who": "SERENA",
+  "text": "公园",
+  "pinyin": "gōngyuán",
+  "kind": "word"
+ },
+ {
+  "id": "22d4e5c9bcd8",
+  "who": "SERENA",
+  "text": "生活",
+  "pinyin": "shēnghuó",
+  "kind": "word"
+ },
+ {
+  "id": "9fd304704dcc",
+  "who": "SERENA",
+  "text": "喝水",
+  "pinyin": "hē shuǐ",
+  "kind": "word"
+ },
+ {
+  "id": "a10993d78341",
+  "who": "SERENA",
+  "text": "身体",
+  "pinyin": "shēntǐ",
+  "kind": "word"
+ },
+ {
+  "id": "d5fd0fcb13c5",
+  "who": "SERENA",
+  "text": "机场",
+  "pinyin": "jīchǎng",
+  "kind": "word"
+ },
+ {
+  "id": "d618360681c7",
+  "who": "SERENA",
+  "text": "铅笔",
+  "pinyin": "qiānbǐ",
+  "kind": "word"
+ },
+ {
+  "id": "a4db9ea545da",
+  "who": "SERENA",
+  "text": "方法",
+  "pinyin": "fāngfǎ",
+  "kind": "word"
+ },
+ {
+  "id": "4da9253c8a43",
+  "who": "SERENA",
+  "text": "开始",
+  "pinyin": "kāishǐ",
+  "kind": "word"
+ },
+ {
+  "id": "6ac7cd5bb669",
+  "who": "SERENA",
+  "text": "吃饭",
+  "pinyin": "chīfàn",
+  "kind": "word"
+ },
+ {
+  "id": "c7acecf4d528",
+  "who": "SERENA",
+  "text": "音乐",
+  "pinyin": "yīnyuè",
+  "kind": "word"
+ },
+ {
+  "id": "744ce94b1b02",
+  "who": "SERENA",
+  "text": "房子",
+  "pinyin": "fángzi",
+  "kind": "word"
+ },
+ {
+  "id": "973cc79cf878",
+  "who": "SERENA",
+  "text": "裙子",
+  "pinyin": "qúnzi",
+  "kind": "word"
+ },
+ {
+  "id": "c6d018892f77",
+  "who": "SERENA",
+  "text": "国家",
+  "pinyin": "guójiā",
+  "kind": "word"
+ },
+ {
+  "id": "95b6bda6b990",
+  "who": "SERENA",
+  "text": "结婚",
+  "pinyin": "jiéhūn",
+  "kind": "word"
+ },
+ {
+  "id": "df666e140e2b",
+  "who": "SERENA",
+  "text": "银行",
+  "pinyin": "yínháng",
+  "kind": "word"
+ },
+ {
+  "id": "752c87eb7826",
+  "who": "SERENA",
+  "text": "回答",
+  "pinyin": "huídá",
+  "kind": "word"
+ },
+ {
+  "id": "5d8d8e7afeeb",
+  "who": "SERENA",
+  "text": "足球",
+  "pinyin": "zúqiú",
+  "kind": "word"
+ },
+ {
+  "id": "e59364b074d1",
+  "who": "SERENA",
+  "text": "邮局",
+  "pinyin": "yóujú",
+  "kind": "word"
+ },
+ {
+  "id": "1e3b9232d1a0",
+  "who": "SERENA",
+  "text": "游泳",
+  "pinyin": "yóuyǒng",
+  "kind": "word"
+ },
+ {
+  "id": "188a7c830a7d",
+  "who": "SERENA",
+  "text": "词典",
+  "pinyin": "cídiǎn",
+  "kind": "word"
+ },
+ {
+  "id": "64ad8564a762",
+  "who": "SERENA",
+  "text": "啤酒",
+  "pinyin": "píjiǔ",
+  "kind": "word"
+ },
+ {
+  "id": "b3c7dc51253b",
+  "who": "SERENA",
+  "text": "颜色",
+  "pinyin": "yánsè",
+  "kind": "word"
+ },
+ {
+  "id": "c6cf2e7259c6",
+  "who": "SERENA",
+  "text": "邮票",
+  "pinyin": "yóupiào",
+  "kind": "word"
+ },
+ {
+  "id": "97c18871a91f",
+  "who": "SERENA",
+  "text": "然后",
+  "pinyin": "ránhòu",
+  "kind": "word"
+ },
+ {
+  "id": "412931917777",
+  "who": "SERENA",
+  "text": "游戏",
+  "pinyin": "yóuxì",
+  "kind": "word"
+ },
+ {
+  "id": "b1d732fdf970",
+  "who": "SERENA",
+  "text": "北京",
+  "pinyin": "Běijīng",
+  "kind": "word"
+ },
+ {
+  "id": "cbb62fb3f763",
+  "who": "SERENA",
+  "text": "每天",
+  "pinyin": "měi tiān",
+  "kind": "word"
+ },
+ {
+  "id": "6038285e0a82",
+  "who": "SERENA",
+  "text": "旅游",
+  "pinyin": "lǚyóu",
+  "kind": "word"
+ },
+ {
+  "id": "e8c44935f373",
+  "who": "SERENA",
+  "text": "女孩",
+  "pinyin": "nǚhái",
+  "kind": "word"
+ },
+ {
+  "id": "49e09c198089",
+  "who": "SERENA",
+  "text": "网球",
+  "pinyin": "wǎngqiú",
+  "kind": "word"
+ },
+ {
+  "id": "396be71d5981",
+  "who": "SERENA",
+  "text": "手表",
+  "pinyin": "shǒubiǎo",
+  "kind": "word"
+ },
+ {
+  "id": "39b3368b62f7",
+  "who": "SERENA",
+  "text": "雨伞",
+  "pinyin": "yǔsǎn",
+  "kind": "word"
+ },
+ {
+  "id": "bab999c4b5fd",
+  "who": "SERENA",
+  "text": "洗澡",
+  "pinyin": "xǐzǎo",
+  "kind": "word"
+ },
+ {
+  "id": "64443b60c1e9",
+  "who": "SERENA",
+  "text": "老板",
+  "pinyin": "lǎobǎn",
+  "kind": "word"
+ },
+ {
+  "id": "7199c0a0fd30",
+  "who": "SERENA",
+  "text": "可乐",
+  "pinyin": "kělè",
+  "kind": "word"
+ },
+ {
+  "id": "1c015ac1870e",
+  "who": "SERENA",
+  "text": "礼物",
+  "pinyin": "lǐwù",
+  "kind": "word"
+ },
+ {
+  "id": "d11b00d10f45",
+  "who": "SERENA",
+  "text": "考试",
+  "pinyin": "kǎoshì",
+  "kind": "word"
+ },
+ {
+  "id": "00ebe9b196b3",
+  "who": "SERENA",
+  "text": "眼镜",
+  "pinyin": "yǎnjìng",
+  "kind": "word"
+ },
+ {
+  "id": "2e80205a16cb",
+  "who": "SERENA",
+  "text": "汽车",
+  "pinyin": "qìchē",
+  "kind": "word"
+ },
+ {
+  "id": "5e7d388ef348",
+  "who": "SERENA",
+  "text": "蛋糕",
+  "pinyin": "dàngāo",
+  "kind": "word"
+ },
+ {
+  "id": "cebe1ef67ebd",
+  "who": "SERENA",
+  "text": "电梯",
+  "pinyin": "diàntī",
+  "kind": "word"
+ },
+ {
+  "id": "857b07326d84",
+  "who": "SERENA",
+  "text": "地图",
+  "pinyin": "dìtú",
+  "kind": "word"
+ },
+ {
+  "id": "ac3defe67e47",
+  "who": "SERENA",
+  "text": "面条",
+  "pinyin": "miàntiáo",
+  "kind": "word"
+ },
+ {
+  "id": "f56b449b7178",
+  "who": "SERENA",
+  "text": "复习",
+  "pinyin": "fùxí",
+  "kind": "word"
+ },
+ {
+  "id": "3e417c9736ae",
+  "who": "SERENA",
+  "text": "上海",
+  "pinyin": "Shànghǎi",
+  "kind": "word"
+ },
+ {
+  "id": "acac64ed24e4",
+  "who": "SERENA",
+  "text": "地铁",
+  "pinyin": "dìtiě",
+  "kind": "word"
+ },
+ {
+  "id": "0086ad20687c",
+  "who": "SERENA",
+  "text": "跳舞",
+  "pinyin": "tiàowǔ",
+  "kind": "word"
+ },
+ {
+  "id": "66c7762643b4",
+  "who": "SERENA",
+  "text": "教室",
+  "pinyin": "jiàoshì",
+  "kind": "word"
+ },
+ {
+  "id": "3ccbb6b779ee",
+  "who": "SERENA",
+  "text": "不吃",
+  "pinyin": "bù chī",
+  "kind": "word"
+ },
+ {
+  "id": "004f0ccfbe54",
+  "who": "SERENA",
+  "text": "不忙",
+  "pinyin": "bù máng",
+  "kind": "word"
+ },
+ {
+  "id": "979bdf78f731",
+  "who": "SERENA",
+  "text": "不好",
+  "pinyin": "bù hǎo",
+  "kind": "word"
+ },
+ {
+  "id": "dab6e82972ee",
+  "who": "SERENA",
+  "text": "不去",
+  "pinyin": "bú qù",
+  "kind": "word"
+ },
+ {
+  "id": "ea0ac4da45b7",
+  "who": "SERENA",
+  "text": "一年",
+  "pinyin": "yì nián",
+  "kind": "word"
+ },
+ {
+  "id": "1cfdc1d0f048",
+  "who": "SERENA",
+  "text": "一起",
+  "pinyin": "yìqǐ",
+  "kind": "word"
+ },
+ {
+  "id": "abb1fd0ad807",
+  "who": "SERENA",
+  "text": "一样",
+  "pinyin": "yíyàng",
+  "kind": "word"
  }
 ]
