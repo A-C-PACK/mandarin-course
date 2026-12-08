@@ -16,7 +16,7 @@ engine it ports.
 ```
 npm run build        # content/ + data/ + audio/ + src/  ->  dist/   (fails on draft content, missing audio or images)
 npm run draft        # the same, but builds without audio and images (for writing); writes audio/manifest.json
-npm run serve        # http://localhost:8800/
+npm run serve        # http://localhost:8800/ (HOST=0.0.0.0 npm run serve to reach it from the network)
 ```
 
 From a clean checkout it is `npm install && npm run build` (Node 24 and Python 3 with `venv` on the PATH).
