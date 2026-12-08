@@ -1,5 +1,14 @@
 # PROGRESS
 
+
+## Since the stop (2026-12-08)
+Austin asked to finish Unit 5, then clean up for his review.
+- **Unit 5:** review lesson 5.1 and the HSK 1 mock exam. Content, 18 images and audio are done (D84–D88, D90).
+- **Audit 04 fixes:** all 11 errors fixed at their cause, plus the naturalness notes, the C4 items and the C6 wraps, each with regression tests (D89). Changed clips re-recorded.
+- **Clean checkout:** builds with 0 unrecorded clips; npm test has 0 failures.
+- **Review guide:** `docs/REVIEW.md`.
+- **No fifth audit yet.**
+
 ## SUMMARY: STUCK on C3 (Chinese accuracy), 2026-12-07
 
 The build loop stopped under START_PROMPT's STUCK rule. Criterion 3 scored 2 in all four audits (the
