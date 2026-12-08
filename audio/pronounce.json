@@ -1,11 +1,12 @@
 {
- "_about": "Pronunciation fixes for tools/audio.py. \"lines\": text replacements before TTS; \"syllables\": same-sound stand-ins for single characters (adds to SPOKEN_AS); \"carriers\": another carrier sentence for a word Serena reads as a question in 这个词读作：X。 (什么, 哪里: the carrier itself becomes a question), with its instruct. 学生: Serena says xuéshēng after 这个词读作, but xuésheng after 他是一个 (D45).",
+ "_about": "Pronunciation fixes for tools/audio.py. \"lines\": text replacements before TTS; \"syllables\": same-sound stand-ins for single characters (adds to SPOKEN_AS); \"carriers\": another carrier sentence for a word Serena reads as a question in 这个词读作：X。 (哪里, 么: the carrier itself becomes a question), with its instruct; or \"clone\": a cast voice that reads the carrier instead of Serena (什么: NARRATOR, D70). 学生: Serena says xuéshēng after 这个词读作, but xuésheng after 他是一个 (D45).",
  "lines": {},
  "syllables": {},
  "carriers": {
   "什么": {
    "text": "这个词读作：{}。",
-   "instruct": "像汉语老师一样，用标准普通话、陈述语气朗读，这句话不是问句。冒号后面停顿一下，再读出那个词：前一个字是第二声，后一个字读轻声，读完语调自然下降。"
+   "clone": "NARRATOR",
+   "why": "D70: Serena reads 什么 with a question rise on 么 after every carrier tried (~90 takes in D45, ~60 more on 2026-12-07: list-final, sentence-initial, statement-final and cut-from-sentence carriers); the NARRATOR voice (cloned from a Serena reference, the same preset) says it as a statement in 6 of 12 seeds."
   },
   "哪里": {
    "text": "我们今天学的词是：{}。",

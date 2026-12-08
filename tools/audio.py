@@ -24,7 +24,9 @@ MANIFEST (a JSON list; the build writes it, see VOICES.md "Manifest"):
 - line:      cloned from the voice's locked reference (voices/ref/<WHO>.wav); a preset voice
              (SERENA's example phrases on cards) is spoken by the preset directly;
              a leading speaker label "A：" is not spoken;
-- word:      Serena (or the given preset) reads it in a carrier sentence "这个词读作：X。";
+- word:      Serena (or the given preset) reads it in a carrier sentence "这个词读作：X。"
+             (audio/pronounce.json "carriers" may give another sentence, or a cast voice to
+             clone it in: 什么 is read by NARRATOR, D70);
              the word after the pause is cut out;
 - syllable:  the same with "这个字读作：X。" (Sixty Radicals / Tone Trainer method).
 
@@ -52,7 +54,10 @@ CHECKS per take (a failing take is re-recorded with a new seed, up to --attempts
   or more (tts.same_speaker; own clones 0.6-0.85, other cast voices <= 0.45);
 - erhua (tools/erhua.py): a line with suffix 儿 (一点儿, 哪儿) must be heard with 儿 by a
   Whisper pass prompted with the 儿 words, and the third formant must drop on that
-  syllable (calibrated on no-儿 controls: voices/auditions/erhua_calibration.json).
+  syllable (calibrated on no-儿 controls: voices/auditions/erhua_calibration.json). A take
+  where F3 couldn't be measured passes on the prompted pass alone, so recording continues up
+  to --attempts for an F3-confirmed one with a clear drop (<= 0.90, D70); `erhua.plain_er` records whether the normal
+  pass wrote 儿 too (it almost never does: 2 of 54 calibration takes with 儿).
 MASTERING: trim, pad 0.12/0.2 s, -16 LUFS integrated, true peak <= -1.5 dBTP, MP3 64 kb/s
 mono 24 kHz; the decoded MP3 itself is measured. Record per clip: audio/qa.json, keyed by
 id, with `key` = hash of who|kind|text(|pinyin|say): the build must refuse a clip whose
@@ -98,6 +103,7 @@ SEEDS = [11, 23, 37, 41, 53, 67, 79, 97, 101, 131,      # --attempts up to 10 (d
          149, 163, 181, 199, 211, 229, 241, 263, 283, 307]   # more seeds for --attempts 20 retakes
 SAME = 0.5              # centered x-vector similarity to the reference (tts.same_speaker);
                         # auditions: own clones 0.59-0.83 (usable candidates), other cast voices <= 0.45
+ER_CLEAR = 0.90         # erhua: a clear F3 drop (calibration takes heard with 儿: median 0.87; pass <= 0.972)
 SERENA_MID = 1.8        # middle of Serena's voice, semitones re 200 Hz (Tone Trainer)
 TRAINERS = [ROOT.parent / "tone-trainer" / "src" / "audio", ROOT.parent / "radicals-site" / "src" / "audio"]
 MARKS = {"āēīōūǖ": 1, "áéíóúǘ": 2, "ǎěǐǒǔǚ": 3, "àèìòùǜ": 4}
@@ -352,6 +358,9 @@ def check_line(line, wav, ref, median, xref):
         er = erhua.measure(wav, text, who=line["who"])
         er_ok = er["ok"]
         info["erhua"] = {k: er[k] for k in ("ok", "f3_ratio", "prompted", "prompted_er", "threshold")}
+        # also heard by the normal (unprompted) pass? Recorded for the listening list; it can't
+        # be required: on the 54 calibration takes with 儿 that pass wrote it twice (D70)
+        info["erhua"]["plain_er"] = heard.count("儿") >= len(erhua.positions(text))
     info["fail"] = [k for k, bad in (("transcript", not words_ok), ("pitch", drift), ("speaker", not same),
                                      ("erhua", not er_ok)) if bad]
     info["status"] = "fail" if info["fail"] else status
@@ -510,7 +519,9 @@ def record(line, qa, voices, fixes, attempts):
             speaker = CAST.get(who, {}).get("preset", "serena")
             full = WAV / f"{cid}.full{n}.wav"
             alt = fixes.get("carriers", {}).get(line["text"])    # audio/pronounce.json: another carrier
-            if alt:                                             # for a word read as a question (什么)
+            if alt and alt.get("clone"):                        # another cast voice reads it (什么, D70):
+                tts.clone(alt["text"].format(item), alt["clone"], full, seed=seed)
+            elif alt:                                           # for a word read as a question (什么)
                 tts.custom(alt["text"].format(item), speaker, seed, full, instruct=alt.get("instruct", tts.INSTRUCT_WORD),
                            attempts=1, bounded=False)
             else:
@@ -520,13 +531,25 @@ def record(line, qa, voices, fixes, attempts):
             cut, found = last_segment(a, sr, gap=0.10 if k == "syllable" else 0.16)
             sf.write(tmp, cut, sr)
             ok, info = check_carrier(line, full, tmp, found, alt["text"].rsplit("：", 1)[0] if alt else None)
+            if alt and alt.get("clone"):
+                info["spoken_by"] = alt["clone"]
             full.unlink()
         info.update(seed=seed, attempt=n)
-        score = (ok, -len(info["fail"]), info.get("toned", 1), info.get("sim") or 1)
+        # erhua lines: a passing take whose F3 drop was actually measured (not left to the prompted
+        # pass alone, when too few voiced frames) and is clear (<= ER_CLEAR, the median of the
+        # calibration takes Whisper heard with 儿) is preferred; recording goes on (up to
+        # --attempts) for one (D70)
+        er = info.get("erhua", {})
+        f3_seen = not er or er.get("f3_ratio") is not None
+        clear = not er or (er.get("f3_ratio") or 9) <= ER_CLEAR
+        plain_er = er.get("plain_er", True)
+        score = (ok, f3_seen, clear, plain_er, -len(info["fail"]), info.get("toned", 1), info.get("sim") or 1)
         if best is None or score > best[0]:
             best = (score, tmp, info)
-        print(f"   {cid} seed {seed}: {'ok' if ok else 'FAIL ' + ','.join(info['fail'])}  heard {info['heard']}", flush=True)
-        if ok:
+        print(f"   {cid} seed {seed}: {'ok' if ok else 'FAIL ' + ','.join(info['fail'])}"
+              f"{'' if f3_seen else ' (no F3 measure)'}{'' if clear or not f3_seen else ' (F3 drop small)'}"
+              f"  heard {info['heard']}", flush=True)
+        if ok and clear:
             break
     score, path, info = best
     final = WAV / f"{cid}.wav"

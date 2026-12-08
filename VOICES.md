@@ -46,6 +46,14 @@ role of their sex and age band; GAO and DAWEI belong to one character each; main
 double. A character keeps one voice for the whole course. The narrator and Serena
 are the same preset on purpose: one "teacher" voice for everything outside the story.
 
+**Two exceptions (D70).** (1) The word card **什么** is read by NARRATOR (cloned from its
+Serena reference, so the same preset and timbre) in Serena's carrier 这个词读作：什么。: in about 150
+takes Serena herself always let the pitch rise through 么, as in a question, and failed the
+two-syllable tone check; NARRATOR said it as a statement on 6 of 12 seeds (`audio/pronounce.json`
+"carriers" → `"clone": "NARRATOR"`). (2) The tone drills 妈、麻、马、骂 (LEAH, OLDER_F) are joined from
+four single-syllable takes in that voice, each recorded and checked like a syllable card
+(`tools/tone_drill.py --joined`), with 0.45 s pauses.
+
 **Distinctness** (`tools/voices.py distinct`, `voices/auditions/distinct.json`): centered
 speaker similarity between every pair of locked voices is ≤ 0.44 (Liú Hào ~ minor male),
 against 0.6–0.85 for a voice's own clones. The closest pairs: LIU~VARIOUS_M 0.44,

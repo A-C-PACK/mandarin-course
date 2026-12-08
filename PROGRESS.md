@@ -252,6 +252,16 @@
   cards join when the Words or Characters step is completed (all its exercises, or Next at its bottom),
   not when it's opened.
 
+- **2026-12-07** AUDIT 02 fix A2-C8 and Unit 2 audio (D70). **No waivers left**: the 什么 card is read
+  by NARRATOR in Serena's carrier and passes every check; 妈、麻、马、骂 (LEAH, OLDER_F) are joined from
+  four checked single-syllable takes and pass. Erhua takes are now chosen for a measured, clear F3
+  drop: Unit 0–1 一点儿 lines F3-confirmed 9/11 → 11/11, clear (≤ 0.90) 7/11 → 10/11, prompted pass
+  11/11 throughout (the unprompted pass hears 儿 in 1/11; it is blind to it, D70). **Unit 2 recorded**:
+  12 Serena character clips re-keyed syllable → word (same audio), 18 imported from the Tone Trainer,
+  233 recorded, all passing first time through `tools/audio.py --attempts 10` (Unit 2 erhua lines: 21,
+  F3 measured 19, clear 18, unprompted 8). `--verify`: 869/869 clips pass, 1 pass-with-note
+  (Carter是姓吗？), 0 waived; −16.36…−15.70 LUFS, true peak ≤ −1.53 dBTP.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -641,10 +651,34 @@
   `SITE_BASE` build variable ("/" by default), because a project-path host (GitHub Pages) would break
   plain "/" links.
 
+- **D70 Audio without waivers: 什么 by NARRATOR, tone drills joined from checked syllables, erhua
+  takes chosen for a measured F3 drop** (Audit 02 A2-C8; `tools/audio.py`, `tools/tone_drill.py`,
+  `audio/pronounce.json`). **什么:** ~60 more Serena takes (list-final 谁、哪儿、什么, sentence-initial
+  "什么，…", statement-final 没什么 / 我不想要什么 cut at the *sh* onset, mid-sentence 你叫什么名字 cuts)
+  all failed the unchanged two-syllable check: in running speech her 什 falls, and alone she lets the
+  pitch rise through 么. LEAH, vivian, CHEN and YOUNG_F did the same; NARRATOR (cloned from a Serena
+  reference, so the same timbre as every other card) said it as a statement on 6 of 12 seeds, so the
+  card's carrier is cloned in NARRATOR (`"clone"` in pronounce.json "carriers"); it passes every
+  normal check, first seed. Waiver removed. **妈、麻、马、骂:** each syllable is recorded alone in the
+  line's own voice in 这个字读作：X。, cut out and checked like a syllable card, plus one stricter rule:
+  Whisper must write the very character (it wrote 麻 and 骂 in context every time). The four are joined
+  with 0.45 s pauses; the joined line gets the normal checks except the toned transcript (alone, a
+  *ma* is written by frequency), and same-speaker is measured on the four whole carrier takes (lone
+  syllables gave 0.37–0.47; the carriers 0.76 LEAH, 0.67 OLDER_F). Both pass; both waivers removed.
+  **Erhua:** the unprompted Whisper pass is blind to 儿 (2 of 54 calibration takes with 儿; it wrote
+  一点 even for takes with F3 at 0.64–0.74 of the speaker's norm, and for a TTS input 一点儿儿), so it
+  can't be the test; the prompted pass + F3 stays the check. Recording now prefers a take whose F3
+  drop was actually measured and is clear (≤ 0.90, the median of the calibration takes heard with
+  儿), trying up to --attempts seeds. Unit 0–1 一点儿 lines (11): prompted pass 11/11 before and after;
+  F3 measured and passing 9/11 → 11/11; clear drop ≤ 0.90 7/11 → 10/11 (CHEN 我也会说一点儿！ 0.951
+  after 20 seeds); unprompted pass 1/11 both times. 哪儿 lines 5/5 on all three.
+
 ## For Austin to review
-- **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check
-  could fully pass: Carter是姓吗？ (name rule), the Serena word 什么, and 妈、麻、马、骂 by
-  Leah and Hú lǎoshī. Say which to re-record.
+- **Audio to hear (D45, D70)**: `docs/AUDIO_LISTEN.md` plays the one clip no machine check
+  could fully pass: Carter是姓吗？ (name rule). No clip is waived any more. Worth an ear too: the
+  什么 word card is NARRATOR, not Serena (`bb55fed1836c`); the 妈、麻、马、骂 drills are joined from
+  single syllables (`b9ddea1902f5` LEAH, `7d19d2c6959b` Hú lǎoshī, whose 麻 dips before it rises);
+  CHEN's 我也会说一点儿！ (`75e2efb32b02`) has the weakest -r of the 一点儿 lines (F3 0.95).
 - **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;
   "Copy my choices" gives text to paste back). Cast: Leah = preset vivian, Chén Jìng =
   designed D4, Zhāng āyí = D3, Liú Hào = D1, Zhōu Míng = preset uncle_fu, Mǎ shīfu = D2,

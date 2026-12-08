@@ -32,9 +32,11 @@ improvement = STUCK, so fix every listed point, not only the headline ones.
 - [x] A2-C7 复习: cards enter review when a step is completed, not when opened (no 111 due cards
   after browsing).
   **Done 2026-12-07** (D69): on completing step 4/5 (all its exercises, or Next at its bottom).
-- [ ] A2-C8 Audio: 什么 word card that passes without a waiver (other voice/carrier/word clip from a
+- [x] A2-C8 Audio: 什么 word card that passes without a waiver (other voice/carrier/word clip from a
   passing sentence); 一点儿 lines with an -r Whisper hears (target ≥ 8/10 by the prompted pass, not
-  only F3); list remaining waivers for Austin's ear.
+  only F3); list remaining waivers for Austin's ear. **Done 2026-12-07** (D70): 什么 by NARRATOR, tone
+  drills joined from checked syllables, 0 waivers; 一点儿 prompted 11/11 and F3-confirmed 11/11
+  (clear ≤ 0.90: 10/11); Unit 2 recorded, 869/869 pass.
 
 AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
 - [x] A1-C3 Chinese errors: E1 阿姨王 → *ā yí Wáng* (1-1.js:294, and make the generator capitalize
