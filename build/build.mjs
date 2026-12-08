@@ -173,6 +173,8 @@ ${hw ? `<script src="${r}assets/hanzi-writer.min.js" defer></script>\n` : ""}${e
 
 const statusIcons = `<template id="st-icons"><span data-k="done">${icon("done")}</span><span data-k="doing">${icon("half")}</span><span data-k="new">${icon("circle")}</span></template>`;
 const missingImages = new Set();
+// alt text of hero and unit covers comes from the scene list (art/scenes.json), written to match each accepted render
+const SCENE_ALT = (() => { try { return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, "art", "scenes.json"), "utf8"))).map(([k, v]) => [k, v.alt || ""])); } catch { return {}; } })();
 function img(id, alt, depth, { eager = false, sizes = "(min-width: 1100px) 760px, 100vw" } = {}) {
   const r = rel(depth);
   if (!fs.existsSync(path.join(ROOT, "src", "img", `${id}-640.webp`))) {
@@ -259,7 +261,7 @@ function home() {
       <a class="btn btn-ghost" href="how-it-works.html">How the course works</a>
     </div>
   </div>
-  <div class="hero-img">${fs.existsSync(path.join(ROOT, "src", "img", "hero-640.webp")) ? img("hero", "Illustration: Leah and her neighbors on a leafy street in Chengdu.", 0, { eager: true, sizes: "(min-width: 900px) 520px, 100vw" }) : heroArt()}</div>
+  <div class="hero-img">${fs.existsSync(path.join(ROOT, "src", "img", "hero-640.webp")) ? img("hero", SCENE_ALT.hero || "Illustration: Leah and her neighbors on a leafy street in Chengdu.", 0, { eager: true, sizes: "(min-width: 900px) 520px, 100vw" }) : heroArt()}</div>
 </div>
 <ol class="how">
   <li><h2>${icon("ear")} Listen first</h2><p>Every lesson starts with a real conversation, then shows you how it works: grammar in plain English, tones you can see.</p></li>
@@ -303,7 +305,7 @@ function unitPage(u, lv) {
   <div class="kicker"><span class="pill solid lvl-${lv.id}">${lv.label}</span><span>Unit ${u.n} · ${esc(u.place)}</span></div>
   <h1 class="zh-title" lang="zh-Hans">${zh(u.title)}</h1>
   <p class="sub">${esc(u.en)}</p>
-  <div class="banner">${img(u.image, `Illustration for unit ${u.n}: ${u.place}.`, depth, { eager: true })}</div>
+  <div class="banner">${img(u.image, SCENE_ALT[u.image] || `Illustration for unit ${u.n}: ${u.place}.`, depth, { eager: true })}</div>
 </header>
 <h2>In this unit</h2>
 <div class="cards">${cards}${testCard}</div>

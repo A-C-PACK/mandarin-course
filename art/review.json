@@ -77,5 +77,72 @@
     "reason": "Full size + zoomed screens: monitors and wall board are blank, glass door plain; exactly three people, hands natural (Chen's welcoming open hand), cast matches sheet; no halo. Matches the 1-1.js alt. Render of test-l1-1-B."
    }
   ]
+ },
+ "test-u04-B": {
+  "status": "rejected",
+  "history": [
+   {
+    "date": "2026-12-05 21:41",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "STYLE TEST B (candidate u04). Scene itself clean (two lidded cups, plain thermos, background people chatting with a plain fan, no glyphs). Rejected for cast drift: Leah's face reads as an East Asian woman with dyed hair, not the cast sheet's American; plus an unexplained dark rod beside her hand (x~375,y~290-360). Fix: Leah's description gains freckles and 'European-American'.",
+    "file": "test-u04-B_rej1.png"
+   }
+  ]
+ },
+ "l1-2": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:04",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed boards, stand and wall frames. Retouched (images.py retouch, original kept as l1-2_orig.png): two framed wall menus with dash-and-stroke rows that read as writing, a red seal-like stamp in a frame on the brick wall, and a counter stand with three text bars, all painted plain. Otherwise clean: jars unlabeled, three cups, cast matches the sheet (Leah's freckles now show), hands natural; background patrons fit a busy café meetup. Alt updated: no name cards."
+   }
+  ]
+ },
+ "l1-3": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:08",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed form, phone, monitor and wall. Retouched (original l1-3_orig.png): a note pinned on the wall top right with two dash rows that read as writing, painted plain. Forms show only ruled lines and empty boxes (as prompted, no glyph-like marks); monitor faces the viewer but the screen is plain grey; phone face up but blank dark screen; two people only, cast matches (Leah's freckles visible); Leah's pen hand and steadying hand overlap but read as natural. Alt in 1-3.js matches the render; scenes.json alt set to it."
+   }
+  ]
+ },
+ "u01": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:12",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed pinboard, monitors and windows. Retouched (original u01_orig.png, fill at the 25th brightness percentile to match the toned paper): on the pinboard of creature sketches, a two-letter 'Ae'-like squiggle, a small label box with dot marks, and hatch marks beside one sketch, all painted plain. Monitors show only dark backs/blank faces; window view has no signs; exactly two people, cast matches (Leah's freckles), Leah holds a mug in both hands, Chen leans on the desk; matches the alt."
+   }
+  ]
+ },
+ "test-u03-B": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:21",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "STYLE TEST B (candidate u03), not published. Full size + crops: no glyphs (stove knobs, plain cups, plain stools, tiles), two people, Ma's beard and cap match the sheet, Leah's freckles show, four hands natural on the bowl. Note: despite 'no outlines' it still draws thin dark contours (the model keeps some line work in both styles)."
+   }
+  ]
+ },
+ "test-u03-A": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 16:25",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "STYLE TEST A (candidate u03), not published. First render (16:16) came out byte-identical to B: once B was chosen, STYLE's art_style became B and the A entries carried no style override, so A was silently B. Fixed: every *-A entry in style_tests.json now states the contour-line art_style explicitly; re-rendered. Clean at full size (no glyphs; plain bowls, pots, stools; two people, four hands on the bowl). Compared with B on the same seed: sketchier ink contours, emptier counter and paler fills; B stays the house style (D53)."
+   }
+  ]
  }
 }

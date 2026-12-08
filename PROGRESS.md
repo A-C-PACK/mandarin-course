@@ -75,6 +75,25 @@
   哪里 英语 个 么 女士 公司 问题 汉语 医生 加拿大, plus 温 再见 不去 from the tone gym).
   Next: a digit-aware transcript check in tools/audio.py, then `--ids` re-records.
 
+- **2026-12-07** F9 images for Unit 1 and F11 phone snapshot (resumed after the reboot
+  killed the first images agent; its uncommitted edits reviewed and kept: DESIGN §7 stem as
+  rendered, Leah's freckles and "European-American" after test-u04-B drifted, the
+  meta-device loader in `tools/ideogram_lean.py`, which brings Ideogram's peak memory from
+  ~21 GB to ~6 GB and so fits beside the TTS/Whisper agent; out-of-memory still waits 3 min
+  and retries). **Accepted:** u01, l1-1, l1-2, l1-3 (Unit 1 is image-complete) and hero; style
+  tests settled at 8 (D53). **Retouched** (D54): l1-2 (two framed menu boards with
+  dash-and-stroke rows, a seal-like red stamp, a counter stand with text bars), l1-3 (a
+  wall note with two text rows), u01 (an "Ae"-like squiggle, a dotted label box and hatch
+  marks on the creature-sketch pinboard). **Rejected so far:** test-hero-A (two-glyph shop
+  sign), test-u04-A, test-u04-B (Leah's face drifted East Asian). Found: test-u03-A first
+  came out identical to B because A relied on the default style, which had become B; every A
+  test now states its style. Alt text: hero and unit covers now take their alt from
+  `art/scenes.json` (D55); 1-1's alt described a handshake at a reception desk and 1-2's
+  mentioned name cards, neither in the picture: both rewritten to match the renders.
+  **F11:** `tools/status.py` parsed only the first lesson of each unit (its regex stopped
+  at the first `] }`); fixed, plus a "units complete" card. `status/snapshot.html` is one
+  self-contained file (~175 KB, thumbnails inlined). Images still to make: u00, l0-1, l0-2
+  (Unit 0, now written) and each later unit's with that unit.
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -228,6 +247,21 @@
   李雅，好名字！ and 你叫我孙老师 stay (natural from an older speaker); the measure word the
   lexicon shows beside a noun in word lists (位, 家, 部) is reference, not forward use;
   test section labels (听力 …) are course labels shown with English (D19).
+
+- **D53 Illustration style B, "no outlines"** (DESIGN §7): 4 scenes × 2 styles on the same
+  seeds (hero, l1-1, u04, u03); B is flatter and quieter and closer to the stem; A (the
+  Spanish course's thin warm-brown contours) looks sketchier and emptier. Both still draw
+  some contour lines; the difference is weight, not presence.
+- **D54 Retouch small writing-prone surfaces rather than re-roll**: when a render is good
+  except for marks on a small plain surface (menu board, wall note, label, pinboard), the
+  marks are painted out with `tools/images.py retouch ID x0,y0,x1,y1[,pct]` (fill = median
+  of the surface's lighter pixels plus matching grain; pct 25 for toned paper), the
+  untouched render kept as `art/raw/ID_orig.png` and the boxes named in the verdict. A new
+  seed costs ~4.5 min and redraws faces and hands, which drift; a mark on a person, hand,
+  or anything larger than a small panel still means `reject`.
+- **D55 Image alt text lives with the scene**: hero and unit-cover alt come from
+  `art/scenes.json` (written after the render is checked); a lesson's alt stays in its
+  content file and is checked against the render when the image is accepted.
 
 ## For Austin to review
 - **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;

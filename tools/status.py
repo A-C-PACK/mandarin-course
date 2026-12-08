@@ -45,7 +45,7 @@ def course_units():
     """Units and lessons from content/course.js (plain regexes; it is a JS module)."""
     src = read("content/course.js")
     units = []
-    for m in re.finditer(r'\{\s*n:\s*(\d+),\s*title:\s*"([^"]*)",\s*en:\s*"([^"]*)",\s*place:\s*"([^"]*)",\s*image:\s*"([^"]*)"(.*?)\]\s*\}', src, re.S):
+    for m in re.finditer(r'\{\s*n:\s*(\d+),\s*title:\s*"([^"]*)",\s*en:\s*"([^"]*)",\s*place:\s*"([^"]*)",\s*image:\s*"([^"]*)"(.*?)\n\s*\]\s*\}', src, re.S):  # the lessons array closes on its own line
         lessons = re.findall(r'\{\s*id:\s*"(\d+-\d+)",\s*title:\s*"([^"]*)",\s*en:\s*"([^"]*)"', m[6])
         units.append(dict(n=int(m[1]), title=m[2], en=m[3], place=m[4], image=m[5],
                           review="review: true" in m[6][:40], lessons=lessons))
@@ -216,6 +216,8 @@ figcaption{{font-size:12px}} .s5{{background:#cdeccd}} .s4{{background:#fff3c4}}
 
     a_pct = 100 * au["ok"] / au["total"] if au["total"] else 0
     h.append('<div class="cards">')
+    units_done = sum(1 for u, uw, lr in rows if not uw and all(not w for *_, w in lr))
+    h.append(f'<div class="card"><div class="big">{units_done}/{len(rows)}</div>units complete (lessons, test, audio, images)</div>')
     h.append(f'<div class="card"><div class="big">{done_lessons}/{total_lessons}</div>lessons with nothing missing</div>')
     h.append(f'<div class="card"><div class="big">{au["ok"]}/{au["total"]}</div>audio clips passing QA'
              f'<div class="bar"><i style="width:{a_pct:.0f}%"></i></div></div>')
@@ -231,7 +233,7 @@ figcaption{{font-size:12px}} .s5{{background:#cdeccd}} .s4{{background:#fff3c4}}
             got = [x for x in [u["image"]] + ["l" + l[0] for l in lrows] if x in im["acc"]]
             h.append(f"<tr><td><b>Unit {u['n']} · <span lang='zh-Hans'>{e(u['title'])}</span></b> {e(u['en'])}"
                      f"<br><span class='muted'>{e(u['place'])}</span></td><td class='wait'>not started: "
-                     f"{len(lrows)} lessons to write{'' if u['review'] or u['n'] == 0 else ' + unit test'}"
+                     f"{len(lrows)} lesson{'s' if len(lrows) != 1 else ''} to write{'' if u['review'] or u['n'] == 0 else ' + unit test'}"
                      f"{'; images ready: ' + ', '.join(got) if got else ''}"
                      f"{'; cover to make' if u['image'] not in im['acc'] else ''}</td></tr>")
             continue

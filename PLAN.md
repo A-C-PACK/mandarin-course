@@ -49,13 +49,19 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
   Hào, Zhōu Míng, Mǎ shīfu, Dr. Huáng, narrator, minor F, minor M; Serena for single
   syllables/words); VOICES.md; audition listening page for Austin. Done: 38 candidates,
   cast locked in `voices/ref/`, page `voices/auditions/index.html`.
-- [ ] F9 **Images**: style tests with the DESIGN §7 stem, fake-character check procedure,
-  home hero; `art/scenes.json`.
+- [x] F9 **Images**: style tests with the DESIGN §7 stem, fake-character check procedure,
+  home hero; `art/scenes.json`. Done 2026-12-07 for what exists: 8 style tests (D53), hero,
+  u01, l1-1, l1-2, l1-3 accepted (three retouched, D54); pipeline `tools/images.py` +
+  `tools/ideogram_lean.py` (6 GB peak, waits and retries on out-of-memory). Later units'
+  images are made with each unit (scenes for u00–u16 and l0-1/l0-2 are already written).
 - [x] F10 **QA**: port `qa/crawl.mjs` (3 browsers × 2 sizes, links, console, overflow per
   step, axe, throttled 3G, walk-through), `qa/zh_lint.mjs` (full-width punctuation,
   traditional characters, pinyin/character mismatch, 一/不 tone marks, US English word
   list), `qa/lang_check.mjs`.
-- [ ] F11 **Status dashboard + phone snapshot** (`tools/status.py --snapshot`).
+- [x] F11 **Status dashboard + phone snapshot** (`tools/status.py --snapshot`). Done
+  2026-12-07: `status/index.html` (every minute via `tools/status_loop.sh`) and a
+  self-contained `status/snapshot.html` (thumbnails inlined, no server links) with units
+  complete, lessons, audio passes per voice, illustrations, audits, open fixes, backlog.
 - [x] F12 **Engine leftovers** (from the F1–F10 report): slow speed reads per-voice
   `audio/tempo.json`; character cards read components, radical names (Sixty Radicals)
   and families from `data/hanzi.json` instead of lesson content; surname after 姓
@@ -67,8 +73,9 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 ## Model unit
 - [~] U1 **Unit 1 · 你好！** (1.1–1.3 + Unit 1 test) built to full rubric quality, all
   audio and images. Becomes the model for the rest. **Content done 2026-12-06** (not draft;
-  coverage --strict 0 forward uses; independent review fixed, D38–D44); waiting on images
-  (F9: l1-1, l1-2, l1-3, u01) and on the audio clips that failed QA (see PROGRESS log).
+  coverage --strict 0 forward uses; independent review fixed, D38–D44); images done
+  2026-12-07 (u01, l1-1, l1-2, l1-3 accepted); waiting on the audio clips that failed QA
+  (see PROGRESS log).
 - [ ] AUDIT 01
 
 ## Remaining units (in order; audit after each unit)

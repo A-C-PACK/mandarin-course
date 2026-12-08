@@ -77,7 +77,10 @@
    ]
   ],
   "seed": 5198,
-  "alt": "Leah chats with her neighbor Zhāng āyí, who is carrying vegetables home, and her grandson Liú Hào under the ginkgo trees of a Chengdu street."
+  "alt": "Leah chats with her neighbor Zhāng āyí, who is carrying vegetables home, and her grandson Liú Hào under the ginkgo trees of a Chengdu street.",
+  "style": {
+   "art_style": "Flat editorial illustration with softly textured gouache fills, thin warm-brown contour lines, simple geometric shapes, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream."
+  }
  },
  "test-hero-B": {
   "desc": "A leafy residential street in Chengdu on a sunny autumn morning: a young foreign woman chats with her elderly neighbor and the neighbor's grandson under ginkgo trees outside a six-storey apartment building.",
@@ -226,7 +229,10 @@
    ]
   ],
   "seed": 7,
-  "alt": "Chén Jìng welcomes Leah at the door of the game studio's open-plan office while Manager Zhōu Míng walks over to meet her."
+  "alt": "Chén Jìng welcomes Leah at the door of the game studio's open-plan office while Manager Zhōu Míng walks over to meet her.",
+  "style": {
+   "art_style": "Flat editorial illustration with softly textured gouache fills, thin warm-brown contour lines, simple geometric shapes, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream."
+  }
  },
  "test-l1-1-B": {
   "desc": "The entrance of a video-game studio's bright open-plan office in Chengdu: a young Chinese woman welcomes a new foreign colleague at the door while their manager walks over smiling.",
@@ -374,7 +380,10 @@
    ]
   ],
   "seed": 1941,
-  "alt": "Leah and Chén Jìng drink tea in bamboo chairs at a park teahouse in Chengdu, with older people playing cards nearby."
+  "alt": "Leah and Chén Jìng drink tea in bamboo chairs at a park teahouse in Chengdu, with older people playing cards nearby.",
+  "style": {
+   "art_style": "Flat editorial illustration with softly textured gouache fills, thin warm-brown contour lines, simple geometric shapes, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream."
+  }
  },
  "test-u04-B": {
   "desc": "An open-air teahouse in a park in Chengdu under tall trees: two friends relax in bamboo chairs drinking tea from lidded cups, and older people chat in the background.",
@@ -452,7 +461,7 @@
     ]
    ]
   ],
-  "seed": 7,
+  "seed": 4209,
   "alt": "Leah and Chén Jìng drink tea from lidded cups in bamboo chairs at a park teahouse in Chengdu, with older people chatting nearby.",
   "style": {
    "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream."
@@ -523,7 +532,10 @@
    ]
   ],
   "seed": 7,
-  "alt": "Mǎ shīfu hands Leah a steaming bowl of beef noodles across the counter of his noodle shop."
+  "alt": "Mǎ shīfu hands Leah a steaming bowl of beef noodles across the counter of his noodle shop.",
+  "style": {
+   "art_style": "Flat editorial illustration with softly textured gouache fills, thin warm-brown contour lines, simple geometric shapes, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream."
+  }
  },
  "test-u03-B": {
   "desc": "Inside a small, clean beef-noodle shop in Chengdu: the cook behind the counter hands a steaming bowl of noodles to a young foreign woman customer.",

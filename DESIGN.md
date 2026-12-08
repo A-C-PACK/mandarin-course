@@ -173,15 +173,38 @@ Inherited from the Spanish course unchanged unless noted:
 
 ## 7. Illustration style
 One style for the whole course, made with Ideogram 4 on this machine:
-- **Prompt stem:** *flat editorial illustration, gouache and paper texture, warm limited
-  palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream, soft
-  shadows, simple geometric shapes, gentle daylight, medium-distance view, calm and
-  friendly mood, contemporary Chengdu, no text, no lettering, no signs with writing, no
-  logos.*
-- **Fake characters are the main risk.** Image models write pseudo-Chinese on signs, so
-  scenes avoid shop signs and screens facing the viewer, and every render is checked at
-  full size; any glyph-like marks → reject or retouch (blur/plain panel). The rubric caps
-  UI at 3 for a single fake character.
+- **Prompt stem** (as rendered; `STYLE` in `tools/images.py`, split into Ideogram's style
+  fields): *flat editorial illustration for a Chinese language textbook set in contemporary
+  Chengdu, calm and friendly mood, only the people described and nobody else, simple
+  geometric shapes, gouache and paper texture, uncluttered, full-bleed with no white
+  margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing,
+  no logos, no captions, no user interface; every sign, screen, label, cup and package is
+  plain and blank · gentle daylight with soft shadows · gouache on textured paper · made of
+  simple geometric color shapes with no outlines, softly textured gouache fills, simplified
+  friendly faces, people at medium distance with their upper body in view, hands relaxed
+  and not the focus · palette cinnabar red, brocade indigo, bamboo green, tea gold,
+  rice-paper cream* (16 hex values, DESIGN §2 plus skin and shadow tones). Chosen from 8
+  style tests, 4 scenes × 2 styles (2026-12-05/07, Decision D53): "no outlines" (B) against
+  the Spanish course's "thin warm-brown contour lines" (A); same seed, B came out flatter
+  and quieter, closer to this stem. The model still draws soft edges and, outdoors, sometimes a white halo
+  round figures (accepted, as in the Spanish course).
+- **Prompts never contain names or Chinese.** People are described by look (the fixed cast
+  sheet, `art/cast.md`); a name in a caption gets painted on as lettering, and Chinese in a
+  prompt invites characters (`images.py` refuses non-ASCII captions).
+- **Fake characters are the main risk.** Image models write pseudo-Chinese on anything
+  that could carry writing, including things nobody asked for (the first hero test grew a
+  shopfront with a two-glyph sign). So each scene names its writing surfaces and makes them
+  plain (screens turned away or blank, forms with empty lines, phones face down, lanterns
+  and mooncakes without characters), street scenes say "no shops", and scenes never show
+  playing cards, mahjong or Chinese chess (all carry characters). **Procedure:** every
+  render is read at full size, then every writing-prone area (signs, screens, paper,
+  packaging, edges) is zoomed with `tools/images.py crops`; any glyph-like mark, wrong
+  hand, extra person or odd object → `reject` (moved to `art/raw/<id>_rejN.png`, new seed
+  or new wording) or a documented retouch (`images.py retouch ID x0,y0,x1,y1`: the box is
+  painted in the panel's own paper color, the untouched render kept as `ID_orig.png`;
+  Decision D54) when the marks sit on a small plain surface (menu board, wall note, label)
+  and the rest of the render is good. Every verdict and its
+  reason is kept in `art/review.json`. The rubric caps UI at 3 for a single fake character.
 - People at medium distance with simple faces; hands not the focus. Chinese characters in
   the story look like ordinary contemporary Chengdu residents, not costumes.
 - Each lesson has one scene illustration that shows the situation of its dialogue; unit

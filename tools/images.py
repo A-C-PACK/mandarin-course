@@ -8,6 +8,7 @@ Run with the Spanish course's venv (Decision D9; it has Pillow):
     $PY tools/images.py crops ID [ID ...]       # full-size quarter crops for inspection (art/crops/)
     $PY tools/images.py accept ID "reason"      # record in art/review.json, then publish WebP
     $PY tools/images.py reject ID "reason" [--seed N]  # raw -> art/raw/ID_rejN.png, new seed, re-queue
+    $PY tools/images.py retouch ID x0,y0,x1,y1 ...  # paint boxes plain (keeps ID_orig.png)
     $PY tools/images.py web ID [ID ...]         # raw PNG -> src/img/ID-{1200,640}.webp
     $PY tools/images.py status                  # accepted / waiting / to render / rejected
 
@@ -61,7 +62,7 @@ STYLE = {
 # Recurring people, described the same way every time so they stay recognisable. No names:
 # a name in a caption tends to be painted onto the picture as lettering (Spanish course).
 PEOPLE = {
-    "LEAH": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag",
+    "LEAH": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag",
     "CHEN": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers",
     "ZHOU": "a tall Chinese man in his mid forties with short black hair greying at the temples and a calm square face, wearing a dark-brown zip jacket over a pale-blue collared shirt",
     "ZHANG": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers",
@@ -225,6 +226,36 @@ def web(ids):
                                    for x in (1200, 640)))
 
 
+def retouch(sid, boxes):
+    """Paint glyph-like marks out: each box (x0,y0,x1,y1[,pct] in render pixels) is filled with the
+    median of its lighter half (the panel's own paper color) plus faint grain, so a sign or
+    board becomes plain. The untouched render is kept as art/raw/ID_orig.png; the boxes go
+    into the next verdict's record."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    src = RAW / f"{sid}.png"
+    orig = RAW / f"{sid}_orig.png"
+    if not orig.exists():
+        os.replace(src, orig)
+    a = np.asarray(Image.open(orig).convert("RGB")).copy()
+    rng = np.random.default_rng(0)
+    for x0, y0, x1, y1, *pct in boxes:
+        # pct (default 50): the fill is the median of the pixels above this brightness
+        # percentile, i.e. the panel's paper without its marks; lower it on toned paper
+        reg = a[y0:y1, x0:x1].reshape(-1, 3).astype(float)
+        light = reg[reg.sum(1) >= np.percentile(reg.sum(1), pct[0] if pct else 50)]
+        fill = np.median(light, axis=0)
+        noise = rng.normal(0, min(light.std(0).mean(), 4), (y1 - y0, x1 - x0, 1))
+        a[y0:y1, x0:x1] = np.clip(fill + noise, 0, 255).astype(np.uint8)
+    im = Image.fromarray(a)
+    for x0, y0, x1, y1, *_ in boxes:  # soften the patch edge by 1 px
+        m = 2
+        box = (max(x0 - m, 0), max(y0 - m, 0), x1 + m, y1 + m)
+        im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(0.8)), box[:2])
+    im.save(src)
+    print(sid, "retouched", boxes, "->", src.name, "(original", orig.name + ")")
+
+
 def verdict(sid, status, reason, **extra):
     review = load(REVIEW, {})
     entry = review.setdefault(sid, {"status": None, "history": []})
@@ -279,6 +310,8 @@ if __name__ == "__main__":
             i = args.index("--seed")
             seed, args = args[i + 1], args[:i] + args[i + 2:]
         reject(args[0], " ".join(args[1:]), seed)
+    elif cmd == "retouch":  # retouch ID x0,y0,x1,y1 [...]
+        retouch(args[0], [tuple(int(v) for v in b.split(",")) for b in args[1:]])
     else:
         r = {"render": render, "web": web, "check": check, "crops": crops, "status": status}[cmd](args)
         sys.exit(1 if cmd == "check" and r else 0)

@@ -7,7 +7,8 @@ from ~/ideogram4/repo with HF_HUB_CACHE set (tools/images.py does this).
 Why: the stock loader reads both transformer state dicts, then builds each 9.3B-parameter
 transformer densely in float32 (~37 GB) before swapping in the 4-bit layers; with vLLM and
 the TTS servers resident (2026-12-05) that peak (~41 GB) was OOM-killed. Here each
-transformer is built in bfloat16 and loaded one at a time, which keeps the peak near 25 GB.
+transformer's skeleton is built on the meta device and its tensors assigned from the
+checkpoint, one transformer at a time, so the peak is about the weights themselves.
 ~/ideogram4 itself is not modified.
 """
 import argparse
@@ -17,6 +18,8 @@ import torch
 
 from ideogram4 import PRESETS, Ideogram4Pipeline, Ideogram4PipelineConfig
 from ideogram4 import pipeline_ideogram4 as P
+from ideogram4 import quantized_loading as Q
+from ideogram4 import modeling_ideogram4 as M
 from huggingface_hub import snapshot_download
 P.snapshot_download = snapshot_download
 
@@ -32,14 +35,46 @@ def lean_pipeline(device="cuda", dtype=torch.bfloat16):
     dev = torch.device(device)
 
     def build(index):
+        """Skeleton on the meta device (no dense weights ever allocated), 4-bit layers
+        swapped in there, then every tensor assigned straight from the state dict; this is
+        quantized_loading.load_bnb4bit_state_dict with assign=True."""
         sd = P._load_indexed_or_single_state_dict(config.weights_repo, index)
-        prev = torch.get_default_dtype()
-        torch.set_default_dtype(dtype)  # the dense skeleton is built in bf16, not fp32
-        try:
-            model = P._build_transformer(tcfg, sd, dev, dtype)
-        finally:
-            torch.set_default_dtype(prev)
-        del sd
+        with torch.device("meta"):
+            model = P.Ideogram4Transformer(tcfg)
+            Q.swap_linears_to_bnb4bit(model, compute_dtype=dtype)
+        consumed = set()
+        for name, t in sd.items():
+            if ".quant_state." in name or name.endswith(Q._BNB_SIBLING_SUFFIXES):
+                continue
+            parent_path, _, leaf = name.rpartition(".")
+            parent = model.get_submodule(parent_path) if parent_path else model
+            if not isinstance(parent._parameters.get(leaf), Q.bnb.nn.Params4bit):
+                continue
+            stats = {k: v for k, v in sd.items() if k.startswith(name + ".")}
+            consumed.add(name)
+            consumed.update(stats)
+            parent._parameters[leaf] = Q.bnb.nn.Params4bit.from_prequantized(
+                data=t, quantized_stats=stats, requires_grad=False, device=dev)
+        rest = {k: (v.to(device=dev, dtype=dtype) if v.is_floating_point() else v.to(dev))
+                for k, v in sd.items() if k not in consumed}
+        missing, unexpected = model.load_state_dict(rest, strict=False, assign=True)
+        missing = [m for m in missing if m not in consumed]
+        if missing or unexpected:
+            raise RuntimeError(f"load: missing {missing[:5]} unexpected {unexpected[:5]}")
+        for p in model.parameters():
+            if not isinstance(p, Q.bnb.nn.Params4bit) and p.is_floating_point() and p.dtype != dtype:
+                p.data = p.data.to(dtype=dtype)
+        # the one non-persistent buffer (RoPE inv_freq) is not in the checkpoint: recompute it
+        # exactly as the module does, then cast like the stock loader casts float buffers
+        for m in model.modules():
+            if isinstance(m, M.Ideogram4MRoPE):
+                inv = 1.0 / (tcfg.rope_theta ** (torch.arange(0, m.head_dim, 2, dtype=torch.float32) / m.head_dim))
+                m.register_buffer("inv_freq", inv.to(device=dev, dtype=dtype), persistent=False)
+        left = [n for n, t in list(model.named_parameters()) + list(model.named_buffers()) if t.is_meta]
+        if left:
+            raise RuntimeError(f"still on meta: {left[:5]}")
+        model.eval()
+        del sd, rest
         _free()
         return model
 

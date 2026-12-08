@@ -2,7 +2,7 @@
 // Story: Monday 24 August 2026, Leah's first morning at the game studio (docs/TIMELINE.md).
 export default {
   register: "[[你]] between Leah and Chén Jìng (colleagues, both in their twenties) · [[您]] from Leah to Manager Zhōu (her boss, 45) and to older neighbors",
-  image: { id: "l1-1", alt: "At the reception desk of an open-plan game studio, Chén Jìng shakes hands with Leah while Manager Zhōu Míng walks over to meet them." },
+  image: { id: "l1-1", alt: "On Leah's first morning, Chén Jìng welcomes her at the glass door of the game studio's open-plan office while Manager Zhōu Míng walks over to meet her." },
   teaches: {
     words: ["你", "您", "我", "他", "她", "叫", "什么", "名字", "是", "不", "吗", "呢", "老师", "先生", "女士", "同学", "好", "很", "认识", "高兴", "也", "请问", "谁", "姓", "阿姨", "经理",
       "欢迎", "贵姓"],
