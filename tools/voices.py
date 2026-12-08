@@ -3,8 +3,8 @@
     PY=~/projects/curso-espanol/.venv/bin/python      # torch + whisper, used read-only (D9)
     $PY tools/voices.py audition [WHO ...]   # every candidate's takes -> voices/auditions/<WHO>/
     $PY tools/voices.py report [WHO ...]     # measure them -> voices/auditions/report.json
-    $PY tools/voices.py speaker              # same-speaker similarity of each take to its ref
-    $PY tools/voices.py sex                  # speaker-embedding sex score per candidate (report.json)
+    $PY tools/voices.py speaker [WHO ...]    # same-speaker similarity of each take to its ref
+    $PY tools/voices.py sex [WHO ...]        # speaker-embedding sex score per candidate (report.json)
     $PY tools/voices.py stability [WHO ...]  # six varied lines per locked voice, production checks
     $PY tools/voices.py distinct             # speaker similarity between the locked voices
     $PY tools/voices.py lock WHO CAND        # make CAND the voice of WHO (voices/ref/)
@@ -144,13 +144,15 @@ def report(names):
         path.write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def speaker_scores():
+def speaker_scores(names=None):
     """Centered same-speaker similarity (tts.same_speaker) of every test take to its own
-    reference: min and mean per candidate, written into report.json."""
+    reference: min and mean per candidate, written into report.json (only the roles named)."""
     import numpy as np
     path = AUD / "report.json"
     rep = json.loads(path.read_text(encoding="utf-8"))
     for who, cands in rep.items():
+        if names and who not in names:
+            continue
         for cand, r in cands.items():
             x = tts.xvector(AUD / who / f"{cand}_ref.wav")
             v = [tts.same_speaker(x, tts.xvector(AUD / who / f"{cand}_{t}.wav")) for t in r["tests"]]
@@ -186,7 +188,7 @@ ANCHORS = {"m": ["uncle_fu", "dylan", "eric", "ryan", "aiden"], "f": ["serena", 
 ANCHOR_LINE = "今天天气不错，我们一起去公园走走吧，顺便买点儿水果回来。"
 
 
-def sex_scores():
+def sex_scores(roles=None):
     """Speaker-embedding sex score for every candidate: cosine to the mean x-vector of the
     male presets minus cosine to the female presets (> 0 sounds male, < 0 female).
     Pitch alone can't tell a shouting young man from a woman; the embedding can."""
@@ -205,6 +207,8 @@ def sex_scores():
     path = AUD / "report.json"
     rep = json.loads(path.read_text(encoding="utf-8"))
     for who, cands in rep.items():
+        if roles and who not in roles:
+            continue
         for cand, r in cands.items():
             x = tts.xvector(AUD / who / f"{cand}_ref.wav")
             r["summary"]["sex"] = round(tts.cosine(x, cent["m"]) - tts.cosine(x, cent["f"]), 3)
@@ -250,9 +254,9 @@ if __name__ == "__main__":
     elif cmd == "lock" and len(rest) == 2:
         lock(*rest)
     elif cmd == "speaker":
-        speaker_scores()
+        speaker_scores(rest)
     elif cmd == "sex":
-        sex_scores()
+        sex_scores(rest)
     elif cmd == "stability":
         stability(rest)
     elif cmd == "distinct":

@@ -1,0 +1,10 @@
+{
+ "who": "DAWEI",
+ "candidate": "P2",
+ "ref_text": "大家好，我是英国人，在成都教英语，已经三年了。我的中文还在学习，请多指教。",
+ "source": {
+  "preset": "aiden",
+  "instruct": "用友好、自然的语气说中文",
+  "seed": 11
+ }
+}

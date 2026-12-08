@@ -12,12 +12,14 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
   Re-record any changed lines. **Done 2026-12-07** (D61): all of it plus the audit's English notes
   (deck card pinyin, "It's the same number"); 11 changed lines wait for recording in the draft
   manifest (the minor-voice recast runs first).
-- [ ] A1-C8 Voices: audition (≥ 3 each, VOICES.md) and cast distinct voices for recurring named
+- [x] A1-C8 Voices: audition (≥ 3 each, VOICES.md) and cast distinct voices for recurring named
   minor roles outside the VARIOUS_F/M ranges: older woman (Hú lǎoshī ~50, Zhào āyí 60), older
   man (Sūn lǎoshī ~60), young woman (Wáng Fāng 20), Gāo Fēng, and an English-accented speaker
   for Dàwèi (or make him a learner whose Mandarin is plausible in the cast voice); 1.2's "four
   people" uses four voices. Check the 12 clips where Whisper dropped 儿 (一点儿, 哪儿) with an
   erhua check or by ear; record the result.
+  Done 2026-12-07 (D63, D64): OLDER_F, OLDER_M, YOUNG_F, GAO, DAWEI cast; erhua check in
+  tools/audio.py; Dàwèi can't be accented with this TTS (content fix proposed in PROGRESS).
 - [x] A1-C6 UI: course-map lesson titles at 1440 (no lone "？", use the row width); hero image
   re-rendered in house style B; Leah's freckles consistent (cast sheet + retouch/re-render);
   l1-2 alt "tea" vs coffee cups. **Done 2026-12-07** (D62): two cards per row, punctuation inside

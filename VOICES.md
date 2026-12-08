@@ -31,12 +31,19 @@ All Python here runs on the Spanish course's venv, read-only (Decision D9):
 | NARRATOR | instructions, reading texts, announcements | F1 | preset serena + "用平稳、清晰的播音语气朗读" | 218 Hz | 0.80 |
 | VARIOUS_F | shop assistant, waitress, receptionist, pharmacist (25–45) | D2 | designed (ZH), seed 292 | 219 Hz | 0.75 |
 | VARIOUS_M | ticket clerk, taxi driver, police officer, waiter (35–55) | D2 | designed (ZH), seed 296 | 118 Hz | 0.80 |
+| OLDER_F | Hú lǎoshī 胡老师 (~50), Zhào āyí 赵阿姨 (60): older women (50–65); recast A1-C8 | D3 | designed (EN), seed 533 | 186 Hz | 0.85 |
+| OLDER_M | Sūn lǎoshī 孙老师 (~60): older men (55–70); recast A1-C8 | D3 | designed (EN), seed 633 | 102 Hz | 0.85 |
+| YOUNG_F | Wáng Fāng 王芳 (20), Jīn Mǐn 金敏: young women (18–24); recast A1-C8 | D8 | designed (ZH), seed 788 | 299 Hz | 0.75 |
+| GAO | 高峰 Gāo Fēng (mid-30s), doctor from Chongqing; recast A1-C8 | P1 | preset dylan + "用平和、友好的语气说话" | 158 Hz | 0.75 |
+| DAWEI | 大卫 Dàwèi (35), British teacher (native-sounding: see below); recast A1-C8 | P2 | preset aiden + "用友好、自然的语气说中文" | 168 Hz | 0.75 |
 | SERENA | single syllables and isolated words (character cards, tone drills, tone gym) | — | preset serena, carrier sentence, not cloned (Austin's pick) | — | 0.80 |
 
 Descriptions and reference lines are in `voices/cast.json`; the full measurements in
 `voices/auditions/report.json`; the reasons in `voices/choices.json` (the listening page
-reads them from there). **Doubling:** as in published course audio, the two VARIOUS voices
-play every minor role of their sex; main characters never double. The narrator and Serena
+reads them from there). **Doubling:** as in published course audio, the minor-role voices
+(the two VARIOUS voices and, since the A1-C8 recast, OLDER_F, OLDER_M and YOUNG_F) play every minor
+role of their sex and age band; GAO and DAWEI belong to one character each; main characters never
+double. A character keeps one voice for the whole course. The narrator and Serena
 are the same preset on purpose: one "teacher" voice for everything outside the story.
 
 **Distinctness** (`tools/voices.py distinct`, `voices/auditions/distinct.json`): centered
@@ -224,6 +231,120 @@ Reference line: 您好，请出示一下您的护照。您要去哪儿？请往�
 | P1 | preset dylan | 158 | +0.023 | 3.3 / 2.1 | 4.53 | 0.985 | 0.999 | -0.15 | 0.78 | Preset dylan: 158 Hz (above the band) and carried 您 from its reference into a test line. |
 
 
+## Recast after AUDIT 01 (A1-C8, 2026-12-07): five new minor-role voices
+
+The first audit found VARIOUS_F (auditioned for 25–45) and VARIOUS_M (35–55) voicing named, recurring
+characters outside those ranges (Hú lǎoshī ~50, Zhào āyí 60, Sūn lǎoshī ~60, Wáng Fāng 20), the
+recurring Gāo Fēng, an Englishman voiced as a native, and 1.2's "four people introduce themselves"
+spoken by only two voices. Five roles were auditioned the same way as above (same four test lines,
+same measurements, plus the speaker similarity of each candidate's reference to every locked voice,
+quoted in the judgments). **Not yet heard by Austin.** Assignment (content speaker ids, docs/TIMELINE.md):
+
+| Voice | Characters |
+|---|---|
+| OLDER_F | 胡老师 Hú lǎoshī (0.1 voice lesson, role play), 赵阿姨 Zhào āyí (1.1) |
+| OLDER_M | 孙老师 Sūn lǎoshī (1.1, 1.3) |
+| YOUNG_F | 王芳 Wáng Fāng (1.2, 2.x), 金敏 Jīn Mǐn (1.2) |
+| GAO | 高峰 Gāo Fēng (1.2, u01, 2.x) |
+| DAWEI | 大卫 Dàwèi (1.2) |
+| VARIOUS_F (unchanged) | Lín Yuè 28, Wú Lín 25, Qián Lì 38, receptionist, woman in line, Yáng Jié |
+| VARIOUS_M (unchanged) | taxi driver ~50, Sòng Tāo 40, Hé Liàng 30 (5 years under the band), Yáng Lěi |
+
+1.2's four speakers are now four voices: Jīn Mǐn YOUNG_F, Dàwèi DAWEI, Qián Lì VARIOUS_F, Sòng Tāo VARIOUS_M.
+
+**Dàwèi can't sound foreign with this TTS.** All four candidates and 8 extra probes (presets ryan and aiden
+with `language` english/auto, two English descriptions asking for an obvious British accent, with
+`language` english and chinese) came out native: Mandarin probability 0.998–0.999 and exact transcripts;
+only aiden + auto showed a trace (0.918 Mandarin / 0.068 English), which a cloned line doesn't keep (this
+matches the earlier Qwen accent experiments: an accent needs fine-tuning, e.g. on L2-ARCTIC). DAWEI is
+therefore the most distinct male voice, and the content-side fix is proposed in PROGRESS.md (Dàwèi as a
+long-time Chengdu resident whose Chinese is fluent).
+
+**Distinctness after the recast** (`voices/auditions/distinct.json`): three new pairs are above the
+original cast's 0.44: LIU~OLDER_M 0.538, HUANG~OLDER_F 0.535, OLDER_M~VARIOUS_M 0.503. Every in-band
+older-male design was ≥ 0.50 from some cast man (designed male voices cluster), and the older-woman
+candidates under 0.45 were all 260 Hz, too high for 50–60. None of these pairs share a scene so far.
+
+**Stability** (six varied lines, production checks): 27 of 30 passed first time; the flags were
+Sūn lǎoshī's 一共是三百四十五块 (transcript) and Gāo Fēng's 一共是… and 嗯……我想想 (pitch: dylan's lively
+delivery). In production those are re-recorded on another seed.
+
+**Slow playback** (audio/tempo.json, same rule as above): OLDER_F 0.85 (3.55 syll/s), OLDER_M 0.85
+(4.23), YOUNG_F 0.75 (4.62), GAO 0.75 (4.77), DAWEI 0.75 (4.58).
+
+### OLDER_F: Minor roles, older woman: Hú lǎoshī, Zhào āyí (F, 57; band 160–225 Hz) — D3 chosen
+
+Reference line: 好，我们再来一遍。别着急，慢慢说，说错了也没关系，多练几次就好了。
+
+| Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | Judgment |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **D3** | design EN, seed 533 | 186 | -0.005 | 1.0 / 0.9 | 3.55 | 1.000 | 0.997 | -0.10 | 0.674 | Chosen. |
+| D1 | design ZH, seed 511 | 204 | -0.009 | 1.6 / 2.0 | 4.01 | 1.000 | 0.998 | -0.06 | 0.597 | Runner-up: 204 Hz, the most confident reference (−0.06), but it sounds like the minor-female voice (0.61) and its clones are the least steady (same-speaker min 0.60). |
+| D2 | design ZH, seed 522 | 178 | -0.004 | 3.0 / 2.2 | 3.57 | 1.000 | 0.998 | -0.06 | 0.735 | 178 Hz and warm, but a near-neutral sex score (−0.004, like Dr. Huáng) and close to Dr. Huáng (0.53); 3.0 st across lines. |
+| D4 | design ZH, seed 544 | 238 | -0.009 | 2.4 / 2.2 | 4.78 | 1.000 | 0.996 | -0.15 | 0.662 | 238 Hz, above the band, fast (4.8 syll/s), and close to the minor-female voice (0.60): sounds younger than 50. |
+| D5 | design ZH, seed 555 | 262 | -0.018 | 2.0 / 2.1 | 4.28 | 1.000 | 0.992 | -0.14 | 0.693 | The most distinct (max similarity 0.40) but 262 Hz, well above the band for a woman of 50-60. |
+| D6 | design EN, seed 566 | 260 | -0.015 | 1.3 / 1.1 | 4.6 | 1.000 | 0.990 | -0.15 | 0.693 | 260 Hz, above the band, and close to the minor-female voice (0.56). |
+
+Why D3: In band at 186 Hz for a woman of 50-60, the steadiest of the six (1.0 st across lines, 0.9 across seeds), slow and unhurried (3.55 syll/s, right for a teacher's voice lesson), every test line read exactly, Mandarin 0.997. Its closest cast voice is Dr. Huáng (centered similarity 0.535, above the 0.44 of the original cast); she is lower (164 Hz) and faster (4.2 syll/s) and doesn't appear until a later unit, and no candidate in band was more distinct. Designed from an English description, with no drift signs.
+
+### OLDER_M: Minor roles, older man: Sūn lǎoshī (M, 62; band 80–140 Hz) — D3 chosen
+
+Reference line: 你好，新搬来的吧？以后咱们就是邻居了，有什么不明白的，随时来问我。
+
+| Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | Judgment |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **D3** | design EN, seed 633 | 102 | +0.030 | 1.2 / 1.6 | 4.23 | 1.000 | 0.997 | -0.15 | 0.794 | Chosen. |
+| D1 | design ZH, seed 611 | 100 | +0.029 | 4.6 / 0.2 | 3.93 | 1.000 | 0.997 | -0.21 | 0.762 | 100 Hz but 4.6 st across lines and the closest to Mǎ shīfu (0.65), a man of the same age. |
+| D2 | design ZH, seed 622 | 98 | +0.030 | 2.4 / 1.9 | 3.57 | 1.000 | 0.998 | -0.23 | 0.76 | Slow (3.6 syll/s), close to the minor-male voice, Zhōu Míng and Mǎ shīfu (0.52-0.54). |
+| D4 | design ZH, seed 644 | 100 | +0.026 | 3.2 / 1.3 | 4.18 | 1.000 | 0.998 | -0.19 | 0.713 | Good (100 Hz, 3.2 st) but the closest of all to Liú Hào (0.65). |
+| D5 | design ZH, seed 655 | 131 | +0.027 | 6.1 / 1.1 | 4.02 | 1.000 | 0.996 | -0.16 | 0.79 | Lighter (131 Hz) as described, but 6.1 st across lines and close to Mǎ shīfu (0.60). |
+| D6 | design EN, seed 666 | 86 | +0.033 | 1.2 / 0.8 | 4.13 | 1.000 | 0.997 | -0.15 | 0.827 | Steady and deep (86 Hz, below the band), very close to the minor-male voice (0.65). |
+
+Why D3: 102 Hz, the steadiest (1.2 st across lines), the most confident reference (−0.15) and the steadiest clones (same-speaker min 0.79), toned pinyin 1.000. Designed from an English description, no drift signs. Every older-male design sits near another man in the cast (designed male voices cluster); D3's closest is Liú Hào (0.538), who isn't on stage with Sūn lǎoshī, then the minor-male voice (0.503).
+
+### YOUNG_F: Minor roles, young woman: Wáng Fāng, Jīn Mǐn (F, 20; band 200–300 Hz) — D8 chosen
+
+Reference line: 我是成都人，在四川大学读书，学的是英语。平时喜欢看电影，也喜欢跟朋友聊天。
+
+| Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | Judgment |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **D8** | design ZH, seed 788 | 299 | -0.018 | 1.3 / 1.2 | 4.62 | 1.000 | 0.972 | -0.16 | 0.625 | Chosen. |
+| D5 | design ZH, seed 755 | 237 | -0.018 | 1.3 / 1.8 | 4.77 | 1.000 | 0.998 | -0.13 | 0.705 | Runner-up: clean (237 Hz, Mandarin 0.998), but close to Leah (0.455), who is in the same dialogue, and fast (4.8 syll/s). |
+| D6 | design ZH, seed 766 | 240 | -0.015 | 1.9 / 0.3 | 4.09 | 1.000 | 0.996 | -0.13 | 0.459 | 240 Hz, steady across seeds, but its clones wander (same-speaker min 0.46) and it is close to Chén Jìng (0.53). |
+| D7 | design EN, seed 777 | 272 | -0.016 | 2.4 / 0.9 | 4.63 | 1.000 | 0.975 | -0.13 | 0.644 | 272 Hz, English description, close to Chén Jìng (0.50). |
+
+Round 1: Round 1 (D1-D4, line 你好！我是大学生…加个微信吧…): all four drifted (Mandarin probability on the reference 0.42-0.93; D4 0.42 Mandarin / 0.51 English) and three were at 314-334 Hz, above the band; kept in voices/auditions/YOUNG_F_R1.
+
+Why D8: Second round (calmer reference line). 299 Hz, the top of the band for a 20-year-old, steady (1.3 st across lines, 1.2 across seeds), every test line read exactly, and the most distinct from every cast woman (max 0.44, to the minor-female voice; Leah 0.29, important because Wáng Fāng talks with Leah in 1.2). Mandarin probability 0.972 on the reference is a little below the others (0.996+), but its cloned test line scores 0.995 and its transcript is exact.
+
+### GAO: 高峰 Gāo Fēng (M, mid-30s; band 95–165 Hz) — P1 chosen
+
+Reference line: 我是重庆人，在成都当医生。平时工作比较忙，周末有空就来这儿练练英语。
+
+| Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | Judgment |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **P1** | preset dylan | 158 | +0.026 | 6.7 / 1.2 | 4.77 | 1.000 | 0.998 | -0.07 | 0.588 | Chosen. |
+| D5 | design ZH, seed 855 | 100 | +0.027 | 3.5 / 1.2 | 4.03 | 1.000 | 0.999 | -0.13 | 0.662 | 100 Hz, sounds older; close to Zhōu Míng (0.59). |
+| D6 | design ZH, seed 866 | 130 | +0.027 | 5.8 / 0.9 | 4.76 | 1.000 | 0.998 | -0.07 | 0.654 | Runner-up: 130 Hz, steady across seeds, but 5.8 st across lines and close to the minor-male voice (0.48), who plays Sòng Tāo in the same lesson. |
+| D7 | design EN, seed 877 | 125 | +0.028 | 4.2 / 2.6 | 4.85 | 1.000 | 0.995 | -0.07 | 0.638 | 125 Hz, English description, very close to the minor-male voice (0.61). |
+
+Round 1: Round 1 (D1-D3 + dylan, line 你好！第一次来吧？…): D1 182 Hz and D2 212 Hz (above the band, the exclamations pushed them up), D3 5.0 st across lines; kept in voices/auditions/GAO_R1.
+
+Why P1: Second round (calmer reference line). Preset dylan: in band at 158 Hz for a man in his thirties, the most confident reference (−0.07), toned 1.000, Mandarin 0.998, and the most distinct from every cast man (max 0.40, to Dàwèi; Zhōu Míng 0.33). Its pitch moves a lot between lines (6.7 st, a lively delivery); the production pitch-drift check re-records outliers. Qwen describes dylan as a young Beijing man; Gāo Fēng speaks standard Putonghua to the learners, so that fits better than a Chongqing accent would.
+
+### DAWEI: 大卫 Dàwèi, British, fluent foreign speaker (M, 35; band 90–165 Hz) — P2 chosen
+
+Reference line: 大家好，我是英国人，在成都教英语，已经三年了。我的中文还在学习，请多指教。
+
+| Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | Judgment |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **P2** | preset aiden | 168 | +0.020 | 1.8 / 2.1 | 4.58 | 1.000 | 0.998 | -0.06 | 0.733 | Chosen. |
+| P1 | preset ryan | 118 | +0.025 | 3.2 / 1.4 | 4.89 | 1.000 | 0.998 | -0.09 | 0.825 | Preset ryan: fast (4.9 syll/s) and close to Zhōu Míng (0.47). |
+| D1 | design EN, seed 911 | 103 | +0.025 | 2.2 / 1.4 | 4.41 | 1.000 | 0.998 | -0.17 | 0.811 | English description asking for a British accent; came out native (Mandarin 0.998) and close to the older-male candidates and Gāo Fēng D5 (0.54-0.57). |
+| D2 | design ZH, seed 922 | 100 | +0.032 | 3.1 / 2.6 | 4.67 | 1.000 | 0.999 | -0.17 | 0.747 | Chinese description asking for an accent; native-sounding, added 呃…… before its reference line, close to Zhōu Míng (0.52). |
+
+Why P2: No candidate sounds foreign. Qwen3-TTS read every Dàwèi candidate as a native speaker: Mandarin probability 0.998-0.999 on all four references and on 8 more probes (presets ryan and aiden with language set to English or auto, two English descriptions asking for an obvious English accent, each with language English and Chinese); the only hint was aiden with language auto (0.918 Mandarin, 0.068 English), which a cloned line doesn't keep. So the pick is the most distinct male voice, so that the four people in 1.2 are four voices: preset aiden (an English-language preset), max similarity 0.40 to any cast voice, the most confident reference (−0.06), 168 Hz (just above the 165 Hz band). See PROGRESS.md for the content-side proposal (make Dàwèi a long-time resident who speaks fluently).
+
 ## Manifest (what the build writes, what tools/audio.py reads)
 
 `audio/manifest.json`, a JSON list, one entry per clip:
@@ -236,7 +357,7 @@ Reference line: 您好，请出示一下您的护照。您要去哪儿？请往�
 
 - `id`: file name (`audio/<id>.mp3`); the Spanish course uses a 12-hex hash, so does this.
 - `text`: exactly what is on screen, simplified characters, full-width punctuation.
-- `who`: a locked voice (LEAH … VARIOUS_M) or SERENA.
+- `who`: a locked voice (LEAH … VARIOUS_M, OLDER_F, OLDER_M, YOUNG_F, GAO, DAWEI) or SERENA.
 - `kind`: `line` (cloned from the voice's reference), `word` or `syllable` (Serena in a
   carrier sentence, cut out, tone-checked). Default `line`.
 - `pinyin` (optional, recommended for every word and syllable, required for polyphones):
@@ -257,6 +378,11 @@ recording). `tools/audio.py --verify` does this check and exits 1 on any failure
   flip (a man above 200 Hz and 1.45× his reference, a woman 30 points lower than hers);
   same-speaker similarity ≥ 0.5 for clips of 3 s or more. Outliers are recorded as
   `outlier: low|high`.
+- **Erhua** (`tools/erhua.py`, since A1-C8): a line with suffix 儿 (一点儿, 哪儿, 这儿 …) must
+  also pass the erhua check: a Whisper pass prompted with the 儿 words must write every 儿
+  (it wrote 儿 on 0 of 54 no-儿 controls), and the third formant of that syllable must drop
+  below the controls' median (F3 ratio ≤ 0.972; Praat Burg formants via parselmouth in
+  `.venv-audio`). Calibration: `voices/auditions/erhua_calibration.json`.
 - **Words and syllables**: Serena reads "这个词读作：X。" / "这个字读作：X。"; the item after
   the pause is cut. Whisper must hear the carrier and exactly the wanted syllables (any
   reading of each written character); words are also transcribed on their own. One

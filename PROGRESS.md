@@ -174,6 +174,19 @@
   Hanzi Writer blocked. npm test 0 failures (3 browsers × 2 sizes, axe 0), lint 0, langcheck 0,
   contrast all pass.
 
+- **2026-12-07** A1-C8 voices recast and erhua check (D63, D64). Five new voices auditioned
+  (≥ 4 candidates each, 26 in all incl. two second rounds; VOICES.md "Recast after AUDIT 01"):
+  OLDER_F D3 (Hú lǎoshī, Zhào āyí), OLDER_M D3 (Sūn lǎoshī), YOUNG_F D8 (Wáng Fāng, Jīn Mǐn),
+  GAO = preset dylan (Gāo Fēng), DAWEI = preset aiden (Dàwèi); 1.2's four speakers are now four
+  voices. Speaker ids changed in content (commit 10bd752, ids only). Stability 27/30. Erhua:
+  `tools/erhua.py` (D63), wired into `tools/audio.py`; of the 11 flagged clips still in the
+  manifest, 9 pass, 1 (NARRATOR, Gāo Fēng's profile) re-recorded and passing, 1 (VARIOUS_M
+  好，我们都会说一点儿！) moved to GAO and re-recorded until it passed. 48 Unit 0–1 lines re-recorded
+  for the new voices or changed content (incl. the content agent's 11), plus the OLDER_F tone
+  drill 妈、麻、马、骂 kept by `tools/tone_drill.py` (D57 method, now a tool) and waived; the
+  orphaned VARIOUS_F drill waiver removed. Units 0–1: every clip passes or is waived; the
+  manifest's remaining unrecorded clips are all Unit 2 drafts in progress.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -475,6 +488,26 @@
   *Hero:* a new background wording (flat color blocks, a few leaf shapes) was what moved Ideogram
   to style B; the same wording on the old seed still came out painterly.
 
+- **D63 Erhua is checked by a prompted Whisper pass, with an F3 veto** (`tools/erhua.py`,
+  run by `tools/audio.py` on every line with suffix 儿): Whisper's normal pass drops 儿, so a
+  second pass is prompted with the line's 儿 words; it must write every 儿, and the third
+  formant of the host syllable (Praat Burg via parselmouth, in `.venv-audio`) must fall to
+  ≤ 0.972 of the clip's median F3 (the median of the no-儿 controls). Calibrated on 108 takes
+  (6 voices × 3 lines × 3 seeds, with and without 儿): the prompted pass wrote 儿 on 0 of 54
+  controls and on 39 of 54 儿 takes, and those 39 have lower F3 (median 0.87) than the 15 it
+  missed (0.97, like the controls). F3 alone overlaps too much to decide. TTS often swallows a
+  sentence-final 一点儿。, so failing takes are re-recorded on other seeds.
+- **D64 Minor-role recast (A1-C8)**: three age-band minor voices (OLDER_F, OLDER_M, YOUNG_F)
+  plus two one-character voices (GAO, DAWEI) rather than one voice per named character, to
+  keep the cast small; a character keeps one voice for the course. Hé Liàng (30) stays on
+  VARIOUS_M (5 years under its band; nothing separates 30 from 35 by ear), the taxi driver
+  (~50) too. Three pairs end above the original cast's 0.44 similarity (LIU~OLDER_M 0.54,
+  HUANG~OLDER_F 0.54, OLDER_M~VARIOUS_M 0.50) because every in-band candidate was; none share
+  a scene so far. **Dàwèi can't sound foreign**: 12 attempts (presets ryan/aiden with English
+  or auto language, English and Chinese accent descriptions) all came out native (Mandarin
+  probability ≥ 0.998), so DAWEI is the most distinct male voice and the content should
+  explain his fluency (proposal under "For Austin to review").
+
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check
@@ -488,6 +521,16 @@
   āyí (designed from an English description), Zhōu Míng (uncle_fu may sound older than 45),
   and whether the minor male says 您好 or 你好 in the samples section.
   **Austin, 2026-12-06: "The voices sound good. Keep building."** Cast approved as is.
+- **New voices (A1-C8, D64)**: five voices added after the first audit, chosen by machine
+  checks and not yet heard by anyone: older woman (Hú lǎoshī, Zhào āyí) = OLDER_F D3, older man
+  (Sūn lǎoshī) = OLDER_M D3, young woman (Wáng Fāng, Jīn Mǐn) = YOUNG_F D8, Gāo Fēng = preset
+  dylan, Dàwèi = preset aiden. They're marked **new** on `voices/auditions/index.html`. Worth an
+  ear: Gāo Fēng's lively pitch (dylan swings between lines), YOUNG_F's 299 Hz (young, maybe too
+  bright), OLDER_F next to Dr. Huáng and OLDER_M next to Liú Hào (closest pairs). **Dàwèi**
+  sounds native because Qwen3-TTS can't do a foreign accent; proposed content fix: in 1.2 say he
+  has lived in Chengdu for years and speaks fluent Chinese (e.g. 我在成都住了十年了 in a later
+  unit, or an English note in the listening intro), or give his line to a Chinese teacher.
+  The OLDER_F 妈、麻、马、骂 drill (Hú lǎoshī) is waived like Leah's and is in docs/AUDIO_LISTEN.md.
 
 ## Rubric questions
 (none yet)

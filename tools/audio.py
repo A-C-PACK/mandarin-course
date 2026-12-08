@@ -49,7 +49,10 @@ CHECKS per take (a failing take is re-recorded with a new seed, up to --attempts
   reference, or a woman's with 30 points more frames below 165 Hz than her reference, is
   a different person); flagged as low/high outliers;
 - same speaker: centered x-vector similarity to the reference >= 0.5 for lines of 3 s
-  or more (tts.same_speaker; own clones 0.6-0.85, other cast voices <= 0.45).
+  or more (tts.same_speaker; own clones 0.6-0.85, other cast voices <= 0.45);
+- erhua (tools/erhua.py): a line with suffix 儿 (一点儿, 哪儿) must be heard with 儿 by a
+  Whisper pass prompted with the 儿 words, and the third formant must drop on that
+  syllable (calibrated on no-儿 controls: voices/auditions/erhua_calibration.json).
 MASTERING: trim, pad 0.12/0.2 s, -16 LUFS integrated, true peak <= -1.5 dBTP, MP3 64 kb/s
 mono 24 kHz; the decoded MP3 itself is measured. Record per clip: audio/qa.json, keyed by
 id, with `key` = hash of who|kind|text(|pinyin|say): the build must refuse a clip whose
@@ -78,6 +81,7 @@ import numpy as np
 import soundfile as sf
 
 import analysis as an
+import erhua
 import transcript as tr
 import tts
 
@@ -343,7 +347,13 @@ def check_line(line, wav, ref, median, xref):
     if norm != heard:
         info["heard_norm"] = norm
     info.update(named)
-    info["fail"] = [k for k, bad in (("transcript", not words_ok), ("pitch", drift), ("speaker", not same)) if bad]
+    er_ok = True
+    if erhua.needs_check(text):          # 一点儿, 哪儿 …: Whisper drops 儿, so check the -r itself
+        er = erhua.measure(wav, text, who=line["who"])
+        er_ok = er["ok"]
+        info["erhua"] = {k: er[k] for k in ("ok", "f3_ratio", "prompted", "prompted_er", "threshold")}
+    info["fail"] = [k for k, bad in (("transcript", not words_ok), ("pitch", drift), ("speaker", not same),
+                                     ("erhua", not er_ok)) if bad]
     info["status"] = "fail" if info["fail"] else status
     return not info["fail"], info
 

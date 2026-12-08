@@ -37,7 +37,11 @@ TEST_TEXT = {
 NAMES = {"LEAH": "Leah Carter 李雅", "CHEN": "陈静 Chén Jìng", "ZHANG": "张阿姨 Zhāng āyí",
          "LIU": "刘浩 Liú Hào", "ZHOU": "周明 Zhōu Míng", "MA": "马师傅 Mǎ shīfu",
          "HUANG": "黄医生 Dr. Huáng", "NARRATOR": "Narrator 旁白", "VARIOUS_F": "Minor roles (female)",
-         "VARIOUS_M": "Minor roles (male)"}
+         "VARIOUS_M": "Minor roles (male)",
+         # recast after AUDIT 01 (A1-C8): new, not yet heard by Austin
+         "OLDER_F": "Minor roles, older woman (胡老师, 赵阿姨)", "OLDER_M": "Minor roles, older man (孙老师)",
+         "YOUNG_F": "Minor roles, young woman (王芳, 金敏)", "GAO": "高峰 Gāo Fēng", "DAWEI": "大卫 Dàwèi (foreign speaker)"}
+NEW = {"OLDER_F", "OLDER_M", "YOUNG_F", "GAO", "DAWEI"}
 
 
 def mp3_b64(path, rate="40k"):
@@ -79,7 +83,8 @@ def main():
             cards.append(f'<div class="cand{" pick" if picked else ""}"><h3>{esc(cand)}{" <span class=badge>chosen</span>" if picked else ""}</h3>'
                          f'<p class="src">{src}</p><p class="nums">{nums}</p>'
                          f'<p class="why">{esc(ch["notes"].get(cand, ""))}</p><ul>{"".join(clips)}</ul></div>')
-        sections.append(f'<section id="{who}" data-who="{who}"><h2>{esc(name)}</h2><p class="char">{esc(c["character"])}</p>'
+        new = ' <span class="badge">new</span>' if who in NEW else ""
+        sections.append(f'<section id="{who}" data-who="{who}"><h2>{esc(name)}{new}</h2><p class="char">{esc(c["character"])}</p>'
                         f'<p class="reason"><b>Chosen: {esc(ch["pick"])}.</b> {esc(ch["why"])}</p>{"".join(cards)}'
                         f'<div class="vote"><button data-v="keep">Keep {esc(ch["pick"])}</button><button data-v="other">Prefer another</button>'
                         f'<input placeholder="Which one, or a note" aria-label="Note for {esc(name)}"></div></section>')
@@ -99,7 +104,8 @@ def main():
                         f'<span class="qa">{"pass" if r.get("ok") else "FAIL"} · heard “<span lang="zh-CN">{esc(r.get("heard", ""))}</span>” · {r.get("lufs")} LUFS · {r.get("tp")} dBTP · try {r.get("tries")}</span></li>')
         sections.append(f'<section id="samples"><h2>Pipeline samples</h2><p class="char">Ten lines made by <code>tools/audio.py</code> with the chosen voices '
                         f'(mastered MP3s, exactly what learners would hear).</p><div class="cand"><ul>{"".join(rows)}</ul></div></section>')
-    short = {"VARIOUS_F": "Minor F", "VARIOUS_M": "Minor M", "NARRATOR": "Narrator"}
+    short = {"VARIOUS_F": "Minor F", "VARIOUS_M": "Minor M", "NARRATOR": "Narrator", "OLDER_F": "Older F",
+             "OLDER_M": "Older M", "YOUNG_F": "Young F", "GAO": "Gāo Fēng", "DAWEI": "Dàwèi"}
     nav = "".join(f'<a href="#{w}">{esc(short.get(w, n.split(" ")[0]))}</a>' for w, n in NAMES.items())
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chinese Course Voices</title><style>
@@ -122,7 +128,7 @@ ul{{list-style:none;padding:0;margin:8px 0 0}} li{{display:flex;flex-wrap:wrap;a
 #bar button{{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-weight:600;cursor:pointer}}
 </style></head><body><main>
 <h1>Voices for 开口说 Kāikǒu shuō</h1>
-<p class="intro">Ten roles, three to five candidates each. Every candidate reads its in-character line, then the same four test lines, cloned from that line exactly as the course's lines will be. The chosen one is first and green. I chose by machine checks only (Whisper transcript in pinyin, pitch against the role's age and sex, stability across lines and seeds, speaker similarity, Whisper's language and confidence scores); I can't hear them. Serena, your pick for single syllables and words, is unchanged. Mark anything you'd change and tap <b>Copy my choices</b>.</p>
+<p class="intro">{len(NAMES)} roles, three to five candidates each. The five marked <b>new</b> were added on 2026-12-07 after the first audit found minor characters voiced outside their voice's age range; they haven't been heard by anyone yet. Every candidate reads its in-character line, then the same four test lines, cloned from that line exactly as the course's lines will be. The chosen one is first and green. I chose by machine checks only (Whisper transcript in pinyin, pitch against the role's age and sex, stability across lines and seeds, speaker similarity, Whisper's language and confidence scores); I can't hear them. Serena, your pick for single syllables and words, is unchanged. Mark anything you'd change and tap <b>Copy my choices</b>.</p>
 <nav>{nav}<a href="#samples">Samples</a></nav>
 {''.join(sections)}
 </main><div id="bar"><button id="copy">Copy my choices</button></div>

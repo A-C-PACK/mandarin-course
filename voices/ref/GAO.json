@@ -1,0 +1,10 @@
+{
+ "who": "GAO",
+ "candidate": "P1",
+ "ref_text": "我是重庆人，在成都当医生。平时工作比较忙，周末有空就来这儿练练英语。",
+ "source": {
+  "preset": "dylan",
+  "instruct": "用平和、友好的语气说话",
+  "seed": 11
+ }
+}

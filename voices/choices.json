@@ -96,5 +96,61 @@
    "D1": "Fast (5.2 syll/s), swings 4.5 st.",
    "P1": "Preset dylan: 158 Hz (above the band) and carried 您 from its reference into a test line."
   }
+ },
+ "OLDER_F": {
+  "pick": "D3",
+  "why": "In band at 186 Hz for a woman of 50-60, the steadiest of the six (1.0 st across lines, 0.9 across seeds), slow and unhurried (3.55 syll/s, right for a teacher's voice lesson), every test line read exactly, Mandarin 0.997. Its closest cast voice is Dr. Huáng (centered similarity 0.535, above the 0.44 of the original cast); she is lower (164 Hz) and faster (4.2 syll/s) and doesn't appear until a later unit, and no candidate in band was more distinct. Designed from an English description, with no drift signs.",
+  "notes": {
+   "D3": "Chosen.",
+   "D1": "Runner-up: 204 Hz, the most confident reference (−0.06), but it sounds like the minor-female voice (0.61) and its clones are the least steady (same-speaker min 0.60).",
+   "D2": "178 Hz and warm, but a near-neutral sex score (−0.004, like Dr. Huáng) and close to Dr. Huáng (0.53); 3.0 st across lines.",
+   "D4": "238 Hz, above the band, fast (4.8 syll/s), and close to the minor-female voice (0.60): sounds younger than 50.",
+   "D5": "The most distinct (max similarity 0.40) but 262 Hz, well above the band for a woman of 50-60.",
+   "D6": "260 Hz, above the band, and close to the minor-female voice (0.56)."
+  }
+ },
+ "OLDER_M": {
+  "pick": "D3",
+  "why": "102 Hz, the steadiest (1.2 st across lines), the most confident reference (−0.15) and the steadiest clones (same-speaker min 0.79), toned pinyin 1.000. Designed from an English description, no drift signs. Every older-male design sits near another man in the cast (designed male voices cluster); D3's closest is Liú Hào (0.538), who isn't on stage with Sūn lǎoshī, then the minor-male voice (0.503).",
+  "notes": {
+   "D3": "Chosen.",
+   "D1": "100 Hz but 4.6 st across lines and the closest to Mǎ shīfu (0.65), a man of the same age.",
+   "D2": "Slow (3.6 syll/s), close to the minor-male voice, Zhōu Míng and Mǎ shīfu (0.52-0.54).",
+   "D4": "Good (100 Hz, 3.2 st) but the closest of all to Liú Hào (0.65).",
+   "D5": "Lighter (131 Hz) as described, but 6.1 st across lines and close to Mǎ shīfu (0.60).",
+   "D6": "Steady and deep (86 Hz, below the band), very close to the minor-male voice (0.65)."
+  }
+ },
+ "YOUNG_F": {
+  "pick": "D8",
+  "why": "Second round (calmer reference line). 299 Hz, the top of the band for a 20-year-old, steady (1.3 st across lines, 1.2 across seeds), every test line read exactly, and the most distinct from every cast woman (max 0.44, to the minor-female voice; Leah 0.29, important because Wáng Fāng talks with Leah in 1.2). Mandarin probability 0.972 on the reference is a little below the others (0.996+), but its cloned test line scores 0.995 and its transcript is exact.",
+  "notes": {
+   "D8": "Chosen.",
+   "D5": "Runner-up: clean (237 Hz, Mandarin 0.998), but close to Leah (0.455), who is in the same dialogue, and fast (4.8 syll/s).",
+   "D6": "240 Hz, steady across seeds, but its clones wander (same-speaker min 0.46) and it is close to Chén Jìng (0.53).",
+   "D7": "272 Hz, English description, close to Chén Jìng (0.50).",
+   "R1": "Round 1 (D1-D4, line 你好！我是大学生…加个微信吧…): all four drifted (Mandarin probability on the reference 0.42-0.93; D4 0.42 Mandarin / 0.51 English) and three were at 314-334 Hz, above the band; kept in voices/auditions/YOUNG_F_R1."
+  }
+ },
+ "GAO": {
+  "pick": "P1",
+  "why": "Second round (calmer reference line). Preset dylan: in band at 158 Hz for a man in his thirties, the most confident reference (−0.07), toned 1.000, Mandarin 0.998, and the most distinct from every cast man (max 0.40, to Dàwèi; Zhōu Míng 0.33). Its pitch moves a lot between lines (6.7 st, a lively delivery); the production pitch-drift check re-records outliers. Qwen describes dylan as a young Beijing man; Gāo Fēng speaks standard Putonghua to the learners, so that fits better than a Chongqing accent would.",
+  "notes": {
+   "P1": "Chosen.",
+   "D6": "Runner-up: 130 Hz, steady across seeds, but 5.8 st across lines and close to the minor-male voice (0.48), who plays Sòng Tāo in the same lesson.",
+   "D5": "100 Hz, sounds older; close to Zhōu Míng (0.59).",
+   "D7": "125 Hz, English description, very close to the minor-male voice (0.61).",
+   "R1": "Round 1 (D1-D3 + dylan, line 你好！第一次来吧？…): D1 182 Hz and D2 212 Hz (above the band, the exclamations pushed them up), D3 5.0 st across lines; kept in voices/auditions/GAO_R1."
+  }
+ },
+ "DAWEI": {
+  "pick": "P2",
+  "why": "No candidate sounds foreign. Qwen3-TTS read every Dàwèi candidate as a native speaker: Mandarin probability 0.998-0.999 on all four references and on 8 more probes (presets ryan and aiden with language set to English or auto, two English descriptions asking for an obvious English accent, each with language English and Chinese); the only hint was aiden with language auto (0.918 Mandarin, 0.068 English), which a cloned line doesn't keep. So the pick is the most distinct male voice, so that the four people in 1.2 are four voices: preset aiden (an English-language preset), max similarity 0.40 to any cast voice, the most confident reference (−0.06), 168 Hz (just above the 165 Hz band). See PROGRESS.md for the content-side proposal (make Dàwèi a long-time resident who speaks fluently).",
+  "notes": {
+   "P2": "Chosen.",
+   "P1": "Preset ryan: fast (4.9 syll/s) and close to Zhōu Míng (0.47).",
+   "D1": "English description asking for a British accent; came out native (Mandarin 0.998) and close to the older-male candidates and Gāo Fēng D5 (0.54-0.57).",
+   "D2": "Chinese description asking for an accent; native-sounding, added 呃…… before its reference line, close to Zhōu Míng (0.52)."
+  }
  }
 }

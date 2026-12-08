@@ -281,6 +281,223 @@
    }
   }
  },
+ "OLDER_F": {
+  "character": "Minor female roles 50-65: Hú lǎoshī 胡老师 (about 50, from Beijing, Leah's Mandarin teacher in Portland), Zhào āyí 赵阿姨 (about 60, retired neighbor) and other older women. Must sound unlike Zhāng āyí (67) and Dr. Huáng (52).",
+  "sex": "f",
+  "age": 57,
+  "f0": [
+   160,
+   225
+  ],
+  "line": "好，我们再来一遍。别着急，慢慢说，说错了也没关系，多练几次就好了。",
+  "candidates": {
+   "D1": {
+    "design": "一位五十多岁的女性，北京人，中学语文老师，声音温和、稳重、中音，说非常标准的普通话，吐字清楚，语速适中，有耐心",
+    "seed": 511
+   },
+   "D2": {
+    "design": "一位六十岁左右的退休女工，声音慈祥、略带沙哑、中低音，说标准普通话，语速稍慢，亲切随和",
+    "seed": 522
+   },
+   "D3": {
+    "design": "a Chinese woman in her late fifties, a patient and experienced Mandarin teacher from Beijing, warm mature mid-pitched voice, perfect standard Mainland Putonghua, clear and unhurried",
+    "seed": 533
+   },
+   "D4": {
+    "design": "五十五岁的女性，退休前是小学老师，声音明亮但成熟，语气和蔼，说标准普通话，语速适中",
+    "seed": 544
+   },
+   "D5": {
+    "design": "一位五十多岁的北京女性，大学汉语老师，声音清亮、干净、中音，吐字字正腔圆，语气亲切耐心，说标准普通话",
+    "seed": 555
+   },
+   "D6": {
+    "design": "a Beijing woman of about fifty-five, a warm, cheerful Mandarin teacher, bright clear mid-pitched mature female voice, crisp standard Putonghua with Beijing clarity, patient",
+    "seed": 566
+   }
+  }
+ },
+ "OLDER_M": {
+  "character": "Minor male roles 55-70: Sūn lǎoshī 孙老师 (about 60, a teacher, Leah's neighbor in Yùlín) and other older men. Must sound unlike Mǎ shīfu (58, hearty) and Zhōu Míng (45).",
+  "sex": "m",
+  "age": 62,
+  "f0": [
+   80,
+   140
+  ],
+  "line": "你好，新搬来的吧？以后咱们就是邻居了，有什么不明白的，随时来问我。",
+  "candidates": {
+   "D1": {
+    "design": "一位六十岁左右的男性，中学老师，声音温和、略沙哑、有书卷气，说标准普通话，语速偏慢，斯文有礼",
+    "seed": 611
+   },
+   "D2": {
+    "design": "六十多岁的老先生，男声，声音浑厚、慈祥、低沉，说话慢条斯理，说标准普通话",
+    "seed": 622
+   },
+   "D3": {
+    "design": "a Chinese man of about sixty, a gentle retired schoolteacher, soft slightly husky low male voice, slow and courteous, standard Mainland Mandarin",
+    "seed": 633
+   },
+   "D4": {
+    "design": "一位年近六十的男教师，男声，声音清瘦、平和、中低音，说标准普通话，吐字清楚，语速适中",
+    "seed": 644
+   },
+   "D5": {
+    "design": "一位六十岁的退休男教师，男声，声音清亮、略高、慢声细语，带点儿书生气，说标准普通话",
+    "seed": 655
+   },
+   "D6": {
+    "design": "a sixty-year-old Chinese man, a retired teacher, light, clear, slightly reedy older male tenor voice, gentle and precise, standard Mainland Mandarin, unhurried",
+    "seed": 666
+   }
+  }
+ },
+ "YOUNG_F": {
+  "character": "Minor female roles 18-24: Wáng Fāng 王芳 (20, English student at Sichuan University), Jīn Mǐn 金敏 (a student at Sichuan University) and other young women. Must sound unlike Leah, Chén Jìng and the minor-female voice.",
+  "sex": "f",
+  "age": 20,
+  "f0": [
+   200,
+   300
+  ],
+  "line": "我是成都人，在四川大学读书，学的是英语。平时喜欢看电影，也喜欢跟朋友聊天。",
+  "candidates": {
+   "D5": {
+    "design": "二十岁的女大学生，成都人，声音自然、中音、不尖，语气平和友好，说标准普通话，语速适中",
+    "seed": 755
+   },
+   "D6": {
+    "design": "一位二十岁左右的年轻女性，大学生，声音温柔、清楚、音调适中，说标准普通话，像新闻里的大学生采访一样自然",
+    "seed": 766
+   },
+   "D7": {
+    "design": "a twenty-year-old woman from Chengdu, a university student, natural relaxed medium-pitched young female voice (not squeaky), native standard Mainland Mandarin, calm and friendly",
+    "seed": 777
+   },
+   "D8": {
+    "design": "二十岁的女生，性格开朗但不夸张，声音明亮、中音偏高一点，说话自然，说标准普通话",
+    "seed": 788
+   }
+  }
+ },
+ "GAO": {
+  "character": "高峰 Gāo Fēng, mid-30s, a doctor from Chongqing who works in Chengdu and lives in Yùlín; learning English at the language-exchange café; friendly, easygoing. Speaks standard Putonghua with the learner. Must sound unlike Liú Hào (20), Zhōu Míng (45) and the minor-male voice.",
+  "sex": "m",
+  "age": 35,
+  "f0": [
+   95,
+   165
+  ],
+  "line": "我是重庆人，在成都当医生。平时工作比较忙，周末有空就来这儿练练英语。",
+  "candidates": {
+   "D5": {
+    "design": "三十五岁的男医生，男声，声音中低音、沉稳、温和，说话不紧不慢，说标准普通话",
+    "seed": 855
+   },
+   "D6": {
+    "design": "一位三十多岁的男性，重庆人，在成都工作，男声，声音厚实、友好、随和，音调偏低，说标准普通话",
+    "seed": 866
+   },
+   "D7": {
+    "design": "a Chinese man of thirty-five, a doctor, calm friendly baritone voice, relaxed natural pace, native standard Mainland Mandarin",
+    "seed": 877
+   },
+   "P1": {
+    "preset": "dylan",
+    "instruct": "用平和、友好的语气说话",
+    "seed": 11
+   }
+  }
+ },
+ "DAWEI": {
+  "character": "大卫 Dàwèi, a British man in his thirties who teaches English in Chengdu; a fluent foreign speaker: correct words and tones, but audibly not a native speaker (RUBRIC 8 asks for native voices; this one role is foreign on purpose).",
+  "sex": "m",
+  "age": 35,
+  "f0": [
+   90,
+   165
+  ],
+  "foreign": true,
+  "line": "大家好，我是英国人，在成都教英语，已经三年了。我的中文还在学习，请多指教。",
+  "candidates": {
+   "P1": {
+    "preset": "ryan",
+    "instruct": "用友好、自然的语气说中文",
+    "seed": 11
+   },
+   "P2": {
+    "preset": "aiden",
+    "instruct": "用友好、自然的语气说中文",
+    "seed": 11
+   },
+   "D1": {
+    "design": "a British man in his thirties, an English teacher who has lived in China for three years; he speaks fluent, clear Mandarin Chinese with correct tones but a noticeable British English accent; friendly, relaxed",
+    "seed": 911
+   },
+   "D2": {
+    "design": "一位三十多岁的英国男人，在中国住了三年，汉语说得很流利，声调准确，但听得出是外国人，带一点儿英国口音，友好随和",
+    "seed": 922
+   }
+  }
+ },
+ "YOUNG_F_R1": {
+  "character": "ROUND 1 (rejected, kept for the record): Minor female roles 18-24: Wáng Fāng 王芳 (20, English student at Sichuan University), Jīn Mǐn 金敏 (a student at Sichuan University) and other young women. Must sound unlike Leah, Chén Jìng and the minor-female voice.",
+  "sex": "f",
+  "age": 20,
+  "f0": [
+   200,
+   300
+  ],
+  "line": "你好！我是大学生，学英语的。我们加个微信吧，以后可以一起练口语。",
+  "candidates": {
+   "D1": {
+    "design": "二十岁的女大学生，声音清脆、年轻、有朝气，有点儿腼腆，说标准普通话，语速自然",
+    "seed": 711
+   },
+   "D2": {
+    "design": "一个刚上大学的十九岁女孩，声音甜美、轻快、明亮，说标准普通话",
+    "seed": 722
+   },
+   "D3": {
+    "design": "a twenty-year-old Chinese university student, a young woman with a bright, light, youthful voice, cheerful and a little shy, native standard Mainland Mandarin",
+    "seed": 733
+   },
+   "D4": {
+    "design": "二十岁左右的年轻女生，声音柔和、清亮、带点儿学生气，说话自然大方，说标准普通话",
+    "seed": 744
+   }
+  }
+ },
+ "GAO_R1": {
+  "character": "ROUND 1 (rejected, kept for the record): 高峰 Gāo Fēng, mid-30s, a doctor from Chongqing who works in Chengdu and lives in Yùlín; learning English at the language-exchange café; friendly, easygoing. Speaks standard Putonghua with the learner. Must sound unlike Liú Hào (20), Zhōu Míng (45) and the minor-male voice.",
+  "sex": "m",
+  "age": 35,
+  "f0": [
+   95,
+   165
+  ],
+  "line": "你好！第一次来吧？我也是来练英语的，不过我的英语还不太好。",
+  "candidates": {
+   "D1": {
+    "design": "三十五岁左右的男医生，重庆人，男声，声音清朗、中等音高、友好随和，说标准普通话，语速适中",
+    "seed": 811
+   },
+   "D2": {
+    "design": "一位三十多岁的男性，性格开朗、热情，声音明亮有活力，男声中音，说标准普通话",
+    "seed": 822
+   },
+   "D3": {
+    "design": "a friendly Chinese man in his mid-thirties, a doctor, clear warm mid-pitched male voice, relaxed and cheerful, native standard Mainland Mandarin",
+    "seed": 833
+   },
+   "P1": {
+    "preset": "dylan",
+    "instruct": "用友好、随和的语气说话",
+    "seed": 11
+   }
+  }
+ },
  "SERENA": {
   "character": "Single syllables and isolated words (character cards, tone drills, tone gym): Qwen preset serena, chosen by Austin by ear for Sixty Radicals (2026-11-09); not cloned, read in a carrier sentence and cut",
   "sex": "f",
