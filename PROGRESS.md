@@ -187,6 +187,14 @@
   orphaned VARIOUS_F drill waiver removed. Units 0–1: every clip passes or is waived; the
   manifest's remaining unrecorded clips are all Unit 2 drafts in progress.
 
+- **2026-12-07** Lesson length follow-up (D65): lesson headers suggest sittings from per-step
+  times (`stepSeconds`/`lessonSittings` in build/lesson.mjs: fewest sittings ≤ 65 min, longest
+  kept short), e.g. 1.1 "three sittings: steps 1–4, 5, then 6–9"; How it works says 100–135 min
+  a lesson and about 100 hours. Dàwèi/Jīn Mǐn fluency explained in 1.2's listening title (D64
+  proposal taken). Committed the page-weight icon sprite in build/lib.mjs that bf5ef8f missed.
+  `npm test`: only failures were fonts 404 from a concurrent rebuild and the Unit 2 draft's axe
+  finding (owned by the Unit 2 agent).
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -508,6 +516,10 @@
   probability ≥ 0.998), so DAWEI is the most distinct male voice and the content should
   explain his fluency (proposal under "For Austin to review").
 
+
+- **D65 Sittings from step times**: the Characters step alone is 35–60 min, so "steps 1–5, then
+  6–9" gave a 110-min first sitting; the header now splits by computed step times into the fewest
+  sittings whose longest is ≤ 65 min (usually 1–4 | 5 | 6–9).
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check

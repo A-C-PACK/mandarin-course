@@ -141,8 +141,17 @@ const P = {
   brush: '<path d="M14 4l6 6-8 8H6v-6z"/><path d="M4 20l2-2"/>',
   settings: '<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>',
 };
+// Each icon is drawn once per page, in a sprite of <symbol>s that writeFile() puts after <body>, and every
+// use is a <use> reference: a lesson repeats the play and pause icons ~130 times (Audit 01 §10, page weight).
 export function icon(name, extra = "") {
-  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"${extra}>${P[name]}</svg>`;
+  if (!P[name]) throw new Error(`unknown icon ${name}`);
+  return `<svg aria-hidden="true" focusable="false"${extra}><use href="#i-${name}"/></svg>`;
+}
+function iconSprite(html) {
+  const used = [...new Set([...html.matchAll(/<use href="#i-([\w]+)"/g)].map((m) => m[1]))].filter((n) => P[n]);
+  if (!used.length) return html;
+  const sym = used.map((n) => `<symbol id="i-${n}" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${P[n]}</g></symbol>`).join("");
+  return html.replace(/<body[^>]*>/, (b) => `${b}<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">${sym}</svg>`);
 }
 
 let DRY = false;
@@ -152,7 +161,7 @@ export function writeFile(rel, content) {
   if (DRY) return;
   const f = path.join(OUT_DIR(), rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
-  fs.writeFileSync(f, content);
+  fs.writeFileSync(f, rel.endsWith(".html") ? iconSprite(content) : content);
 }
 
 /** Seeded shuffle (same input → same order on every build). */

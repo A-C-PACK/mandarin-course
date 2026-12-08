@@ -347,7 +347,7 @@ function howPage() {
 <p>Matching HSK levels to the CEFR is disputed. The course aims at B1 <i>tasks</i> by its end, using the HSK 3 word list, and doesn't claim a certified equivalence.</p>
 <h2>Every lesson has nine steps</h2>
 <ol class="steps-how">${STEPS.map(([k, z, en]) => `<li><b>${stepName(k, z, en)}</b>: ${HOW_STEP[k]}</li>`).join("")}</ol>
-<p>Each lesson shows how long it takes before you start: about an hour. It splits well into two sittings (steps 1–5, then 6–9), and you can stop at any step and continue later from the same place.</p>
+<p>Each lesson shows how long it takes before you start: usually 100–135 minutes. The header suggests where to split it into two or three sittings of about an hour each, and you can stop at any step and continue later from the same place.</p>
 <h2>Pinyin and characters</h2>
 <p>Pinyin (the spelling of Chinese sounds in the Latin alphabet) sits above the characters. As you learn characters, it fades: at HSK 1 you see it over everything, at HSK 2 over new words only, at HSK 3 only over glossed words. You can change this any time with the <b>Pinyin</b> button at the top: <i>All</i>, <i>New words only</i> or <i>Off</i>. Your choice is remembered.</p>
 <p>Pinyin is colored by tone (1st red, 2nd amber, 3rd green, 4th blue, light gray), and always carries its tone marks, so the color is a second cue, never the only one. You can switch the colors off in the same menu.</p>
@@ -361,7 +361,7 @@ function howPage() {
 <h2>Your progress</h2>
 <p>Progress is saved in this browser. To move to another device, or keep a backup, use <b>Export</b> on <a href="progress.html">My progress</a>, then <b>Import</b> on the other device.</p>
 <h2>Honest expectations</h2>
-<p>Working through the whole course takes about 60–70 hours of lessons and tests, plus ten minutes of review a day: roughly eight to ten months at three lessons a week. That is fewer than the classroom hours usually quoted for HSK 3, so the course gets you to the level's tasks and word list; fluency comes from using Chinese with people, which every lesson prepares you for.</p>
+<p>Working through the whole course takes about 100 hours of lessons and tests, plus ten minutes of review a day: roughly six to eight months at two lessons a week. That is still fewer than the classroom hours usually quoted for HSK 3, so the course gets you to the level's tasks and word list; fluency comes from using Chinese with people, which every lesson prepares you for.</p>
 </div>`);
 }
 const HOW_STEP = {

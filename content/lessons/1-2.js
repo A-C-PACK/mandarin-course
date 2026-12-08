@@ -141,7 +141,7 @@ export default {
       ],
     },
     {
-      type: "listen", title: "Four people introduce themselves. Listen and answer.",
+      type: "listen", title: "Four people introduce themselves. Listen and answer. (Dàwèi and Jīn Mǐn have lived in Chengdu for years; their Chinese is fluent.)",
       items: [
         { who: "YOUNG_F/Jīn Mǐn/金", text: "你们好，我叫{金敏|Jīn Mǐn}。我是韩国人，我在四川大学学习汉语。", q: "Where is Jīn Mǐn from?", lang: "en", options: ["South Korea", "Japan", "Sichuan"], answer: 0,
           why: "[[我是韩国人]]: she's Korean.",

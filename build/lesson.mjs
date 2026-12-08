@@ -33,24 +33,55 @@ function exSeconds(ex) {
   return ({ choice: 25, listen: 35, gap: 45, order: 45, match: 12, say: 50, tone: 30, pychar: 20, write: 90 }[ex.type] || 0) * n
     + (ex.type === "build" ? 240 : 0) + 30;
 }
+// Seconds per step (1 Listen … 9 Can I do it?), so sittings can be split honestly (D63).
+export function stepSeconds(L) {
+  const t = Array(9).fill(0);
+  const e = L.listen;
+  t[0] += linesSeconds(e.lines) * 4 + (e.questions.length + 1) * 30 + 60;
+  for (const x of e.more || []) t[0] += linesSeconds(x.lines) * 3 + 30;
+  for (const g of L.notice.grammar) t[1] += words(g.body + (g.watch || "")) / 3.3 + (g.examples || []).length * 15 + 40;
+  if (L.notice.tone) t[1] += 90 + (L.notice.tone.words || []).length * 10 + (L.notice.tone.check || []).length * 30;
+  for (const ex of L.practice) t[2] += exSeconds(ex);
+  const nWords = L.words.reduce((a, g) => a + g.items.length, 0);
+  t[3] += nWords * 18 + 90;
+  const ch = L.chars;
+  t[4] += (ch.cards || []).length * 75 + (ch.write || []).length * 90 + (ch.check || []).length * 20 + 60;
+  t[5] += (hanChars(JSON.stringify(L.read.doc)).length / READ_CPM[L.level]) * 60 * 1.5 + L.read.questions.length * 40 + 60;
+  t[6] += (words(L.culture.body.join(" ")) / 200) * 60 + 60;
+  t[7] += 420 + L.turn.writing.max * 10 + 120;
+  t[8] += 120;
+  return t;
+}
 export function lessonMinutes(L) {
   if (!L) return 0;
-  let s = 0;
-  const e = L.listen;
-  s += linesSeconds(e.lines) * 4 + (e.questions.length + 1) * 30 + 60;
-  for (const x of e.more || []) s += linesSeconds(x.lines) * 3 + 30;
-  for (const g of L.notice.grammar) s += words(g.body + (g.watch || "")) / 3.3 + (g.examples || []).length * 15 + 40;
-  if (L.notice.tone) s += 90 + (L.notice.tone.words || []).length * 10 + (L.notice.tone.check || []).length * 30;
-  for (const ex of L.practice) s += exSeconds(ex);
-  const nWords = L.words.reduce((a, g) => a + g.items.length, 0);
-  s += nWords * 18 + 90;
-  const ch = L.chars;
-  s += (ch.cards || []).length * 75 + (ch.write || []).length * 90 + (ch.check || []).length * 20 + 60;
-  s += (hanChars(JSON.stringify(L.read.doc)).length / READ_CPM[L.level]) * 60 * 1.5 + L.read.questions.length * 40 + 60;
-  s += (words(L.culture.body.join(" ")) / 200) * 60 + 60;
-  s += 420 + L.turn.writing.max * 10 + 120;
-  s += 120;
+  const s = stepSeconds(L).reduce((a, b) => a + b, 0);
   return Math.max(5, Math.round(s / 60 / 5) * 5);
+}
+// Contiguous sittings: the fewest (up to 4) whose longest is at most ~65 min, split to keep
+// the longest as short as possible (the Characters step alone can take most of an hour).
+export function lessonSittings(L) {
+  const t = stepSeconds(L).map((x) => (Number.isFinite(x) ? x : 0));
+  let best = null;
+  const walk = (start, k, parts) => {
+    if (k === 1) {
+      const all = [...parts, [start, 8]];
+      const max = Math.max(...all.map(([a, b]) => t.slice(a, b + 1).reduce((x, y) => x + y, 0)));
+      if (!best || max < best.max) best = { max, all };
+      return;
+    }
+    for (let e = start; e <= 8 - (k - 1); e++) walk(e + 1, k - 1, [...parts, [start, e]]);
+  };
+  for (let k = 1; k <= 4; k++) {
+    best = null; walk(0, k, []);
+    if (best.max <= 65 * 60) break;
+  }
+  return best.all.map(([a, b]) => [a + 1, b + 1]);
+}
+function sittingsText(L) {
+  const p = lessonSittings(L);
+  if (p.length === 1) return "one sitting";
+  const parts = p.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`));
+  return `${["", "one", "two", "three", "four"][p.length]} sittings: steps ${parts.slice(0, -1).join(", ")}, then ${parts.at(-1)}`;
 }
 
 // ---------- grammar box ----------
@@ -353,7 +384,7 @@ ${sec[k]}
   const draftNote = L.draft ? `<div class="callout warn" role="note">${icon("info")}<p><b>Draft lesson.</b> This is provisional sample content used to build and test the site. It will be rewritten when Unit ${unit.n} is built properly.</p></div>` : "";
   const body = `<div class="wrap" style="max-width:calc(1040px + 2 * var(--gutter))">${ctx.crumbs(depth, [["Course", "index.html"], [lv.label, `index.html#lv-${lv.id}`], [`Unit ${unit.n}`, `unit/${unit.n}.html`], [`${L.id.replace("-", ".")} <span lang="zh-Hans">${zhBare(L.title)}</span>`]])}
 <header class="lesson-head">
-  <div class="top"><span class="pill solid lvl-${L.level}">${lv.label}</span><span class="muted" style="font-weight:600">Unit ${unit.n} · Lesson ${L.id.replace("-", ".")}</span><span class="meta"><span>${icon("clock")}About ${minutes} minutes · two sittings: steps 1–5, then 6–9</span></span></div>
+  <div class="top"><span class="pill solid lvl-${L.level}">${lv.label}</span><span class="muted" style="font-weight:600">Unit ${unit.n} · Lesson ${L.id.replace("-", ".")}</span><span class="meta"><span>${icon("clock")}About ${minutes} minutes · ${sittingsText(L)}</span></span></div>
   <h1 class="zh-title" lang="zh-Hans">${zh(L.title)}</h1>
   <p class="sub">${esc(L.en)}</p>
   <div class="cando">${icon("target")}<p>${md(L.cando)}<span class="src">Goal of this lesson · CEFR ${esc(L.scales.join("; "))}</span></p></div>
