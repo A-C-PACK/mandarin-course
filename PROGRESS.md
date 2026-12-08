@@ -326,6 +326,18 @@
   rejected teahouse test-u04), l4-1–l4-3 in art/scenes.json (not rendered). Rubric review: C2 4, C3 2, C4 4, C5 4,
   C11 4 before fixes; every Chinese error it listed and the native editor's 13 errors were fixed or answered in D81.
 
+- **2026-12-07** Unit 4 images: u04, l4-1, l4-2, l4-3 accepted; Unit 4 is image-complete.
+  **u04** (square dancing on 26 Sep, 7:30 p.m.) came out clean: Zhāng āyí leads with a raised
+  red fan, Leah tries the step at the edge, a full moon over the trees; a different scene from
+  the rejected teahouse style tests. **l4-1** first render rejected (a third woman behind Chén
+  Jìng, a wall calendar and sticky notes, tick marks on the clock); the second has exactly two
+  people and a clock over a plain wall, then retouched (D82): the twelve tick marks taken off
+  the clock face and two papers with sticky notes painted out, Chén Jìng's sleeve kept.
+  **l4-2** (People's Park teahouse) clean: gaiwan with plain blue bands, plain thermos; only
+  Leah holds a cup, so the alt says so (scenes.json and 4-2.js). **l4-3** clean: the
+  notebook's character grid is empty on both pages, the monitor behind shows no text. Before
+  rendering, the clock prompt asked for a face with no numbers, no tick marks and no dots,
+  the notebook for "every square blank", and Leah at home wears a sweater, not her jacket.
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -824,6 +836,12 @@
   carry 11/15/11, the plan's load. Fixed instead of argued: the 零 rule (optional with 分), the timeline slip in
   u04 (昨天 → 星期天), Liú Hào's 8:00 class (Mondays only), narrow gap keys (号/日, 会/能, 能/可以/会/要, 没/没有),
   four order alternatives, 4.2 cut to six exercises, unused words (明年, 去年, 白天, 看见) put into input.
+- **D82 Clock faces and dials carry nothing but hands.** Tick marks, dots and numerals
+  on a clock, scale or meter read as writing at thumbnail size and the model adds them even
+  when told not to, so prompts ask for a completely blank face and any marks that still
+  appear are removed with a radial mask (dark pixels in the ring between the hands' reach
+  and the rim set to the face color), keeping the hands. Recorded in the verdict, original
+  kept as `art/raw/ID_orig.png`.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on

@@ -312,5 +312,56 @@
     "reason": "Full size + zoomed wall frames, cabinet, bottles, dishes, window. Retouched (original l3-3_orig.png): two small framed pictures at the top-left edge held brush strokes that read like calligraphy, painted blank. Cabinet bottles and plates unlabeled, dishes plain (mapo tofu, pork, cucumbers, rice), window dark blue evening. Leah (freckles, T-shirt, no jacket) fans her mouth, Liu Hao (green hoodie) laughs, Zhang pours tea; Mimi matches the cast sheet (grey tabby, white chest and paws) watching from a chair. Matches the alt."
    }
   ]
+ },
+ "u04": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 23:04",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed buildings, gate panels, speaker, fans, benches. No glyph-like marks: the white panels on the compound walls are blank, windows and air conditioners plain, the speaker has no logo, fans are plain red. Zhang (perm, plum cardigan) leads with a raised red fan; four neighbors with red fans behind her (prompt: three); Leah (freckles) at the edge mid-step, arm out, laughing; full moon over the trees. Evening rather than dusk, which suits 7:30 p.m. on 26 Sep. A different scene from the rejected teahouse style tests (test-u04-A/B). Matches the alt."
+   }
+  ]
+ },
+ "l4-1": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 23:08",
+    "verdict": "rejected",
+    "seed": 7,
+    "reason": "An extra woman in a pink cardigan stands behind Chen and the pointing hand could be either woman's; a wall calendar with a date grid and sticky notes with text lines behind them; the clock face has four tick dashes. Re-prompted: exactly two women, a plain wall with only the clock, the clock big and central above them, Chen's own arm pointing.",
+    "file": "l4-1_rej1.png"
+   },
+   {
+    "date": "2026-12-07 23:22",
+    "verdict": "accepted",
+    "seed": 3993,
+    "reason": "Second render (seed 3993): exactly two people now, Chen's own arm points up at the clock, Leah (freckles) turns from her computer laughing. Retouched (original l4-1_orig.png; one-off masks, D54): the clock's twelve tick marks removed (dark pixels 52-78 px from the pivot set to the face color), so the face is blank with only its hands; two papers with text lines and four sticky notes on the wall behind them painted out to the wall color around them, with Chen's red sleeve kept. Monitor shows blank blue; blue storage boxes by the window carry only handle bars. Matches the alt."
+   }
+  ]
+ },
+ "l4-2": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 23:13",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed cups, thermos, tables, lake, far bank. No glyph-like marks: the lidded cups (gaiwan) carry only plain blue bands, the thermos is plain, tables and chairs unmarked, no signs on the far bank. Leah (freckles) holds a gaiwan on its saucer, Chen (ponytail, red cardigan) talks with an open hand; two older men chat behind them with only cups on their table; bamboo armchairs by a lake (People's Park teahouse, TIMELINE 26 Sep). Only Leah holds a cup, so the alt now says so (scenes.json and 4-2.js)."
+   }
+  ]
+ },
+ "l4-3": {
+  "status": "accepted",
+  "history": [
+   {
+    "date": "2026-12-07 23:17",
+    "verdict": "accepted",
+    "seed": 7,
+    "reason": "Full size + zoomed notebook, background monitor, shelf, folded clothes. The notebook's grid is empty on both pages: pale squares only, no strokes or characters. The monitor behind shows a soft cartoon blob with no text; book spines on the shelf are plain color; a pile of folded clothes has polka dots only. Leah (freckles, cream sweater at home) holds the phone to her ear with a pencil in the other hand; rain streaks the window over wet trees. Matches the alt."
+   }
+  ]
  }
 }

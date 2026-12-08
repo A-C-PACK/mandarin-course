@@ -1,5 +1,5 @@
 {
- "high_level_description": "An open-air teahouse in a park in Chengdu under tall trees: two friends relax in bamboo chairs drinking tea from lidded cups, and older people chat in the background.",
+ "high_level_description": "Dusk in the small paved square of a Chengdu housing compound: a grandmother leads a few older women in square dancing, each holding a plain red fan, while a young foreign woman at the edge copies the step and laughs; a big full moon is rising over the trees.",
  "style_description": {
   "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
   "lighting": "Gentle daylight with soft shadows.",
@@ -25,17 +25,33 @@
   ]
  },
  "compositional_deconstruction": {
-  "background": "Tall leafy trees, a pond with a stone edge, dappled afternoon light, many empty bamboo chairs.",
+  "background": "A small paved square between low apartment blocks with lit windows, leafy trees, a few plain benches, a deep blue evening sky with a large round full moon. A plain black portable speaker on the ground. No signs, no banners, no lanterns with writing and no writing anywhere.",
   "elements": [
    {
     "type": "obj",
     "bbox": [
-     330,
-     150,
+     300,
+     380,
      1000,
-     450
+     640
     ],
-    "desc": "a white American woman of about twenty-seven with shoulder-length wavy light-brown hair and light skin, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, sitting back in a bamboo armchair, holding a lidded tea cup, relaxed.",
+    "desc": "a small, lively Chinese grandmother of about sixty-seven with short curly grey permed hair, wearing a plum-purple knitted cardigan over a patterned blouse and dark trousers, dancing at the front with one arm raised and a plain red folding fan open in her hand, smiling.",
+    "color_palette": [
+     "#7A4E9C",
+     "#B8B4AE",
+     "#E8C3A0",
+     "#FFFFFF"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     350,
+     0,
+     1000,
+     330
+    ],
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, wearing an indigo-blue denim jacket over a cream T-shirt, dark trousers and a small canvas shoulder bag, at the edge of the square, trying the same dance step with her arms out, laughing.",
     "color_palette": [
      "#24477A",
      "#F2EDE4",
@@ -46,61 +62,45 @@
    {
     "type": "obj",
     "bbox": [
-     320,
-     520,
-     1000,
-     820
+     380,
+     640,
+     950,
+     1000
     ],
-    "desc": "a Chinese woman of about thirty with straight black hair in a neat high ponytail, wearing a cinnabar-red cardigan over a white T-shirt and light-grey trousers, sitting in a bamboo armchair, talking and smiling.",
+    "desc": "Three older women in plain blouses dancing in a row behind the leader, each with a plain red fan.",
     "color_palette": [
      "#B3261E",
-     "#FFFFFF",
-     "#1C1A17",
-     "#E8C3A0"
-    ]
-   },
-   {
-    "type": "obj",
-    "bbox": [
-     700,
-     400,
-     950,
-     620
-    ],
-    "desc": "A low square wooden table with one white lidded tea cup on a saucer and a plain metal thermos.",
-    "color_palette": [
-     "#FFFFFF",
-     "#B9825C",
-     "#2B6E4B"
-    ]
-   },
-   {
-    "type": "obj",
-    "bbox": [
-     250,
-     700,
-     600,
-     1000
-    ],
-    "desc": "Three older people in the distance sitting in bamboo chairs, chatting and laughing, one fanning herself with a plain round fan; nothing on their table but tea cups.",
-    "color_palette": [
-     "#47423B",
      "#3D6AA8",
-     "#D9A441"
+     "#B8B4AE",
+     "#47423B"
     ]
    },
    {
     "type": "obj",
     "bbox": [
      0,
-     0,
-     300,
-     1000
+     600,
+     280,
+     900
     ],
-    "desc": "Leafy branches across the top of the picture.",
+    "desc": "A large round full moon, pale gold, low in the deep blue sky above the trees.",
     "color_palette": [
-     "#2B6E4B",
-     "#6FA27F"
+     "#F1D9A6",
+     "#24477A"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     880,
+     520,
+     1000,
+     640
+    ],
+    "desc": "A plain black portable speaker on the ground, with no logo.",
+    "color_palette": [
+     "#1C1A17",
+     "#47423B"
     ]
    }
   ]

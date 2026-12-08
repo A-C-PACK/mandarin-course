@@ -1,0 +1,77 @@
+{
+ "high_level_description": "A rainy afternoon in a small Chengdu apartment: a young foreign woman sits at a table by the window with an open notebook and a pencil, holding her phone to her ear and smiling; rain streams down the window glass.",
+ "style_description": {
+  "aesthetics": "Flat editorial illustration for a Chinese language textbook set in contemporary Chengdu, calm and friendly mood, only the people described and nobody else, simple geometric shapes, gouache and paper texture, uncluttered composition, a full-bleed scene that fills the whole frame edge to edge with no white margins, no text, no lettering, no Chinese characters, no numbers, no signs with writing, no logos, no captions, no user interface; every sign, screen, label, cup and package is plain and blank.",
+  "lighting": "Gentle daylight with soft shadows.",
+  "medium": "Gouache painting on textured paper.",
+  "art_style": "Flat editorial illustration made of simple geometric color shapes with no outlines, softly textured gouache fills on paper, simplified friendly faces, people seen at medium distance with their upper body in view, hands relaxed and not the focus, and a warm limited palette of cinnabar red, brocade indigo, bamboo green, tea gold and rice-paper cream.",
+  "color_palette": [
+   "#FAF7F2",
+   "#F2EDE4",
+   "#B3261E",
+   "#8C1C16",
+   "#24477A",
+   "#3D6AA8",
+   "#2B6E4B",
+   "#6FA27F",
+   "#D9A441",
+   "#F1D9A6",
+   "#E8C3A0",
+   "#B9825C",
+   "#6B4F2A",
+   "#47423B",
+   "#1C1A17",
+   "#FFFFFF"
+  ]
+ },
+ "compositional_deconstruction": {
+  "background": "A cozy one-bedroom apartment with a wooden table, a lamp switched on, a potted plant and a window streaked with rain, grey sky and wet green trees outside. The notebook pages show only an empty grid of small squares. No calendars, no posters, no screens with writing and no writing anywhere.",
+  "elements": [
+   {
+    "type": "obj",
+    "bbox": [
+     200,
+     250,
+     1000,
+     720
+    ],
+    "desc": "a white European-American woman of about twenty-seven with shoulder-length wavy light-brown hair, light skin and a few freckles across her nose, at home in a cream knitted sweater with no jacket and no bag, sitting at the table with a pencil in one hand and her phone held to her ear with the other, smiling as she talks.",
+    "color_palette": [
+     "#F2EDE4",
+     "#47423B",
+     "#B9825C",
+     "#E8C3A0"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     0,
+     0,
+     700,
+     320
+    ],
+    "desc": "A big window with raindrops streaming down the glass and grey rainy sky outside.",
+    "color_palette": [
+     "#B8B4AE",
+     "#3D6AA8",
+     "#6FA27F"
+    ]
+   },
+   {
+    "type": "obj",
+    "bbox": [
+     700,
+     300,
+     1000,
+     800
+    ],
+    "desc": "An open notebook lying flat on the table: both pages are covered with an empty grid of small pale squares, every square blank, with no characters, no strokes, no marks and no writing, and a pencil beside it.",
+    "color_palette": [
+     "#F2EDE4",
+     "#B9825C"
+    ]
+   }
+  ]
+ }
+}

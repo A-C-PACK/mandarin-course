@@ -191,7 +191,7 @@ AUDIT 01 (audits/01.md; C1 1 is expected until all units exist, so no fix item):
   l3-2, l3-3; D77).
 - [~] U4 Unit 4 · 我的一天 + test. **Content done 2026-12-07** (draft: audio and images to do;
   coverage --strict 0 forward uses; independent rubric review and native-editor read fixed, D80–D81; scenes u04 (new,
-  differs from rejected test-u04-A/B), l4-1–l4-3 in art/scenes.json, not rendered).
+  differs from rejected test-u04-A/B), l4-1–l4-3 in art/scenes.json). Images done 2026-12-07 (u04, l4-1, l4-2, l4-3; D82).
 - [ ] U5 Unit 5 · 复习一 (5.1) + HSK 1 mock exam
 - [ ] U6 Unit 6 · 怎么走？ + test
 - [ ] U7 Unit 7 · 买东西 + test

@@ -1952,8 +1952,8 @@
   "alt": "At Zhāng āyí's dinner table, Leah fans her mouth after a bite of a fiery red dish while Liú Hào laughs and Zhāng āyí pours her a cup of hot tea; Mīmi the cat watches from a chair."
  },
  "l4-1": {
-  "desc": "An open-plan game studio office in Chengdu just before lunch: a Chinese woman in a red cardigan leans over a young foreign woman's desk and points at a plain wall clock; the foreign woman turns from her computer to look and laughs.",
-  "background": "A bright modern office with white desks, a big window with green trees outside, potted plants, and a plain round white wall clock with only short tick marks and two black hands, no numbers. Computer screens show only soft blank color. No posters, no sticky notes, no calendars and no writing anywhere.",
+  "desc": "Just before lunch at a game studio in Chengdu, exactly two women and nobody else: a Chinese woman in a red cardigan stands beside a young foreign woman's desk and points up at a big plain wall clock; the foreign woman, sitting at her computer, turns to look up at it and laughs.",
+  "background": "A plain pale wall behind the desk with nothing on it except one big round white wall clock; a window at the side with green trees outside; a potted plant. The clock face is completely blank, with no numbers, no tick marks and no dots, only two black hands. No other people, no pinboards, no sticky notes, no calendars, no papers on the wall and no writing anywhere.",
   "elements": [
    [
     [
@@ -1962,7 +1962,7 @@
      1000,
      760
     ],
-    "{CHEN}, standing and leaning over the desk, pointing up at the wall clock with a grin.",
+    "{CHEN}, standing beside the desk, pointing up at the wall clock with her right arm stretched out, grinning.",
     [
      "#B3261E",
      "#FFFFFF",
@@ -1987,12 +1987,12 @@
    ],
    [
     [
-     40,
-     620,
-     260,
-     800
+     30,
+     420,
+     330,
+     620
     ],
-    "A plain round white wall clock with a thin black rim, short tick marks and no numbers, its hands at ten to twelve.",
+    "One big plain round white wall clock with a thin black rim and a completely blank white face: no numbers, no tick marks, no dots, only two black hands pointing at ten to twelve.",
     [
      "#FFFFFF",
      "#1C1A17"
@@ -2013,7 +2013,7 @@
     ]
    ]
   ],
-  "seed": 7,
+  "seed": 3993,
   "alt": "At the studio just before lunch, Chén Jìng in her red cardigan leans over Leah's desk and points at the wall clock; Leah, at her computer, turns to look and laughs."
  },
  "l4-2": {
@@ -2079,7 +2079,7 @@
    ]
   ],
   "seed": 7,
-  "alt": "In a park teahouse under tall trees, Leah and Chén Jìng sit back in bamboo armchairs with lidded tea cups, talking; older people chat at the tables behind them."
+  "alt": "In the park teahouse by the lake, Leah and Chén Jìng sit in bamboo armchairs at a little table; Leah holds a lidded tea cup while Chén Jìng talks, and two older men chat over their tea behind them."
  },
  "l4-3": {
   "desc": "A rainy afternoon in a small Chengdu apartment: a young foreign woman sits at a table by the window with an open notebook and a pencil, holding her phone to her ear and smiling; rain streams down the window glass.",
@@ -2092,10 +2092,10 @@
      1000,
      720
     ],
-    "{LEAH}, sitting at the table with a pencil in one hand and her phone held to her ear with the other, smiling as she talks.",
+    "{LEAH_LOOK}, at home in a cream knitted sweater with no jacket and no bag, sitting at the table with a pencil in one hand and her phone held to her ear with the other, smiling as she talks.",
     [
-     "#24477A",
      "#F2EDE4",
+     "#47423B",
      "#B9825C",
      "#E8C3A0"
     ]
@@ -2121,7 +2121,7 @@
      1000,
      800
     ],
-    "An open notebook on the table with an empty grid of small squares and no writing, and a pencil.",
+    "An open notebook lying flat on the table: both pages are covered with an empty grid of small pale squares, every square blank, with no characters, no strokes, no marks and no writing, and a pencil beside it.",
     [
      "#F2EDE4",
      "#B9825C"

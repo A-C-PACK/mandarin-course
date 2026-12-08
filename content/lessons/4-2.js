@@ -3,7 +3,7 @@
 // 7:30 p.m. the same day, the little square in Leah's compound in Yùlín: Zhāng āyí's square dancing (docs/TIMELINE.md).
 export default {
   register: "Friends' [[你]] between Leah and Chén Jìng; [[你]] from Zhāng āyí, [[您]] from Leah",
-  image: { id: "l4-2", alt: "In a park teahouse under tall trees, Leah and Chén Jìng sit back in bamboo armchairs with lidded tea cups, talking; older people chat at the tables behind them." },
+  image: { id: "l4-2", alt: "In the park teahouse by the lake, Leah and Chén Jìng sit in bamboo armchairs at a little table; Leah holds a lidded tea cup while Chén Jìng talks, and two older men chat over their tea behind them." },
   teaches: {
     words: ["起床", "睡觉", "睡", "上班", "下班", "上课", "下课", "上学", "回", "到", "穿", "休息", "做", "看", "读", "读书", "学", "课", "每", "次", "再", "早", "晚", "白天", "时候", "忙"],
     chars: ["床", "睡", "班", "课", "回", "忙", "休", "息", "读", "白", "候", "每", "到", "穿", "次"],
