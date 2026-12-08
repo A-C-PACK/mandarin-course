@@ -105,3 +105,9 @@
 公历|gōnglì|n|| Gregorian calendar
 课表|kèbiǎo|n|张| class schedule
 盖碗茶|gàiwǎnchá|n|杯| tea in a lidded bowl (gaiwan tea)
+# Audit 04 N3, N5, N6, N11: one written word in GB/T 16159 (a noun + 店/号/表 suffix, a verb-object word in 现汉)
+饺子店|jiǎozidiàn|n|家| dumpling shop
+微信号|Wēixìnhào|n|| WeChat ID
+报名表|bàomíngbiǎo|n|张| registration form
+打字|dǎzì|v|| to type
+幺|yāo|num|| one (said for 1 in phone and room numbers)

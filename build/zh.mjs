@@ -256,10 +256,23 @@ function parse(src, where) {
 }
 
 /** One run of plain Chinese (with {字|pīnyīn} overrides) → tokens, via pinyin.mjs or the fallback. */
-function annotateRun(src, where) {
+// pre/post: the glossed words right before and after the run ({{床|bed}}上): the run is read with them, so a rule that
+// looks at the neighbor (light 上/里 after a noun, 一/不 sandhi) sees it, then their tokens are dropped (Audit 04 E3)
+function annotateRun(src, where, pre = "", post = "") {
   if (REAL) {
     try {
-      return PY.annotate(src).map((t) => (t.zh ? { t: t.text, py: t.syl, han: true, word: t.text, wpy: t.py, fixed: t.src === "override", done: true } : { t: t.text, han: false }));
+      let toks = null;
+      if (pre || post) {
+        try {
+          const all = PY.annotate(pre + src + post);
+          let a = 0, acc = "";
+          while (pre && acc.length < pre.length && a < all.length) acc += all[a++].text;
+          let b = all.length, tail = "";
+          while (post && tail.length < post.length && b > a) tail = all[--b].text + tail;
+          if (acc === pre && tail === post) toks = all.slice(a, b);
+        } catch { /* read the run alone below */ }
+      }
+      return (toks || PY.annotate(src)).map((t) => (t.zh ? { t: t.text, py: t.syl, han: true, word: t.text, wpy: t.py, fixed: t.src === "override", done: true } : { t: t.text, han: false }));
     } catch (e) { problem(`${e.message.split("  [")[0]} in «${where}»`); }
   }
   const out = [];
@@ -283,15 +296,17 @@ function fixToken(word, py) {
 function tokenize(nodes, where) {
   const out = [];
   let run = "";
-  const flush = () => { if (run) { out.push(...annotateRun(run, where)); run = ""; } };
+  let pre = "";
+  const flush = (post = "") => { if (run) { out.push(...annotateRun(run, where, pre, post)); run = ""; } pre = ""; };
   for (const n of nodes) {
     if (n.k === "raw") { run += n.text; continue; }
     if (n.k === "fix") { run += `{${n.word}|${n.py}}`; continue; }
-    flush();
+    flush(n.k === "gloss" ? n.word : "");
     if (n.k === "gloss") {
       const inner = annotateRun(n.word, where);
       const py = inner.flatMap((x) => (x.han ? x.py : []));
       out.push({ t: n.word, py, han: true, word: n.word, gloss: n.gloss, spaced: inner.filter((x) => x.han).length > 1, wpy: inner.filter((x) => x.han).map((x) => x.wpy || x.py.join("")).join(" "), done: true });
+      pre = n.word;
     } else if (n.k === "en") out.push({ t: n.text, han: false, en: true });
     else if (n.k === "py") out.push({ t: n.text, han: false, pyOnly: true });
     else if (n.k === "b" || n.k === "hl") {
@@ -423,7 +438,8 @@ function pySpan(text) {
 }
 
 // closing punctuation that a word takes into its ruby base (render, rubyWord)
-const CLOSING = /^[，。？！、：；”’）》…]+/;
+// (and English closers that end a [[…]] inside English, which md() appends: "[[在公司工作]])" Audit 04 C6)
+const CLOSING = /^(?:[，。？！、：；”’）》…]+|[),;:.!?]+$)/;
 let GLOSS_N = 0;   // gloss ids, unique across the build (so across any page)
 function render(tokens) {
   let html = "";
@@ -487,9 +503,11 @@ export function zh(text) { return render(tokensOf(text)); }
 // Chinese inside English (cls "zi"): each word's <ruby> sits in an inline-block (.rb) whose margin box is shorter than
 // the line, so pinyin never makes its line taller than the others in any engine (WebKit grew a first line by 8 px,
 // A3-C6); the English block reserves the pinyin's room with its line height (app.css).
-export function zhs(text, cls = "") {
+// open: an English opening bracket set in the first word's box (md, "([[住在玉林]]"), so it can't be left at a line end
+export function zhs(text, cls = "", open = "") {
   let h = zh(text);
   if (/\bzi\b/.test(cls)) h = h.replace(/<ruby\b[\s\S]*?<\/ruby>/g, '<span class="rb">$&</span>');
+  if (open) h = /^<span class="rb">/.test(h) ? h.replace(/^<span class="rb">/, `<span class="rb"><span class="ob" lang="en">${esc(open)}</span>`) : `<span lang="en">${esc(open)}</span>${h}`;
   return `<span class="zh${cls ? " " + cls : ""}" lang="zh-Hans">${h}</span>`;
 }
 /** Characters without ruby (tone ID prompts, headings in the tab title). */

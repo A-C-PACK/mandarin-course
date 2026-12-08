@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, duration, icon, writeFile, words, shuffle, isMissing, pySpan } from "./lib.mjs";
 import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, readings, wordEntry, tclass, isHan, zhProblems } from "./zh.mjs";
-import { checkChoice, exercise, resetExercises, exerciseData, resetShown, setShown, play, dialogue, player, transcript, tonePic, toneOptions, hwData, speedButtons } from "./exercises.mjs";
+import { checkChoice, exercise, resetExercises, exerciseData, resetShown, setShown, play, dialogue, player, transcript, tonePic, toneOptions, toneUnits, hwData, speedButtons } from "./exercises.mjs";
 
 export const STEPS = [
   ["listen", "听", "Listen"],
@@ -103,10 +103,12 @@ ${g.watch ? `<div class="watch">${icon("tip")}<p><b>Watch out.</b> ${md(g.watch)
 // " · " separates two formulas on one line ("Subject + [[姓]] + surname · Subject + [[叫]] + full name"): each
 // becomes its own row of slots (Audit 02 §4: the "·" used to land inside one slot, "surname · Subject").
 export function formula(f) {
+  // each "+" travels with the slot after it (.f-next), so a wrapped row never ends on a dangling "+" (Audit 04 C6)
   const rows = String(f).split(/\s+·\s+/).map((one) => one.split(/\s*\+\s*/).map((part, i) => {
     const isZh = /\[\[/.test(part);
-    return `<span class="slot${isZh ? " slot-zh" : ""} s${i % 4}">${md(part.trim())}</span>`;
-  }).join('<span class="plus" aria-hidden="true">+</span><span class="visually-hidden"> plus </span>'));
+    const slot = `<span class="slot${isZh ? " slot-zh" : ""} s${i % 4}">${md(part.trim())}</span>`;
+    return i ? `<span class="f-next"><span class="plus" aria-hidden="true">+</span><span class="visually-hidden"> plus </span>${slot}</span>` : slot;
+  }).join(""));
   return rows.length === 1 ? rows[0] : rows.map((r) => `<span class="f-row">${r}</span>`).join('<span class="visually-hidden">; or: </span>');
 }
 
@@ -115,7 +117,7 @@ function toneBox(t, ctx) {
   const pics = (t.contours || []).map((c) => `<figure class="tf-pic">${tonePic(c)}<figcaption>${esc(c.map((x) => x || "light").join(" + "))}${c.length === 2 && c[0] === 3 && c[1] === 3 ? " (said 2 + 3)" : ""}</figcaption></figure>`).join("");
   const ws = (t.words || []).map(([z, en]) => {
     const id = audio("SERENA", z, "word");
-    const tones = syllables(z).map(toneOf);
+    const tones = toneUnits(z).map(toneOf);
     return `<li class="tf-word">${play(id, "Listen: " + plain(en))}<span class="zh" lang="zh-Hans">${zh(z)}</span><span class="tf-mini" aria-hidden="true">${tonePic(tones, { guides: false })}</span><span class="en">${md(en)}</span></li>`;
   }).join("");
   const chk = t.check ? exercise({ type: "tone", title: t.checkTitle || "Tone check: which tones do you hear?", items: t.check.map((z) => ({ zh: z })) }, ctx) : "";
@@ -146,7 +148,32 @@ const FAMILY = (() => {
   for (const k in f) f[k] = f[k].sort((a, b) => a[1] - b[1]).map((x) => x[0]);
   return f;
 })();
-const MATCH = { same: "it sounds the same", tone: "same syllable, different tone", rhyme: "only the rhyme matches", initial: "only the first consonant matches", far: "the hint no longer works" };
+const MATCH = { same: "it sounds the same", tone: "same syllable, different tone", rhyme: "close (same rhyme)" };
+// How a sound part's reading compares with the character's, worked out here from the two pinyin syllables. The data's
+// own "match" field counted j and x (见 jiàn → 现 xiàn) as the same sound (Audit 04 E5), so it isn't used.
+const INITIALS = ["zh", "ch", "sh", "b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h", "j", "q", "x", "r", "z", "c", "s", "y", "w"];
+function soundMatch(from, to) {
+  const bare = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/v/g, "ü");
+  const split = (x) => { const b = bare(x), i = INITIALS.find((k) => b.startsWith(k)) || ""; return [i, b.slice(i.length)]; };
+  if (from === to) return "same";
+  const [fi, ff] = split(from), [ti, tf] = split(to);
+  if (fi === ti && ff === tf) return "tone";
+  return ff === tf && ff ? "rhyme" : "far";
+}
+// Which sound parts a card may name (Audit 04 E6/E7): Dong Chinese marks the part as the sound part ("sound" or
+// "sound+meaning"), its reading is still close to the character's (same, tone or rhyme), and no other role
+// (iconic, simplified-form stand-in, remnant) makes the analysis doubtful. Otherwise the card says nothing:
+// 分 (八 + 刀, a meaning compound) and 国 (囗 + 玉) lose the row. qa/zh_lint.mjs checks the built cards.
+export function soundPartOK(ch, py) {
+  const info = HANZI[ch] || {}, ph = info.phonetic;
+  if (!ph || !ph.part) return null;
+  const comp = (info.components || []).find((k) => k.c === ph.part);
+  if (!comp || !["sound", "sound+meaning"].includes(comp.role)) return null;
+  const r = (HANZI[ph.part] && HANZI[ph.part].readings) || [];
+  const from = r.find((y) => /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(y)) || r[0] || ph.py;
+  const m = soundMatch(from, py);
+  return MATCH[m] ? { part: ph.part, from, m } : null;
+}
 
 /** The facts a character card shows. Content wins over data/hanzi.json field by field:
  *  parts [[comp, note]], radical "note" | false, sound "note" | false, family false, memory "note". */
@@ -159,12 +186,20 @@ export function charFacts(c) {
   const toned = (x) => { const r = (HANZI[x] && HANZI[x].readings) || []; return r.find((y) => /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(y)) || r[0] || ""; };
   const comps = (info.components || []).filter((k) => visible(k.c));
   // the radical and sound rows below say which part does what, so a part's line is just its meaning (+ sound)
-  const parts = c.parts || comps.map((k) => [k.c, `${k.gloss || ""}${k.role && k.role.includes("sound") && (toned(k.c) || k.py) ? ` <<${toned(k.c) || k.py}>>` : ""}`]);
+  const okSound = soundPartOK(ch, c.py || toned(ch));
+  const parts = c.parts || comps.map((k) => [k.c, `${k.gloss || ""}${okSound && okSound.part === k.c && (toned(k.c) || k.py) ? ` <<${toned(k.c) || k.py}>>` : ""}`]);
   let radical = null;
   if (c.radical !== false) {
     if (typeof c.radical === "string") radical = c.radical;
     else if (info.radical && info.radical !== ch && visible(info.radical)) {
-      const rn = info.radicalName;
+      let rn = info.radicalName;
+      // The radical-name list maps the form 月 to 肉月旁 ("body") whatever the character. Keep that name only where the
+      // sources say the 月 is flesh; a moon 月 (期, 望) is 月字旁; otherwise (朋: two strings of shells, 服: a boat)
+      // the card names no radical meaning at all (Audit 04 E8).
+      if (rn && rn.id === "flesh") {
+        const gl = ((info.components || []).find((k) => k.c === info.radical) || {}).gloss || "";
+        rn = /\b(meat|flesh)\b|肉/i.test(`${gl} ${info.origin || ""}`) ? rn : /^moon\b/i.test(gl) ? { ...rn, name: "moon", cn: "月字旁", cnPy: "yuèzìpáng" } : null;
+      }
       const g = (comps.find((k) => k.c === info.radical) || {}).gloss || (rn && rn.name) || "";
       // a "…旁" name is for the left-side form; don't give it when the radical sits elsewhere (您: 心 below)
       const nameFits = rn && rn.cn && (!rn.cn.endsWith("旁") || (dec[0] === "⿰" && [...dec][1] === info.radical));
@@ -174,13 +209,11 @@ export function charFacts(c) {
   }
   let sound = null;
   if (c.sound !== false) {
-    if (typeof c.sound === "string") sound = c.sound;
-    else if (info.phonetic && info.phonetic.part && visible(info.phonetic.part)) {
-      const ph = info.phonetic;
-      const from = toned(ph.part) || ph.py, to = c.py || toned(ch);
-      const bare = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-      const m = from === to ? "same" : bare(from) === bare(to) ? "tone" : ph.match;
-      sound = `[[=${ph.part}]] <<${from}>> → <<${to}>>: ${MATCH[m] || "a partial hint"}`;
+    // a content sound note must say where the analysis comes from (soundSrc, e.g. 《说文》), qa/zh_lint.mjs
+    if (typeof c.sound === "string") sound = c.soundSrc ? `${c.sound} ([[=${c.soundSrc}]])` : c.sound;
+    else {
+      const ok = soundPartOK(ch, c.py || toned(ch));
+      if (ok && visible(ok.part)) sound = `[[=${ok.part}]] <<${ok.from}>> → <<${c.py || toned(ch)}>>: ${MATCH[ok.m]}`;
     }
   }
   let family = null;

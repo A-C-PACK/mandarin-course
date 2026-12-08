@@ -191,6 +191,23 @@ Audits count every Chinese error, and three caps C3 at 2. Check these before cal
   CC-CEDICT joins a free phrase, add it to `FREE_PHRASES` in `tools/lexicon/build_lexicon.py`, rebuild, and add a
   case to `tools/tests/pinyin_cases.tsv`. The tone gym spells such pairs the same way (`["喝茶", "hē chá", …]`).
 
+- **Nationality + 人 (Audit 04 N12):** the course writes a country or city + 人 as two words, *Zhōngguó rén,
+  Měiguó rén, Chéngdū rén*: place name + 人, so the place name stays visible as the word the learner already
+  knows. The HSK Standard Course textbooks join them (*Zhōngguórén*); both are in use, and the course keeps one
+  spelling everywhere (pages, transcripts, tone gym).
+- **Capitals (Audit 04 E9, E10):** a proper noun keeps its capital even in a lowercase word prompt (*Zhōngguó*,
+  *Hànyǔ*); a sentence after "！……" or "？……" starts with a capital (*Kěyǐ!... Lái*).
+- **Polyphones cited alone (Audit 04 E1):** a polyphone written on its own (a word list, "个、只、口", a heading)
+  takes the reading the lesson teaches. 只 alone is the measure word *zhī*; add a rule in `resolveSingle`
+  (both generators) and a case in `pinyin_cases.tsv` for any other such character.
+- **Sound parts and radical names (Audit 04 E5–E8):** a card names a sound part only when Dong Chinese marks it
+  as the sound part and its reading is still the same or rhymes (`soundPartOK` in build/lesson.mjs); otherwise
+  it says nothing. A content `sound:` note needs `soundSrc:` (e.g. 《说文》), and `npm run lint` fails without
+  it. 月 is named 肉月旁 only where the sources say the 月 is flesh.
+- **儿化 is not a syllable (Audit 04 E4):** tone items, tone pictures and the tone gym treat 哪儿 as one
+  syllable (*nǎr* = 3). `npm test` fails a tone item with a row for 儿.
+- **Glossed words keep their context (Audit 04 E3):** `{{床|bed}}上` is read with 床 in front, so 上 is light.
+
 **Questions and answers.**
 - The answer answers the question asked. 你在哪儿工作？ needs a place, not a job.
 - A short answer reuses the question's verb: 你住在成都吗？ → 不，… / 住 / 不住, never 不在. Only a 在 question takes 在 / 不在.

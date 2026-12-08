@@ -501,6 +501,7 @@ function buildGym() {
     for (const g of L.words) for (const [z, en] of g.items) {
       const p = plainZh(z);
       if ([...p].length !== 2 || ![...p].every(isHan)) continue;
+      if (zhSyllables(z).some((x) => /^r$/i.test(x))) continue;   // 哪儿 is one syllable, not a 3 + light pair (Audit 04 E4)
       const tones = syllablesOf(z);
       if (!tones || tones.length !== 2) continue;
       if (/^[一不]/.test(p)) continue;   // 一/不 words go to the sandhi drills

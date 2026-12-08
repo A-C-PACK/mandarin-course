@@ -303,9 +303,13 @@ function resolveSingle(c, prev, nxt, lex) {
       if (["得", "大", "高"].includes(nt)) return "zhang3";
       return null;
     case "只":
+      // cited alone (a word list, "个、只、口", a heading) it is the HSK 1 measure word zhī, not "only" (Audit 04 E1)
+      if ((!prev || !prev.zh) && (!nxt || !nxt.zh)) return "zhi1";
       if (pt && (NUMERAL_CHARS.has(pt.slice(-1)) || pt === "每" || pt === "几")) return "zhi1";
       if (["这", "那", "哪"].includes(pt)) return npos.has("n") && !has(npos, "v", "adv") ? "zhi1" : "zhi3";
       return "zhi3";
+    // 转 alone is zhuǎn (pass on, transfer: 微信转你十一块); zhuàn only for turning round and round (转圈, 转转)
+    case "转": return nt === "圈" || pt === "转" || nt === "转" ? "zhuan4" : "zhuan3";
     case "种":
       if (pnum || ["各", "哪", "多少", "这", "那", "每"].includes(pt)) return "zhong3";
       if (nxt && npos.has("n") && !pnum) return "zhong4";
@@ -493,6 +497,9 @@ function contextRules(toks, lex) {
     if (t.text === "个") t.nums = ["ge5"];
     if (SUFFIX_NEUTRAL[t.text] && prev && prev.pos.includes("n") && !prev.pos.includes("v")) t.nums = [SUFFIX_NEUTRAL[t.text] + "5"];
     if (prev && [...t.text].length === 1 && prev.text === t.text && t.pos.includes("v") && !t.pos.includes("adj")) t.nums = [withTone(t.nums[0], 5)];
+    // 早点 before a verb is 早 + 点(儿), "a bit earlier": two words (zǎo diǎn xiūxi), not 早点 "breakfast" (Audit 04 N10)
+    const nxt = k + 1 < toks.length && toks[k + 1].zh ? toks[k + 1] : null;
+    if (t.text === "早点" && nxt && nxt.pos.includes("v")) { t.starts = [0, 1]; t.hyph = [false, false]; }
   });
 
   const flat = [];
@@ -579,6 +586,7 @@ export function toLine(text, lex = lexicon()) {
   // capitals start a sentence only: after . ? ! and at the start; a colon (：) doesn't end a Chinese sentence
   // ("Wǒ jiā yǒu sì kǒu rén: bàba, māma…"), except before a quotation it opens (Tā shuō: "Nǐ hǎo.") and after a
   // speaker or field label, one or two words that are the whole sentence so far ("A: Nǐ hǎo." "Māma: Nǐ qù nǎr?")
-  out = out.replace(/(^[("]?|(?<!\.\.)[.?!]\s+[("]?|:\s+["(])([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, b) => a + b.toUpperCase());
+  // (a "!" or "?" before an ellipsis still ends its sentence: "Kěyǐ!... Lái", Audit 04 E10)
+  out = out.replace(/(^[("]?|(?<!\.\.)[.?!]\s+[("]?|[?!]\.\.\.\s+[("]?|:\s+["(])([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, b) => a + b.toUpperCase());
   return out.replace(/(^|[.?!]\s+)([("]?[^\s.?!:]+(?: [^\s.?!:]+)?):(\s+)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, label, sp, b) => `${a}${label}:${sp}${b.toUpperCase()}`);
 }

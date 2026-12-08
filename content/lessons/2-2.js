@@ -194,14 +194,14 @@ export default {
     { zh: "房间", group: "Rooms", items: [["房间", "room"], ["客厅", "living room"], ["厨房", "kitchen"], ["床", "bed"]] },
     { zh: "东西", group: "Things at home", items: [["东西", "thing, stuff"], ["桌子", "table, desk"], ["椅子", "chair"], ["电脑", "computer"], ["电视", "TV"], ["书", "book"], ["本", "(measure word for books)", { pos: "m" }], ["杯子", "cup, glass"], ["衣服", "clothes"], ["件", "(measure word for clothes)", { pos: "m" }]] },
     { zh: "上下", group: "Where things are", items: [["上", "on, above"], ["下", "under, below"], ["里", "in, inside"], ["外", "outside"], ["前", "in front"], ["后", "behind"], ["边", "side"], ["这儿", "here"], ["那儿", "there"], ["这里", "here (more in the south)"], ["那里", "there (more in the south)"]] },
-    { zh: "这些", group: "This, that, which; welcome", items: [["这个", "this (one)"], ["那个", "that (one)"], ["哪个", "which (one)?"], ["这些", "these"], ["那些", "those"], ["它", "it"], ["它们", "they (things, animals)"], ["欢迎", "welcome"]] },
+    { zh: "这、那、哪", group: "This, that, which; welcome", items: [["这个", "this (one)"], ["那个", "that (one)"], ["哪个", "which (one)?"], ["这些", "these"], ["那些", "those"], ["它", "it"], ["它们", "they (things, animals)"], ["欢迎", "welcome"]] },
   ],
   chars: {
     intro: "Twenty-three new characters for rooms, things and places. Five of them have a tree ([[=木]]) in them: look for it.",
     cards: [
       { ch: "房", mean: "house, room", py: "fáng", word: "房间", memory: "A door ([[=户]]) + [[=方]] <<fāng>> (square), which gives the sound: <<fáng>>." },
       { ch: "间", mean: "room; between", py: "jiān", word: "房间", memory: "The sun ([[=日]]) shining through a gap in the door ([[=门]]): the space between, a room." },
-      { ch: "桌", mean: "table", py: "zhuō", word: "桌子", memory: "Wood ([[=木]]) below + [[=卓]] <<zhuō>> above, which gives the whole sound." },
+      { ch: "桌", mean: "table", py: "zhuō", word: "桌子", memory: "[[=卓]] <<zhuō>> with wood ([[=木]]) in place of its bottom [[=十]]: [[=卓]] gives the whole sound, [[=木]] says it is made of wood." },
       { ch: "椅", mean: "chair", py: "yǐ", word: "椅子", memory: "Wood ([[=木]]) + [[=奇]] <<qí>>, which gives the rhyme: a wooden chair." },
       { ch: "脑", mean: "brain", py: "nǎo", word: "电脑", memory: "The flesh part ([[=月]]) + the top of a baby's head: the brain. [[电脑]] = electric brain, computer." },
       { ch: "视", mean: "to look at", py: "shì", word: "电视", memory: "[[=见]] (to see) gives the meaning; [[=礻]] <<shì>> gives the sound. [[电视]] = electric viewing, TV." },

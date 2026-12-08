@@ -99,6 +99,8 @@
 这只猫	Zhè zhī māo
 两只狗	Liǎng zhī gǒu
 我只喝水。	Wǒ zhǐ hē shuǐ.
+只	Zhī
+个、只、口	Ge, zhī, kǒu
 为什么？	Wèi shénme?
 我认为不对。	Wǒ rènwéi bú duì.
 多少钱？	Duōshao qián?
@@ -232,3 +234,16 @@ A：你叫什么名字？B：我叫李雅。	A: Nǐ jiào shénme míngzi? B: W�
 你一个星期{上|shàng}几次中文课？	Nǐ yí ge xīngqī shàng jǐ cì Zhōngwén kè?
 外边下雨了。	Wàibian xiàyǔ le.
 我们去人民公园喝茶吧！	Wǒmen qù Rénmín Gōngyuán hē chá ba!
+# a sentence after "！……" starts with a capital (Audit 04 E10)
+可以，可以！……来，两碗牛肉面。	Kěyǐ, kěyǐ!... Lái, liǎng wǎn niúròumiàn.
+好吗？……好。	Hǎo ma?... Hǎo.
+# 早点 + verb is two words; GB/T one-word compounds (Audit 04 N3, N5, N10, N11)
+早点休息。	Zǎo diǎn xiūxi.
+我吃早点。	Wǒ chī zǎodiǎn.
+饺子店	Jiǎozidiàn
+我的微信号	Wǒ de Wēixìnhào
+报名表	Bàomíngbiǎo
+我打字。	Wǒ dǎzì.
+# 转 alone: zhuǎn (Audit 04 N14)
+我微信转你十一块。	Wǒ Wēixìn zhuǎn nǐ shíyī kuài.
+转	Zhuǎn

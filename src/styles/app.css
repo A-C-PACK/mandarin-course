@@ -727,6 +727,7 @@ details.transcript { margin-bottom: var(--s4); }
 .slot-zh .zh { font-size: 1.2rem; }
 .slot.s1:not(.slot-zh) { background: var(--indigo-tint); border-color: var(--indigo); }
 .plus { color: var(--ink-3); font-weight: 700; }
+.f-next { display: inline-flex; align-items: center; gap: 6px; }
 .gapline { line-height: 2.6; font-size: var(--fs-zh); }
 .gap { font-family: var(--font-zh); }
 .tile { font-family: var(--font-zh); padding: 4px var(--s3); min-height: 48px; }
@@ -995,6 +996,10 @@ p:has(ruby), li:has(> ruby), .stmt:has(ruby), h3:has(ruby) { line-height: 2.15; 
    Chinese-only buttons' 20 px, which the 40 px line can't hold */
 .match .mbtn .zh.zi { font-size: max(18px, 1em); }
 .zi .rb { display: inline-block; line-height: 1; margin-top: -1em; text-indent: 0; }
+/* an English "(" kept with the first word (md): the word's pinyin may overhang it, as at a line start */
+.zi .rb:has(> .ob) { white-space: nowrap; }   /* Chromium otherwise breaks between "(" and the ruby inside the box */
+.zi .rb > .ob { font-family: var(--font-body); }
+.zi .rb > .ob + ruby.w { --pl-on: var(--pl, 0em); }
 .gapline input.gap { display: inline-block; vertical-align: baseline; margin: 0 4px; line-height: 1.3; height: 44px; min-height: 44px; padding: 4px 6px; max-width: 100%; }
 .lesson-head h1, .page-head h1.zh-title { margin-top: var(--s4); }
 

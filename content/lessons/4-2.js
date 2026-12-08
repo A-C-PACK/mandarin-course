@@ -114,7 +114,7 @@ export default {
           ["ZHANG", "不早！我晚上九点半睡觉。{{跳舞|dancing}}对{{身体|your health}}好，你也来{{跳|dance}}吧！", "It's not early! I go to bed at nine thirty. Dancing is good for your health. Come and dance too!"],
           ["LEAH", "好，{{下次|next time}}我再来！", "OK, I'll come again next time!"],
         ],
-        watch: "[[再]] is for next time: [[明天再来]]. Don't use it for something you already did again; that is a different word you'll meet later. And [[我很忙和很累]] is wrong: [[和]] doesn't join adjectives or verbs.",
+        watch: "[[再]] is for next time: [[明天再来]]. Don't use it for something you already did again; that is a different word you'll meet later. And [[我很忙和很{{累|tired}}]] is wrong: [[和]] doesn't join adjectives or verbs.",
       },
     ],
     tone: {

@@ -4,6 +4,14 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 **Fixes** section at the top and are done before the next backlog item.
 
 ## Fixes (from audits)
+AUDIT 04 (audits/04.md): C3 2 (11 errors), C6 3 (390 px wrap); C4, C5, C8 4. Fixes below (D89).
+- [x] A4-C3 Chinese errors E1–E11 at their cause, swept over Units 0–5, and the naturalness notes. **Done
+  2026-12-08** (D89): 只 alone zhī, glossed words keep context (床上 shang), 儿化 one syllable, sourced sound
+  parts only, proper-noun capitals, ！…… capital, 今年, 有点/有点儿; N1, N3–N15. Audio: docs/RERECORD_A4.md.
+- [x] A4-C6 2.2 step 2 at 390: "(" and "+" travel with what follows; transcript "Name:" label. **Done 2026-12-08**.
+- [x] A4-C4 4.1 word bank, 3.2 egg question, 2.1 model vs checklist, 1.3 distractor and feedback. **Done 2026-12-08**.
+- [ ] A4-C8 Re-record and re-key the clips in docs/RERECORD_A4.md (audio agent).
+
 AUDIT 03 (audits/03.md): C5, C7 → 5; C2, C6, C8 → 4; C3 still 2 (gate: 4 errors). See PROGRESS
 "Rubric questions" on why this is not STUCK and the change of method for C3.
 - [x] A3-C3 Chinese: E1 这里/那里/哪里 → light-tone 里 (zhèli, nàli, nǎli) everywhere incl. tone box,

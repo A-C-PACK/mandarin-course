@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, icon, shuffle, isMissing } from "./lib.mjs";
 import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, tclass, wordEntry, zhProblems } from "./zh.mjs";
-import { markToNum, fillBlanks as fillBlanksPy } from "./pinyin.mjs";
+import { markToNum, annotate, fillBlanks as fillBlanksPy } from "./pinyin.mjs";
 // 一/不 before a blank take their spoken tone from the word that fills it (the key): 我有一___哥哥 → yí
 const fillBlanks = (text, fills) => { try { return fillBlanksPy(text, fills); } catch { return text; } };
 
@@ -217,11 +217,11 @@ function choiceItems(items, { listen = false, cols = false, kind = "choice", twi
       const p = person(it.who);
       const id = audio(p.voice, it.text);
       prompt = `${pic}<div class="q">${numTag(i)}${twice ? twicePlayer([id], listenLabel(i)) : play(id, listenLabel(i))}<span>${it.q ? md(it.q) : "Listen and choose."}</span></div>
-<details class="model transcript"><summary>Transcript</summary><div>${twice ? `<p class="tx-line"><b${p.nameLang !== "en" ? ` lang="${p.nameLang}"` : ""}>${esc(p.name)}:</b> <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p>` : `<p style="margin:0">${nameLabel(p)}: <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p>`}</div></details>`;
+<details class="model transcript"><summary>Transcript</summary><div><p class="tx-line"${twice ? "" : ' style="margin:0"'}><b${p.nameLang !== "en" ? ` lang="${p.nameLang}"` : ""}>${esc(p.name)}:</b> <span class="zh zl" lang="zh-Hans">${zh(it.text)}</span></p></div></details>`;   // the name and its colon in one inline label (Audit 04 C6: a lone ":" on its own line)
     } else if (kind === "pychar") {
       prompt = it.show === "zh"
         ? `<div class="q pc-q"><span class="pc-big kai" lang="zh-Hans">${zhBare(it.zh)}</span><span>${it.q ? md(it.q) : "Which pinyin?"}</span></div>`
-        : `<div class="q pc-q"><span class="pc-big" lang="zh-Latn-pinyin">${esc(it.py || lowerFirst(pinyinLine(it.zh).replace(/[.?!]$/, "")))}</span>${it.audio !== false ? play(audio("SERENA", it.zh, "word"), `Listen to item ${i + 1}`) : ""}<span>${it.q ? md(it.q) : "Which characters?"}</span></div>`;
+        : `<div class="q pc-q"><span class="pc-big" lang="zh-Latn-pinyin">${esc(it.py || lowerFirst(pinyinLine(it.zh).replace(/[.?!]$/, ""), it.zh))}</span>${it.audio !== false ? play(audio("SERENA", it.zh, "word"), `Listen to item ${i + 1}`) : ""}<span>${it.q ? md(it.q) : "Which characters?"}</span></div>`;
     } else {
       const fill = it.bankIdx ? ex.bank.items[it.bankIdx[it.answer]] : it.options[it.answer];
       prompt = `${pic}<div class="q">${numTag(i)}${it.audio ? play(audio(person(it.audio).voice, it.q), listenLabel(i)) : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(fillBlanks(it.q, [fill])) : md(it.q)}</span></div>`;
@@ -330,12 +330,12 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
   } else if (ex.type === "tone") {
     body = `<ol class="items">${ex.items.map((it, i) => {
       const id = audio(it.who ? person(it.who).voice : "SERENA", it.zh, "word");
-      const cs = hanChars(it.zh);
+      const cs = toneUnits(it.zh);
       const rows = cs.map((c, k) => `<div class="tone-row" data-row="${k}"${k ? " data-wait" : ""}><span class="tone-row-label">${cs.length > 1 ? `Syllable ${k + 1}` : "Tone"}</span><div class="options tone-opts" role="group" aria-label="${cs.length > 1 ? `Tone of syllable ${k + 1}` : "Tone"}">${toneOptions(k > 0)}</div></div>`).join("");
-      return `<li class="item tone-item" data-i="${i}"${cardAttr(it, ctx, [it.zh, it.en || ""])}><div class="q">${play(id, `Listen to item ${i + 1}`)}<span>${it.q ? md(it.q) : "Listen. Which tone does each syllable have?"}</span></div>${rows}<div class="tone-reveal" hidden><span class="zh" lang="zh-Hans">${zh(it.zh)}</span> <span class="tf-mini" aria-hidden="true">${tonePic(syllables(it.zh).map(toneOf), { guides: false })}</span></div>${fb()}</li>`;
+      return `<li class="item tone-item" data-i="${i}"${cardAttr(it, ctx, [it.zh, it.en || ""])}><div class="q">${play(id, `Listen to item ${i + 1}`)}<span>${it.q ? md(it.q) : "Listen. Which tone does each syllable have?"}</span></div>${rows}<div class="tone-reveal" hidden><span class="zh" lang="zh-Hans">${zh(it.zh)}</span> <span class="tf-mini" aria-hidden="true">${tonePic(toneUnits(it.zh).map(toneOf), { guides: false })}</span></div>${fb()}</li>`;
     }).join("")}</ol>`;
     data.items = ex.items.map((it) => {
-      const sy = syllables(it.zh), tones = sy.map(toneOf);
+      const sy = toneUnits(it.zh), tones = sy.map(toneOf);
       return { zh: plainZh(it.zh), py: sy, tones, acc: tones.map((t, k) => (t === 3 && tones[k + 1] === 3 ? [3, 2] : [t])), desc: spokenDesc(tones) };
     });
   } else if (ex.type === "write" && ex.memory) {
@@ -371,4 +371,19 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
 ${body}${actions}</section>`;
 }
 
-function lowerFirst(s) { return s ? s[0].toLowerCase() + s.slice(1) : s; }
+// The syllables a tone item asks about: 儿化 儿 is not a syllable ("The -r joins the syllable: one beat, not two"), so
+// 哪儿 is one row, nǎr = 3, not nǎ + a light r (Audit 04 E4)
+export function toneUnits(text) {
+  const out = [];
+  for (const s of syllables(text)) if (/^r$/i.test(s) && out.length) out[out.length - 1] += "r"; else out.push(s);
+  return out;
+}
+// a word prompt is lowercase ("nǐ hǎo"), unless its first word is a proper noun, which keeps its capital
+// ("Zhōngguó", "Hànyǔ", "Lǐ Yǎ"; Audit 04 E9)
+function lowerFirst(s, zhText) {
+  if (!s) return s;
+  const src = String(zhText ?? "").replace(/\{\{([^|{}]+)\|[^{}]+\}\}/g, "$1").replace(/\(\((.+?)\)\)/g, "$1").replace(/<<(.+?)>>/g, "$1").replace(/\*\*|\^\^/g, "");
+  let first = null;
+  try { first = annotate(src).find((t) => t.zh); } catch { /* the line itself reports it */ }
+  return first && /^\p{Lu}/u.test(first.py) ? s : s[0].toLowerCase() + s.slice(1);
+}

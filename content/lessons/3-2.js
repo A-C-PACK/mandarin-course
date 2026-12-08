@@ -294,7 +294,7 @@ export default {
       model: [
         ["MA", "欢迎！你们吃什么？", "Welcome! What are you having?"],
         ["LEAH", "马师傅好！我想吃牛肉面。", "Hello, Mǎ shīfu! I'd like the beef noodles."],
-        ["MA", "大碗的？小碗的？", "A big bowl or a small one?"],
+        ["MA", "大碗的？小碗的？要鸡蛋吗？", "A big bowl or a small one? With an egg?"],
         ["LEAH", "大碗的，我不吃鸡蛋。我朋友要二十个饺子。", "A big one; I don't eat eggs. My friend will have twenty dumplings."],
         ["MA", "好！喝什么？", "OK! Anything to drink?"],
         ["LEAH", "两杯茶。可以给我们两{{双|pairs of}}{{筷子|chopsticks}}吗？", "Two teas. Could you give us two pairs of chopsticks?"],

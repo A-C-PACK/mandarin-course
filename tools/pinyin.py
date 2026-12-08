@@ -415,11 +415,17 @@ def _resolve_single(c, prev, nxt, lex):
             return "zhang3"
         return None
     if c == "只":
+        # cited alone (a word list, "个、只、口", a heading) it is the HSK 1 measure word zhī, not "only" (Audit 04 E1)
+        if (not prev or not prev.zh) and (not nxt or not nxt.zh):
+            return "zhi1"
         if pt and (pt[-1] in NUMERAL_CHARS or pt in {"每", "几"}):
             return "zhi1"
         if pt in {"这", "那", "哪"}:
             return "zhi1" if npos & {"n"} and not npos & {"v", "adv"} else "zhi3"
         return "zhi3"
+    # 转 alone is zhuǎn (pass on, transfer: 微信转你十一块); zhuàn only for turning round and round (转圈, 转转)
+    if c == "转":
+        return "zhuan4" if nt == "圈" or pt == "转" or nt == "转" else "zhuan3"
     if c == "种":
         if pnum or pt in {"各", "哪", "多少", "这", "那", "每"}:
             return "zhong3"
@@ -644,6 +650,10 @@ def _context_rules(toks, lex):
         # reduplicated one-syllable verbs: 看看 -> kànkan
         if prev and len(t.text) == 1 and prev.text == t.text and "v" in t.pos and "adj" not in t.pos:
             t.nums = [with_tone(t.nums[0], 5)]
+        # 早点 before a verb is 早 + 点(儿), "a bit earlier": two words (zǎo diǎn xiūxi), not 早点 "breakfast" (Audit 04 N10)
+        nxt = toks[k + 1] if k + 1 < len(toks) and toks[k + 1].zh else None
+        if t.text == "早点" and nxt and "v" in nxt.pos:
+            t.starts, t.hyph = [0, 1], [False, False]
 
     flat = _flat(toks)
     for i, (ti, si, c, n) in enumerate(flat):
@@ -759,7 +769,8 @@ def to_line(text, lex=None):
                 glue = False
     out = re.sub(r"\s+", " ", out).strip().replace("......", "...")
     # capitals start a sentence only: a colon doesn't end one, except before a quotation it opens
-    out = re.sub(r"(^[(\"]?|(?<!\.\.)[.?!]\s+[(\"]?|:\s+[\"(])([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
+    # (a "!" or "?" before an ellipsis still ends its sentence: "Kěyǐ!... Lái", Audit 04 E10)
+    out = re.sub(r"(^[(\"]?|(?<!\.\.)[.?!]\s+[(\"]?|[?!]\.\.\.\s+[(\"]?|:\s+[\"(])([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
                  lambda m: m.group(1) + m.group(2).upper(), out)
     # ...and after a speaker or field label: one or two words that are the whole sentence so far ("A: Nǐ hǎo.")
     out = re.sub(r"(^|[.?!]\s+)([(\"]?[^\s.?!:]+(?: [^\s.?!:]+)?):(\s+)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",

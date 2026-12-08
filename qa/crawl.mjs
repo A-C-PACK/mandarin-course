@@ -11,6 +11,7 @@
 //    English text with pinyin in it keeps one line height (no line taller than the block's line-height, a
 //    constant line pitch, list items and table cells sharing it), and closing punctuation sits against its
 //    word (no gap between the last character and the "。" in its ruby). Audit 03 §6, A3-C6.
+// 3b also checks that every tone item has one row per syllable, 儿化 儿 not counted (Audit 04 E4).
 // 4. Load time on a throttled connection (Chromium): every lesson and test, plus one page of every other type.
 // 5. A smoke test of the interactive parts (audio, exercises, progress export/import).
 // Writes qa/out/report.json (+ screenshots with --shots) and exits 1 on any failure.
@@ -296,6 +297,14 @@ if (BROWSERS.includes("chromium") && !PERF_ONLY) {
       return out.slice(0, 5);
     }, RAW.source);
     bad.forEach((b) => fail(`raw markup visible on ${p}: «${b}»`));
+    // a tone item has one row per syllable, and 儿化 儿 (pinyin "r") is not a syllable (Audit 04 E4)
+    const toneRows = await page.evaluate(() => [...document.querySelectorAll(".tone-item")].map((it) => {
+      const sy = [...it.querySelectorAll(".tone-reveal rt")].flatMap((rt) => { const s = [...rt.querySelectorAll("span[class^=t]")]; return s.length ? s.map((x) => x.textContent) : [rt.textContent]; })
+        .map((x) => x.replace(/[^\p{L}]/gu, "")).filter(Boolean);
+      const rows = it.querySelectorAll(".tone-row").length, real = sy.filter((x) => x !== "r").length;
+      return rows !== real ? `${it.querySelector(".tone-reveal")?.textContent.trim().slice(0, 20)}: ${rows} rows for ${real} syllables (${sy.join(" ")})` : null;
+    }).filter(Boolean));
+    toneRows.forEach((b) => fail(`tone item on ${p}: ${b}`));
     // table scroll-shadow covers must be the colour of what the table sits on (Audit 02: white bands)
     const covers = await page.evaluate(() => [...document.querySelectorAll(".gtable-wrap")].map((w) => {
       const probe = document.createElement("i"); probe.style.background = "var(--cover)"; w.appendChild(probe);

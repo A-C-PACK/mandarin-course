@@ -213,7 +213,7 @@ export default {
       { ch: "公", mean: "public", word: "公司", parts: [["八", "to divide"], ["厶", "private"]], memory: "To divide ([[=八]]) what is private ([[=厶]]): shared, public." },
       { ch: "司", mean: "to manage", word: "公司", memory: "A mouth ([[=口]]) giving orders under a sheltering hand. [[公司]] = company." },
       { ch: "住", mean: "to live, to stay", memory: "A person ([[=亻]]) + [[=主]] <<zhǔ>>, the master of the house, for the sound: where a person stays." },
-      { ch: "在", mean: "at, in; to be at", sound: "[[=才]] <<cái>> → <<zài>>: only the rhyme matches", memory: "Earth ([[=土]]) at the bottom: being somewhere on the ground. Learn it with [[住在]] and [[在公司工作]]." },
+      { ch: "在", mean: "at, in; to be at", sound: "[[=才]] <<cái>> → <<zài>>: close (same rhyme)", soundSrc: "《说文》：从土，才声", memory: "Earth ([[=土]]) at the bottom: being somewhere on the ground. Learn it with [[住在]] and [[在公司工作]]." },
       { ch: "儿", mean: "child; the <<-r>> ending", py: "ér", word: "哪儿", memory: "Two legs of a small child. After another syllable it becomes the <<-r>> sound: [[=哪儿]] <<nǎr>>, [[=一点儿]] <<yìdiǎnr>>." },
       { ch: "里", mean: "in, inside; village", py: "lǐ", word: "哪里", memory: "A field ([[=田]]) above the earth ([[=土]]): a village. In [[哪里]] it is said <<li>> and means “where”." },
       { ch: "汉", mean: "Han, Chinese", memory: "Water ([[=氵]]): the Han River gave its name to the Han dynasty and the Han people. [[汉语]] = Chinese." },

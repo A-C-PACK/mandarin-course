@@ -56,7 +56,7 @@ export default {
           title: "刘浩",
           messages: [
             { from: "刘浩", who: "LIU", text: "{李雅姐|Lǐ Yǎ jiě}，这是我的{{宿舍|dorm}}！", time: "20:12" },
-            { from: "李雅", who: "LEAH", me: true, text: "很好！你的{{宿舍|dorm}}在哪儿？", time: "20:13" },
+            { from: "李雅", who: "LEAH", me: true, text: "不错啊！你的{{宿舍|dorm}}在哪儿？", time: "20:13" },
             { from: "刘浩", who: "LIU", text: "在四川大学里。我们{{宿舍|dorm}}有四个人。桌子都在{{床|bed}}下边。", time: "20:14" },
             { from: "李雅", who: "LEAH", me: true, text: "你们有电视吗？", time: "20:15" },
             { from: "刘浩", who: "LIU", text: "没有电视，有电脑！{{宿舍|dorm}}附近有一个超市、一个书店和很多饭店。", time: "20:15" },

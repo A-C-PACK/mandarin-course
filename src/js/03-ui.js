@@ -45,10 +45,13 @@ function canonPy(s) {
 }
 var HAN = /[\u3400-\u9fff]/;
 /** "ok", "tones" (right syllables, wrong tones: pinyin only), or "no". */
+// 有点儿 / 有点, 一点儿 / 一点, 一会儿 / 一会: Mainland speakers write and say both, so a key with the 儿 accepts
+// the form without it, and the other way around (Audit 04 E11)
+function noEr(s) { return s.replace(/(点|会)儿/g, "$1"); }
 function grade(given, accepted, pinyin) {
   var g = normZh(given);
   if (!g) return "no";
-  for (var i = 0; i < accepted.length; i++) if (g === normZh(accepted[i])) return "ok";
+  for (var i = 0; i < accepted.length; i++) if (g === normZh(accepted[i]) || noEr(g) === noEr(normZh(accepted[i]))) return "ok";
   if (pinyin && !HAN.test(given)) {
     var c = canonPy(given);
     for (i = 0; i < pinyin.length; i++) {

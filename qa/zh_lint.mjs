@@ -9,6 +9,8 @@
 //  - pinyin is written by word (GB/T 16159, DESIGN §4): a lexicon word written as one pinyin word (huānyíng,
 //    wǎn'ān, nǎr) must never appear spelled syllable by syllable ("huān yíng") in a {字|pīnyīn} override, a
 //    [[字]] <<pīnyīn>> pair, the tone gym (content/tonegym), or the built site's tooltips, gym and 复习 deck
+//  - a character card's sound part is sourced: a content sound note has soundSrc, and every built "Sound part"
+//    row passes build/lesson.mjs soundPartOK (Audit 04 E5–E7)
 //  - US English: British spellings and words from the Spanish course's list
 import fs from "node:fs";
 import path from "node:path";
@@ -17,6 +19,7 @@ import vm from "node:vm";
 import { pathToFileURL } from "node:url";
 import { zh, zhProblems, plainZh, lexicon, splitPinyin } from "../build/zh.mjs";
 import * as PY from "../build/pinyin.mjs";
+import { soundPartOK } from "../build/lesson.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const files = [];
@@ -74,6 +77,7 @@ function checkWordPy(z, p, w) {
   const hay = toneless(p);
   for (const t of toks) {
     if (!t.zh || [...t.text].length < 2) continue;
+    if (/\s/.test(t.py)) continue;   // the engine itself writes it as two words here (早点 + verb: zǎo diǎn xiūxi)
     const f = spacedForm(t.text);
     // a name that happens to be a word too (高峰 Gāo Fēng, not gāofēng "peak") is written as a name
     const at = f ? hay.indexOf(toneless(f)) : -1;
@@ -118,6 +122,7 @@ function checkPy(p, w) {
 }
 function isEnglish(s) { return /[A-Za-z]{2,}/.test(s.replace(/\[\[.*?\]\]|<<.*?>>|\(\(.*?\)\)|\{[^{}]*\}/g, "").replace(/Leah|Fiona|WeChat|ID|HSK|[A-Z]：/g, "")); }
 
+const SOURCED = new Set();   // characters whose card's sound note names its source
 function walk(o, f, key = "", pathk = "") {
   if (typeof o === "string") {
     if (!o.trim()) return;
@@ -132,6 +137,11 @@ function walk(o, f, key = "", pathk = "") {
     return o.forEach((x, i) => walk(x, f, key, `${pathk}[${i}]`));
   }
   // a character card names its reading (py), so a polyphone alone (还 hái, 得 dé) is checked with that reading
+  // a character card's own sound-part note must cite where the analysis comes from (Audit 04 E6/E7)
+  if (o && typeof o === "object" && typeof o.ch === "string" && typeof o.sound === "string") {
+    if (!o.soundSrc) issues.push(`${where(f, pathk)}: character card ${o.ch}: a sound part note needs soundSrc (the source of the analysis, e.g. 《说文》), or leave it out`);
+    else SOURCED.add(o.ch);
+  }
   if (o && typeof o === "object" && typeof o.ch === "string" && typeof o.py === "string") { checkZh(`{${o.ch}|${o.py}}`, where(f, `${pathk}.ch`)); for (const k in o) if (k !== "ch" && !SKIP_KEYS.has(k)) walk(o[k], f, k, `${pathk}.${k}`); return; }
   if (o && typeof o === "object") for (const k in o) if (!SKIP_KEYS.has(k)) walk(o[k], f, k, pathk ? `${pathk}.${k}` : k);
 }
@@ -160,8 +170,26 @@ if (fs.existsSync(path.join(DIST, "assets", "gym.js"))) {
   const G = js("gym.js", "GYM");
   for (const it of [...Object.values(G.pairs).flat(), ...G.sandhi]) checkWordPy(it.w, it.py.map((x, i) => (i ? (it.j ? it.j[i - 1] : " ") : "") + x).join(""), `${path.relative(ROOT, DIST)}/assets/gym.js`);
   for (const c of Object.values(js("deck.js", "DECK"))) if (c.py) checkWordPy(c.z, c.py, `${path.relative(ROOT, DIST)}/assets/deck.js ${c.z}`);
+  // every "Sound part" row on a built card is either sourced in content or passes soundPartOK (Dong Chinese marks the
+  // part as the sound part, and it still sounds the same or rhymes): no other sound claims (Audit 04 E5–E7)
+  let nSound = 0;
+  for (const p of pages) for (const m of fs.readFileSync(p, "utf8").matchAll(/<article class="charcard" id="cc-([^"]+)">[\s\S]*?<span class="(t\d)">([^<]+)<\/span>[\s\S]*?<\/article>/g)) {
+    if (!m[0].includes("<dt>Sound part</dt>")) continue;
+    nSound++;
+    if (!SOURCED.has(m[1]) && !soundPartOK(m[1], m[3])) issues.push(`${path.relative(ROOT, p)} card ${m[1]}: a "Sound part" row the sources don't support (build/lesson.mjs soundPartOK)`);
+  }
   if (!nTips) issues.push(`${path.relative(ROOT, DIST)}: no gloss tooltips found (has the tooltip markup changed? update qa/zh_lint.mjs)`);
 } else console.log(`note: ${path.relative(ROOT, DIST)}/ not built; tooltip, gym and deck pinyin not checked (npm run draft first)`);
+
+// engine regressions (Audit 04): a glossed word keeps its context; 儿化 is one tone syllable; 只 alone is zhī
+{
+  const rt = (h) => [...h.matchAll(/<rt[^>]*>([\s\S]*?)<\/rt>/g)].map((m) => m[1].replace(/<span class="ps"[\s\S]*?<\/span>/g, "").replace(/<[^>]+>/g, ""));
+  const cases = [["猫在我的{{床|bed}}上！", (r) => r.includes("shang！") || r.includes("shang"), "上 after a glossed noun is light (E3)"],
+    ["个、只、口", (r) => r.includes("zhī"), "只 cited alone is zhī (E1)"]];
+  for (const [z, ok, what] of cases) { const r = rt(zh(z)); if (!ok(r)) issues.push(`engine: ${what}: «${z}» gives ${r.join(" ")}`); }
+  const { toneUnits } = await import("../build/exercises.mjs");
+  if (toneUnits("哪儿").length !== 1 || toneUnits("儿子").length !== 2) issues.push(`engine: 儿化 must be one tone syllable (哪儿 ${toneUnits("哪儿")}, 儿子 ${toneUnits("儿子")}) (E4)`);
+}
 
 // US English (the Spanish course's list, which audits 03 and 05 built up)
 const UK = /\b(neighbour\w*|colour\w*|favourite\w*|practis(e|ed|es|ing)|travell\w*|cancell(ed|ing)|centre|metres?|theatre|programme|organis\w*|realis(e|ed|es|ing)|apologis\w*|recognis\w*|licence|learnt|whilst|at (the )?weekends?|mobile phone|holiday maker|home town|trousers|public transport(?!ation)|(ask for|pay|bring|split) the bill|timetables?|fill in (this|the|a)( \w+)? form|has got|have got|towards|football|car park|rubbish|lorry|petrol|post ?code|mum|flat(mate)?s?(?= in| on| above| across)|ground floor|queue|grey|analys(e|ed|es|ing)|enrol\b|tyres?|aeroplane|maths|(the )?other way round|in (square )?brackets|to revise|lift(?="))\b/i;

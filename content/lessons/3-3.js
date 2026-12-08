@@ -172,7 +172,7 @@ export default {
         { text: "我___吃饺子。", answers: ["喜欢", "爱"], en: "I like (eating) dumplings.", why: "[[喜欢]] + verb ([[爱]] works too)." },
         { text: "你___这个菜怎么样？", answers: ["觉得"], en: "What do you think of this dish?", why: "[[你觉得…怎么样？]] asks for an opinion." },
         { text: "这个苹果___好吃！", answers: ["真", "非常", "很"], en: "This apple is so good!", why: "[[真]] + adjective makes an exclamation ([[非常]] or [[很]] work too)." },
-        { text: "这个___辣，我{{不太|not very much}}喜欢。", answers: ["有点儿"], en: "This is a bit spicy; I don't like it much.", why: "[[有点儿]] + adjective: a bit, for something unwelcome." },
+        { text: "这个___辣，我{{不太|not very much}}喜欢。", answers: ["有点儿", "有点"], en: "This is a bit spicy; I don't like it much.", why: "[[有点儿]] + adjective: a bit, for something unwelcome." },
         { text: "我们去吃牛肉面___！", answers: ["吧"], en: "Let's go and have beef noodles!", why: "[[吧]] at the end makes a suggestion." },
         { text: "___喝{{凉水|cold water}}！", answers: ["不要"], en: "Don't drink cold water!", why: "[[不要]] + verb = don't." },
       ],

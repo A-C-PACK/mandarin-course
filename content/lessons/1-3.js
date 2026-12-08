@@ -80,7 +80,7 @@ export default {
           ["LEAH", "我今年二十七岁。", "I'm twenty-seven."],
           ["WULIN/Wú Lín/吴", "我？我二十五。", "Me? I'm twenty-five."],
         ],
-        watch: "In a plain statement, don't add [[是]]: [[我是二十七岁]] is a common learner mistake. For someone much older, [[多大]] is too casual: people say [[您多大{{年纪|age}}？]] (literally “how great is your age?”).",
+        watch: "In a plain statement, don't add [[是]]: [[我是二十七岁]] is a common learner mistake. For someone much older, [[多大]] is too casual: people say [[您多大{{年纪|age}}了？]] (literally “how great is your age?”).",
       },
       {
         title: "[[的]] (my, your), [[这个]], and [[第一个]]",
@@ -125,12 +125,12 @@ export default {
     {
       type: "choice", lang: "zh", title: "Which question do you ask?",
       items: [
-        { q: "You want to know a five-year-old child's age.", options: ["你几岁？", "你多少岁？", "你的号码多大？"], answer: 0,
+        { q: "You want to know a five-year-old child's age.", options: ["你几岁？", "你几个岁？", "你的号码多大？"], answer: 0,
           why: "For a small child, [[几岁]].",
-          whyWrong: [null, "[[多少岁]] is heard, but with children people say [[几岁]].", "That asks how big your number is: it makes no sense."] },
+          whyWrong: [null, "[[岁]] counts the years itself: no [[个]] before it. ([[你多少岁？]] is fine too, but with a small child people say [[几岁]].)", "That asks how big your number is: it makes no sense."] },
         { q: "You want to know a colleague's age (about 30).", options: ["你今年多大？", "你今年几号？", "你今年多少？"], answer: 0,
           why: "For an adult of your age, [[多大]].",
-          whyWrong: [null, "[[几号]] asks “which number” (a day, a room), not age.", "[[多少]] alone needs a noun: it doesn't ask an age."] },
+          whyWrong: [null, "[[几号]] asks “which number” (a day, a room), not age.", "Without [[岁]], [[你今年多少？]] doesn't say what you are counting; ask an adult [[多大]] (or [[多少岁]])."] },
         { q: "You want someone's phone number.", options: ["你的电话号码是多少？", "你的电话号码几个？", "你的电话多大？"], answer: 0,
           why: "Ask any number with [[多少]].",
           whyWrong: [null, "[[几个]] asks how many; a phone number takes [[是多少]].", "[[多大]] asks age or size, not a number."] },
@@ -205,7 +205,7 @@ export default {
       { ch: "写", mean: "to write", memory: "A cover ([[=冖]]) over [[=与]]: picture a hand writing under a lamp." },
       { ch: "码", mean: "number, code", word: "号码", memory: "Stone ([[=石]]) + horse ([[=马]] <<mǎ>>, the sound). Memory trick: counting with stones. [[号码]] = number." },
       { ch: "家", mean: "home, family", word: "大家", memory: "A pig ([[=豕]]) under a roof ([[=宀]]): a home with food. [[大家]] = the big family: everybody." },
-      { ch: "题", mean: "topic, question", word: "问题", radical: "[[=页]] head", sound: "[[=是]] <<shì>> → <<tí>>: an old hint that no longer works", memory: "[[=是]] <<shì>> + head ([[=页]]): first the forehead, then the heading of a text, a topic. [[问题]] = question." },
+      { ch: "题", mean: "topic, question", word: "问题", radical: "[[=页]] head", sound: "[[=是]] <<shì>> → <<tí>>: an old hint that no longer works", soundSrc: "《说文》：从页，是声", memory: "[[=是]] <<shì>> + head ([[=页]]): first the forehead, then the heading of a text, a topic. [[问题]] = question." },
       { ch: "幺", mean: "tiny; one (when reading numbers)", py: "yāo", memory: "A tiny twisted thread: small, the youngest. Reading numbers aloud, it stands for 1: [[幺三八]]." },
     ],
     spotlight: {

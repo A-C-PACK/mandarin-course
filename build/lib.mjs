@@ -25,7 +25,10 @@ export function md(s) {
   let t = String(s ?? "")
     .replace(/\[\[#(.+?)\]\]/g, (_, x) => hold(`<span class="zh zi trad" lang="zh-Hant">${esc(x)}</span>`))
     .replace(/\[\[=(.+?)\]\]/g, (_, x) => hold(`<span class="zh zi" lang="zh-Hans">${zhBare(x)}</span>`))
-    .replace(/\[\[(.+?)\]\]/g, (_, x) => hold(zhs(x, "zi")))   // zi: inline in English, never taller than its line (app.css)
+    // zi: inline in English, never taller than its line (app.css). An opening bracket right before it and closing
+    // punctuation right after it ("…work ([[住在玉林]], [[在公司工作]])") travel with the first and last word, so a
+    // line never ends on a lone "(" or starts with ")" or ",", and the pinyin overhangs them (Audit 04 C6)
+    .replace(/(\()?\[\[(.+?)\]\]([),;:.!?]+(?=\s|$))?/g, (_, o, x, t) => hold(zhs(x + (t || ""), "zi", o || "")))
     .replace(/<<(.+?)>>/g, (_, x) => hold(pySpan(x)));
   t = esc(t)
     .replace(/_\[(.+?)\]_/g, "<i>$1</i>")

@@ -444,6 +444,25 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
   applied to Unit 5 (只 zhī explicit, no unsourced sound-part rows, no 儿化 tone items, proper nouns
   capitalized, keys accept 什么 for phone numbers). Rubric review and native-editor read fixed (D88).
 
+- **2026-12-08** AUDIT 04 fixes (D89). **Chinese errors, at their cause:** E1 只 cited alone is the measure word
+  *zhī* (resolveSingle, both generators): 2.1/3.1 headings and word lists, the deck card; clip `d83fee90ecc3` to
+  re-record. E3 a `{{gloss}}` word is read with its neighbors, so 床上 is *chuáng shang*. E4 儿化 is one tone
+  syllable (toneUnits): 这儿/那儿/哪儿 tone items in 2.2 and u02, tone pictures, and the gym's pair list. E5–E8
+  sound parts: the card works out the match itself (no j = x), names a sound part only when Dong Chinese marks it
+  as one and it still sounds the same or rhymes (分, 国 lose the row; 现 says "close (same rhyme)"), content notes
+  cite 《说文》 (在, 题); 月 is 肉月旁 only where the sources say flesh (朋 has no radical name now, 期 is 月字旁).
+  E9 word prompts keep a proper noun's capital (Zhōngguó, Hànyǔ). E10 a capital after "！……". E2 今年是二〇二六年.
+  E11 有点 and 有点儿 (一点/一点儿, 一会/一会儿) both accepted everywhere (grade()). **Naturalness:** N1 你回杭州吗？/
+  不回。国庆节回去。; N3/N5/N6/N11 jiǎozidiàn, Wēixìnhào, bàomíngbiǎo, dǎzì, 幺 num (extra_words); N4 您多大年纪了？;
+  N7 对，他是医生 and 你是说我外婆？; N8 group 这、那、哪; N9 桌 card; N10 zǎo diǎn xiūxi (早点 + verb); N12 documented
+  (CONTENT_GUIDE §9); N13 不错啊！; N14 微信转你 (转 alone zhuǎn); N15 two turns. N2 left as is (the audit calls
+  it OK). **C4:** 4.1 word bank has 去年/明年; 3.2 model asks 要鸡蛋吗？; 2.1 model 这是我家人！; 1.3 distractor
+  你几个岁？ and true feedback for 你今年多少？; 4.2 累 glossed. **C6:** "(" travels with the first word and ")" ","
+  with the last word of inline Chinese (md); a formula's "+" travels with the next slot; test transcripts write
+  "Name:" as one label. The 桌子 上 gap is the word gap plus *shang*'s overhang; left. **Tests:** 12 pinyin cases,
+  lint rules for unsourced sound parts and engine regressions, a crawl check that no tone item has a row for 儿
+  (fails on HEAD: 5 items in 2.2). Audio to redo: docs/RERECORD_A4.md (7 new lines, 1 retake, 5 re-keys).
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -992,6 +1011,13 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
   translated 李雅姐 as "Lǐ Yǎ" since 2.1, with the register explained in 2.1's notes. (5) The visually hidden
   ": " in exercise headings is the engine's screen-reader separator, not a stray space. (6) 北京, 成都,
   杭州 in the exam are listed names (always shown with pinyin), not taught characters.
+
+- **D89 What a character card may claim, and polyphones cited alone** (Audit 04). A sound part is named only when the
+  data marks it as the sound part (Dong Chinese role "sound" or "sound+meaning") and its reading is still the same
+  syllable or rhymes; the course computes that match itself. A sound note written in content needs `soundSrc`.
+  Otherwise the card names the parts and says nothing about sound: leaving a claim out is better than one the
+  course can't support. The radical-name list is kept, except 月, whose name depends on what the 月 was. A
+  polyphone cited alone takes the reading the course teaches (只 zhī), and 儿化 is never a syllable in tone work.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on
