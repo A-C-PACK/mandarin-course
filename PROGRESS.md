@@ -75,25 +75,6 @@
   哪里 英语 个 么 女士 公司 问题 汉语 医生 加拿大, plus 温 再见 不去 from the tone gym).
   Next: a digit-aware transcript check in tools/audio.py, then `--ids` re-records.
 
-- **2026-12-07** F9 images for Unit 1 and F11 phone snapshot (resumed after the reboot
-  killed the first images agent; its uncommitted edits reviewed and kept: DESIGN §7 stem as
-  rendered, Leah's freckles and "European-American" after test-u04-B drifted, the
-  meta-device loader in `tools/ideogram_lean.py`, which brings Ideogram's peak memory from
-  ~21 GB to ~6 GB and so fits beside the TTS/Whisper agent; out-of-memory still waits 3 min
-  and retries). **Accepted:** u01, l1-1, l1-2, l1-3 (Unit 1 is image-complete) and hero; style
-  tests settled at 8 (D53). **Retouched** (D54): l1-2 (two framed menu boards with
-  dash-and-stroke rows, a seal-like red stamp, a counter stand with text bars), l1-3 (a
-  wall note with two text rows), u01 (an "Ae"-like squiggle, a dotted label box and hatch
-  marks on the creature-sketch pinboard). **Rejected so far:** test-hero-A (two-glyph shop
-  sign), test-u04-A, test-u04-B (Leah's face drifted East Asian). Found: test-u03-A first
-  came out identical to B because A relied on the default style, which had become B; every A
-  test now states its style. Alt text: hero and unit covers now take their alt from
-  `art/scenes.json` (D55); 1-1's alt described a handshake at a reception desk and 1-2's
-  mentioned name cards, neither in the picture: both rewritten to match the renders.
-  **F11:** `tools/status.py` parsed only the first lesson of each unit (its regex stopped
-  at the first `] }`); fixed, plus a "units complete" card. `status/snapshot.html` is one
-  self-contained file (~175 KB, thumbnails inlined). Images still to make: u00, l0-1, l0-2
-  (Unit 0, now written) and each later unit's with that unit.
 - **2026-12-07** Unit 0 content: lessons 0.1 (四个声调: initials by place of articulation,
   four tones + light tone, tone marks and tone numbers, numbers 一–十, 妈妈/马, stroke basics,
   Mandarin/Putonghua/汉语/中文) and 0.2 (拼音和汉字: greetings in pairs, finals and spelling
@@ -116,6 +97,42 @@
   card syllables 谢 客 再 见 对 没 关 系 中) plus 13 Serena clips that exist and passed but now
   register as kind `word` / joined pinyin first (五 七 八 妈 马 大 气 起 文 妈妈 再见 谢谢 中国):
   `tools/audio.py` trainer import re-keys them without TTS.
+- **2026-12-07** F9 images for Unit 1 and F11 phone snapshot (resumed after the reboot
+  killed the first images agent; its uncommitted edits reviewed and kept: DESIGN §7 stem as
+  rendered, Leah's freckles and "European-American" after test-u04-B drifted, the
+  meta-device loader in `tools/ideogram_lean.py`, which brings Ideogram's peak memory from
+  ~21 GB to ~6 GB and so fits beside the TTS/Whisper agent; out-of-memory still waits 3 min
+  and retries). **Accepted:** u01, l1-1, l1-2, l1-3 (Unit 1 is image-complete) and hero; style
+  tests settled at 8 (D53). **Retouched** (D54): l1-2 (two framed menu boards with
+  dash-and-stroke rows, a seal-like red stamp, a counter stand with text bars), l1-3 (a
+  wall note with two text rows), u01 (an "Ae"-like squiggle, a dotted label box and hatch
+  marks on the creature-sketch pinboard). **Rejected so far:** test-hero-A (two-glyph shop
+  sign), test-u04-A, test-u04-B (Leah's face drifted East Asian). Found: test-u03-A first
+  came out identical to B because A relied on the default style, which had become B; every A
+  test now states its style. Alt text: hero and unit covers now take their alt from
+  `art/scenes.json` (D55); 1-1's alt described a handshake at a reception desk and 1-2's
+  mentioned name cards, neither in the picture: both rewritten to match the renders.
+  **F11:** `tools/status.py` parsed only the first lesson of each unit (its regex stopped
+  at the first `] }`); fixed, plus a "units complete" card. `status/snapshot.html` is one
+  self-contained file (~175 KB, thumbnails inlined). Images still to make: u00, l0-1, l0-2
+  (Unit 0, now written) and each later unit's with that unit.
+- **2026-12-07** Unit 1 audio QA finished and page weight cut. **Audio** (D45): digit
+  normalization and the proper-name rule in `tools/transcript.py` (21 unit tests), wired into
+  `tools/audio.py` (records carry `status`; `--listen` writes docs/AUDIO_LISTEN.md;
+  `--qa --ids`); 21 failing clips re-recorded (Serena words with up to 20 seeds and, for
+  学生 什么 经理 哪里 么, other carrier sentences). All 539 Unit 1 clips: 537 pass, 1
+  pass-with-note (Carter是姓吗？), 1 waived (什么, reasons in D45); `--verify` 539/539 against
+  the committed Unit 1 manifest. **Load time** (D46): CJK fonts split into unicode-range
+  chunks per page group; Unit 1 test page on throttled 3G 1988 → ~1425 ms (budget 1500), and
+  every other page except tones (unchanged, ~1505) got faster.
+- **2026-12-07** Unit 0 audio: the 13 Serena clips Unit 0 now registers first as `word`
+  (joined pinyin) re-keyed by `--import-trainer` without TTS (plus 5 new trainer syllables),
+  75 new clips recorded (LEAH, VARIOUS_F/M, ZHANG, NARRATOR, Serena). Two takes of the tone
+  drill 妈、麻、马、骂 can't pass the transcript check (D57) and are waived. **Units 0 + 1,
+  619 clips: 615 pass, 1 pass-with-note (Carter是姓吗？), 3 waived (什么; 妈、麻、马、骂 ×2),
+  0 fail**; `--verify` 619/619; docs/AUDIO_LISTEN.md lists the 4 for Austin's ear. Full build:
+  0 clips unrecorded (only image l0-2 still missing, the images agent's).
+
 - **2026-12-07** Unit 0 images: u00, l0-1, l0-2 accepted (Units 0 and 1 image-complete).
   Scenes rewritten to the TIMELINE first (D58): l0-1 now shows Leah by the baggage belt
   waiting for her suitcase (the lesson's moment; the old prompt had her suitcase already),
@@ -279,21 +296,46 @@
   李雅，好名字！ and 你叫我孙老师 stay (natural from an older speaker); the measure word the
   lexicon shows beside a noun in word lists (位, 家, 部) is reference, not forward use;
   test section labels (听力 …) are course labels shown with English (D19).
-
-- **D53 Illustration style B, "no outlines"** (DESIGN §7): 4 scenes × 2 styles on the same
-  seeds (hero, l1-1, u04, u03); B is flatter and quieter and closer to the stem; A (the
-  Spanish course's thin warm-brown contours) looks sketchier and emptier. Both still draw
-  some contour lines; the difference is weight, not presence.
-- **D54 Retouch small writing-prone surfaces rather than re-roll**: when a render is good
-  except for marks on a small plain surface (menu board, wall note, label, pinboard), the
-  marks are painted out with `tools/images.py retouch ID x0,y0,x1,y1[,pct]` (fill = median
-  of the surface's lighter pixels plus matching grain; pct 25 for toned paper), the
-  untouched render kept as `art/raw/ID_orig.png` and the boxes named in the verdict. A new
-  seed costs ~4.5 min and redraws faces and hands, which drift; a mark on a person, hand,
-  or anything larger than a small panel still means `reject`.
-- **D55 Image alt text lives with the scene**: hero and unit-cover alt come from
-  `art/scenes.json` (written after the render is checked); a lesson's alt stays in its
-  content file and is checked against the render when the image is accepted.
+- **D45 Audio QA: digit normalization and a proper-name rule** (`tools/transcript.py`,
+  unit-tested in `tools/test_transcript.py`). Before the transcript is compared, the heard
+  text is normalized: digit runs Whisper writes (138 2657 0418, 108) become the script's
+  reading (幺三八… digit by digit, or 一百零八 / 两千 as a number, whichever the script
+  uses), 〇 is 零, a heard 一 where the script says 幺 counts as 幺, a lone full-width
+  digit or letter (我叫陈静９欢迎９: Whisper's garbled 。) is punctuation, and an echo of
+  the Whisper prompt (…，使用简体中文) is dropped. **Name rule:** a line that fails only
+  because a listed proper name (data/src/names.txt; audio/names.json for Latin names and
+  their usual transliterations) was heard as a nasal-final near-homophone with the same
+  initial and tone (陈进 *Chén Jìn* for 陈静 *Chén Jìng*) or as a listed transliteration
+  at the name's place (卡特 for Carter) passes as **pass-with-note** only if a second
+  Whisper pass, prompted with the name, writes the name itself and meets the normal
+  thresholds. Whisper can't know a name, so without this the clip can never pass; with it,
+  a human still checks: `tools/audio.py --listen` writes docs/AUDIO_LISTEN.md. No threshold
+  changed. Records now carry `status` (pass / pass-with-note / fail). Also fixed: the
+  word-pinyin splitter allowed a/o/e syllables inside a word (Jiānádà split as *jiān á dà*);
+  pinyin needs an apostrophe there, so it now splits *jiā ná dà*.
+  **Retakes** (same thresholds): more seeds for `--attempts` up to 20; a lone full-width
+  glyph rule as above; `audio/pronounce.json` "carriers" gives a word another carrier
+  sentence when 这个词读作：X。 fails it (学生: Serena says *xuéshēng* there but *xuésheng*
+  after 他是一个：; 经理, 哪里, 么 passed after a statement carrier/instruction). **什么 is
+  waived** (`audio/qa_waivers.json`, honored by the build and `--verify`): ~90 takes with 8
+  carriers, instructions or a 神么 stand-in all fail the two-syllable tone check (the first
+  half falls, the rise lands on 么, question-like); best take kept, listed for an ear in
+  docs/AUDIO_LISTEN.md. Result for the 539 Unit 1 clips: 537 pass, 1 pass-with-note
+  (Carter是姓吗？), 1 waived (什么); 陈静 now passes outright once the ９ glitch is read as
+  punctuation.
+- **D46 CJK fonts in unicode-range chunks** (`build/fonts.mjs`). One subset per face held
+  every character on the site, so each page downloaded all 573 Sans characters and, if it
+  had one WenKai character, all 426 WenKai ones (Unit 1 test: 127 characters used, 191 KB
+  of CJK fonts fetched). Now characters used by the same set of pages form a group, and
+  groups are merged greedily while the summed cost over pages (4 KB per file + 160 B per
+  character downloaded) goes down, at most 24 chunks per face. Each @font-face declares its
+  chunk's exact unicode-range, so a page fetches only the chunks it renders; each page
+  preloads the Sans 400 chunks its own HTML needs (tones.html also the tone gym's), and
+  Fraunces (every h1) is preloaded. Total CJK 229 KB (was 191; budget 600). Unit 1 test
+  page needs 57 KB of CJK fonts (8 chunks). Throttled load (qa/crawl.mjs profile, ms,
+  before → after): test/unit-1 1988 → ~1425, index 1731 → 1483, lesson 1-1 1985 → ~1895,
+  1-2 2022 → ~1897, 1-3 1887 → ~1710, review 1542 → 1147, patterns 1543 → 1147,
+  tones 1520 → ~1505, progress 1474 → 1080, how-it-works 1645 → 1281, unit/1 1474 → 1170.
 
 - **D47 Unit 0 is a full nine-step lesson pair** (DESIGN §8 allowed a reduced step list; the
   engine and the rubric expect all nine): 读 is a counting rhyme and tongue twisters (0.1) and a
@@ -317,18 +359,43 @@
   hint example (xìng), the register chip wrap and cramped 4-column tables at 390 px are
   site-wide UI matters for the next audit's fix list, not Unit 0 content. 去哪儿 stays
   (Putonghua standard). Writing in 0.1 stays a pinyin list (the role play is the output).
+- **D53 Illustration style B, "no outlines"** (DESIGN §7): 4 scenes × 2 styles on the same
+  seeds (hero, l1-1, u04, u03); B is flatter and quieter and closer to the stem; A (the
+  Spanish course's thin warm-brown contours) looks sketchier and emptier. Both still draw
+  some contour lines; the difference is weight, not presence.
+- **D54 Retouch small writing-prone surfaces rather than re-roll**: when a render is good
+  except for marks on a small plain surface (menu board, wall note, label, pinboard), the
+  marks are painted out with `tools/images.py retouch ID x0,y0,x1,y1[,pct]` (fill = median
+  of the surface's lighter pixels plus matching grain; pct 25 for toned paper), the
+  untouched render kept as `art/raw/ID_orig.png` and the boxes named in the verdict. A new
+  seed costs ~4.5 min and redraws faces and hands, which drift; a mark on a person, hand,
+  or anything larger than a small panel still means `reject`.
+- **D55 Image alt text lives with the scene**: hero and unit-cover alt come from
+  `art/scenes.json` (written after the render is checked); a lesson's alt stays in its
+  content file and is checked against the render when the image is accepted.
+
 - **D56 The smoke walk-through follows the first lesson whatever it is** (`qa/smoke.mjs`):
   Unit 0 made 0.1 the first lesson, and four checks assumed 1.1 (a visible first `rt`, the
   answer "shen2me5", the phrase 你叫什么名字, a finished lesson with a pattern). Now the
   checks read their answers from the page's own lesson data (gap answer converted to tone
   numbers, say-it answer without punctuation), look for a visible ruby, and finish the first
   lesson that teaches a pattern before opening 句型 practice.
+- **D57 Tone-drill lines are chosen by per-syllable tone fit and waived** (`audio/qa_waivers.json`):
+  Whisper writes a lone *ma* by frequency (妈, almost never 麻), so 妈、麻、马、骂 can't
+  pass a transcript check whatever the voice says. A take is kept only when, split at its
+  pauses, each syllable fits its tone by Sixty Radicals' single-syllable rule (measured
+  from the voice's own pitch) and it passes the pitch-drift and speaker checks; the record
+  stays `ok: false` with `syllable_tones_fit`, the waiver gives the reason, and the clip is
+  listed in docs/AUDIO_LISTEN.md. No threshold changed.
 - **D58 Scene prompts follow the lesson's moment in docs/TIMELINE.md**, checked before
   rendering (what the person holds, where they stand, what time of day), and a unit cover
   shows a different moment from any of its lesson scenes. Taxi roof lights and number
   plates are named blank in every prompt that has a taxi.
 
 ## For Austin to review
+- **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check
+  could fully pass: Carter是姓吗？ (name rule), the Serena word 什么, and 妈、麻、马、骂 by
+  Leah and Hú lǎoshī. Say which to re-record.
 - **Voices (F8)**: listen to `voices/auditions/index.html` (one file, all clips inlined;
   "Copy my choices" gives text to paste back). Cast: Leah = preset vivian, Chén Jìng =
   designed D4, Zhāng āyí = D3, Liú Hào = D1, Zhōu Míng = preset uncle_fu, Mǎ shīfu = D2,

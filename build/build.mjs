@@ -151,7 +151,8 @@ function layout({ title, depth = 0, page, current, body, desc = "", data = {}, l
 <meta name="description" content="${esc(desc || "A complete self-study Mandarin Chinese course from zero to HSK 3: listening, reading, speaking and writing, with tones, characters and spaced review.")}">
 <meta name="theme-color" content="#FAF7F2">
 <link rel="preload" href="${r}fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${r}fonts/__SANS400__" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${r}fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+__SANS400__
 <link rel="stylesheet" href="${r}assets/app.css?v=${VERSION}">
 <link rel="icon" href="${r}assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="${r}manifest.webmanifest">
@@ -555,10 +556,15 @@ writeFile("manifest.webmanifest", JSON.stringify({ name: "开口说 Kāikǒu shu
 const fonts = await buildFonts(DIST);
 const css = fonts.css + "\n" + fs.readFileSync(path.join(ROOT, "src", "styles", "app.css"), "utf8");
 writeFile("assets/app.css", css);
-// the preload link points at the hashed Sans 400 file
 const pages = [];
 (function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (f.endsWith(".html")) pages.push(path.relative(DIST, p)); } })(DIST);
-for (const p of pages) { const f = path.join(DIST, p); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace(/__SANS400__/g, fonts.files.sans400)); }
+// each page preloads the Sans 400 chunks its own characters need (D46)
+for (const p of pages) {
+  const f = path.join(DIST, p);
+  const r = "../".repeat(p.split("/").length - 1);
+  const links = fonts.sans400For(p).map((n) => `<link rel="preload" href="${r}fonts/${n}" as="font" type="font/woff2" crossorigin>`).join("\n");
+  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace(/__SANS400__\n?/g, links ? links + "\n" : ""));
+}
 
 // audio: copy recorded clips that are used; write the manifest of lines to record
 fs.mkdirSync(path.join(DIST, "audio"), { recursive: true });
@@ -573,7 +579,7 @@ if (DRAFT && !process.env.OUT) {
 
 // service worker: precache the shell and every page
 const shell = [...pages, `assets/app.css?v=${VERSION}`, `assets/app.js?v=${VERSION}`, `assets/deck.js?v=${VERSION}`, `assets/gym.js?v=${VERSION}`, "assets/hanzi-writer.min.js", "assets/icon.svg",
-  "fonts/fraunces.woff2", "fonts/source-sans-3.woff2", "fonts/source-sans-3-italic.woff2", ...Object.values(fonts.files).map((f) => "fonts/" + f)];
+  "fonts/fraunces.woff2", "fonts/source-sans-3.woff2", "fonts/source-sans-3-italic.woff2", ...Object.values(fonts.files).flat().map((f) => "fonts/" + f)];
 writeFile("sw.js", fs.readFileSync(path.join(ROOT, "src", "sw.js"), "utf8").replace("__VERSION__", VERSION).replace("__SHELL__", JSON.stringify(shell)));
 writeFile("build.json", JSON.stringify({ draft: DRAFT, version: VERSION, lexicon: LEXICON_SOURCE }));
 

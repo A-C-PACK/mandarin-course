@@ -1,0 +1,27 @@
+{
+ "_about": "Pronunciation fixes for tools/audio.py. \"lines\": text replacements before TTS; \"syllables\": same-sound stand-ins for single characters (adds to SPOKEN_AS); \"carriers\": another carrier sentence for a word Serena reads as a question in 这个词读作：X。 (什么, 哪里: the carrier itself becomes a question), with its instruct. 学生: Serena says xuéshēng after 这个词读作, but xuésheng after 他是一个 (D45).",
+ "lines": {},
+ "syllables": {},
+ "carriers": {
+  "什么": {
+   "text": "这个词读作：{}。",
+   "instruct": "像汉语老师一样，用标准普通话、陈述语气朗读，这句话不是问句。冒号后面停顿一下，再读出那个词：前一个字是第二声，后一个字读轻声，读完语调自然下降。"
+  },
+  "哪里": {
+   "text": "我们今天学的词是：{}。",
+   "instruct": "像汉语老师一样，用标准普通话清楚地朗读，这是陈述句，不是问句。冒号后面停顿一下，再用平稳的陈述语气清晰地读出那个词。"
+  },
+  "么": {
+   "text": "我们今天学的字是：{}。",
+   "instruct": "像汉语老师一样，用标准普通话清楚地朗读，这是陈述句，不是问句。冒号后面停顿一下，再轻轻地读出那个字。"
+  },
+  "经理": {
+   "text": "我们今天学的词是：{}。",
+   "instruct": "像汉语老师一样，用标准普通话清楚地朗读，冒号后面停顿一下，再清晰、自然地读出那个词。"
+  },
+  "学生": {
+   "text": "他是一个：{}。",
+   "instruct": "像汉语老师一样，用标准普通话清楚地朗读，冒号后面停顿一下，再用平稳的陈述语气清晰地读出那个词。"
+  }
+ }
+}

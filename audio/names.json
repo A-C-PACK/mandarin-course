@@ -1,0 +1,8 @@
+{
+ "_about": "Proper names for the audio QA name rule (tools/transcript.py, Decision D45). Chinese names come from data/src/names.txt; add others under \"chinese\". \"latin\": a Latin-script name in a Chinese line, with the transliterations Whisper writes for it.",
+ "chinese": ["赵阿姨", "张阿姨", "周经理", "孙老师", "高峰", "李雅"],
+ "latin": {
+  "Carter": ["卡特"],
+  "Leah": ["莉亚", "利亚", "丽亚", "莉娅", "丽雅"]
+ }
+}

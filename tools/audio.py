@@ -5,11 +5,12 @@
     $PY tools/audio.py --manifest audio/manifest.sample.json   # another manifest
     $PY tools/audio.py --redo LEAH          # re-record one voice's clips
     $PY tools/audio.py --ids a1b2,c3d4      # re-record chosen clips
-    $PY tools/audio.py --qa                 # re-check every existing clip (no recording)
+    $PY tools/audio.py --qa [--ids a,b]     # re-check existing clips (no recording)
     $PY tools/audio.py --remaster           # re-master every MP3 from its WAV master
     $PY tools/audio.py --import-trainer     # take Serena syllables/words from the Tone
                                             #   Trainer / Sixty Radicals if they pass here
     $PY tools/audio.py --verify             # exit 1 unless every manifest clip has a passing record
+    $PY tools/audio.py --listen             # docs/AUDIO_LISTEN.md: pass-with-note clips to hear
 
 MANIFEST (a JSON list; the build writes it, see VOICES.md "Manifest"):
     {"id": "3f9a0c1d2b4e",          # file name: audio/<id>.mp3
@@ -32,6 +33,14 @@ CHECKS per take (a failing take is re-recorded with a new seed, up to --attempts
   >= 0.90 and toned >= 0.85 (Whisper writing 买 for 卖 costs `toned`); lines of <= 3
   syllables must match their syllables exactly; words/syllables: the carrier sentence must
   be heard with exactly the wanted syllables (any reading of each written character);
+  Before comparing, the heard text is normalized (tools/transcript.py, D45): digit runs
+  Whisper writes (138 2657 0418, 108) become the script's reading (幺三八…, 幺零八 /
+  一百零八), and an echo of the Whisper prompt is dropped. Proper-name rule (D45): a line
+  failing only because a listed name (data/src/names.txt, audio/names.json) was heard as a
+  nasal-final near-homophone (陈进 for 陈静) or a listed transliteration (卡特 for Carter)
+  passes as "pass-with-note" if a second Whisper pass prompted with the name writes the name
+  and meets the same thresholds; `--listen` lists these for a human ear. Records carry
+  `status`: pass | pass-with-note | fail;
 - tone contour: one syllable must fit its tone (Sixty Radicals' rule), two syllables are
   judged half by half (Tone Trainer's rule, 3+3 as 2+3, neutral tone by where it lands);
 - pitch drift: median F0 against the voice's reference and its own running median
@@ -69,6 +78,7 @@ import numpy as np
 import soundfile as sf
 
 import analysis as an
+import transcript as tr
 import tts
 
 ROOT = tts.ROOT
@@ -80,7 +90,8 @@ TEMPO_F = AUDIO / "tempo.json"
 FFMPEG = str(pathlib.Path.home() / "tools" / "ffmpeg" / "ffmpeg")
 TARGET, PEAK = -16.0, -1.5
 CAST = json.loads((ROOT / "voices" / "cast.json").read_text(encoding="utf-8"))
-SEEDS = [11, 23, 37, 41, 53, 67, 79, 97, 101, 131]
+SEEDS = [11, 23, 37, 41, 53, 67, 79, 97, 101, 131,      # --attempts up to 10 (default 6)
+         149, 163, 181, 199, 211, 229, 241, 263, 283, 307]   # more seeds for --attempts 20 retakes
 SAME = 0.5              # centered x-vector similarity to the reference (tts.same_speaker);
                         # auditions: own clones 0.59-0.83 (usable candidates), other cast voices <= 0.45
 SERENA_MID = 1.8        # middle of Serena's voice, semitones re 200 Hz (Tone Trainer)
@@ -154,6 +165,8 @@ def split_pinyin(py, n):
         key = (t, i, k)
         if key not in best:
             best[key] = None
+            if i > 0 and t[i] in "aoe":     # pinyin writes an apostrophe before a/o/e inside a word
+                return None                  # (Jiānádà is jiā ná dà, not jiān á dà)
             for j in range(min(len(t), i + 6), i, -1):
                 if t[i:j] in ok:
                     rest = seg(t, j, k - 1)
@@ -266,16 +279,58 @@ def drift_check(who, text, prof, ref, median):
     return False, None
 
 
+_NAMES = None
+
+
+def names():
+    global _NAMES
+    if _NAMES is None:
+        _NAMES = tr.load_names(ROOT)
+    return _NAMES
+
+
+def match_ok(text, m):
+    if len(an.syllables(text, False)) <= 3:
+        return m["toneless"] == 1.0
+    return m["toneless"] >= 0.90 and m["toned"] >= 0.85
+
+
+def transcribe_prompted(wav, prompt):
+    return an.whisper_model().transcribe(str(wav), language="zh", temperature=0.0,
+                                         initial_prompt=prompt, condition_on_previous_text=False)
+
+
+def name_check(text, wav, heard):
+    """The proper-name rule (D45, tools/transcript.py): -> (ok, info). A transcript that fails
+    only by a listed name's near-homophone (陈进 for 陈静, 卡特 for Carter) passes when a second
+    Whisper pass, prompted with the name, writes the name itself and meets the normal thresholds."""
+    cn, latin = names()
+    fixed, notes = tr.name_substitute(text, heard, cn, latin)
+    if not notes or not match_ok(text, an.reading_match(text, fixed)):
+        return False, {}
+    want = [n for n in cn if n in text] + [w for w, _ in tr.latin_names(text)]
+    prompt = an.PROMPT + "人名：" + "、".join(want) + "。"
+    heard2 = transcribe_prompted(wav, prompt)["text"].strip()
+    h2 = tr.normalize_heard(text, heard2)
+    m2 = an.reading_match(text, h2)
+    written = all(w.lower() in h2.lower() for w in want)
+    ok = written and match_ok(text, m2)
+    return ok, {"name_note": notes, "heard_prompted": heard2, "prompted_match": m2, "name_written": written}
+
+
 def check_line(line, wav, ref, median, xref):
     text = line["text"]
     r = an.transcribe(wav)
     heard = r["text"].strip()
-    m = an.reading_match(text, heard)
-    n = len(an.syllables(text, False))
-    if n <= 3:
-        match_ok = m["toneless"] == 1.0
-    else:
-        match_ok = m["toneless"] >= 0.90 and m["toned"] >= 0.85
+    norm = tr.normalize_heard(text, heard)       # digits as the script reads them (D45)
+    m = an.reading_match(text, norm)
+    status = "pass"
+    named = {}
+    words_ok = match_ok(text, m)
+    if not words_ok:
+        words_ok, named = name_check(text, wav, norm)
+        if words_ok:
+            status = "pass-with-note"
     prof = an.pitch_profile(wav)
     drift, side = drift_check(line["who"], text, prof, ref, median)
     data, sr = an.read_mono(wav)
@@ -283,18 +338,22 @@ def check_line(line, wav, ref, median, xref):
     if len(data) / sr >= 3.0 and xref is not None:
         sim = round(tts.same_speaker(xref, tts.xvector(wav)), 3)
     same = sim is None or sim >= SAME
-    info = {"heard": heard, **m, "diff": an.diffs(text, heard), "f0": round(prof["f0"]) if prof else None,
+    info = {"heard": heard, **m, "diff": an.diffs(text, norm), "f0": round(prof["f0"]) if prof else None,
             "low": round(prof["low"], 2) if prof else None, "drift": drift, "outlier": side, "sim": sim}
-    info["fail"] = [k for k, bad in (("transcript", not match_ok), ("pitch", drift), ("speaker", not same)) if bad]
+    if norm != heard:
+        info["heard_norm"] = norm
+    info.update(named)
+    info["fail"] = [k for k, bad in (("transcript", not words_ok), ("pitch", drift), ("speaker", not same)) if bad]
+    info["status"] = "fail" if info["fail"] else status
     return not info["fail"], info
 
 
-def check_carrier(line, full, cut, found):
+def check_carrier(line, full, cut, found, carrier=None):
     """A Serena word or syllable: the carrier heard right, the cut heard right (words), the tones fit."""
     want = wanted(line)
     k = kind(line)
-    carrier = "这个字读作" if k == "syllable" else "这个词读作"
-    said = an.transcribe(full)["text"].strip()
+    carrier = an.norm_zh(carrier) if carrier else ("这个字读作" if k == "syllable" else "这个词读作")
+    said = tr.normalize_heard(carrier + line["text"], an.transcribe(full)["text"].strip())   # prompt echo dropped
     from pypinyin import Style, lazy_pinyin
     cw = [(s, 0) for s in lazy_pinyin(carrier, style=Style.NORMAL)]
     data, sr = an.read_mono(cut)
@@ -306,7 +365,7 @@ def check_carrier(line, full, cut, found):
     if not heard_matches(said, [s for s, _ in cw + want]):
         fail.append("transcript")
     if len(want) >= 2:
-        cut_said = an.transcribe(cut)["text"].strip()
+        cut_said = tr.normalize_heard(line["text"], an.transcribe(cut)["text"].strip())
         info["heard_cut"] = cut_said
         if not heard_matches(cut_said, [s for s, _ in want]):
             fail.append("transcript_cut")
@@ -319,6 +378,7 @@ def check_carrier(line, full, cut, found):
         fail.append("tone")
     info["tone_checked"] = ok is not None
     info["fail"] = fail
+    info["status"] = "fail" if fail else "pass"
     return not fail, info
 
 
@@ -365,6 +425,14 @@ def master(src, dst, tempo=1.0):
 
 def master_ok(rec):
     return abs(rec["lufs"] - TARGET) <= 0.5 and rec["tp"] <= PEAK
+
+
+def set_status(rec):
+    """pass | pass-with-note (the name rule, D45: listed in docs/AUDIO_LISTEN.md) | fail."""
+    if not rec.get("ok"):
+        rec["status"] = "fail"
+    elif rec.get("status") != "pass-with-note" or rec.get("fail"):
+        rec["status"] = "pass"
 
 
 # ------------------------------------------------------------------ recording
@@ -431,12 +499,17 @@ def record(line, qa, voices, fixes, attempts):
                 item = table.get(f"{item}|{line.get('pinyin', '')}", table.get(item, item))
             speaker = CAST.get(who, {}).get("preset", "serena")
             full = WAV / f"{cid}.full{n}.wav"
-            tts.carrier(item, k, seed, full, speaker=speaker)
+            alt = fixes.get("carriers", {}).get(line["text"])    # audio/pronounce.json: another carrier
+            if alt:                                             # for a word read as a question (什么)
+                tts.custom(alt["text"].format(item), speaker, seed, full, instruct=alt.get("instruct", tts.INSTRUCT_WORD),
+                           attempts=1, bounded=False)
+            else:
+                tts.carrier(item, k, seed, full, speaker=speaker)
             a, sr = sf.read(full, dtype="float32")
             a = a.mean(axis=1) if a.ndim > 1 else a
             cut, found = last_segment(a, sr, gap=0.10 if k == "syllable" else 0.16)
             sf.write(tmp, cut, sr)
-            ok, info = check_carrier(line, full, tmp, found)
+            ok, info = check_carrier(line, full, tmp, found, alt["text"].rsplit("：", 1)[0] if alt else None)
             full.unlink()
         info.update(seed=seed, attempt=n)
         score = (ok, -len(info["fail"]), info.get("toned", 1), info.get("sim") or 1)
@@ -455,6 +528,7 @@ def record(line, qa, voices, fixes, attempts):
            "lufs": round(lufs, 2), "tp": round(tp, 2), "dur": round(dur, 2),
            "tries": info["attempt"] + 1, "date": datetime.date.today().isoformat()}
     rec["ok"] = bool(score[0]) and master_ok(rec)
+    set_status(rec)
     qa[cid] = rec
     return rec
 
@@ -510,6 +584,7 @@ def import_trainer(manifest, qa):
                "lufs": round(lufs, 2), "tp": round(tp, 2), "dur": round(dur, 2), "tries": 0,
                "date": datetime.date.today().isoformat()}
         rec["ok"] = ok is not False and master_ok(rec)
+        set_status(rec)
         if not rec["ok"]:                     # not good enough here: record it ourselves instead
             (AUDIO / f"{line['id']}.mp3").unlink(missing_ok=True)
             final.unlink(missing_ok=True)
@@ -544,7 +619,52 @@ def recheck(manifest, qa, voices):
                 fail = [f for f in rec.get("fail", []) if f != "tone"] + ([] if ok is not False else ["tone"])
                 rec.update(notes, fail=fail)
             rec["ok"] = not rec.get("fail") and master_ok(rec) and rec.get("key") == key(line)
+            set_status(rec)
         print(f"{'ok ' if rec['ok'] else 'BAD'} {cid} {line['who']:<9} {rec['lufs']:6.1f} LUFS {rec['tp']:5.1f} dBTP  {line['text'][:30]}  {rec.get('fail')}", flush=True)
+
+
+# ------------------------------------------------------------------ listening list
+LISTEN = ROOT / "docs" / "AUDIO_LISTEN.md"
+
+
+def write_listen(manifest, qa, waived=None):
+    """docs/AUDIO_LISTEN.md: every pass-with-note clip, with a link that plays the MP3 from
+    the local checkout (relative path), for a human ear (D45)."""
+    rows = []
+    for l in manifest:
+        r = qa.get(l["id"], {})
+        if r.get("ok") and r.get("status") == "pass-with-note":
+            rows.append((l, r))
+    out = ["# Clips to check by ear",
+           "",
+           "Written by `tools/audio.py --listen` (Decision D45). These clips passed the audio QA only",
+           "under the proper-name rule: Whisper wrote a listed name as its nearest common word",
+           "(陈静 *Chén Jìng* as 陈进 *Chén Jìn*, Carter as 卡特), and a second Whisper pass prompted",
+           "with the name wrote the name itself. A machine can't tell a clear *-ing* from *-in*, so",
+           "please listen: if a name sounds wrong, note the clip id and re-record it with",
+           "`$PY tools/audio.py --ids <id>`.",
+           "",
+           "Open this file from the checkout (VS Code preview or any Markdown viewer); each link plays",
+           "`audio/<id>.mp3` on this machine.",
+           "",
+           f"**{len(rows)} clip{'s' if len(rows) != 1 else ''}**" + (" — nothing to check." if not rows else ""),
+           ""]
+    if rows:
+        out += ["| Play | Voice | Line | Whisper heard | Prompted pass | Note |", "|---|---|---|---|---|---|"]
+        for l, r in rows:
+            esc = lambda x: str(x).replace("|", "\\|")
+            out.append(f"| [▶ {l['id']}](../audio/{l['id']}.mp3) | {l['who']} | {esc(l['text'])} | {esc(r.get('heard', ''))}"
+                       f" | {esc(r.get('heard_prompted', ''))} | {esc('; '.join(r.get('name_note', [])))} |")
+    wl = [(l, waived[l["id"]]) for l in manifest if l["id"] in (waived or {})]
+    if wl:
+        out += ["", "## Waived clips", "",
+                "These never passed a machine check (audio/qa_waivers.json gives the reason); the site uses",
+                "the best take. Please listen and say whether each is acceptable.", "",
+                "| Play | Voice | Text | Why waived |", "|---|---|---|---|"]
+        for l, w in wl:
+            out.append(f"| [▶ {l['id']}](../audio/{l['id']}.mp3) | {l['who']} | {l['text']} | {w.get('reason', w) if isinstance(w, dict) else w} |")
+    LISTEN.write_text("\n".join(out) + "\n", encoding="utf-8")
+    print(f"{LISTEN.relative_to(ROOT)}: {len(rows)} pass-with-note clips")
 
 
 # ------------------------------------------------------------------ main
@@ -568,12 +688,20 @@ def main():
         r = qa.get(l["id"])
         return not (AUDIO / f"{l['id']}.mp3").exists() or not r or r.get("key") != key(l)
 
+    waived = load(AUDIO / "qa_waivers.json", {})
     if "--verify" in args:
-        bad = [l["id"] for l in manifest if stale(l) or not qa[l["id"]].get("ok")]
-        print(f"{len(manifest) - len(bad)}/{len(manifest)} clips have a passing QA record" + (f"; missing or failing: {','.join(bad[:40])}" if bad else ""))
+        bad = [l["id"] for l in manifest if l["id"] not in waived and (stale(l) or not qa[l["id"]].get("ok"))]
+        noted = [l["id"] for l in manifest if l["id"] not in bad and qa[l["id"]].get("status") == "pass-with-note"]
+        nw = sum(1 for l in manifest if l["id"] in waived)
+        print(f"{len(manifest) - len(bad)}/{len(manifest)} clips have a passing QA record or a waiver"
+              f" ({len(noted)} pass-with-note, {nw} waived; docs/AUDIO_LISTEN.md)" + (f"; missing or failing: {','.join(bad[:40])}" if bad else ""))
         sys.exit(1 if bad else 0)
-    if "--qa" in args:
-        recheck(manifest, qa, voices)
+    if "--listen" in args:
+        write_listen(manifest, qa, waived)
+        return
+    if "--qa" in args:                   # with --ids: only those clips
+        only = set((arg(args, "--ids") or "").split(",")) - {""}
+        recheck([l for l in manifest if not only or l["id"] in only], qa, voices)
         save(QA, qa)
         return
     if "--remaster" in args:

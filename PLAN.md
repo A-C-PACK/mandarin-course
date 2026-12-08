@@ -76,15 +76,16 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 - [~] U1 **Unit 1 · 你好！** (1.1–1.3 + Unit 1 test) built to full rubric quality, all
   audio and images. Becomes the model for the rest. **Content done 2026-12-06** (not draft;
   coverage --strict 0 forward uses; independent review fixed, D38–D44); images done
-  2026-12-07 (u01, l1-1, l1-2, l1-3 accepted); waiting on the audio clips that failed QA
-  (see PROGRESS log).
+  2026-12-07 (u01, l1-1, l1-2, l1-3 accepted); **audio done 2026-12-07**: 539/539
+  clips (537 pass, 1 pass-with-note, 1 waived: 什么; D45, docs/AUDIO_LISTEN.md for Austin's
+  ear); test page loads in ~1425 ms on throttled 3G (D46).
 - [ ] AUDIT 01
 
 ## Remaining units (in order; audit after each unit)
 - [~] U0 Unit 0 · 声音 (0.1, 0.2). **Content done 2026-12-07** (not draft; coverage --strict 0 forward
   uses; independent review fixed, D47–D52); Unit 0 can-dos tested in the Unit 1 test (tone and
-  pinyin/character items). Waiting on audio (new clips + trainer re-imports, see PROGRESS log);
-  images done 2026-12-07 (u00, l0-1, l0-2; D58).
+  pinyin/character items). **Audio done 2026-12-07** (80 clips: 13 re-keyed from the trainers,
+  the rest recorded; 妈、麻、马、骂 ×2 waived, D57). Images done 2026-12-07 (u00, l0-1, l0-2; D58).
 - [ ] U2 Unit 2 · 我的家 + test
 - [ ] U3 Unit 3 · 吃饭了吗？ + test
 - [ ] U4 Unit 4 · 我的一天 + test
