@@ -23,8 +23,10 @@ AUDIT 03 (audits/03.md): C5, C7 → 5; C2, C6, C8 → 4; C3 still 2 (gate: 4 err
 - [ ] A3-C9 Gloss buttons: one-language aria-label (Chinese word in a lang span, English gloss).
 - [ ] A3-C10 Clean checkout builds with one documented command (font fetch inside the build or
   cached in repo; venv requirement documented or removed); six pages at 1.52–1.63 s → ≤ 1.5 s.
-- [ ] A3-C8 Wú Lín gets her own voice (recurring colleague); re-record changed lines from A3-C3;
-  CHEN 一点儿 line retake for a clearer -r.
+- [x] A3-C8 Wú Lín gets her own voice (recurring colleague); re-record changed lines from A3-C3;
+  CHEN 一点儿 line retake for a clearer -r. **Done 2026-12-07** (D75): WULIN cast and her 9 lines
+  re-recorded; 22 changed lines recorded; 这里 re-keyed, 那里/小朋友 re-recorded (new light-final check also
+  redid 没关系, 买东西); CHEN retake found nothing better than F3 0.951 in 60 takes (kept, passes).
 
 AUDIT 02 (audits/02.md). C3 has been 2 and C6/C8 3 for two audits: one more audit without
 improvement = STUCK, so fix every listed point, not only the headline ones.

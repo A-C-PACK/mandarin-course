@@ -36,6 +36,7 @@ All Python here runs on the Spanish course's venv, read-only (Decision D9):
 | YOUNG_F | Wáng Fāng 王芳 (20), Jīn Mǐn 金敏: young women (18–24); recast A1-C8 | D8 | designed (ZH), seed 788 | 299 Hz | 0.75 |
 | GAO | 高峰 Gāo Fēng (mid-30s), doctor from Chongqing; recast A1-C8 | P1 | preset dylan + "用平和、友好的语气说话" | 158 Hz | 0.75 |
 | DAWEI | 大卫 Dàwèi (35), British teacher (native-sounding: see below); recast A1-C8 | P2 | preset aiden + "用友好、自然的语气说中文" | 168 Hz | 0.75 |
+| WULIN | 吴琳 Wú Lín (25), the studio's admin assistant, recurring colleague; recast A3-C8 | D4 | designed (EN), seed 944 | 206 Hz | 0.75 |
 | SERENA | single syllables and isolated words (character cards, tone drills, tone gym) | — | preset serena, carrier sentence, not cloned (Austin's pick) | — | 0.80 |
 
 Descriptions and reference lines are in `voices/cast.json`; the full measurements in
@@ -255,7 +256,7 @@ quoted in the judgments). **Not yet heard by Austin.** Assignment (content speak
 | YOUNG_F | 王芳 Wáng Fāng (1.2, 2.x), 金敏 Jīn Mǐn (1.2) |
 | GAO | 高峰 Gāo Fēng (1.2, u01, 2.x) |
 | DAWEI | 大卫 Dàwèi (1.2) |
-| VARIOUS_F (unchanged) | Lín Yuè 28, Wú Lín 25, Qián Lì 38, receptionist, woman in line, Yáng Jié |
+| VARIOUS_F (unchanged) | Lín Yuè 28, Qián Lì 38, receptionist, woman in line, Yáng Jié (Wú Lín 25 moved to WULIN after Audit 03) |
 | VARIOUS_M (unchanged) | taxi driver ~50, Sòng Tāo 40, Hé Liàng 30 (5 years under the band), Yáng Lěi |
 
 1.2's four speakers are now four voices: Jīn Mǐn YOUNG_F, Dàwèi DAWEI, Qián Lì VARIOUS_F, Sòng Tāo VARIOUS_M.
@@ -325,6 +326,23 @@ Round 1: Round 1 (D1-D4, line 你好！我是大学生…加个微信吧…): al
 
 Why D8: Second round (calmer reference line). 299 Hz, the top of the band for a 20-year-old, steady (1.3 st across lines, 1.2 across seeds), every test line read exactly, and the most distinct from every cast woman (max 0.44, to the minor-female voice; Leah 0.29, important because Wáng Fāng talks with Leah in 1.2). Mandarin probability 0.972 on the reference is a little below the others (0.996+), but its cloned test line scores 0.995 and its transcript is exact.
 
+### WULIN: 吴琳 Wú Lín (F, 25; band 180–280 Hz) — D4 chosen (Audit 03, A3-C8)
+
+Audit 03 found Wú Lín, a recurring colleague (1.3), on the minor-female voice with five minor roles. She
+now has her own voice. Reference line: 李雅，你好！我是行政部的吴琳。你的工卡我来办，先帮我填一下这张表，好吗？
+
+| Cand | Source | F0 | sex | lines/seeds st | rate | toned | zh ref | conf. | same | closest cast voices | Judgment |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **D4** | design EN, seed 944 | 206 | -0.013 | 1.7 / 0.4 | 4.97 | 1.000 | 0.995 | -0.22 | 0.682 | CHEN 0.40, YOUNG_F 0.40, VARIOUS_F 0.34, LEAH 0.22 | Chosen. |
+| D1 | design ZH, seed 911 | 269 | -0.017 | 1.5 / 1.8 | 4.86 | 1.000 | 0.989 | -0.27 | 0.678 | YOUNG_F 0.54, ZHANG 0.47, CHEN 0.42 | Sounds like Wáng Fāng's voice. |
+| D2 | design ZH, seed 922 | 188 | -0.009 | 1.0 / 3.1 | 4.17 | 1.000 | 0.998 | -0.14 | 0.774 | OLDER_F 0.57, ZHANG 0.54, HUANG 0.51 | Husky and the most unlike Chén Jìng and Leah (0.27, 0.17), but close to the three older women: sounds older than 25. |
+| D3 | design ZH, seed 933 | 344 | -0.024 | 2.6 / 1.0 | 4.23 | 1.000 | 0.999 | -0.23 | 0.874 | YOUNG_F 0.57, SERENA 0.51 | 344 Hz, above the band. |
+
+Why D4: the only candidate below the original cast's 0.44 against every voice (closest Chén Jìng and
+YOUNG_F at 0.40; she shares 1.3 with Leah, 0.22), in band, the steadiest across seeds, quick and
+efficient as described; designed from an English description with no drift sign (Mandarin 0.995 on the
+reference, 0.998 on a cloned line). Her 9 lines in 1.3 are re-recorded in this voice.
+
 ### GAO: 高峰 Gāo Fēng (M, mid-30s; band 95–165 Hz) — P1 chosen
 
 Reference line: 我是重庆人，在成都当医生。平时工作比较忙，周末有空就来这儿练练英语。
@@ -365,7 +383,7 @@ Why P2: No candidate sounds foreign. Qwen3-TTS read every Dàwèi candidate as a
 
 - `id`: file name (`audio/<id>.mp3`); the Spanish course uses a 12-hex hash, so does this.
 - `text`: exactly what is on screen, simplified characters, full-width punctuation.
-- `who`: a locked voice (LEAH … VARIOUS_M, OLDER_F, OLDER_M, YOUNG_F, GAO, DAWEI) or SERENA.
+- `who`: a locked voice (LEAH … VARIOUS_M, OLDER_F, OLDER_M, YOUNG_F, GAO, DAWEI, WULIN) or SERENA.
 - `kind`: `line` (cloned from the voice's reference), `word` or `syllable` (Serena in a
   carrier sentence, cut out, tone-checked). Default `line`.
 - `pinyin` (optional, recommended for every word and syllable, required for polyphones):

@@ -40,8 +40,9 @@ NAMES = {"LEAH": "Leah Carter 李雅", "CHEN": "陈静 Chén Jìng", "ZHANG": "�
          "VARIOUS_M": "Minor roles (male)",
          # recast after AUDIT 01 (A1-C8): new, not yet heard by Austin
          "OLDER_F": "Minor roles, older woman (胡老师, 赵阿姨)", "OLDER_M": "Minor roles, older man (孙老师)",
-         "YOUNG_F": "Minor roles, young woman (王芳, 金敏)", "GAO": "高峰 Gāo Fēng", "DAWEI": "大卫 Dàwèi (foreign speaker)"}
-NEW = {"OLDER_F", "OLDER_M", "YOUNG_F", "GAO", "DAWEI"}
+         "YOUNG_F": "Minor roles, young woman (王芳, 金敏)", "GAO": "高峰 Gāo Fēng", "DAWEI": "大卫 Dàwèi (foreign speaker)",
+         "WULIN": "吴琳 Wú Lín (Audit 03 recast)"}
+NEW = {"OLDER_F", "OLDER_M", "YOUNG_F", "GAO", "DAWEI", "WULIN"}
 
 
 def mp3_b64(path, rate="40k"):
@@ -105,7 +106,7 @@ def main():
         sections.append(f'<section id="samples"><h2>Pipeline samples</h2><p class="char">Ten lines made by <code>tools/audio.py</code> with the chosen voices '
                         f'(mastered MP3s, exactly what learners would hear).</p><div class="cand"><ul>{"".join(rows)}</ul></div></section>')
     short = {"VARIOUS_F": "Minor F", "VARIOUS_M": "Minor M", "NARRATOR": "Narrator", "OLDER_F": "Older F",
-             "OLDER_M": "Older M", "YOUNG_F": "Young F", "GAO": "Gāo Fēng", "DAWEI": "Dàwèi"}
+             "OLDER_M": "Older M", "YOUNG_F": "Young F", "GAO": "Gāo Fēng", "DAWEI": "Dàwèi", "WULIN": "Wú Lín"}
     nav = "".join(f'<a href="#{w}">{esc(short.get(w, n.split(" ")[0]))}</a>' for w, n in NAMES.items())
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chinese Course Voices</title><style>

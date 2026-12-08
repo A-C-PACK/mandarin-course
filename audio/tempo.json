@@ -18,7 +18,8 @@
   "YOUNG_F": 0.75,
   "GAO": 0.75,
   "DAWEI": 0.75,
-  "SERENA": 0.8
+  "SERENA": 0.8,
+  "WULIN": 0.75
  },
  "rate": {
   "LEAH": 4.62,
@@ -35,6 +36,7 @@
   "OLDER_M": 4.23,
   "YOUNG_F": 4.62,
   "GAO": 4.77,
-  "DAWEI": 4.58
+  "DAWEI": 4.58,
+  "WULIN": 4.97
  }
 }

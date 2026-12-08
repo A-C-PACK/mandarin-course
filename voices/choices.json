@@ -152,5 +152,15 @@
    "D1": "English description asking for a British accent; came out native (Mandarin 0.998) and close to the older-male candidates and Gāo Fēng D5 (0.54-0.57).",
    "D2": "Chinese description asking for an accent; native-sounding, added 呃…… before its reference line, close to Zhōu Míng (0.52)."
   }
+ },
+ "WULIN": {
+  "pick": "D4",
+  "why": "D4 is the only candidate under 0.44 centered similarity to every cast voice (max 0.40: Chén Jìng and YOUNG_F; Leah 0.22, the minor-female voice 0.34), in band at 206 Hz, the steadiest across seeds (0.4 st), every test line read exactly, Mandarin 0.995 on the reference despite the English description, and quick (5.0 syll/s) as described. Wú Lín (25, the studio's admin assistant) had shared the minor-female voice with five minor roles (Audit 03).",
+  "notes": {
+   "D4": "Chosen.",
+   "D1": "269 Hz, clean, but 0.54 from YOUNG_F (Wáng Fāng), so the two young women would sound alike.",
+   "D2": "188 Hz, warm and husky, the most distinct from Chén Jìng and Leah (0.27, 0.17), but 0.57 from Hú lǎoshī and 0.54 from Zhāng āyí: it sounds older than 25.",
+   "D3": "344 Hz, above the band, and 0.57 from YOUNG_F."
+  }
  }
 }

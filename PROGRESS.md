@@ -279,6 +279,17 @@
   four pages. Scenes l3-1, l3-2, l3-3 in art/scenes.json (not rendered). Followed CONTENT_GUIDE §9 / D72 (凉水,
   周末怎么样, 三元五一斤 fixed, 也 rule, emphatic 是 distractor removed, Lǐ Yǎ in direct address).
 
+- **2026-12-07** AUDIT 03 fix A3-C8 (D75). **Wú Lín has her own voice** (WULIN = D4, designed from an
+  English description, seed 944; 4 candidates, VOICES.md): max 0.40 similarity to any cast voice (Chén Jìng
+  0.405, YOUNG_F 0.40, Leah 0.22), 206 Hz; speaker id `WULIN/Wú Lín/吴` in 1.3 (15 entries, 9 clips),
+  MINOR_VOICES in build/lib.mjs, slow rate 0.75. **Re-checks** against the D72 readings: 这里 *zhèli* passes
+  as it was (re-keyed); 那里 *nàli* failed (its 里 rose) and was re-recorded; 小朋友 *xiǎopéngyou* had no
+  check (3 syllables) and a high 友, so a light-final check for 3+ syllable words was added (D75): it
+  failed 小朋友, 没关系 and 买东西, all three re-recorded and passing. 2.2 rental ad re-keyed. **Recorded**:
+  the 22 changed lines (A3-C3 sweep), the 9 WULIN lines. CHEN 我也会说一点儿！ retaken on 40 seeds and as a
+  statement on 20 more: no take beats F3 0.951, so the passing take stays. `--verify` on the build
+  without Unit 3: 870/870 pass, 1 pass-with-note (Carter), 0 waived.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -724,7 +735,20 @@
   usually take payment at the counter first: Mǎ shīfu is a neighbor and Chén Jìng a regular, and the note says
   "usually". The Xinhua Hualong figure (21,000+ shops) stays as cited.
 
+- **D75 Wú Lín's voice, a light-final check for long words, more retake seeds** (Audit 03 A3-C8).
+  (1) WULIN D4 over D1 (0.54 from YOUNG_F), D2 (husky 188 Hz, 0.57 from Hú lǎoshī: sounds older than 25)
+  and D3 (344 Hz); a one-character voice, like GAO and DAWEI. (2) `tools/audio.py` judged only one- and
+  two-syllable words, so a light final in 小朋友 went unchecked. For 3+ syllable words ending in a light
+  tone, the last quarter of the voiced frames stands for the light syllable and the quarter before it for
+  the syllable it follows, judged by the Tone Trainer's light-tone rule (`light_fits`, unchanged). On the
+  7 such words in the course it passed 不客气, 你好吗, 男朋友, 女朋友 and failed 小朋友, 没关系 and 买东西,
+  whose last syllable rose to the top of the voice; their retakes pass. (3) `SEEDS` now runs to 40 for
+  erhua retakes. CHEN's 我也会说一点儿！ still tops out at F3 0.951 (40 seeds; 20 more said as a statement
+  were worse): it passes the erhua check and stays for Austin's ear.
+
 ## For Austin to review
+- **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on
+  `voices/auditions/index.html` (section Wú Lín). Her 9 lines in 1.3 use it.
 - **Audio to hear (D45, D70)**: `docs/AUDIO_LISTEN.md` plays the one clip no machine check
   could fully pass: Carter是姓吗？ (name rule). No clip is waived any more. Worth an ear too: the
   什么 word card is NARRATOR, not Serena (`bb55fed1836c`); the 妈、麻、马、骂 drills are joined from

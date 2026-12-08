@@ -100,7 +100,9 @@ FFMPEG = str(pathlib.Path.home() / "tools" / "ffmpeg" / "ffmpeg")
 TARGET, PEAK = -16.0, -1.5
 CAST = json.loads((ROOT / "voices" / "cast.json").read_text(encoding="utf-8"))
 SEEDS = [11, 23, 37, 41, 53, 67, 79, 97, 101, 131,      # --attempts up to 10 (default 6)
-         149, 163, 181, 199, 211, 229, 241, 263, 283, 307]   # more seeds for --attempts 20 retakes
+         149, 163, 181, 199, 211, 229, 241, 263, 283, 307,   # more seeds for --attempts 20 retakes
+         311, 331, 347, 359, 373, 389, 401, 419, 433, 449,   # and up to 40 (erhua retakes, D75)
+         461, 479, 491, 509, 521, 541, 557, 571, 587, 601]
 SAME = 0.5              # centered x-vector similarity to the reference (tts.same_speaker);
                         # auditions: own clones 0.59-0.83 (usable candidates), other cast voices <= 0.45
 ER_CLEAR = 0.90         # erhua: a clear F3 drop (calibration takes heard with 儿: median 0.87; pass <= 0.972)
@@ -367,6 +369,20 @@ def check_line(line, wav, ref, median, xref):
     return not info["fail"], info
 
 
+def light_last_ok(path, before):
+    """3+ syllable words ending in a light syllable (小朋友 xiǎopéngyou, D75): the last quarter of
+    the voiced frames stands for the light syllable, the quarter before it for the end of the
+    syllable it follows, judged by the Tone Trainer's light-tone rule (analysis.light_fits)."""
+    f0, _ = an.st_track(path)
+    v = [x for x in f0 if x is not None]
+    if len(v) < 20:
+        return False, {"why": "no pitch"}
+    q = len(v) // 4
+    last, prev = an.contour5(v[-q:]), an.contour5(v[-2 * q:-q])
+    ok = bool(last and prev and an.light_fits(before, last, prev, SERENA_MID))
+    return ok, {"light_contours": [prev, last], "light_fits": ok}
+
+
 def check_carrier(line, full, cut, found, carrier=None):
     """A Serena word or syllable: the carrier heard right, the cut heard right (words), the tones fit."""
     want = wanted(line)
@@ -392,6 +408,8 @@ def check_carrier(line, full, cut, found, carrier=None):
     if not lo <= secs <= hi:
         fail.append("length")
     ok, notes = an.word_tones_ok(cut, [t for _, t in want], SERENA_MID)
+    if ok is None and len(want) >= 3 and want[-1][1] == 5:
+        ok, notes = light_last_ok(cut, want[-2][1])
     info.update(notes)
     if ok is False:
         fail.append("tone")

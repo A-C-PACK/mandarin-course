@@ -62,7 +62,7 @@ export const PEOPLE = {
 };
 /** Voices for minor roles (VOICES.md): the two "various" voices by sex, the age-band voices
  *  (older woman, older man, young woman) and the dedicated minor characters' voices. */
-export const MINOR_VOICES = ["VARIOUS_F", "VARIOUS_M", "OLDER_F", "OLDER_M", "YOUNG_F", "GAO", "DAWEI"];
+export const MINOR_VOICES = ["VARIOUS_F", "VARIOUS_M", "OLDER_F", "OLDER_M", "YOUNG_F", "GAO", "DAWEI", "WULIN"];
 /** "VARIOUS_F/Barista", "OLDER_F/Zhào āyí/赵" → a minor role voiced by one of MINOR_VOICES. */
 export function person(who) {
   if (who.includes("/")) {
