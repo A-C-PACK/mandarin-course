@@ -289,6 +289,9 @@
   the 22 changed lines (A3-C3 sweep), the 9 WULIN lines. CHEN 我也会说一点儿！ retaken on 40 seeds and as a
   statement on 20 more: no take beats F3 0.951, so the passing take stays. `--verify` on the build
   without Unit 3: 870/870 pass, 1 pass-with-note (Carter), 0 waived.
+- **2026-12-07** D76 words vs free phrases: CC-CEDICT phrase entries are split unless they're HSK or 现汉
+  words. Of the 108 CC-CEDICT words shown in Units 0–3, only 喝茶 changed (*hē chá*); six new shared pinyin cases
+  were added (ACCURACY_SWEEP §7).
 
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
@@ -745,6 +748,16 @@
   whose last syllable rose to the top of the voice; their retakes pass. (3) `SEEDS` now runs to 40 for
   erhua retakes. CHEN's 我也会说一点儿！ still tops out at F3 0.951 (40 seeds; 20 more said as a statement
   were worse): it passes the erhua check and stays for Austin's ear.
+
+- **D76 Words vs free phrases from CC-CEDICT** (follow-up to A3-C3). CC-CEDICT lists free phrases such as
+  喝茶 as entries, and the segmenter showed them as one pinyin word (*hēchá*). A `src: cedict` entry stays one word
+  only if it's in the HSK 2026 or 2021 lists or is a 现代汉语词典 entry (separable chī//fàn included). Any other
+  verb + object, adjective + noun or similar phrase goes into `FREE_PHRASES` (build_lexicon.py), and both
+  generators build it from its parts (*hē chá*), as GB/T 16159 writes 吃鱼 *chī yú*. A strict auditor checks
+  against GB/T and 现汉, not CC-CEDICT's entry list. The HSK and 现汉 test keeps lexicalized forms (吃饭, 上山,
+  凉水, 长大) whole, so a split never contradicts a dictionary. The sweep covered all 108 CC-CEDICT words in Units 0–3,
+  and only 喝茶 changed (ACCURACY_SWEEP §7). The tone gym spells it *hē chá*, and one recorded clip is re-keyed,
+  not re-recorded.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on

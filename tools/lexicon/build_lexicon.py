@@ -41,6 +41,11 @@ SKIP_ALWAYS = {"是的", "好了", "极了", "我的", "你的", "他的", "的�
                "有个", "一会", "一点", "点儿", "一天", "一次", "一年", "一下子", "这次", "那次",
                "这天", "那天", "这家", "那家", "这位", "那位", "这件", "那件", "这本", "那本",
                "这张", "那张", "这种", "那种", "哪种", "这条", "那条", "这样子", "我们俩"}
+# Free phrases that CC-CEDICT lists as entries (D76): verb + object, adjective + noun and the like are written as
+# separate words (GB/T 16159: 吃鱼 chī yú), unless the HSK 2026/2021 lists or 现代汉语词典 have them as one word
+# (吃饭, 睡觉, 凉水 stay whole). The generator builds these from their parts. Keep this list in step with
+# tools/tests/pinyin_cases.tsv and docs/ACCURACY_SWEEP.md §7.
+FREE_PHRASES = {"喝茶"}
 JIEBA_POS = {"n": "n", "v": "v", "vn": "v", "vd": "v", "a": "adj", "ad": "adj", "an": "adj", "d": "adv",
              "m": "num", "q": "mw", "r": "pron", "p": "prep", "c": "conj", "u": "part", "y": "part",
              "e": "intj", "o": "intj", "t": "time", "f": "place", "s": "place", "nr": "name",
@@ -196,7 +201,7 @@ def main():
             continue
         if len(w) == 1 and not (w in hsk_words_all or f >= FREQ_MIN):
             continue
-        if w in SKIP_ALWAYS:
+        if w in SKIP_ALWAYS or w in FREE_PHRASES:
             continue
         if len(w) == 2 and w[0] in NEG_PREFIX and w[1] in single_hsk and w not in NEG_WORDS:
             continue

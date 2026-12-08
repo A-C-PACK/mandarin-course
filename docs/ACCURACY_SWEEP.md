@@ -172,3 +172,49 @@ New or changed lines (record):
 - **3.3** gloss "I love food that's a bit spicy" for 我非常喜欢吃辣的. Liú Hào loves spicy food but finds a beef noodle
   有点儿辣. The Moments post says 非常辣 where Leah said 有点儿辣 at dinner.
 - **3.1/3.2**: 李雅 is translated "Leah" in direct address. Units 0–2 write "Lǐ Yǎ".
+
+## 7. Words or free phrases: CC-CEDICT entries on the site (D76, Units 0–3)
+
+CC-CEDICT lists many free phrases as entries (喝茶 "to drink tea", 吃鱼 …). The segmenter takes any lexicon entry
+as one word, so a phrase was displayed as one pinyin word (*hēchá*). GB/T 16159 writes a free verb + object, an
+adjective + noun, a number + measure word, and so on, as separate words (*chī yú, hē chá*). A lexicalized one is
+a single word (*shuìjiào, chànggē, pǎobù*).
+
+**Policy.** A CC-CEDICT entry (`src: cedict`) stays one word only if **(a)** it is in the HSK 2026 or HSK 2021
+(GF 0025—2021) lists, or **(b)** 现代汉语词典 has it as an entry, separable verb-object entries (chī//fàn) included.
+Otherwise a free phrase goes into `FREE_PHRASES` in `tools/lexicon/build_lexicon.py`. It is then left out of the
+lexicon, and both generators build it from its parts. Number + measure phrases were already left out (`SKIP_ALWAYS`:
+一个, 这次 …). Number words (三十 *sānshí*) and names are words by GB/T.
+
+**Sweep.** I checked every `src: cedict` word that Units 0–3 display (from `qa/out/words_used.json`, 108 words).
+
+| Word | Was | Now | Why |
+|---|---|---|---|
+| 喝茶 | hēchá | **hē chá** | Free verb + object. Not in HSK 2026 or 2021, not a 现汉 entry. 3.2, u03 and the tone gym (喝 + 茶 is still a 1 + 2 pair) |
+| 吃饭 | chīfàn | chīfàn | HSK 2021 level 1; 现汉 chī//fàn |
+| 上山 (0.1 rhyme) | shàngshān | shàngshān | 现汉 entry shàng//shān |
+| 长大 | zhǎngdà | zhǎngdà | HSK 2021 level 2; 现汉 entry |
+| 凉水 | liángshuǐ | liángshuǐ | HSK 2021 level 3; 现汉 entry |
+| 上次, 下次 | shàngcì, xiàcì | kept | HSK 2021 level 1 |
+| 楼上 | lóushàng | kept | HSK 2021 level 1 |
+| 真的 | zhēnde | kept | HSK 2021 level 1 (adverb) |
+| 火车站, 菜市场, 简体字, 繁体字 | one word | kept | Lexicalized compound nouns (现汉 / GB/T compound rule) |
+| 一点点 | yīdiǎndiǎn | kept | HSK 2021 level 2 (shown *yìdiǎndiǎn*) |
+| 三十, 二十, 十二 … | one word | kept | Numbers are written whole (GB/T 16159) |
+
+All the others are plain nouns, verbs or adverbs: 厨房, 客厅, 房租, 拖鞋, 现金, 零钱, 宿舍, 年纪, 国籍, 社区, 居民,
+单元, 听力, 阅读, 口语, 写作, 测试, 翻译, 支付, 免费 and so on, plus names and the source titles in culture notes.
+Course words from `extra_words.txt` aren't CC-CEDICT. 扫码 *sǎomǎ* and 买单 *mǎidān* are lexicalized there (买单 is a
+现汉 entry; 扫码 is the everyday one-word term, too new for 现汉 7th ed.). If an auditor writes *sǎo mǎ*, revisit it.
+
+**Tests.** `tools/tests/pinyin_cases.tsv` has six new shared cases, run by both engines: 我爱喝茶 *ài hē chá*,
+我不想喝茶, 吃饭了吗 *Chīfàn*, 不要喝凉水 *liángshuǐ*, 我想吃牛肉面, 上山打老虎.
+
+**Clips.** Only the pinyin in a clip's QA key changes; the audio stays the same.
+
+| Clip | Speaker | Text | Status |
+|---|---|---|---|
+| `5b47be0c365d` | SERENA (word, tone gym) | 喝茶 | recorded; QA key was for *hēchá*: **re-key** to *hē chá* |
+| `185051685a63` | ZHOU | 我不喜欢喝牛奶，我爱喝茶。 | not yet recorded: record with *ài hē chá* (re-key if it was recorded from the old manifest) |
+| `18e47e8a6107` | SERENA | 我不喜欢喝牛奶，我爱喝茶。 | same |
+| `d2d7c99918ec` | SERENA | 我不想喝茶。 | same |

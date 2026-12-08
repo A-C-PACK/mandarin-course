@@ -186,6 +186,10 @@ Audits count every Chinese error, and three caps C3 at 2. Check these before cal
 - Words are written whole (GB/T 16159): *liánxìrén, péngyouquān*. A number + measure + noun phrase is spaced
   (*yì jiā rén*). Watch for number strings that form a word by accident: 三元五一斤 reads 五一 "May Day". Write
   三块五一斤 or `{一|yì}`.
+- **Word or free phrase (D76):** a free verb + object or adjective + noun is two words (*hē chá*, *chī yú*). It is
+  one word only if it's in the HSK 2026/2021 lists or 现汉 has it as an entry (*chīfàn, shuìjiào, liángshuǐ*). If
+  CC-CEDICT joins a free phrase, add it to `FREE_PHRASES` in `tools/lexicon/build_lexicon.py`, rebuild, and add a
+  case to `tools/tests/pinyin_cases.tsv`. The tone gym spells such pairs the same way (`["喝茶", "hē chá", …]`).
 
 **Questions and answers.**
 - The answer answers the question asked. 你在哪儿工作？ needs a place, not a job.
