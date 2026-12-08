@@ -305,6 +305,17 @@
   asks for a brown note (the 20-yuan note Leah pays with is brown, not pink). l3-2 drew three
   bowls for two diners, so its alt says "big bowls" in scenes.json and 3-2.js. Mīmi in l3-3
   matches the cast sheet.
+- **2026-12-07** Unit 3 audio (D79). 231 new clips: 19 imported from the Tone Trainer, the rest
+  recorded; 果 鸡 米 玩 晚 re-keyed syllable → word (Unit 3 registers them first as words; same audio) and
+  the five 喝茶 clips re-keyed for *hē chá* (D76; same audio). Six takes failed after 12 seeds: CHEN 李雅，
+  怎么样？ (heard 莉雅) passed on seed 25 of 40, two ZHOU erhua lines on 40 seeds; LEAH's and Serena's
+  张阿姨的菜…有点儿辣，也有点儿麻 and Serena's 面条儿 still failed the prompted pass with a clear F3 drop (0.73–0.89),
+  which led to the prompt change in D79; with it all 56 erhua lines pass. **Mǎ shīfu's first scenes:**
+  all 13 MA clips, short ones included (the production check skips lines under 3 s), are 0.51–0.75
+  similar to his reference and ≤ 0.43 to every other man; 欢迎欢迎！请坐。 is high (167 Hz, his reference
+  118 Hz) but within the exclamation band. `--verify` on HEAD's manifest: 1,101/1,101 pass, 1
+  pass-with-note (Carter), 0 waived; −16.36…−15.70 LUFS, true peak ≤ −1.53 dBTP.
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -775,6 +786,12 @@
   file, its earlier verdict and crops apply); any change to the scene, cast text or style
   makes `images.py check` write a different caption and the scene is rendered anew.
 
+
+- **D79 The erhua prompt names the whole 儿 word** (`tools/erhua.py`). The prompted Whisper pass was given
+  the host and 儿 only (点儿, 条儿) except after 一, and missed clear -r takes of 有点儿 and 面条儿 (F3 0.59–0.89)
+  on 40 seeds. It now gets the character before the host too (有点儿, 面条儿, 在哪儿). Re-run on the 108
+  calibration takes: it still writes 儿 on 0 of 54 no-儿 controls (39 → 40 of 54 儿 takes heard); all 56
+  erhua lines in Units 0–3 were re-checked with it and pass. The F3 threshold is unchanged.
 
 ## For Austin to review
 - **Wú Lín's voice (D75)**: WULIN = D4 (designed, 206 Hz), the 1.3 staff-card colleague; candidates on

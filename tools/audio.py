@@ -627,6 +627,8 @@ def import_trainer(manifest, qa):
         subprocess.run([FFMPEG, "-loglevel", "error", "-y", "-i", str(src), "-ac", "1", str(final)], check=True)
         want = wanted(line)
         ok, notes = an.word_tones_ok(final, [t for _, t in want], SERENA_MID)
+        if ok is None and len(want) >= 3 and want[-1][1] == 5:
+            ok, notes = light_last_ok(final, want[-2][1])
         info = {"heard": theirs.get("heard"), "pinyin": [f"{s}{t}" for s, t in want], **notes,
                 "source": str(src.relative_to(ROOT.parent)), "seed": theirs.get("seed"),
                 "fail": [] if ok is not False else ["tone"], "tone_checked": ok is not None}
@@ -667,6 +669,8 @@ def recheck(manifest, qa, voices):
             elif wav.exists() or "source" not in rec:
                 want = wanted(line)
                 ok, notes = an.word_tones_ok(wav if wav.exists() else dec, [t for _, t in want], SERENA_MID)
+                if ok is None and len(want) >= 3 and want[-1][1] == 5:
+                    ok, notes = light_last_ok(wav if wav.exists() else dec, want[-2][1])
                 fail = [f for f in rec.get("fail", []) if f != "tone"] + ([] if ok is not False else ["tone"])
                 rec.update(notes, fail=fail)
             rec["ok"] = not rec.get("fail") and master_ok(rec) and rec.get("key") == key(line)

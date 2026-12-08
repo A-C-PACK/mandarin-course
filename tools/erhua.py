@@ -14,7 +14,8 @@ says nothing about the -r. Two independent signals, both measured on the 儿 syl
    method (parselmouth in .venv-audio; 25 ms windows, 10 ms steps) on voiced frames, and the score is
    `f3_ratio` = the 25th percentile of F3 over the syllable's last 60 % / the median F3 of
    all the clip's other voiced frames.
-2. Prompted Whisper. A second pass with the 儿 words in the prompt ("…注意儿化音：一点儿。"):
+2. Prompted Whisper. A second pass with the 儿 words in the prompt ("…注意儿化音：一点儿。", the
+   character before the host included since D79: 有点儿, 面条儿):
    on 54 no-儿 controls (the same lines said with 一点 / 哪里 by six cast voices, three seeds)
    it wrote 儿 0 times; on the 54 儿 takes it wrote 儿 in 39, and those 39 have clearly lower
    F3 (median ratio 0.87) than the 15 it didn't (0.97, the same as the controls), so the
@@ -133,7 +134,9 @@ def _spans(text, chars):
 
 
 def _prompt(text):
-    ws = [text[max(0, h - 1):h + 2] if text[max(0, h - 1)] == "一" else text[h:h + 2] for h in positions(text)]
+    # the 儿 word with the character before its host (一点儿, 有点儿, 面条儿, 在哪儿): with only the
+    # host (点儿, 条儿) the prompted pass missed clear -r takes (F3 0.59) of 面条儿 and 有点儿 (D79)
+    ws = [text[h - 1:h + 2] if h > 0 and an.HAN.match(text[h - 1]) else text[h:h + 2] for h in positions(text)]
     return an.PROMPT + "注意儿化音：" + "、".join(dict.fromkeys(ws)) + "。"
 
 
