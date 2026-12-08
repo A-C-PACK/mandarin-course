@@ -5,7 +5,7 @@ export default {
   image: { id: "l1-2", alt: "At the evening language exchange in a busy café, Leah and Chén Jìng sit at a table with a man in his thirties who has just come over to chat; three cups of coffee are on the table." },
   teaches: {
     words: ["哪", "国", "都", "们", "我们", "你们", "他们", "她们", "工作", "医生", "学生", "大学", "大学生", "同学", "公司", "住", "在", "哪儿", "哪里", "汉语", "学习", "说", "会", "一点儿", "一点", "哪国人", "同事",
-      "啊"],
+      "啊", "美国", "英国", "加拿大", "日本", "韩国", "法国", "英语"],
     chars: ["哪", "都", "们", "工", "作", "医", "同", "学", "公", "司", "住", "在", "儿", "里", "汉", "语", "习", "说", "会", "点", "事"],
     grammar: ["G1-08", "G1-02", "G1-09", "G1-16", "G1-19", "G1-52"],
     patterns: [1],
@@ -313,7 +313,7 @@ export default {
       task: "Write your own language-exchange profile, like Gāo Fēng's.",
       min: 25, max: 60,
       model: ["你们好！我叫李雅，我是美国人，波特兰人。我在{{游戏|game}}公司工作，我住在玉林。我会说英语，也会说一点儿汉语。你呢？你是哪国人？"],
-      modelEn: "Hi, everyone! I'm Lǐ Yǎ. I'm American, from Portland. I work for a company, and I live in Yùlín. I speak English and a little Chinese. And you? What country are you from?",
+      modelEn: "Hi, everyone! I'm Lǐ Yǎ. I'm American, from Portland. I work for a game company, and I live in Yùlín. I speak English and a little Chinese. And you? What country are you from?",
       checklist: ["Name, nationality and city, job, home, languages, and a question at the end.", "Name with [[叫]]; nationality with [[是…人]].", "Work or study with [[在…工作]] / [[在…学习]].", "Where I live with [[住在]].", "Languages with [[会说]]; [[也]] before the verb.", "A question at the end, with [[吗]], [[呢]] or [[哪]]."],
     },
   },

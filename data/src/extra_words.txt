@@ -1,5 +1,29 @@
 # Course words CC-CEDICT lacks or reads in a way the course doesn't want (curated).
 # word | pinyin | pos | mw | gloss.  一 keeps yī in months, dates, floors and ordinals.
+# Vocabulary that names.txt used to exempt from the coverage check (Audit 02 §2): countries, languages
+# and dialects, festivals, WeChat. Language names keep their capital (GB/T 16159: Yīngyǔ, Pǔtōnghuà).
+微信|Wēixìn|n|| WeChat
+美国|Měiguó|name|| the United States
+英国|Yīngguó|name|| the United Kingdom
+加拿大|Jiānádà|name|| Canada
+澳大利亚|Àodàlìyà|name|| Australia
+日本|Rìběn|name|| Japan
+韩国|Hánguó|name|| South Korea
+法国|Fǎguó|name|| France
+德国|Déguó|name|| Germany
+春节|Chūn Jié|n|| Spring Festival, Chinese New Year
+中秋节|Zhōngqiū Jié|n|| Mid-Autumn Festival
+清明节|Qīngmíng Jié|n|| Qingming (Tomb-Sweeping) Festival
+端午节|Duānwǔ Jié|n|| Dragon Boat Festival
+国庆节|Guóqìng Jié|n|| National Day
+双十一|Shuāng Shíyī|n|| Double 11 (November 11 shopping festival)
+普通话|Pǔtōnghuà|n|| Putonghua, standard Mandarin
+四川话|Sìchuānhuà|n|| Sichuanese
+广东话|Guǎngdōnghuà|n|| Cantonese
+英语|Yīngyǔ|n|| English (language)
+英文|Yīngwén|n|| English (language)
+杭州话|Hángzhōuhuà|n|| the Hangzhou dialect
+巴适|bāshì|adj|| (Sichuanese) great, just right, comfortable
 一月|yīyuè|time|| January
 二月|èryuè|time|| February
 三月|sānyuè|time|| March

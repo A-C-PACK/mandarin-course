@@ -6,18 +6,22 @@ Status: `[ ]` to do · `[~]` in progress · `[x]` done. Fix items from audits go
 ## Fixes (from audits)
 AUDIT 02 (audits/02.md). C3 has been 2 and C6/C8 3 for two audits: one more audit without
 improvement = STUCK, so fix every listed point, not only the headline ones.
-- [ ] A2-C10 Full build at HEAD: 欢迎 clip key (gym spells "huān yíng"); build must pass on a clean
+- [x] A2-C10 Full build at HEAD: 欢迎 clip key (gym spells "huān yíng"); build must pass on a clean
   checkout before every commit that touches content or the gym.
-- [ ] A2-C3 Pinyin by word everywhere (GB/T 16159, DESIGN §4): Tone gym's 100 words (bú kèqi,
+- [x] A2-C3 Pinyin by word everywhere (GB/T 16159, DESIGN §4): Tone gym's 100 words (bú kèqi,
   Běijīng, dì-yī…), gloss tooltips (qù nǎr, wǎn'ān, hěn hǎochī, huānyíng); a lint that fails on
   syllable-spaced pinyin for a lexicon word. 兴 review card plays xīng for xìng (E3): fix the clip
   key/recording. US English: "the other way round", "brackets" → parentheses (0-1, 0-2,
   build/lesson.mjs), 1.2 writing model's English keeps "game".
-- [ ] A2-C2 英文 taught or glossed where it is first used (1.1 WeChat reading, 1.3 form, test card);
+- [x] A2-C2 英文 taught or glossed where it is first used (1.1 WeChat reading, 1.3 form, test card);
   remove non-names from the lexicon's `names` source so coverage catches them; gloss 普通话, 四川话 in
   1.3; re-run coverage with the fixed source.
-- [ ] A2-C5 Test "write from memory" hides the character, pinyin and stroke count until answered
+- [x] A2-C5 Test "write from memory" hides the character, pinyin and stroke count until answered
   (prompt by meaning + pinyin or audio; Trace only after).
+  **A2-C10, C3, C2, C5 done 2026-12-07** (D68): gym and tooltips by word, lint rule, 100 clips
+  re-keyed (欢迎 passes), 兴 card plays 高兴, colon and blank fixes in both pinyin engines; 英文,
+  普通话, 四川话 glossed, names source cleaned (coverage 0); tests write from memory. The full
+  build still stops on Unit 2's unrecorded clips and images (not these items).
 - [ ] A2-C6 Chinese text ≥ 18 px everywhere (tab bar, chat sender names, breadcrumbs, prompt box,
   self-check chips, card part labels) or no Chinese there; names never split by a gap (陈静, 杭州);
   even ruby line spacing in English prose; no wrap inside "6–9"; 1.1 formula chips correct

@@ -1,6 +1,9 @@
 # Course names and places (curated). word | pinyin (GB/T 16159: surname and given name
 # written apart, each capitalized; place names capitalized, generic parts like 山 written apart)
 # | pos | mw | gloss
+# Names only: people, cities, regions, landmarks, institutions and brands. Countries, languages,
+# festivals and everyday apps are vocabulary the learner must be taught or glossed, so they live in
+# extra_words.txt, where tools/coverage.py checks them (Audit 02 §2, D68).
 李雅|Lǐ Yǎ|name|| Li Ya (Leah Carter's Chinese name)
 陈静|Chén Jìng|name|| Chen Jing (Leah's colleague)
 张淑芬|Zhāng Shūfēn|name|| Zhang Shufen (Zhang ayi, Leah's landlady)
@@ -23,18 +26,9 @@
 玉林|Yùlín|name|| Yulin (a Chengdu neighborhood)
 天府通|Tiānfǔtōng|name|| Tianfu Tong (Chengdu transit card)
 滴滴|Dīdī|name|| DiDi (ride-hailing app)
-微信|Wēixìn|name|| WeChat
 支付宝|Zhīfùbǎo|name|| Alipay
 波特兰|Bōtèlán|name|| Portland
 俄勒冈|Èlègāng|name|| Oregon
-美国|Měiguó|name|| the United States
-英国|Yīngguó|name|| the United Kingdom
-加拿大|Jiānádà|name|| Canada
-澳大利亚|Àodàlìyà|name|| Australia
-日本|Rìběn|name|| Japan
-韩国|Hánguó|name|| South Korea
-法国|Fǎguó|name|| France
-德国|Déguó|name|| Germany
 北京|Běijīng|name|| Beijing
 上海|Shànghǎi|name|| Shanghai
 西安|Xī'ān|name|| Xi'an
@@ -44,14 +38,3 @@
 新加坡|Xīnjiāpō|name|| Singapore
 长江|Cháng Jiāng|name|| the Yangtze River
 岷江|Mín Jiāng|name|| the Min River
-春节|Chūn Jié|name|| Spring Festival, Chinese New Year
-中秋节|Zhōngqiū Jié|name|| Mid-Autumn Festival
-清明节|Qīngmíng Jié|name|| Qingming (Tomb-Sweeping) Festival
-端午节|Duānwǔ Jié|name|| Dragon Boat Festival
-国庆节|Guóqìng Jié|name|| National Day
-双十一|Shuāng Shíyī|name|| Double 11 (November 11 shopping festival)
-普通话|Pǔtōnghuà|name|| Putonghua, standard Mandarin
-四川话|Sìchuānhuà|name|| Sichuanese
-广东话|Guǎngdōnghuà|name|| Cantonese
-英语|Yīngyǔ|name|| English (language)
-英文|Yīngwén|name|| English (language)

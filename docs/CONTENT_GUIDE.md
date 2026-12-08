@@ -22,6 +22,11 @@ node qa/lang_check.mjs   # language of parts, on the built site
 - **Every Chinese string must get pinyin.** The engine segments it and reads it from the
   lexicon; an unknown character or an unresolved polyphone (多音字) is an error in a full build
   (a warning in a draft). Fix it with `{字|pīnyīn}`.
+- **Pinyin is written by word** (GB/T 16159, DESIGN §4): *huānyíng, wǎn'ān, qù nǎr, bú kèqi, dì-yī*,
+  never syllable by syllable. `npm run lint` fails on a lexicon word spelled with spaces between its
+  syllables in a `{字|pīnyīn}` override, a `[[字]] <<pīnyīn>>` pair, a lone `<<…>>`, the tone gym's
+  word list, or (after a build) the tooltips, gym and 复习 deck of `dist/`. Names that are also words
+  (高峰 *Gāo Fēng*) are written as names.
 - **Draft content can't be published:** a full build (`npm run build`) refuses `draft: true`,
   missing audio and missing images.
 
@@ -59,6 +64,11 @@ with the wrong language). Use typographic quotes freely; escape `"` as `\"` in J
 with their spoken tones (*yí ge, bú shì*, but *dì-yī*, *shíyī*), third-tone sandhi not
 marked (*nǐ hǎo*), neutral tones unmarked, erhua as *-r*. When you write pinyin by hand
 (`<<…>>`, overrides), follow the same policy; the lint checks 一/不 before a fourth tone.
+Capitals start a sentence only. A colon doesn't end one (*Wǒ jiā yǒu sì kǒu rén: bàba, māma…*),
+except after a speaker or field label of one or two words (*A: Nǐ hǎo. Zìwǒ jièshào: Dàjiā hǎo!*)
+and before a quotation (*Tā shuō: "Nǐ hǎo."*). In a gap or choice item, 一 or 不 right before the
+blank takes its spoken tone from the key (我有一___哥哥 → *yí*, because the key is 个): the build
+does it with `fillBlanks` (build/pinyin.mjs; `fill_blanks` in tools/pinyin.py).
 
 **Punctuation:** Chinese text uses full-width punctuation (，。？！：；“”《》、…), no spaces
 between characters. English uses US spelling (the lint has a word list).
@@ -138,13 +148,19 @@ shown in characters only, whatever the pinyin setting (D60): glossed words and n
 hasn't taught as words keep their pinyin, so gloss ({{…}}) every word the covered lessons haven't
 taught. Cover every
 lesson's can-do, include tone and character items, a writing task (model + checklist) and a
-speaking task (`prompts`, `model` lines, `checklist`). Add `card: [zh, en]` to auto-scored
+speaking task (`prompts`, `model` lines, `checklist`). A `write` task in a test is written **from
+memory**: the engine (build/test.mjs → exercises.mjs) shows each character's pinyin, its meaning (from
+the lesson's character card) and a Listen button, never the character itself; the character, its
+stroke count and the Watch and Trace buttons appear only after the learner has written it or pressed
+*Show me*, and Hanzi Writer gives no hints before then. Lessons keep watch / trace / from memory. Add `card: [zh, en]` to auto-scored
 items (missed items go to 复习; gap items with `en` and listen items get one automatically).
 
 ## 7. 句型 patterns and the tone gym
 `content/patterns.js`: `{n, formula, en, lesson, examples: [{en, zh: [accepted…]}]}`; a pattern
 appears once its lesson is published. `content/tonegym/trainer.json` is the Mandarin Tone
-Trainer's syllable sets and starter words; `content/tonegym/sandhi.js` the 一/不/3+3 drills.
+Trainer's syllable sets and starter words; `content/tonegym/sandhi.js` the 一/不/3+3 drills. Write the gym's pinyin by word, as the lessons do
+(`["欢迎", "huānyíng", "welcome"]`, `{第一|dì-yī}`): the clip key includes it, so a re-spelling means
+re-keying the clips (D68).
 Two-syllable words from each lesson's word list join the gym's tone pairs automatically.
 
 ## 8. Audio

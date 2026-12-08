@@ -219,7 +219,7 @@
     "会"
    ],
    "means": [
-    "grey",
+    "gray",
     "to return",
     "to regret",
     "can"
@@ -370,7 +370,7 @@
    ],
    "means": [
     "west",
-    "to practise",
+    "to practice",
     "to wash",
     "thin"
    ]
@@ -545,64 +545,64 @@
   "11": [
    [
     "今天",
-    "jīn tiān",
+    "jīntiān",
     "today"
    ],
    [
     "咖啡",
-    "kā fēi",
+    "kāfēi",
     "coffee"
    ],
    [
     "飞机",
-    "fēi jī",
+    "fēijī",
     "plane"
    ],
    [
     "星期",
-    "xīng qī",
+    "xīngqī",
     "week"
    ],
    [
     "公司",
-    "gōng sī",
+    "gōngsī",
     "company"
    ],
    [
     "沙发",
-    "shā fā",
+    "shāfā",
     "sofa"
    ]
   ],
   "12": [
    [
     "中国",
-    "Zhōng guó",
+    "Zhōngguó",
     "China"
    ],
    [
     "喝茶",
-    "hē chá",
+    "hēchá",
     "to drink tea"
    ],
    [
     "公园",
-    "gōng yuán",
+    "gōngyuán",
     "park"
    ],
    [
     "欢迎",
-    "huān yíng",
+    "huānyíng",
     "welcome"
    ],
    [
     "非常",
-    "fēi cháng",
+    "fēicháng",
     "very"
    ],
    [
     "生活",
-    "shēng huó",
+    "shēnghuó",
     "life"
    ]
   ],
@@ -614,251 +614,251 @@
    ],
    [
     "身体",
-    "shēn tǐ",
+    "shēntǐ",
     "body"
    ],
    [
     "机场",
-    "jī chǎng",
+    "jīchǎng",
     "airport"
    ],
    [
     "铅笔",
-    "qiān bǐ",
+    "qiānbǐ",
     "pencil"
    ],
    [
     "方法",
-    "fāng fǎ",
+    "fāngfǎ",
     "method"
    ],
    [
     "开始",
-    "kāi shǐ",
+    "kāishǐ",
     "to begin"
    ]
   ],
   "14": [
    [
     "高兴",
-    "gāo xìng",
+    "gāoxìng",
     "happy"
    ],
    [
     "吃饭",
-    "chī fàn",
+    "chīfàn",
     "to eat a meal"
    ],
    [
     "商店",
-    "shāng diàn",
-    "shop"
+    "shāngdiàn",
+    "store"
    ],
    [
     "天气",
-    "tiān qì",
+    "tiānqì",
     "weather"
    ],
    [
     "音乐",
-    "yīn yuè",
+    "yīnyuè",
     "music"
    ],
    [
     "工作",
-    "gōng zuò",
+    "gōngzuò",
     "work"
    ]
   ],
   "21": [
    [
     "明天",
-    "míng tiān",
+    "míngtiān",
     "tomorrow"
    ],
    [
     "房间",
-    "fáng jiān",
+    "fángjiān",
     "room"
    ],
    [
     "时间",
-    "shí jiān",
+    "shíjiān",
     "time"
    ],
    [
     "昨天",
-    "zuó tiān",
+    "zuótiān",
     "yesterday"
    ],
    [
     "国家",
-    "guó jiā",
+    "guójiā",
     "country"
    ],
    [
     "结婚",
-    "jié hūn",
+    "jiéhūn",
     "to marry"
    ]
   ],
   "22": [
    [
     "学习",
-    "xué xí",
+    "xuéxí",
     "to study"
    ],
    [
     "银行",
-    "yín háng",
+    "yínháng",
     "bank"
    ],
    [
     "同学",
-    "tóng xué",
+    "tóngxué",
     "classmate"
    ],
    [
     "回答",
-    "huí dá",
+    "huídá",
     "to answer"
    ],
    [
     "足球",
-    "zú qiú",
-    "football"
+    "zúqiú",
+    "soccer"
    ],
    [
     "邮局",
-    "yóu jú",
+    "yóujú",
     "post office"
    ]
   ],
   "23": [
    [
     "苹果",
-    "píng guǒ",
+    "píngguǒ",
     "apple"
    ],
    [
     "牛奶",
-    "niú nǎi",
+    "niúnǎi",
     "milk"
    ],
    [
     "游泳",
-    "yóu yǒng",
+    "yóuyǒng",
     "to swim"
    ],
    [
     "词典",
-    "cí diǎn",
+    "cídiǎn",
     "dictionary"
    ],
    [
     "啤酒",
-    "pí jiǔ",
+    "píjiǔ",
     "beer"
    ],
    [
     "没有",
-    "méi yǒu",
+    "méiyǒu",
     "to not have"
    ]
   ],
   "24": [
    [
     "学校",
-    "xué xiào",
+    "xuéxiào",
     "school"
    ],
    [
     "颜色",
-    "yán sè",
-    "colour"
+    "yánsè",
+    "color"
    ],
    [
     "同事",
-    "tóng shì",
+    "tóngshì",
     "colleague"
    ],
    [
     "邮票",
-    "yóu piào",
+    "yóupiào",
     "stamp"
    ],
    [
     "然后",
-    "rán hòu",
+    "ránhòu",
     "after that"
    ],
    [
     "游戏",
-    "yóu xì",
+    "yóuxì",
     "game"
    ]
   ],
   "31": [
    [
     "老师",
-    "lǎo shī",
+    "lǎoshī",
     "teacher"
    ],
    [
     "北京",
-    "Běi jīng",
+    "Běijīng",
     "Beijing"
    ],
    [
     "手机",
-    "shǒu jī",
-    "mobile phone"
+    "shǒujī",
+    "cell phone"
    ],
    [
     "好吃",
-    "hǎo chī",
+    "hǎochī",
     "tasty"
    ],
    [
     "火车",
-    "huǒ chē",
+    "huǒchē",
     "train"
    ],
    [
     "每天",
-    "měi tiān",
+    "měitiān",
     "every day"
    ]
   ],
   "32": [
    [
     "旅游",
-    "lǚ yóu",
+    "lǚyóu",
     "to travel"
    ],
    [
     "起床",
-    "qǐ chuáng",
+    "qǐchuáng",
     "to get up"
    ],
    [
     "女孩",
-    "nǚ hái",
+    "nǚhái",
     "girl"
    ],
    [
     "网球",
-    "wǎng qiú",
+    "wǎngqiú",
     "tennis"
    ],
    [
     "美国",
-    "Měi guó",
+    "Měiguó",
     "the USA"
    ],
    [
     "小时",
-    "xiǎo shí",
+    "xiǎoshí",
     "hour"
    ]
   ],
@@ -870,320 +870,320 @@
    ],
    [
     "水果",
-    "shuǐ guǒ",
+    "shuǐguǒ",
     "fruit"
    ],
    [
     "手表",
-    "shǒu biǎo",
+    "shǒubiǎo",
     "watch"
    ],
    [
     "可以",
-    "kě yǐ",
+    "kěyǐ",
     "may, can"
    ],
    [
     "雨伞",
-    "yǔ sǎn",
+    "yǔsǎn",
     "umbrella"
    ],
    [
     "洗澡",
-    "xǐ zǎo",
+    "xǐzǎo",
     "to bathe"
    ],
    [
     "老板",
-    "lǎo bǎn",
+    "lǎobǎn",
     "boss"
    ]
   ],
   "34": [
    [
     "好看",
-    "hǎo kàn",
+    "hǎokàn",
     "good-looking"
    ],
    [
     "米饭",
-    "mǐ fàn",
+    "mǐfàn",
     "cooked rice"
    ],
    [
     "可乐",
-    "kě lè",
+    "kělè",
     "cola"
    ],
    [
     "礼物",
-    "lǐ wù",
+    "lǐwù",
     "gift"
    ],
    [
     "考试",
-    "kǎo shì",
+    "kǎoshì",
     "exam"
    ],
    [
     "眼镜",
-    "yǎn jìng",
+    "yǎnjìng",
     "glasses"
    ]
   ],
   "41": [
    [
     "面包",
-    "miàn bāo",
+    "miànbāo",
     "bread"
    ],
    [
     "汽车",
-    "qì chē",
+    "qìchē",
     "car"
    ],
    [
     "上班",
-    "shàng bān",
+    "shàngbān",
     "to go to work"
    ],
    [
     "唱歌",
-    "chàng gē",
+    "chànggē",
     "to sing"
    ],
    [
     "蛋糕",
-    "dàn gāo",
+    "dàngāo",
     "cake"
    ],
    [
     "电梯",
-    "diàn tī",
-    "lift"
+    "diàntī",
+    "elevator"
    ]
   ],
   "42": [
    [
     "大学",
-    "dà xué",
+    "dàxué",
     "university"
    ],
    [
     "去年",
-    "qù nián",
+    "qùnián",
     "last year"
    ],
    [
     "问题",
-    "wèn tí",
+    "wèntí",
     "question"
    ],
    [
     "地图",
-    "dì tú",
+    "dìtú",
     "map"
    ],
    [
     "面条",
-    "miàn tiáo",
+    "miàntiáo",
     "noodles"
    ],
    [
     "复习",
-    "fù xí",
-    "to revise"
+    "fùxí",
+    "to review"
    ]
   ],
   "43": [
    [
     "电脑",
-    "diàn nǎo",
+    "diànnǎo",
     "computer"
    ],
    [
     "上海",
-    "Shàng hǎi",
+    "Shànghǎi",
     "Shanghai"
    ],
    [
     "汉语",
-    "Hàn yǔ",
+    "Hànyǔ",
     "the Chinese language"
    ],
    [
     "地铁",
-    "dì tiě",
+    "dìtiě",
     "metro"
    ],
    [
     "下雨",
-    "xià yǔ",
+    "xiàyǔ",
     "to rain"
    ],
    [
     "跳舞",
-    "tiào wǔ",
+    "tiàowǔ",
     "to dance"
    ]
   ],
   "44": [
    [
     "再见",
-    "zài jiàn",
+    "zàijiàn",
     "goodbye"
    ],
    [
     "电话",
-    "diàn huà",
+    "diànhuà",
     "telephone"
    ],
    [
     "现在",
-    "xiàn zài",
+    "xiànzài",
     "now"
    ],
    [
     "睡觉",
-    "shuì jiào",
+    "shuìjiào",
     "to sleep"
    ],
    [
     "电视",
-    "diàn shì",
+    "diànshì",
     "television"
    ],
    [
     "教室",
-    "jiào shì",
+    "jiàoshì",
     "classroom"
    ]
   ],
   "10": [
    [
     "妈妈",
-    "mā ma",
+    "māma",
     "mom"
    ],
    [
     "哥哥",
-    "gē ge",
+    "gēge",
     "older brother"
    ],
    [
     "桌子",
-    "zhuō zi",
+    "zhuōzi",
     "table"
    ],
    [
     "衣服",
-    "yī fu",
+    "yīfu",
     "clothes"
    ],
    [
     "东西",
-    "dōng xi",
+    "dōngxi",
     "thing"
    ],
    [
     "休息",
-    "xiū xi",
+    "xiūxi",
     "to rest"
    ]
   ],
   "20": [
    [
     "朋友",
-    "péng you",
+    "péngyou",
     "friend"
    ],
    [
     "房子",
-    "fáng zi",
+    "fángzi",
     "house"
    ],
    [
     "裙子",
-    "qún zi",
+    "qúnzi",
     "skirt"
    ],
    [
     "名字",
-    "míng zi",
+    "míngzi",
     "name"
    ],
    [
     "孩子",
-    "hái zi",
+    "háizi",
     "child"
    ],
    [
     "爷爷",
-    "yé ye",
+    "yéye",
     "grandpa"
    ]
   ],
   "30": [
    [
     "喜欢",
-    "xǐ huan",
+    "xǐhuan",
     "to like"
    ],
    [
     "姐姐",
-    "jiě jie",
+    "jiějie",
     "older sister"
    ],
    [
     "早上",
-    "zǎo shang",
+    "zǎoshang",
     "morning"
    ],
    [
     "椅子",
-    "yǐ zi",
+    "yǐzi",
     "chair"
    ],
    [
     "我们",
-    "wǒ men",
+    "wǒmen",
     "we"
    ],
    [
     "奶奶",
-    "nǎi nai",
+    "nǎinai",
     "grandma"
    ]
   ],
   "40": [
    [
     "爸爸",
-    "bà ba",
+    "bàba",
     "dad"
    ],
    [
     "谢谢",
-    "xiè xie",
+    "xièxie",
     "thanks"
    ],
    [
     "漂亮",
-    "piào liang",
+    "piàoliang",
     "pretty"
    ],
    [
     "弟弟",
-    "dì di",
+    "dìdi",
     "younger brother"
    ],
    [
     "妹妹",
-    "mèi mei",
+    "mèimei",
     "younger sister"
    ],
    [
     "认识",
-    "rèn shi",
+    "rènshi",
     "to know someone"
    ]
   ]

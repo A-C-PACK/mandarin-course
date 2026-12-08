@@ -205,6 +205,23 @@
   2.3 and u02, two wrong character origins (前 is 止 + 舟; 爷 is 父 + 耶), story slips, an
   ambiguous test item, unused listed words put into sentences (D66, D67).
 
+- **2026-12-07** AUDIT 02 fixes A2-C10, A2-C3, A2-C2, A2-C5 (D68). Tone gym: all 121 starter
+  words and the 一/不 drills spelled by word (*huānyíng, bú kèqi, dì-yī, Běijīng*), US glosses
+  (color, elevator, cell phone, soccer, store, to review, gray, to practice); gym.js shows a
+  word's pinyin as one written word. 欢迎's clip key matches again; 100 recorded clips re-keyed
+  (99 gym words, one 0.1 line), same audio. Gloss tooltips use word pinyin (*qù nǎr, wǎn'ān*).
+  New lint rule: a lexicon word spelled syllable by syllable in content, the gym, or the built
+  tooltips/gym/deck fails `npm run lint`. 兴's 复习 card plays 高兴 (*xìng*), as its lesson card
+  does. Pinyin generator (both engines, 4 new shared cases each): no capital after a colon
+  except after a one- or two-word label or before a quotation (the Unit 2 review's "Bàba"),
+  and 一/不 before a blank take their tone from the key (`fillBlanks`). 英文 glossed where used
+  (1.1 WeChat, 1.3 dialogue and form, u01 card, 2.3 notice); 普通话/四川话 glossed in 1.3's form;
+  countries, languages, festivals and 微信 moved from `names` to `extra_words` so coverage
+  checks them; 1.2 now lists its countries and 英语 as taught, 1.3 微信. Tests: "write from
+  memory" shows pinyin + meaning + sound, and the character, strokes, Watch and Trace only after
+  an attempt or *Show me*. US English: "the other way around", "parentheses", 1.2 "game
+  company".
+
 ## Decisions
 - **D1 Target list: the 2026 HSK exam syllabus** (1,011 words, 655 characters, 244 grammar
   points for levels 1–3), not the 2021 standard's 2,245 words: it is what learners are
@@ -551,6 +568,24 @@
   colon in pinyin lines, and 一 before a blank shown as yī, are generator behaviors
   (pinyin.mjs toLine / gap rendering), left for a build pass, not patched in content. 2.1's
   几口人 item was replaced (几个人 is heard in speech, so it had two defensible answers).
+- **D68 Pinyin by word, names, write from memory** (Audit 02 A2-C3, C2, C5, C10).
+  (1) The gym's word list is spelled as the lessons spell it (the generator's word pinyin;
+  每天 *měitiān* and 雨伞 *yǔsǎn* by hand, where CC-CEDICT splits them). Because the clip key
+  includes the manifest pinyin, the 99 recorded gym words were **re-keyed, not re-recorded**: the
+  syllables and tones are unchanged, only the spaces went, so the audio and its tone check still
+  hold (each record notes `rekeyed`). (2) **Names vs vocabulary:** `names.txt` keeps only people,
+  cities, regions, landmarks, institutions and brands. Countries, languages/dialects, festivals and
+  微信 are words a learner says, so they go to `extra_words.txt`, where `coverage.py` checks them.
+  (3) **英文 is glossed, not taught:** it isn't in the HSK 2026 1–3 lists or data/plan; 英语 (taught
+  in 1.2) is the course's word for English, and 英文 appears only in name fields and one notice,
+  so a gloss at each use is enough. (4) **A 兴-type card** (a character taught in a reading the
+  engine doesn't give it alone) plays its word, because a clip is keyed to its text: one 兴 clip
+  can't be both *xīng* and *xìng*. The build stops if such a card has no word. (5) **Colon rule:**
+  a Chinese colon doesn't start a sentence, so no capital after it, except after a speaker or
+  field label of one or two words (*A: Nǐ hǎo*, *Zìwǒ jièshào: Dàjiā hǎo!*) and before a quotation.
+  (6) **Blanks:** 一/不 before ___ show the tone the key gives them (我有一___哥哥 → *yí*), since
+  that's what the learner will say. (7) **Tests write from memory:** a prompt by pinyin, meaning
+  and sound; no hints until the character is revealed. Test writing stays unscored, as before.
 
 ## For Austin to review
 - **Audio to hear (D45, D57)**: `docs/AUDIO_LISTEN.md` plays the 4 clips no machine check

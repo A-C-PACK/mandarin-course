@@ -710,6 +710,24 @@ CLOSERS = set("，。？！、：；）”’》」…～")
 OPENS = set("（“‘《「")
 
 
+def fill_blanks(text, fills=(), lex=None):
+    """A blank (___) stands for the word that fills it: 一 or 不 right before it takes its spoken tone from
+    that word (我有一___哥哥 + 个 -> {一|yí}___). Fills are given in order; a blank without one is left alone."""
+    fills = list(fills)
+    k = [0]
+
+    def rep(m):
+        c = m.group(1)
+        fill = fills[k[0]] if k[0] < len(fills) else None
+        k[0] += 1
+        if not c or not fill:
+            return m.group(0)
+        fill = re.sub(r"\{([^|{}]+)\|[^{}]+\}", r"\1", fill)
+        syl = [s for t in annotate(c + fill, lex) for s in t["syl"]]
+        return f"{{{c}|{syl[0]}}}___" if syl else m.group(0)
+    return re.sub(r"([一不]?)___", rep, text)
+
+
 def to_line(text, lex=None):
     """One line of written pinyin: words spaced, ASCII punctuation, sentences capitalized."""
     toks = annotate(text, lex)
@@ -740,8 +758,12 @@ def to_line(text, lex=None):
                 out += run
                 glue = False
     out = re.sub(r"\s+", " ", out).strip().replace("......", "...")
-    out = re.sub(r"(^[(\"]?|(?<!\.\.)[.?!:]\s+[(\"]?)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
+    # capitals start a sentence only: a colon doesn't end one, except before a quotation it opens
+    out = re.sub(r"(^[(\"]?|(?<!\.\.)[.?!]\s+[(\"]?|:\s+[\"(])([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
                  lambda m: m.group(1) + m.group(2).upper(), out)
+    # ...and after a speaker or field label: one or two words that are the whole sentence so far ("A: Nǐ hǎo.")
+    out = re.sub(r"(^|[.?!]\s+)([(\"]?[^\s.?!:]+(?: [^\s.?!:]+)?):(\s+)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
+                 lambda m: m.group(1) + m.group(2) + ":" + m.group(3) + m.group(4).upper(), out)
     return out
 
 

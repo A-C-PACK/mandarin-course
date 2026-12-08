@@ -539,6 +539,21 @@ function render(t) {
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const PUNCT_RUN = new RegExp(`\\s+|[^\\s${esc([...CLOSERS, ...OPENS].join(""))}]+|[${esc([...CLOSERS, ...OPENS].join(""))}]`, "g");
 
+/**
+ * A blank (___) in a gap or choice item stands for the word that fills it, so 一 or 不 right before the blank
+ * takes its spoken tone from that word: 我有一___哥哥 filled with 个 → {一|yí}___ (yí ge), with 只 → yì. The
+ * caller passes the fills in order (the item's key); a blank with no fill leaves the text as it is.
+ */
+export function fillBlanks(text, fills = [], lex = lexicon()) {
+  let k = 0;
+  return String(text).replace(/([一不]?)___/g, (m, c) => {
+    const fill = fills[k++];
+    if (!c || !fill) return m;
+    const syl = annotate(c + String(fill).replace(/\{([^|{}]+)\|[^{}]+\}/g, "$1"), lex).flatMap((t) => t.syl)[0];
+    return syl ? `{${c}|${syl}}___` : m;
+  });
+}
+
 export function toLine(text, lex = lexicon()) {
   const toks = annotate(text, lex);
   let out = "", glue = true;
@@ -561,5 +576,9 @@ export function toLine(text, lex = lexicon()) {
     }
   }
   out = out.replace(/\s+/g, " ").trim().replace(/\.{6}/g, "...");
-  return out.replace(/(^[("]?|(?<!\.\.)[.?!:]\s+[("]?)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, b) => a + b.toUpperCase());
+  // capitals start a sentence only: after . ? ! and at the start; a colon (：) doesn't end a Chinese sentence
+  // ("Wǒ jiā yǒu sì kǒu rén: bàba, māma…"), except before a quotation it opens (Tā shuō: "Nǐ hǎo.") and after a
+  // speaker or field label, one or two words that are the whole sentence so far ("A: Nǐ hǎo." "Māma: Nǐ qù nǎr?")
+  out = out.replace(/(^[("]?|(?<!\.\.)[.?!]\s+[("]?|:\s+["(])([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, b) => a + b.toUpperCase());
+  return out.replace(/(^|[.?!]\s+)([("]?[^\s.?!:]+(?: [^\s.?!:]+)?):(\s+)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])/g, (m, a, label, sp, b) => `${a}${label}:${sp}${b.toUpperCase()}`);
 }

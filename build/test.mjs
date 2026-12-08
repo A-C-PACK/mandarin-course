@@ -47,7 +47,8 @@ export function renderTest(t, ctx) {
       html += `<div class="reading"><div class="genre-label">${esc(sec.reading.label || sec.reading.genre)}</div>${withoutPinyin(() => readingDoc(sec.reading, ctx), taughtWords(t, ctx))}</div>`;
       if (sec.reading.listen) html += `<div class="player" data-player="${audio("NARRATOR", readingPlain(sec.reading))}"><button class="btn btn-secondary btn-sm" type="button" data-play-all>${icon("play")} Listen to the text</button></div>`;
     }
-    for (const ex of sec.tasks || []) { html += exercise(ex, ctx); sectionOf.push(plain(sec.en)); }
+    // a test's writing task is from memory: no character, pinyin-and-meaning prompt (exercises.mjs, Audit 02 §5)
+    for (const ex of sec.tasks || []) { html += exercise(ex.type === "write" ? { ...ex, memory: true } : ex, ctx); sectionOf.push(plain(sec.en)); }
     if (sec.writing) {
       const w = sec.writing, key = `test-${id}-w${si}`;
       html += `<section class="panel"><h3>${icon("pen", ' style="width:24px;height:24px;vertical-align:-5px;color:var(--indigo)"')} ${md(w.title)}</h3><p>${md(w.task)}</p><p class="small muted">${w.min}–${w.max} characters.</p>

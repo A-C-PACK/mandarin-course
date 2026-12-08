@@ -187,6 +187,9 @@ export function charFacts(c) {
   return { parts, radical, sound, family, memory: c.memory || info.memory || null, strokes: info.strokes || null, gloss: info.gloss };
 }
 
+function problemNoWord(c, L) {
+  throw new Error(`lesson ${L.id}: character card ${c.ch} is taught as ${c.py}, not as the engine reads it alone (${syllables(c.ch)[0]}): give it a word (word: "…") for its sound`);
+}
 function charCard(c, L, ctx) {
   const ch = c.ch;
   const hw = hwData(ch);
@@ -262,7 +265,10 @@ export function renderLesson(L, ctx) {
   // 复习 cards: every vocabulary item, every new character, the lesson's patterns
   const vocabCards = [];
   for (const g of L.words) for (const [z, en] of g.items) vocabCards.push(ctx.card(z, en, L.id, "word", VOCAB_VOICE));
-  const charCards = (L.chars.cards || []).map((c) => ctx.card(c.ch, c.mean, L.id, "char", "SERENA", { py: c.py || readings(c.ch)[0], write: HANDWRITING.has(c.ch) }));
+  // A character taught in a reading the engine doesn't give it alone (兴 xìng, not xīng) plays its word (高兴), as its
+  // lesson card does: a clip of the character alone is keyed to the character, whatever reading it was made for
+  // (Audit 02 E3).
+  const charCards = (L.chars.cards || []).map((c) => ctx.card(c.ch, c.mean, L.id, "char", "SERENA", { py: c.py || readings(c.ch)[0], write: HANDWRITING.has(c.ch), say: c.py && c.py !== (syllables(c.ch)[0] || "").toLowerCase() ? c.word || problemNoWord(c, L) : undefined }));
 
   const sec = {};
   // 1 听 Listen
@@ -411,7 +417,7 @@ function aiPrompt(L, rp) {
 ${f("scene")}
 
 Rules:
-- Speak only Chinese, in short turns (one or two sentences), using simple words for my level.${L.level === "hsk1" ? " Speak slowly and clearly." : ""}${L.unit <= 4 ? " After each of your turns, add the pinyin in brackets." : ""}
+- Speak only Chinese, in short turns (one or two sentences), using simple words for my level.${L.level === "hsk1" ? " Speak slowly and clearly." : ""}${L.unit <= 4 ? " After each of your turns, add the pinyin in parentheses." : ""}
 - ${f("lead")}
 - You play only this one person. Never speak for anyone else, and don't describe what other people say or do.
 - If I make a mistake, don't stop me: repeat what I said correctly in your answer (for example: ${f("recast")}).

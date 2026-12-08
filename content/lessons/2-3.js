@@ -243,7 +243,7 @@ export default {
       title: "{{小区|housing compound}}附近有什么？",
       paras: [
         "欢迎{{新|new}}{{邻居|neighbors}}来玉林！",
-        "{{小区|housing compound}}外边有一个超市和一个小商店。超市里有书店，有的书是中文的，有的是英文的。",
+        "{{小区|housing compound}}外边有一个超市和一个小商店。超市里有书店，有的书是中文的，有的是{{英文|English}}的。",
         "附近有一个小学和一个中学，有很多小学生和中学生。学校前边小朋友很多，开车{{请慢行|please drive slowly}}！",
         "医院在电影院后边。附近有很多饭店，有些很小，很{{有名|famous}}。",
         "去{{火车站|the train station}}，{{可以|you can}}坐出租车，也{{可以|can}}坐{{地铁|subway}}。",

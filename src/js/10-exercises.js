@@ -231,9 +231,21 @@ var Exercises = (function () {
     if (!window.HanziWriter) { if (fallback) fallback.hidden = false; }
     sec.querySelectorAll("[data-write]").forEach(function (card) {
       var ch = card.dataset.write, pad = card.querySelector("[data-pad]"), status = card.querySelector("[data-wstatus]");
+      // a test card (data-memory) hides the character until the learner has written it or pressed "Show me";
+      // only then does it offer Watch and Trace
+      var memo = card.hasAttribute("data-memory");
+      function reveal() {
+        var r = card.querySelector("[data-reveal]");
+        if (r) r.hidden = false;
+        card.querySelectorAll("[data-after]").forEach(function (b) { b.hidden = false; });
+        var sm = card.querySelector('[data-wmode="show"]');
+        if (sm) sm.hidden = true;
+        card.classList.add("revealed");
+      }
       if (card.hasAttribute("data-nohw") || !window.HanziWriter) {
-        card.querySelectorAll("[data-wmode]").forEach(function (b) { b.hidden = true; });
-        status.textContent = "Copy it on paper, stroke by stroke.";
+        card.querySelectorAll("[data-wmode]").forEach(function (b) { b.hidden = !(memo && b.dataset.wmode === "show"); });
+        status.textContent = memo ? "Write it on paper from memory, then press Show me to check." : "Copy it on paper, stroke by stroke.";
+        if (memo) card.querySelector('[data-wmode="show"]').addEventListener("click", function () { reveal(); status.textContent = "Here it is: check your stroke order against it."; });
         return;
       }
       var size = Math.min(220, pad.clientWidth || 220), writer = null;
@@ -245,7 +257,7 @@ var Exercises = (function () {
       }
       // stroke data is fetched only when the card comes near the screen (keeps page load light)
       var started = false;
-      function start() { if (!started) { started = true; make({ showOutline: true, showCharacter: false }); } }
+      function start() { if (!started) { started = true; make({ showOutline: !memo, showCharacter: false }); } }
       if ("IntersectionObserver" in window) {
         var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: "300px" });
         io.observe(card);
@@ -255,6 +267,12 @@ var Exercises = (function () {
         if (!b) return;
         started = true;
         var m = b.dataset.wmode;
+        if (m === "show") {
+          reveal();
+          make({ showOutline: true, showCharacter: false });
+          status.textContent = "Here it is. Watch it or trace it, then write it again from memory.";
+          return;
+        }
         if (m === "anim") {
           if (reduceMotion()) { strokeFrames(pad, ch, ROOT); status.textContent = "The strokes in order, one frame each."; return; }
           make({ showOutline: true, showCharacter: false }).animateCharacter();
@@ -262,12 +280,13 @@ var Exercises = (function () {
           return;
         }
         var trace = m === "trace";
-        make({ showOutline: trace, showHintAfterMisses: trace ? 1 : 3 }).quiz({
-          onMistake: function () { status.textContent = "Not that stroke. " + (trace ? "Follow the gray outline." : "A hint appears after three tries."); },
+        var test = memo && !card.classList.contains("revealed");   // no hints in a test until it's revealed
+        make({ showOutline: trace, showHintAfterMisses: trace ? 1 : test ? false : 3 }).quiz({
+          onMistake: function () { status.textContent = "Not that stroke. " + (trace ? "Follow the gray outline." : test ? "Try another stroke, or press Show me." : "A hint appears after three tries."); },
           onCorrectStroke: function (s) { status.textContent = "Stroke " + (s.strokeNum + 1) + " of " + (s.strokeNum + 1 + s.strokesRemaining) + "."; },
           onComplete: function (s) {
             status.textContent = (trace ? "Traced" : "Written from memory") + (s.totalMistakes ? " with " + s.totalMistakes + (s.totalMistakes === 1 ? " slip." : " slips.") : " with no slips.") + (trace ? " Now try it from memory." : "");
-            if (!trace) { card.classList.add("done"); onScore(idx, 1, 1, sec); }
+            if (!trace) { card.classList.add("done"); if (memo) reveal(); onScore(idx, 1, 1, sec); }
           },
         });
         status.textContent = trace ? "Trace each stroke in order, over the gray outline." : "Write it from memory, stroke by stroke.";

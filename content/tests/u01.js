@@ -56,7 +56,7 @@ export default {
           title: "我们的同事",
           fields: [
             ["名字", "陈静"],
-            ["英文名字", "((Chen Jing))"],
+            ["{{英文|English}}名字", "((Chen Jing))"],
             ["工作", "{{游戏设计师|game designer}}"],
             ["手机号码", "((136 0828 5571))"],
             ["微信号", "((chenjing_hz))"],

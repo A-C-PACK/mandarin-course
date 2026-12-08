@@ -14,7 +14,7 @@ export default {
     { group: "yi", zh: "{一起|yìqǐ}", en: "together", said: 4, next: 3 },
     { group: "yi", zh: "{一个|yí ge}", en: "one (of something)", said: 2, next: 4 },
     { group: "yi", zh: "{一样|yíyàng}", en: "the same", said: 2, next: 4 },
-    { group: "yi", zh: "{第一|dì yī}", en: "first", said: 1, next: 0, last: true },
+    { group: "yi", zh: "{第一|dì-yī}", en: "first", said: 1, next: 0, last: true },
     { group: "33", zh: "{你好|nǐ hǎo}", en: "hello", said: 2, next: 3 },
     { group: "33", zh: "{可以|kěyǐ}", en: "may, can", said: 2, next: 3 },
     { group: "33", zh: "{很好|hěn hǎo}", en: "very good", said: 2, next: 3 },

@@ -187,9 +187,10 @@ function img(id, alt, depth, { eager = false, sizes = "(min-width: 1100px) 760px
 
 // ---------- 复习 deck ----------
 const deck = {};
-export function card(z, en, src, kind = "word", voice = "SERENA", extra = {}) {
+// `say`: what the card's sound button plays when it isn't z itself (a character read in a word, 兴 in 高兴).
+export function card(z, en, src, kind = "word", voice = "SERENA", { say, ...extra } = {}) {
   const id = crypto.createHash("sha1").update(kind + "|" + plainZh(z)).digest("hex").slice(0, 10);
-  if (!deck[id]) deck[id] = { z: plainZh(z), py: deckPinyin(z, kind), en: plain(en), a: audio(voice, z, kind === "char" || kind === "word" ? "word" : "line"), src, k: kind, ...extra };
+  if (!deck[id]) deck[id] = { z: plainZh(z), py: deckPinyin(z, kind), en: plain(en), a: audio(voice, say || z, kind === "char" || kind === "word" ? "word" : "line"), src, k: kind, ...extra };
   return id;
 }
 
@@ -472,7 +473,7 @@ function buildGym() {
   }
   // tone pairs: starter words from the trainer, then every two-syllable word in a published lesson
   for (const [combo, list] of Object.entries(trainer.pairs)) {
-    gym.pairs[combo] = list.map(([w, py, en]) => ({ w, py: py.split(" "), en, a: audio("SERENA", `{${w}|${py}}`, "word"), src: "" }));
+    gym.pairs[combo] = list.map(([w, py, en]) => ({ w, ...gymPy(`{${w}|${py}}`), en, a: audio("SERENA", `{${w}|${py}}`, "word"), src: "" }));
     for (const [w, py, en] of list) card(`{${w}|${py}}`, en, "tones", "tone", "SERENA");   // missed gym words can join 复习
   }
   for (const l of allLessons()) {
@@ -481,8 +482,6 @@ function buildGym() {
     for (const g of L.words) for (const [z, en] of g.items) {
       const p = plainZh(z);
       if ([...p].length !== 2 || ![...p].every(isHan)) continue;
-      const py = pinyinLine(z).replace(/[.?!]$/, "").toLowerCase();
-      const sy = pinyinLine(z).split(/\s+/).length === 2 ? py.split(" ") : null;
       const tones = syllablesOf(z);
       if (!tones || tones.length !== 2) continue;
       if (/^[一不]/.test(p)) continue;   // 一/不 words go to the sandhi drills
@@ -490,11 +489,29 @@ function buildGym() {
       if (!gym.pairs[combo]) continue;
       const list = gym.pairs[combo];
       if (list.some((x) => x.w === p)) { list.find((x) => x.w === p).src = l.id; continue; }
-      list.push({ w: p, py: sy || syllPy(z), en: plain(en), a: audio("SERENA", z, "word"), src: l.id });
+      list.push({ w: p, ...gymPy(z), en: plain(en), a: audio("SERENA", z, "word"), src: l.id });
     }
   }
   // sandhi: 一 and 不 before each tone, and 3 + 3
-  for (const s of gymExtra.items || []) gym.sandhi.push({ ...s, a: audio("SERENA", s.zh, "word"), py: syllPy(s.zh), w: plainZh(s.zh) });
+  for (const s of gymExtra.items || []) gym.sandhi.push({ ...s, a: audio("SERENA", s.zh, "word"), ...gymPy(s.zh), w: plainZh(s.zh) });
+}
+// A gym word's pinyin as written (GB/T 16159, DESIGN §4: "jīntiān", "bú kèqi", "dì-yī", "Běijīng"), sent as its
+// syllables (tone colors) plus the separator before each later syllable (Audit 02 E4: the gym spelled every
+// word syllable by syllable).
+function gymPy(z) {
+  const syls = syllPy(z);
+  const wp = pinyinLine("，" + z).replace(/^,\s*/, "").replace(/[.!?]$/, "");
+  const j = [];
+  let pos = 0;
+  const low = wp.toLowerCase();
+  for (const [i, x] of syls.entries()) {
+    const at = low.indexOf(x.toLowerCase(), pos);
+    if (at < 0 || (i === 0 && at !== 0)) throw new Error(`tone gym: can't align «${plainZh(z)}» ${syls.join(" ")} with «${wp}»`);
+    if (i) j.push(wp.slice(pos, at));
+    if (!i) syls[0] = wp.slice(0, x.length);   // keep the word's own case (Běijīng)
+    pos = at + x.length;
+  }
+  return { py: syls, j };
 }
 import { syllables as zhSyllables, toneOf } from "./zh.mjs";
 function syllablesOf(z) { return zhSyllables(z).map(toneOf); }

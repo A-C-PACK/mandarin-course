@@ -320,7 +320,7 @@ export default {
         name: "the taxi driver",
         role: "You are a friendly taxi driver of about 50 at the taxi rank of Chengdu Tianfu airport.",
         scene: "I am a foreigner who has just arrived in China. I'm a complete beginner: I know only 你好, 谢谢, 不客气, 对不起, 没关系, 再见, 中国, 中文 and the name of the neighborhood I'm going to, 玉林 (Yùlín).",
-        lead: "Greet me, lift my suitcase, ask where I'm going (去哪儿？), and when we arrive say 到了 and goodbye. Use only the words I know plus 去哪儿, 到了 and 好的; give the English meaning of any other word in brackets.",
+        lead: "Greet me, lift my suitcase, ask where I'm going (去哪儿？), and when we arrive say 到了 and goodbye. Use only the words I know plus 去哪儿, 到了 and 好的; give the English meaning of any other word in parentheses.",
         recast: "if I answer 谢谢 with 谢谢, smile and say 不客气！",
         twist: "Once, bump my suitcase by accident and say 对不起！ so that I can answer 没关系.",
         start: "你好！",

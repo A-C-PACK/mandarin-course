@@ -187,3 +187,18 @@
 我是…人	Wǒ shì... rén
 你是……？	Nǐ shì...?
 你住在哪里？	Nǐ zhù zài nǎli?
+# AUDIT 02 (Unit 2 review): a colon doesn't start a sentence; only a quotation after it does
+我家有四口人：爸爸、妈妈和我。	Wǒ jiā yǒu sì kǒu rén: bàba, māma hé wǒ.
+名字：李雅	Míngzi: Lǐ Yǎ
+他说：“你好。”	Tā shuō: "Nǐ hǎo."
+# 一/不 before a blank take their tone from the fill (3rd column; tools/pinyin.py fill_blanks, pinyin.mjs fillBlanks)
+我有一___哥哥。	Wǒ yǒu yí ___ gēge.	个
+我有一___狗。	Wǒ yǒu yì ___ gǒu.	只
+他___是老师。	Tā ___ shì lǎoshī.	不
+你___是老师？	Nǐ ___ shì lǎoshī?	也
+我不___。	Wǒ bú ___.	去
+# ...but a speaker or field label (one or two words, the whole sentence so far) is followed by a capital
+A：你叫什么名字？B：我叫李雅。	A: Nǐ jiào shénme míngzi? B: Wǒ jiào Lǐ Yǎ.
+妈妈：你去哪儿？	Māma: Nǐ qù nǎr?
+跟我说：一、二、三。	Gēn wǒ shuō: yī, èr, sān.
+自我介绍：大家好！	Zìwǒ jièshào: Dàjiā hǎo!

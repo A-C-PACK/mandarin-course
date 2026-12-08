@@ -17,14 +17,14 @@ def cases():
     out = []
     for line in (ROOT / "tools/tests/pinyin_cases.tsv").read_text().splitlines():
         if line.strip() and not line.startswith("#"):
-            src, exp = line.split("\t")
-            out.append((src, exp))
+            src, exp, *fills = line.split("\t")   # optional 3rd column: blank fills, comma-separated
+            out.append((src, exp, fills[0].split(",") if fills else []))
     return out
 
 
-def run_py(src):
+def run_py(src, fills):
     try:
-        return pinyin.to_line(src)
+        return pinyin.to_line(pinyin.fill_blanks(src, fills) if fills else src)
     except pinyin.AmbiguousReading as e:
         return "ERROR:" + "".join(c for c, _, _ in e.items)
 
@@ -33,8 +33,8 @@ def main():
     verbose = "-v" in sys.argv
     cs = cases()
     fails = 0
-    for src, exp in cs:
-        got = run_py(src)
+    for src, exp, fills in cs:
+        got = run_py(src, fills)
         if got != exp:
             fails += 1
             print(f"PY FAIL  {src}\n   want {exp}\n   got  {got}")
@@ -46,9 +46,9 @@ def main():
     jfails = 0
     if js.exists() and os.path.exists(node):
         script = (
-            "import {toLine, AmbiguousReading} from '" + js.as_uri() + "';"
+            "import {toLine, fillBlanks, AmbiguousReading} from '" + js.as_uri() + "';"
             "const cs = JSON.parse(process.argv[1]); const out = [];"
-            "for (const [s] of cs) { try { out.push(toLine(s)); } catch (e) {"
+            "for (const [s, , f] of cs) { try { out.push(toLine(f.length ? fillBlanks(s, f) : s)); } catch (e) {"
             " out.push(e instanceof AmbiguousReading ? 'ERROR:' + e.items.map(x => x[0]).join('') : 'EXC:' + e.message); } }"
             "console.log(JSON.stringify(out));")
         res = subprocess.run([node, "--input-type=module", "-e", script, json.dumps(cs)],
@@ -56,7 +56,7 @@ def main():
         if res.returncode:
             print(res.stderr)
             return 1
-        for (src, exp), got in zip(cs, json.loads(res.stdout)):
+        for (src, exp, _), got in zip(cs, json.loads(res.stdout)):
             if got != exp:
                 jfails += 1
                 print(f"JS FAIL  {src}\n   want {exp}\n   got  {got}")

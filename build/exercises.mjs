@@ -4,8 +4,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, esc, md, plain, person, audio, icon, shuffle, isMissing } from "./lib.mjs";
-import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, tclass } from "./zh.mjs";
-import { markToNum } from "./pinyin.mjs";
+import { zh, zhs, zhBare, plainZh, pinyinLine, syllables, toneOf, hanChars, tclass, wordEntry } from "./zh.mjs";
+import { markToNum, fillBlanks as fillBlanksPy } from "./pinyin.mjs";
+// 一/不 before a blank take their spoken tone from the word that fills it (the key): 我有一___哥哥 → yí
+const fillBlanks = (text, fills) => { try { return fillBlanksPy(text, fills); } catch { return text; } };
 
 // ---------- validation: every choice item explains every wrong option (RUBRIC 5; build fails without it) ----------
 export const contentErrors = [];
@@ -168,12 +170,21 @@ function choiceItems(items, { listen = false, cols = false, kind = "choice" }, c
         ? `<div class="q pc-q"><span class="pc-big kai" lang="zh-Hans">${zhBare(it.zh)}</span><span>${it.q ? md(it.q) : "Which pinyin?"}</span></div>`
         : `<div class="q pc-q"><span class="pc-big" lang="zh-Latn-pinyin">${esc(it.py || lowerFirst(pinyinLine(it.zh).replace(/[.?!]$/, "")))}</span>${it.audio !== false ? play(audio("SERENA", it.zh, "word"), `Listen to item ${i + 1}`) : ""}<span>${it.q ? md(it.q) : "Which characters?"}</span></div>`;
     } else {
-      prompt = `<div class="q">${it.audio ? play(audio(person(it.audio).voice, it.q), `Listen to item ${i + 1}`) : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(it.q) : md(it.q)}</span></div>`;
+      prompt = `<div class="q">${it.audio ? play(audio(person(it.audio).voice, it.q), `Listen to item ${i + 1}`) : ""}<span${it.zhq ? ' class="zh" lang="zh-Hans"' : ""}>${it.zhq ? zh(fillBlanks(it.q, [it.options[it.answer]])) : md(it.q)}</span></div>`;
     }
     const olang = kind === "pychar" ? (it.show === "zh" ? "py" : "char") : it.lang || (listen ? "zh" : "en");
     const opts = it.options.map((o, k) => `<button class="opt" type="button" data-opt="${k}"><span class="key" aria-hidden="true">${"ABCDEFGH"[k]}</span>${optLabel(o, olang)}</button>`).join("");
     return `<li class="item" data-i="${i}"${cardAttr(it, ctx, listen ? [it.text, it.en || plain(it.options[it.answer])] : null)}>${prompt}<div class="options${cols || olang === "char" || olang === "py" ? " cols" : ""}" role="group" aria-label="Answers">${opts}</div>${fb()}</li>`;
   }).join("")}</ol>`;
+}
+
+// a character's meaning as its lesson card gives it (the first card that teaches it)
+let MEANINGS = null;
+function charMeanings(ctx) {
+  if (MEANINGS) return MEANINGS;
+  MEANINGS = new Map();
+  for (const L of Object.values(ctx.lessons || {})) for (const c of L?.chars?.cards || []) if (c.mean && !MEANINGS.has(c.ch)) MEANINGS.set(c.ch, c.mean);
+  return MEANINGS;
 }
 
 export function exercise(ex, ctx, { number = true } = {}) {
@@ -192,8 +203,9 @@ export function exercise(ex, ctx, { number = true } = {}) {
   } else if (ex.type === "gap") {
     body = `<ol class="items">${ex.items.map((it, i) => {
       let g = 0;
-      const parts = it.text.split("___");
-      const ans = parts.length - 1 === 1 && !Array.isArray(it.answers[0]) ? [it.answers] : it.answers.map((a) => [].concat(a));
+      const nG = it.text.split("___").length - 1;
+      const ans = nG === 1 && !Array.isArray(it.answers[0]) ? [it.answers] : it.answers.map((a) => [].concat(a));
+      const parts = fillBlanks(it.text, ans.map((a) => a[0])).split("___");
       const line = parts.map((p, k) => k < parts.length - 1 ? `${zh(p)}<input class="gap" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="zh-Hans" data-g="${g}" aria-label="Gap ${++g} of ${parts.length - 1}${it.en ? ": " + esc(plain(it.en)) : ""}" style="width:${Math.max(2, Math.max(...ans[k].map((x) => [...plainZh(x)].length))) * 1.3 + 1.6}em">` : zh(p)).join("");
       const lis = it.listen ? `<div class="q">${play(audio(person(it.listen.who).voice, it.listen.text), `Listen to item ${i + 1}`)}<span>Listen and write.</span></div><details class="model transcript"><summary>Transcript</summary><div><p class="zh zl" lang="zh-Hans" style="margin:0">${zh(it.listen.text)}</p></div></details>` : "";
       const full = it.text.replace(/___/g, (() => { let k = 0; return () => ans[k++][0]; })());
@@ -251,6 +263,21 @@ ${ex.pairs.map((p, k) => `<button class="mbtn" type="button" data-side="L" data-
       const sy = syllables(it.zh), tones = sy.map(toneOf);
       return { zh: plainZh(it.zh), py: sy, tones, acc: tones.map((t, k) => (t === 3 && tones[k + 1] === 3 ? [3, 2] : [t])), desc: spokenDesc(tones) };
     });
+  } else if (ex.type === "write" && ex.memory) {
+    // Tests (build/test.mjs sets memory): written from memory for real (Audit 02 §5). The card prompts with the
+    // pinyin, the meaning and the sound only; the character and its stroke count appear, and Watch/Trace are
+    // offered, only after the learner has written it or pressed "Show me".
+    const meanOf = charMeanings(ctx);
+    body = `<div class="write-grid">${ex.chars.map((c) => {
+      const hw = hwData(c), sy = syllables(c)[0], mean = meanOf.get(c) || (wordEntry(c)?.en || "").split(/[;,]/)[0];
+      const label = `${sy}, ${plain(mean)}`;
+      return `<div class="write-card write-memory" id="write-${esc(c)}" data-write="${esc(c)}" data-memory${hw ? "" : " data-nohw"}><div class="write-head"><span class="write-prompt">${play(audio("SERENA", c, "word"), `Listen: ${label}`)}<span class="py" lang="zh-Latn-pinyin"><span class="${tclass(sy)}">${esc(sy)}</span></span> <span class="en" lang="en">${md(mean)}</span></span></div>
+<div class="write-head write-answer" data-reveal hidden><span class="kai write-model" lang="zh-Hans">${zhBare(c)}</span>${hw ? `<span class="small muted">${hw.strokes.length} stroke${hw.strokes.length === 1 ? "" : "s"}</span>` : ""}</div>
+<div class="write-pad" data-pad role="img" aria-label="Writing area for ${esc(label)}"></div>
+<div class="btn-row write-btns"><button class="btn btn-primary btn-sm" type="button" data-wmode="memory">${icon("pen")} Write it</button><button class="btn btn-ghost btn-sm" type="button" data-wmode="show">Show me</button><button class="btn btn-secondary btn-sm" type="button" data-wmode="anim" data-after hidden>${icon("brush")} Watch</button><button class="btn btn-secondary btn-sm" type="button" data-wmode="trace" data-after hidden>Trace</button></div>
+<p class="small write-status" aria-live="polite" data-wstatus></p></div>`;
+    }).join("")}</div><p class="small muted write-fallback" data-write-fallback hidden>Writing practice needs a touch screen, a mouse or a pen. If it doesn't work here, write each character on paper from memory, then press <i>Show me</i> to check it.</p>`;
+    data.items = ex.chars.map((c) => ({ ch: c }));
   } else if (ex.type === "write") {
     body = `<div class="write-grid">${ex.chars.map((c) => {
       const hw = hwData(c);
