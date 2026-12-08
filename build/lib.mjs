@@ -59,11 +59,14 @@ export const PEOPLE = {
   NARRATOR: { name: "Narrator", nameLang: "en", zh: "", av: "声", voice: "NARRATOR" },
   SERENA: { name: "Serena", nameLang: "en", zh: "", av: "声", voice: "SERENA" },   // single syllables and words
 };
-/** "VARIOUS_F/Barista" → a minor role voiced by one of the two "various" voices. */
+/** Voices for minor roles (VOICES.md): the two "various" voices by sex, the age-band voices
+ *  (older woman, older man, young woman) and the dedicated minor characters' voices. */
+export const MINOR_VOICES = ["VARIOUS_F", "VARIOUS_M", "OLDER_F", "OLDER_M", "YOUNG_F", "GAO", "DAWEI"];
+/** "VARIOUS_F/Barista", "OLDER_F/Zhào āyí/赵" → a minor role voiced by one of MINOR_VOICES. */
 export function person(who) {
   if (who.includes("/")) {
     const [voice, name, av] = who.split("/");
-    if (!/^VARIOUS_[FM]$/.test(voice)) throw new Error(`unknown voice ${voice} in ${who}`);
+    if (!MINOR_VOICES.includes(voice)) throw new Error(`unknown voice ${voice} in ${who}`);
     const nameLang = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(name) ? "zh-Latn-pinyin" : "en";   // "Wáng Fāng" is pinyin
     return { voice, name, nameLang, av: av || "人", key: "OTHER" };
   }

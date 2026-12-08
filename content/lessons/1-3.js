@@ -114,7 +114,7 @@ export default {
         { who: "ZHOU", text: "我今年四十五岁。", q: "Manager Zhōu's age:", lang: "en", options: ["54", "40", "45"], answer: 2,
           why: "[[四十五]] = 4 × 10 + 5 = 45.",
           whyWrong: ["54 is [[五十四]]: the tens come first.", "40 is [[四十]]; he adds [[五]]: 45.", null] },
-        { who: "VARIOUS_M/Sūn lǎoshī/孙", text: "我住幺零八。", q: "Teacher Sūn's apartment number:", lang: "en", options: ["180", "108", "118"], answer: 1,
+        { who: "OLDER_M/Sūn lǎoshī/孙", text: "我住幺零八。", q: "Teacher Sūn's apartment number:", lang: "en", options: ["180", "108", "118"], answer: 1,
           why: "[[幺零八]]: apartment numbers are read digit by digit, 1-0-8.",
           whyWrong: ["180 would be [[幺八零]].", null, "118 would be [[幺幺八]]."] },
         { who: "CHEN", text: "这是第十四个问题。", q: "Which question is this?", lang: "en", options: ["The 14th", "The 40th", "The 4th"], answer: 0,

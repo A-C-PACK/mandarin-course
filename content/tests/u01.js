@@ -23,7 +23,7 @@ export default {
             { who: "VARIOUS_F/Receptionist", text: "请问您贵姓？", options: ["我贵姓李。", "我姓李。", "您好，我是老师。"], answer: 1,
               why: "Answer [[您贵姓？]] with [[我姓…]].",
               whyWrong: ["Never use [[贵]] about yourself: [[我姓李]].", null, "She asked your surname, not your job."] },
-            { who: "VARIOUS_M/Gāo Fēng/高", text: "你是哪国人？", options: ["我在公司工作。", "我住在玉林。", "我是英国人。"], answer: 2,
+            { who: "GAO/Gāo Fēng/高", text: "你是哪国人？", options: ["我在公司工作。", "我住在玉林。", "我是英国人。"], answer: 2,
               why: "[[哪国人？]] asks your nationality: [[我是…人]].",
               whyWrong: ["That says where you work, not your nationality.", "That says where you live, not your nationality.", null] },
             { who: "VARIOUS_F/Lín Yuè/林", text: "你今年多大？", options: ["我今年二十七岁。", "我是二十七号。", "我的手机号码是多少？"], answer: 0,

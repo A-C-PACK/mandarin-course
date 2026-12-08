@@ -17,21 +17,21 @@ Saturday 6 February 2027).
 | 马师傅 Mǎ shīfu | MA | 58, noodle shop downstairs. Not yet on stage. |
 | 黄医生 Dr. Huáng Lì | HUANG | 52, community-clinic doctor. Not yet on stage. |
 
-### Minor characters (VARIOUS_F / VARIOUS_M voices)
+### Minor characters (minor-role voices: VARIOUS_F/M, OLDER_F/M, YOUNG_F, GAO, DAWEI; VOICES.md)
 | Who | Voice | Where | Facts |
 |---|---|---|---|
-| 胡老师 Hú lǎoshī | VARIOUS_F | Portland (voice lesson, video call, WeChat), 0.1, 0.2 writing | about 50, from Beijing, Leah's Mandarin teacher in Portland; gave Leah her Chinese name; recorded voice lessons for her trip |
+| 胡老师 Hú lǎoshī | OLDER_F | Portland (voice lesson, video call, WeChat), 0.1, 0.2 writing | about 50, from Beijing, Leah's Mandarin teacher in Portland; gave Leah her Chinese name; recorded voice lessons for her trip |
 | taxi driver | VARIOUS_M | airport taxi rank → Yùlín, 0.2 | about 50, Chengdu taxi driver; compliments Leah's Chinese |
 | woman in line | VARIOUS_F | airport taxi line, 0.2 | Leah's backpack bumps her: 没关系 |
 | 王阿姨 Wáng āyí | (no lines) | studio, 1.1 | an older woman who works at the studio; Chén Jìng greets her with 您好 |
-| 孙老师 Sūn lǎoshī | VARIOUS_M | Leah's building, 1.1, 1.3 | about 60, a teacher; neighbor in Leah's building; apartment 108 (幺零八) |
-| 赵阿姨 Zhào āyí | VARIOUS_F | Leah's building, 1.1 role play, u01 | about 60, retired neighbor |
-| 高峰 Gāo Fēng | VARIOUS_M | language-exchange café, 1.2 | mid-30s doctor from Chongqing, works in Chengdu, lives in Yùlín, learning English |
-| 王芳 Wáng Fāng (Fiona) | VARIOUS_F | café, 1.2, 1.3 | 20, from Chengdu, English student at Sichuan University, lives in Yùlín; speaks Sichuanese; WeChat wangfang_cd, cell 139 8012 6615 |
+| 孙老师 Sūn lǎoshī | OLDER_M | Leah's building, 1.1, 1.3 | about 60, a teacher; neighbor in Leah's building; apartment 108 (幺零八) |
+| 赵阿姨 Zhào āyí | OLDER_F | Leah's building, 1.1 role play, u01 | about 60, retired neighbor |
+| 高峰 Gāo Fēng | GAO | language-exchange café, 1.2 | mid-30s doctor from Chongqing, works in Chengdu, lives in Yùlín, learning English |
+| 王芳 Wáng Fāng (Fiona) | YOUNG_F | café, 1.2, 1.3 | 20, from Chengdu, English student at Sichuan University, lives in Yùlín; speaks Sichuanese; WeChat wangfang_cd, cell 139 8012 6615 |
 | 林月 Lín Yuè | VARIOUS_F | café, 1.2 role play, u01 | 28, from Chengdu, teacher at Sichuan University |
 | 吴林 Wú Lín | VARIOUS_F | studio office, 1.3 | 25, admin colleague who makes staff cards |
 | 何亮 Hé Liàng | VARIOUS_M | café, 1.3 role play, u01 | 30, café volunteer who signs people up; cell 186 7209 3155 |
-| 金敏 Jīn Mǐn, 大卫 Dàwèi, 钱丽 Qián Lì, 宋涛 Sòng Tāo | VARIOUS_F / VARIOUS_M | 1.2 listening, u01 | self-introductions at the café: Korean student at Sichuan University; British teacher in Chengdu; Qián Lì, 38, doctor from Beijing; Sòng Tāo, 40, doctor, her colleague |
+| 金敏 Jīn Mǐn, 大卫 Dàwèi, 钱丽 Qián Lì, 宋涛 Sòng Tāo | YOUNG_F, DAWEI, VARIOUS_F, VARIOUS_M | 1.2 listening, u01 | self-introductions at the café: Korean student at Sichuan University; British teacher in Chengdu; Qián Lì, 38, doctor from Beijing; Sòng Tāo, 40, doctor, her colleague |
 | 林海 Lín Hǎi | (writes only) | studio, 1.1 writing | a colleague of Leah's age who messages her on WeChat |
 | receptionist | VARIOUS_F | 1.1 practice, u01 | asks 请问您贵姓？ (service register) |
 
