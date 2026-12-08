@@ -30,7 +30,9 @@ Audits covered Units 0–1, 0–2, 0–3, then 0–4.
 - One-command clean build: about 25–45 s.
 - npm test: 0 failures in Chromium, Firefox and WebKit at both sizes.
 - axe: 0 violations. Slowest page: about 1.47 s on throttled 3G.
-- Unit 5 (review and HSK 1 mock exam) was in progress when the loop stopped. Its state is in PLAN.md.
+- Unit 5 (review and HSK 1 mock exam) was in progress when the loop stopped. Its agent ended on a login
+  timeout. It left unreviewed, unchecked drafts uncommitted in the working tree: content/lessons/5-1.js,
+  content/tests/hsk1.js, docs/EXAMS.md, and engine edits in build/ and src/. Check those before reuse.
 - Not started: Units 6–16, the HSK 2 and HSK 3 mocks, and the final exams.
 
 **What's weakest, and why C3 doesn't move**
