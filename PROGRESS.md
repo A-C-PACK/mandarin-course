@@ -866,7 +866,7 @@
   allows pinyin answers in Units 0–2). (4) Lexicon additions: 调休, 咖啡馆, 公历, 课表, 盖碗茶 in extra_words (现汉
   entries the generator split or misread); 人民公园, 玉林路, 王芳 in names. (5) 2026 holidays per the State Council
   notice of 4 Nov 2025: Mid-Autumn Fri 25 – Sun 27 Sep, National Day 1–7 Oct, working Sun 20 Sep and Sat 10 Oct.
-  (6) Wú Lín is written 吴林 (TIMELINE, Units 1–3); VOICES.md has 吴琳: one of them needs correcting (for Austin).
+  (6) Wú Lín: 吴林 everywhere (VOICES.md, voices/cast.json and the reference text corrected from 吴琳; same sound, so the voice reference is unaffected).
   (7) A lesson may set `wordsCheck` (six plain word–gloss pairs) when the shuffled match draw would pick glosses
   with ruby; Unit 4's draw did, and failed the crawl's ruby-layout check in three engines.
 - **D81 Unit 4 review disagreements.** Not changed, with reasons: the native editor's pinyin flags on 上 (*shang*),
